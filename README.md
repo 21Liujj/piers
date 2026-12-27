@@ -4,6 +4,8 @@
 
 > **第十六轮 · 室外四组对照**　[精度、接缝、A800 开销及复算](docs/research/round16.md) · [I1 共同误报](docs/research/round16_i1_audit.md) · [局部邻接](docs/research/round16_i1_local.md) · [偏航秩](docs/research/round16_i1_yaw.md)
 >
+> [原 I3 补看对照与两种模式说明](docs/research/round16_extra.md)　固定 I2，分别补看 0、1、2 窗。DensePASS100 全图 mIoU 为 60.196%、60.448%、60.512%。两组 SynPASS 也有增益，仍低于原始稠密基线。
+>
 > 在 100 张 DensePASS 和两组共 166 张 SynPASS 上关闭 I1，联合路径相对稠密基线的全图 mIoU 差分别为 −0.146、−0.089、+0.361 个百分点，三个区间均含零。单开 I3 在两组 SynPASS 接缝区域提高 1.842、1.298 个百分点。在另测的 12 张配对图上，联合路径平均加速 3.64 倍、每图 GPU 能耗降低 62.72%。
 
 > **第十五轮 · I2＋I3 性能与 I1 功能分开评估**　[主表、显存推导与单图入口](docs/research/round15.md) · [七类场景与失败案例](docs/research/round15_scope.md) · [I1 风险与误报](docs/research/round15_i1_utility.md) · [I1 联合选择](docs/research/round15_i1_joint.md)
