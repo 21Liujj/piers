@@ -1,0 +1,7 @@
+{
+  "question": "Does fitting the two heads only on queries that could ever be returned improve the trade-off? R26 showed that a scalar cut on its own is costly. Selection uses predicted area only.",
+  "exploratory": "Specified after seeing the R26-R28 development results, before this fit. Same 100 DensePASS images, no new test set.",
+  "design": "R13 index10 40/40/20 and six splits. Fit only A>=16 including centering and scaling, ridge penalty 4 and unpenalized intercept. Standard deviation floor 0.001. The denominator for the grouped 20% calibration includes all negatives, and the recall denominator includes all positive queries. Freeze the macro action.",
+  "primary": "Eligible centered32 + mean-rival contrast (R28 uniform) vs original centered32. Require fewer false alarms without losing recall. Compare against the global mean-rival fit, eligible semantic31, eligible centered32, and global semantic31. Also count locked negatives and lost positives. Never train on R25 group identity.",
+  "controls": "Match R28 global arms, cross-check eligible training by replacing every excluded fit row with extreme features and alternate outcomes. Use 10000 paired draws of images in the original partition."
+}

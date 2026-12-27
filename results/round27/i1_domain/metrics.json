@@ -1,0 +1,3403 @@
+{
+  "design": "14a79331785abcd0e2259187763b79bfa3e1d6cad8a65d8002b0b77e34fa7415",
+  "code": "75dcd82d5dc5232b046580696ceee2349dd9a48564ac9bd06d9ced591d3c9132",
+  "arms": [
+    "all",
+    "geometry",
+    "removal",
+    "own",
+    "mean_contrast"
+  ],
+  "seed": 1234,
+  "draws": 10000,
+  "source19": "4052d466ff545c4b1813f30f83b8fb3c03495803d1a3647bbaf31e944ee1a94f",
+  "source20": "0775c2a0810dc22945ff038bd92295e1d80ad25dd30f895ed611df0542a8e896",
+  "helper": "07b34b4fb6843c4fe69a3a01e4a18d0053fa1d42695788bd1ec5f0483f15ad73",
+  "fit": {
+    "own": {
+      "parameters": [
+        8.307629504605455,
+        4.157018909461475,
+        0.4857628470248926,
+        0.08751805817731212,
+        0.17844656063797631,
+        2.9485891085153164,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        -0.002193671916470383,
+        4.076796346592092,
+        1.8773544976229986,
+        0.27809655390596555,
+        0.06530329359804918,
+        0.25611776516008183,
+        1.6055263230268173,
+        0.2874797872880359,
+        0.2874797872880359,
+        0.2874797872880359,
+        0.2874797872880359,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.009274863331822675,
+        2.395792859030934,
+        0.7230630633398843,
+        0.2820765502911407,
+        -0.27382937233275345,
+        -0.1877218008426536,
+        0.1453726722412307,
+        0.9153207691092026,
+        0.1750575846610757,
+        -0.3489403575687039,
+        0.33463680310783855,
+        -0.27646264030893636,
+        -0.3925424112384926,
+        0.5854358512178973,
+        -0.25205015359012994,
+        -0.23508461488600932,
+        0.13705320803501628,
+        0.18650476213852346,
+        0.08639196843191604,
+        0.22164266055829998,
+        0.29875522407742494,
+        1.0697976525037423,
+        0.3597383744909243,
+        -0.05405589985803528,
+        -0.15255573508512474,
+        -0.3491734852071372,
+        0.3507277745123607,
+        0.13218433375109023,
+        -0.16449708597740131,
+        0.09004989200891425,
+        -0.26836600949051964,
+        0.07229212433788099,
+        -0.09902069417416161,
+        0.02750114873020026,
+        0.10675382943902449,
+        0.17670530854241023,
+        -0.31862051122488116,
+        0.24501766405744235,
+        -0.010436106950820388
+      ],
+      "cut": [
+        0.8653813,
+        93,
+        9,
+        9
+      ]
+    },
+    "mean_contrast": {
+      "parameters": [
+        8.307629504605455,
+        4.157018909461475,
+        0.4857628470248926,
+        0.08751805817731212,
+        0.17844656063797631,
+        2.9485891085153164,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.00445642931443272,
+        4.076796346592092,
+        1.8773544976229986,
+        0.27809655390596555,
+        0.06530329359804918,
+        0.25611776516008183,
+        1.6055263230268173,
+        0.2874797872880359,
+        0.2874797872880359,
+        0.2874797872880359,
+        0.2874797872880359,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.28747978728803586,
+        0.009814063316614123,
+        2.4607854974127172,
+        0.6833395777473842,
+        0.2975485593339211,
+        -0.2500270441420301,
+        -0.19659933191911053,
+        0.14927602651736677,
+        0.8636293763834542,
+        0.15306744585360965,
+        -0.3267112585829683,
+        0.25511871972334776,
+        -0.2628359882402253,
+        -0.37982288801531544,
+        0.6113179153061791,
+        -0.23855420067239694,
+        -0.2152880035877304,
+        0.13327492299753602,
+        0.2004024358563971,
+        0.07003089936156653,
+        0.3675330788203199,
+        0.3091727765798321,
+        1.0412682746776811,
+        0.36864903999196735,
+        -0.03894774166944032,
+        -0.171376539463264,
+        -0.3529902277901067,
+        0.33261657003401746,
+        0.13001193017331197,
+        -0.1461958819445514,
+        0.0529165258517035,
+        -0.27485004992733353,
+        0.06216055110390919,
+        -0.08242100605500541,
+        0.021364427475307878,
+        0.10739905722753897,
+        0.1720106933484551,
+        -0.30120851926282427,
+        0.25881227200948714,
+        0.12133643229854976
+      ],
+      "cut": [
+        0.7819748,
+        93,
+        9,
+        9
+      ]
+    },
+    "gates_shape": [
+      5,
+      666,
+      11
+    ],
+    "gates_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd3f27a4f69e93d27b4f49e93d26b4f69f93da7ecfe9f93f25e4bc9ed3da7b4f69ed3d27a4dc9ed3fa7b4f49e93d27e4bc9f92f27e4bc9793f27b4f69ed3da7b4fe9ed3726e4dc9ed3fa7b4f49f93f27f4fc9e93da7a4f69e93da7b4f69f93d26a4f69ed3da7f4fc9f92f67e43c9793f67e4fc8ff3f6fecfc9793fc5e4b69ff3d67fcfc9e93d65fdfc97b2f3fe4bf9f96f67e5fc9eb3f27ecfddfb6f27f4fc9f92f2de4fe9fb6f27e5fe9f93f25f5fc9f93f27e4f417f6f27e4be97d3f65e4b49692fe5ecbc97f3f25e4b59fb3f25e4bc87b6f2de4f497d3f25f4fcbf97fa5e4fc9fd0f27e4b49792f25e4fcb7f3f25f4fc9f92f25a4bd9ed3da7b4f69ed3da7a4f49ed3da7b4f49e93f27a4f49ed3d27a4f69ed3d27a4f69e93f27e4f59e937a7a4de9e93d26a4d49ed3da7b4f69ed3fa7b4f69ed3da7b4f49fd3f27f4fe9f93f27e4bc9f97f25e4bc9f93f25ecfc9f93f27e4fc9f93f27ecfcb793f25e4bc9f93f67e4bc9f93f6fe7fc9f93f25f4fd9fb3f67e4bd9e93fa7e6fc9fd2f67f5fc9fb7f65fcff97f3fe5edfd97f3f6de6bf9796f27fdff9ffff67e4bc9f97fe7edfdb7b3fa7f4fe9fa3f67f4ff9f97f67f4fe9f93f27e4fc9ff2f21e5bcbfb3f25e5bc9792f25e4bc8792f25e4bc97d3f27fcfcff93fa7e5fc9793f27e4fcbf93f27e4f49e92f27ecf79f93f27e4fe9fb7f3fb0fc9f93d6ffcbcbf93f67e4dc9f92f75e4bc9794f65ecbdbfb0f65e4b49792f27e43c97b3f25e4bcbf9ef25e4bc97f3f25e4bcdf93f67e4bd9fb2f27a4bc97f7f2de4bc9f92f25e5fc9fb3f25e4bd9f93f67e4fcb797fa7a4ff9fbffafecfc97b2d2dacfc9f96f65e4bdbeb2f2dfcb49792fa7e4fd9f93f6fe4ff9ed3f25e4f79ff2d27a6bfff9bd25fcfc9eb3f25e5fd9792f2fe4bc97d7f25e4bc9792f2dedfc9f92f25e5bc9790f25e4fd9fb3f27e4de97b7f27ecfc87b3fe7ecbc9f93f27f4fc9793f27edfd9fb3f27e4fc9fb3f2fedfc9eb3f25e6ffbf93f25f4fc9ff2fe7ecbc9f92f67e4bcb7d3f25ecb49f93f27e4b597d2f67e5fcbff2f27e4fd9ff6f27e4349f93f67e4febf92f67e5bfbfb3f27ecfc9fb3de7fcfc9fb3f2fe43c97b3f27ecfc9fb3f67ecfe9fb3f27e4fd9f96fa7e4fc9792f67e5fc97b7f67e5fc9f93f2fecfc97d3f2de4fcb793f25e4bdbfb3f2de4bc9793f25e4bc9e93f6fe4bcb797de7f4fe9f93de7b8bfb79ef67e4fd9f93fa7fcfd9fbbf27edff9f93f25e4fc97b3d25e4fc9e92f67e4fc9fb2fe7edfd9fb2f37e4fcb793f67e7bd9e93f2ff4fc9e93da7b4f49ed3d27b4f49ad3da7a6f69fb3fa7e4fc9792f37f4f69ed3da7b4f49e93727b4fc9ed3d27a4f49f92f27e4bc9f92f25e4fc9ed3da7b4f69ed3fa7b4dc9b93727b4fe9ed3d27e4fc9f93f27a4f69e93da7a4f69ed3da7a4f49a93da7b4f69fd3f27e4bd9f90f25e4fd9f93f23fdfdbfb3f25e4ff9792fa7fcf59ef3f27e4f797f3f25ecbcff92fe7edbd9f97f27acfc9fb3f77e5349fd3f27e4bcb793fa7e5bcbfb7fe7a4fc97d7d27e4fc9f93f05fcbc9f92fa5f5bdb792d25a4bf97b2f25fcfe9792d67ecfc9792d21ecbcb793f25f4fc97d3f2fe5fe9793f27f43c9f92d25e4bc9793f2decfc97d3f27a4bd9692f67b4f69ed3da7b4f69e93d27b4f79ed3d27b4fc9e93d27b4f49fd3da7b4f49f93da7a4fc9e93d67a4dc9e937a7a4d49a935a7a4f69ed3da7b4fe9ed3da7b4f69ed3f27f4fc9fd3fa7e4fc9f92f27e4fc9792f27e4fc97b3f27e4fc9793f27e4fc9fb3f2de4fc9792f27e4fd9f92f27e4fdbf9bf27e6fc97d3f67ecfd9f92d67a4fe9f9bf27f4bd9fd7f27edfd97f3fe5ecff97b7f65fcfd9792fe5e5bc9ff7fe7fffd9f92f27e5ff9fb7f6decfe9fd3fa7e8fd9f93fe7e5fd9fd3fa7ecfc9f93f27fcb4a796f2fecf4d796f25e4bc9792f21e4bcd792f25f6fc9ff3f3fe4fe9f97f25e4fc9f93f2fe5fc9f93d27a4bc9fb3de7e5fc9f93fa7edfcfec3f27ecf5bff3f2fe4fd9793727e4bdd792f25e53d97b2f6fac3d9792d25ecbc9f90f25edfc9792f2fe7bcb792f25fcfc9792f37e4fd9fb2f27ecbc9e92f25fdfcb792f27e4bc9797f27ecfc9792f67e4fd9f97f2de6fc9e93fe7effdbfb3f25ecb4b6b2f27e5bd9792f6facbcb7f2d25e4b69e93f67a4f79f93fe7b4f49793de7ecb49e9ad7feef496f3d27acf49697f65e4bcbf92f25f5fc9792f25e4bcb7b7f27e4bc9796f25e43c9793f67ecfcdf937a5edfc9f93f21ecff9fb2d27e4fc9ff3f25e4f49fb7f67ecfc9f93f27ecfcffb7f2facfc979bf67e4fc97d3f27f4bf9fb2f27e4bd9f92f25f4fc97b2d27e4fc9e92f25f4bd9f97f2ffcbc9f93f67edbc9f90d27e4fd9f93fafe4bd9f96fefecfcbfb3f27ecf79ff3f27e4fcbf90f25e4fe9f93f27ecfd9fb3fa7ecfc9f93f67e7be9f93f25e4bd9f97f25adfd9f97f2fe4fcbfb3f25f4fcb792f2fe4fc9792f6fecfc9792f25e4fc9792f27a4fd9fb2f25e5f79fd7fa7e4f796c2fede7bd9f93f67e4fe9fb3f27eefc9fb7fa7e5fc9793f25ecf49793f67e4bd9793f27ecbe9fb7f67ecb4df93f2de4fcbf96f67a4fcbfd3f27a4f69e93d27b4f49ed3d26b4f69f9bda7ecfe9f93f25e4bcdfd3da7b4f69ed3d27a4dc9ed3fa7b4f49e93d27e4bc9f92f27e4bc9793f27b4f69ed3da7b4fe9ed3726e4dc9ed3fa7b4fc9f93f27e4fc9e93da7a4f69e93da7b4f69e93d66a4f69ed3da7f4fc9f92f67e43c9793f67e4fc8ff7f6fecfc9793fc5e4be9ff3f67fcfc9f93d65fdfc97b2f3fe4bf9fb6f67e5fc9eb3f27ecfddf96d27f4fc9f92f2de4fe9fb6f27e5fe9f93f25f5fc9f93f27e4f417f6f27e4be97d2f6de4b49792fe5ecbc97f3f25e4b59fb3f25e4bc87b6d2de4f497d3f25f4fcbf97fa5e4fc9f90f27e4b49792f25e4fcb7f3f25f4fc9f92f25a4bd9ed3da7b4f69fd3da7a4f49ed3da7b4f49ed3f27a4f49ed3d27b4f69ed3d27a4f69e93f27e4f49e937a7a4de9e93d26a4d69e93da7b4f69ed3fa7b4f69ed3da7b4f49fd3f27f4fe9f93f27e4bc9f93f25e4bc9f93f25ecfc9f93f27e4fc9f93f27ecfcb793f25e4bc9f93f67e4bc9f93f6fe7fc9f93f25f4fd9fb3f67e4b59e93fa7e6fc9fd2f67f5fc9fb7f65fcff97f3fe5edfd97d3f6de4bf9796f27fdff9ffff67e4bc9f97fe7edfdb7b3fa7f4fe9fa3f67f4ff9f97f67f4fe9f93f27e4fc9ff2f21e5bcbfb3f25e5bc9792f25e4bc8792f35e4bc97d3f27fcfcff93fa7e5fc9793f27e4fcbf93f27e4f49e92f27ecff9f93f27e4fe9fb7f3fb0fc9f93d6ffcbcbf93f65e4dc9f92f75e4bc9794f65ecbdbfb0f25e4b49792f27e43c97b3f25e4bcbf9ef25e5bc97f3f25e4bcdf93f67e4bc9fb2f27a4bc97f7f2de4bc9f92f25e5fc9fb3f25e4bd9f93f67e4fcb797fa7a4ff9fbffafecfc97b2d2dacfc9f96f65e4bd9eb2f2dfcb49792da7e4fd9e93f6fe4ff9ed3d25e4f79ff2d27a6bfff9bd25fcfc9eb3f25a5fd9792f2fe4bc97d7f25e4bc9792f2dedfc9f92f25e5bc9790f25e4fd9fb3f37e4de97b7f27e4fc87b3fe7ecbc9f93f27fcfc9793f27edfd9fb3f27e4fc9fb3f2fedfcbeb3f25e6ffbf93f25f4fc9ff2f65ecbc9f92f67e4bcb7d3f25ecb49f93f27e4bc97d2f67e4fcbff2f27e4fd9fb6f27e4349f93f67e4febf93f67e5bfbfb3f2fecfc9fb3de7fcfc9f93f2fe43c9793f27e4fc9fb3f67ecfe9fb3f27e4fd9f9efa7e4fc9792f67e5fc97b7f67e5fcbf93f2fecfc97d3f2de4bcb793f25e4bdbfb3f2de4bc9793f25e4bc9f93f6fe4bcb797de7f4fe9f93de5b8bfb79ef67e4fd9f93fa7ecfc9fbbf27edff9f97f25e4fc97b3d05e4fd9f92f65e4fc9fb2fe7edfd9fb2f37e4fcb793f2fe7bdbe93d2ff4fc9e93da7b4f49ed3d27b4f49ad3da7e6f69fb3fa7e4fc9792f37f4f69ed3da7b4f49e93727b4fe9ed3d27a4f49f92f27e4bc9f92f25e4fc9ed3da7b4f69fd3fa7b4dc9b93727b4fe9ed3f27e4fc9f93f27a4f69e93da7a4f69ed3fa7a4f59a93da7b4f69fd3f27e4bd9f90f25e4fd9f93f23fdffbfb3f25e4ff9792fa7fcfd9ff3f27e4f597f7f25ecbcff92fe7edbd9f97f27acfc9fb3f77ed3c9fd3f27e4bcb793fa7edbc9fb7fe7e4fc97d7d27e4fc9f93d05fdbc9f92fa5f5fdb792d25e4bf97b2f25fcfc9792d67ecfc9792d21ecbcb793f25f4fc97d3f2fe5fe9793f27f43c9f92f25e4bc9793f2dfcfcb7d3f27e4bd9692f67bcf69ed3da7f4f69e93d27f4f69ed3d27b4fc9e93d27b4f49ed3da7b4f49fd3da7a4fc9f93d67a4de9e937a7a4f49a935a7b4f69ed3da7b4fe9ed3da7b4f69ed3f27f4fc9fd3fa7e4fc9f92f27e5fc9792f27e4fc97b3f27e4fc9f93f27e4fc9fb3f2de4fc9792f27e4fd9f92f27e4fdbf9ff27e6fc97d3f67ecfd9f92d67a4fe9f9bf27f4bd9fd7f27edfd97f3fe5fcff97b7f65f5fdb792fe5e5bc9ff7fe7fffd9f92f27e5ff9fb7f6decfe9fd3fa7e8fd9fd3fe7e5fd9fd3fa7ecfc9f93f27fcbca796f2fecfcd796f25e4bd9792f21e4bcd792f25f6fc9ff3f3fe4fe9f97f27e4fc9f93f2fe5fc9f93f27acbc9fb3fe7e4fc9f93fa7edfcfec3f27ecf5bff3f2fe4fd9f93727e4bdd792f25e53d97b2f6fec3d9792d25e4bc9f90f25edfc9792f2fe7bcb796f25fcfc9792f37e4fd9fb2f27ecbc9e92f27fdfcb792f27e4bc9797f27ecfc9792f67e4fd9f97f2de7fe9e93fe7efffbfb3f25ecb4b6b3f27e5bd9792f6facbcb7f2d25e4b69ed3f67a4f7bf93fe7b4f49793de7fcb49e9afffeef497f3d27acfc9797f65e4bcbf92f25f5fc9792f25e4bcb7b7f27e4bc9796f25e43c9793f67ecfcdf937a5edfc9fb3f21ecff9fb2f27e4fc9ff3f25e4fc9fb7f67ecfc9f93f27ecfcffb7f2facfc979bfefe4fc97d3f27f4bd9fb2f27e4bd9f92f2df4fc97b2d27e4fc9f92f25f4bd9f97f2ffcbc9f93f67edbc9f90d27e4fd9f93fafe4bd9f96fefecfcbff3f27ecf79ff3f27e4fcbf90f25e4fe9f93f27ecfd9fb3fa7ecfc9f93f67e7be9f93f2de4bd9f97f25edfd9f97f2fe4fcbfb3f25f4fcb792f2de5fc9792f6fecfc9792f25e4fc9792f27e4fdbfb2f2de5ff9fd3fa7e4f79ee2fede7bd9f93f27e4fe9fb3f67eefc9fb7fa7e5fc9793f25ecf49793f67e4bd9f93f27edbe9fb7f67ecbcdf93f2de4fcbf9ef6fa4fcbc"
+  },
+  "domains": {
+    "syn": {
+      "images": 80,
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky"
+      ],
+      "positives": [
+        80,
+        80,
+        77,
+        70,
+        78,
+        80,
+        69,
+        80,
+        80,
+        80,
+        80
+      ],
+      "negatives": [
+        0,
+        0,
+        3,
+        10,
+        2,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0
+      ],
+      "no_negative_draws": 0,
+      "nonempty": 780,
+      "switched": 167,
+      "metrics": {
+        "all": {
+          "alarms": [
+            14.0,
+            6.0,
+            24.0
+          ],
+          "negative_fpr": [
+            53.84615384615385,
+            35.0,
+            70.0
+          ],
+          "positive_recall": [
+            47.029663800362634,
+            44.98488533779455,
+            49.01528209737271
+          ],
+          "macro_iou": [
+            41.29021566691892,
+            37.68830074326441,
+            44.852804378621045
+          ],
+          "tp": [
+            136159917.0,
+            130288107.425,
+            141804234.9
+          ],
+          "fp": [
+            27020460.0,
+            21288687.775,
+            33078147.725
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            7.0,
+            1.0,
+            14.0
+          ],
+          "negative_fpr": [
+            26.923076923076923,
+            6.666666666666667,
+            40.91095380029803
+          ],
+          "positive_recall": [
+            44.44586933632706,
+            42.56379618665596,
+            46.31630491946517
+          ],
+          "macro_iou": [
+            37.758949003711926,
+            34.758090826045255,
+            40.828359727638905
+          ],
+          "tp": [
+            135949605.0,
+            130096018.275,
+            141589916.825
+          ],
+          "fp": [
+            26593073.0,
+            20883727.25,
+            32609523.775
+          ]
+        },
+        "removal": {
+          "alarms": [
+            5.0,
+            0.0,
+            11.0
+          ],
+          "negative_fpr": [
+            19.23076923076923,
+            0.0,
+            31.428571428571427
+          ],
+          "positive_recall": [
+            44.714384441797854,
+            42.81476358984873,
+            46.590201246148304
+          ],
+          "macro_iou": [
+            39.89666424997768,
+            36.0908354512388,
+            43.52498120082801
+          ],
+          "tp": [
+            135975612.0,
+            130111251.95,
+            141626289.8
+          ],
+          "fp": [
+            26477363.0,
+            20767574.625,
+            32481721.649999995
+          ]
+        },
+        "own": {
+          "alarms": [
+            6.0,
+            0.0,
+            14.0
+          ],
+          "negative_fpr": [
+            23.076923076923077,
+            0.0,
+            37.03703703703704
+          ],
+          "positive_recall": [
+            44.71528199485394,
+            42.80888638725122,
+            46.60178632207154
+          ],
+          "macro_iou": [
+            39.77913202535306,
+            36.00485544029762,
+            43.363470966557415
+          ],
+          "tp": [
+            135979947.0,
+            130111989.55,
+            141615774.925
+          ],
+          "fp": [
+            26573896.0,
+            20876065.05,
+            32583745.099999998
+          ]
+        },
+        "mean_contrast": {
+          "alarms": [
+            6.0,
+            0.0,
+            14.0
+          ],
+          "negative_fpr": [
+            23.076923076923077,
+            0.0,
+            37.03703703703704
+          ],
+          "positive_recall": [
+            44.865348591298805,
+            42.94446322268298,
+            46.775547669506714
+          ],
+          "macro_iou": [
+            39.853917338519935,
+            36.08092105673763,
+            43.46916874188228
+          ],
+          "tp": [
+            136008081.0,
+            130141461.05,
+            141648198.725
+          ],
+          "fp": [
+            26587705.0,
+            20890710.15,
+            32593610.5
+          ]
+        }
+      },
+      "by_class": {
+        "all": {
+          "alarms": [
+            0,
+            0,
+            3,
+            8,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "iou": [
+            97.29422113301405,
+            30.500978316253086,
+            50.054334540682426,
+            50.63815922173434,
+            7.640052425142945,
+            32.71241137844674,
+            20.83119923904295,
+            14.395910218404017,
+            26.74828765720983,
+            53.36930792557508,
+            70.00751028060262
+          ],
+          "positive_recall": [
+            98.54519063992875,
+            28.465921085006975,
+            58.98895314286159,
+            39.613583725717724,
+            3.647922560022495,
+            52.13752178088665,
+            3.4192740479069044,
+            12.785336293062437,
+            76.97878036414873,
+            62.928697473394095,
+            72.25561191009459
+          ],
+          "tp": [
+            68446469,
+            1122996,
+            7185094,
+            1468656,
+            31828,
+            210032,
+            8541,
+            9518,
+            5650499,
+            4748278,
+            47278006
+          ],
+          "fp": [
+            890566,
+            1151668,
+            6013076,
+            1000295,
+            111538,
+            223811,
+            6627,
+            24994,
+            14151193,
+            2338002,
+            1108690
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            0,
+            0,
+            3,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "iou": [
+            97.29422113301405,
+            29.255940460440954,
+            50.054334540682426,
+            50.0411788823529,
+            5.830865025277172,
+            32.71241137844674,
+            0.0,
+            0.0,
+            26.74828765720983,
+            53.40411626254707,
+            70.00708370086011
+          ],
+          "positive_recall": [
+            98.54519063992875,
+            23.344311633674447,
+            58.98895314286159,
+            33.96207790800566,
+            1.822048692937891,
+            52.13752178088665,
+            0.0,
+            0.0,
+            76.97878036414873,
+            62.928697473394095,
+            72.25497022813482
+          ],
+          "tp": [
+            68446469,
+            1012379,
+            7185094,
+            1398712,
+            20611,
+            210032,
+            0,
+            0,
+            5650499,
+            4748278,
+            47277531
+          ],
+          "fp": [
+            890566,
+            930254,
+            6013076,
+            895122,
+            48425,
+            223811,
+            0,
+            0,
+            14151193,
+            2332203,
+            1108423
+          ]
+        },
+        "removal": {
+          "alarms": [
+            0,
+            0,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "iou": [
+            97.29422113301405,
+            28.656628113362952,
+            50.054334540682426,
+            53.590742662172374,
+            5.830865025277172,
+            32.71241137844674,
+            20.564616276181802,
+            0.0,
+            26.74828765720983,
+            53.40411626254707,
+            70.00708370086011
+          ],
+          "positive_recall": [
+            98.54519063992875,
+            22.515475231148947,
+            58.98895314286159,
+            36.20644913432755,
+            1.822048692937891,
+            52.13752178088665,
+            2.0074322671242792,
+            0.0,
+            76.97878036414873,
+            62.928697473394095,
+            72.25497022813482
+          ],
+          "tp": [
+            68446469,
+            988092,
+            7185094,
+            1441554,
+            20611,
+            210032,
+            7452,
+            0,
+            5650499,
+            4748278,
+            47277531
+          ],
+          "fp": [
+            890566,
+            917872,
+            6013076,
+            789931,
+            48425,
+            223811,
+            1863,
+            0,
+            14151193,
+            2332203,
+            1108423
+          ]
+        },
+        "own": {
+          "alarms": [
+            0,
+            0,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "iou": [
+            97.29422113301405,
+            29.112194109729984,
+            50.054334540682426,
+            51.62259368947594,
+            6.050593530735625,
+            32.71241137844674,
+            20.564616276181802,
+            0.0,
+            26.74828765720983,
+            53.40411626254707,
+            70.00708370086011
+          ],
+          "positive_recall": [
+            98.54519063992875,
+            23.32150466722495,
+            58.98895314286159,
+            35.11330940175391,
+            1.986201727604241,
+            52.13752178088665,
+            2.0074322671242792,
+            0.0,
+            76.97878036414873,
+            62.928697473394095,
+            72.25497022813482
+          ],
+          "tp": [
+            68446469,
+            1010132,
+            7185094,
+            1422522,
+            21938,
+            210032,
+            7452,
+            0,
+            5650499,
+            4748278,
+            47277531
+          ],
+          "fp": [
+            890566,
+            939622,
+            6013076,
+            855619,
+            57520,
+            223811,
+            1863,
+            0,
+            14151193,
+            2332203,
+            1108423
+          ]
+        },
+        "mean_contrast": {
+          "alarms": [
+            0,
+            0,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "iou": [
+            97.29422113301405,
+            29.269123368455876,
+            50.054334540682426,
+            52.28830287558571,
+            6.050593530735625,
+            32.71241137844674,
+            20.564616276181802,
+            0.0,
+            26.74828765720983,
+            53.40411626254707,
+            70.00708370086011
+          ],
+          "positive_recall": [
+            98.54519063992875,
+            23.96696831827186,
+            58.98895314286159,
+            36.20644913432755,
+            1.986201727604241,
+            52.13752178088665,
+            2.0074322671242792,
+            0.0,
+            76.97878036414873,
+            62.928697473394095,
+            72.25497022813482
+          ],
+          "tp": [
+            68446469,
+            1019234,
+            7185094,
+            1441554,
+            21938,
+            210032,
+            7452,
+            0,
+            5650499,
+            4748278,
+            47277531
+          ],
+          "fp": [
+            890566,
+            952116,
+            6013076,
+            856934,
+            57520,
+            223811,
+            1863,
+            0,
+            14151193,
+            2332203,
+            1108423
+          ]
+        }
+      },
+      "delta": {
+        "all": {
+          "alarms": [
+            -8.0,
+            -14.0,
+            -3.0
+          ],
+          "negative_fpr": [
+            -30.76923076923077,
+            -54.54545454545455,
+            -14.285714285714281
+          ],
+          "positive_recall": [
+            -2.1643152090638296,
+            -2.7530395610079106,
+            -1.6201417191729928
+          ],
+          "macro_iou": [
+            -1.4362983283989834,
+            -2.334133816113423,
+            -0.7346751048978561
+          ],
+          "tp": [
+            -151836.0,
+            -215710.3,
+            -95573.27500000005
+          ],
+          "fp": [
+            -432755.0,
+            -564887.925,
+            -319413.80000000005
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            -1.0,
+            -3.0,
+            0.0
+          ],
+          "negative_fpr": [
+            -3.8461538461538467,
+            -14.285714285714286,
+            0.0
+          ],
+          "positive_recall": [
+            0.41947925497174765,
+            0.08610125528001192,
+            0.7988192538734481
+          ],
+          "macro_iou": [
+            2.0949683348080086,
+            0.1141114100675825,
+            3.8637698902477697
+          ],
+          "tp": [
+            58476.0,
+            -5297.375,
+            133246.8
+          ],
+          "fp": [
+            -5368.0,
+            -128295.875,
+            97349.67499999999
+          ]
+        },
+        "removal": {
+          "alarms": [
+            1.0,
+            0.0,
+            3.0
+          ],
+          "negative_fpr": [
+            3.8461538461538467,
+            0.0,
+            11.764705882352942
+          ],
+          "positive_recall": [
+            0.15096414950095038,
+            0.017133122733232222,
+            0.32768658430094677
+          ],
+          "macro_iou": [
+            -0.04274691145774767,
+            -0.3591846052074974,
+            0.15144373216176324
+          ],
+          "tp": [
+            32469.0,
+            1594.0,
+            71264.47499999999
+          ],
+          "fp": [
+            110342.0,
+            14672.0,
+            269059.72499999986
+          ]
+        },
+        "own": {
+          "alarms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_fpr": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_recall": [
+            0.15006659644486575,
+            0.0,
+            0.3871936257807568
+          ],
+          "macro_iou": [
+            0.07478531316687764,
+            -0.01064511117837963,
+            0.2360898092574441
+          ],
+          "tp": [
+            28134.0,
+            0.0,
+            75300.0
+          ],
+          "fp": [
+            13809.0,
+            0.0,
+            34613.0
+          ]
+        }
+      },
+      "changes": {
+        "all": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            5,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            42,
+            0,
+            37,
+            75,
+            0,
+            67,
+            80,
+            1,
+            9,
+            6
+          ],
+          "changed_with_switch": 16,
+          "changed": 337
+        },
+        "geometry": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            4,
+            0,
+            2,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 2,
+          "changed": 11
+        },
+        "removal": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            4,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 1,
+          "changed": 6
+        },
+        "own": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 0,
+          "changed": 3
+        }
+      },
+      "point_criterion": true
+    },
+    "replica": {
+      "images": 86,
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky"
+      ],
+      "positives": [
+        86,
+        86,
+        85,
+        75,
+        85,
+        86,
+        79,
+        86,
+        86,
+        82,
+        86
+      ],
+      "negatives": [
+        0,
+        0,
+        1,
+        11,
+        1,
+        0,
+        7,
+        0,
+        0,
+        4,
+        0
+      ],
+      "no_negative_draws": 0,
+      "nonempty": 865,
+      "switched": 219,
+      "metrics": {
+        "all": {
+          "alarms": [
+            12.0,
+            6.0,
+            19.0
+          ],
+          "negative_fpr": [
+            50.0,
+            30.0,
+            70.83333333333333
+          ],
+          "positive_recall": [
+            46.864267343356545,
+            44.989358087048934,
+            48.709077687162065
+          ],
+          "macro_iou": [
+            43.06131656592001,
+            39.20002860369107,
+            46.53090870321777
+          ],
+          "tp": [
+            149232441.0,
+            142968914.425,
+            154950920.85
+          ],
+          "fp": [
+            26357312.0,
+            20586165.325,
+            32606872.974999998
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            5.0,
+            1.0,
+            11.0
+          ],
+          "negative_fpr": [
+            20.833333333333332,
+            4.166666666666667,
+            39.130434782608695
+          ],
+          "positive_recall": [
+            44.53427047238658,
+            42.69773900754337,
+            46.38466683394874
+          ],
+          "macro_iou": [
+            41.565202617694545,
+            37.22086231884248,
+            45.34647400821979
+          ],
+          "tp": [
+            148932048.0,
+            142639020.025,
+            154660769.75
+          ],
+          "fp": [
+            25815959.0,
+            20044625.975,
+            32056393.65
+          ]
+        },
+        "removal": {
+          "alarms": [
+            5.0,
+            1.0,
+            11.0
+          ],
+          "negative_fpr": [
+            20.833333333333332,
+            4.166666666666667,
+            39.130434782608695
+          ],
+          "positive_recall": [
+            44.73092320856622,
+            42.905233202442325,
+            46.580940172398044
+          ],
+          "macro_iou": [
+            41.657774364771555,
+            37.66832740824347,
+            45.11212623639985
+          ],
+          "tp": [
+            149014416.0,
+            142721736.85,
+            154751161.9
+          ],
+          "fp": [
+            25756431.0,
+            20006223.25,
+            31961493.675
+          ]
+        },
+        "own": {
+          "alarms": [
+            5.0,
+            1.0,
+            11.0
+          ],
+          "negative_fpr": [
+            20.833333333333332,
+            4.166666666666667,
+            39.130434782608695
+          ],
+          "positive_recall": [
+            44.756009304943156,
+            42.92241192925527,
+            46.62492518556626
+          ],
+          "macro_iou": [
+            41.72404666456577,
+            37.340975261735686,
+            45.560462006850365
+          ],
+          "tp": [
+            149027150.0,
+            142729454.775,
+            154783086.79999998
+          ],
+          "fp": [
+            25794384.0,
+            20026372.45,
+            32032320.825
+          ]
+        },
+        "mean_contrast": {
+          "alarms": [
+            5.0,
+            1.0,
+            11.0
+          ],
+          "negative_fpr": [
+            20.833333333333332,
+            4.166666666666667,
+            39.130434782608695
+          ],
+          "positive_recall": [
+            44.93832544304067,
+            43.10998289708382,
+            46.801088360950864
+          ],
+          "macro_iou": [
+            42.117967046065466,
+            37.81577551289664,
+            45.78960483789955
+          ],
+          "tp": [
+            149056118.0,
+            142769031.025,
+            154805361.675
+          ],
+          "fp": [
+            25870652.0,
+            20094015.875,
+            32124159.0
+          ]
+        }
+      },
+      "by_class": {
+        "all": {
+          "alarms": [
+            0,
+            0,
+            1,
+            6,
+            0,
+            0,
+            1,
+            0,
+            0,
+            4,
+            0
+          ],
+          "iou": [
+            95.63240759415486,
+            38.37640957710956,
+            62.24074270280256,
+            51.83603768408159,
+            2.2736005533105774,
+            28.340490306490704,
+            24.85665296189089,
+            18.157580534851103,
+            29.05421379379207,
+            48.0518373382361,
+            74.85450917840005
+          ],
+          "positive_recall": [
+            97.06564004645979,
+            39.7005267951454,
+            70.8898864097812,
+            37.39412769138384,
+            3.8474618455483673,
+            43.71094501308121,
+            3.8345957821186203,
+            11.488109618236015,
+            70.38413455920484,
+            54.399726002592004,
+            78.20773365412873
+          ],
+          "tp": [
+            72153218,
+            2051746,
+            12001532,
+            1619123,
+            14201,
+            201820,
+            13482,
+            15664,
+            5927229,
+            3770891,
+            51463535
+          ],
+          "fp": [
+            1034206,
+            1646563,
+            5091107,
+            1015257,
+            205344,
+            232005,
+            9911,
+            23779,
+            12896387,
+            2763419,
+            1439334
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "iou": [
+            95.63240759415486,
+            37.54614651291249,
+            62.24074270280256,
+            50.47440985556241,
+            0.08839220885816207,
+            28.340490306490704,
+            20.547384741273497,
+            10.334553374270245,
+            29.05421379379207,
+            48.10360318010874,
+            74.85488452441422
+          ],
+          "positive_recall": [
+            97.06564004645979,
+            35.50789701619842,
+            70.8898864097812,
+            29.435773311559473,
+            1.8479097842206818,
+            43.71094501308121,
+            1.0473882251698081,
+            2.1785175444483986,
+            70.38413455920484,
+            54.399726002592004,
+            78.20729022389047
+          ],
+          "tp": [
+            72153218,
+            1936539,
+            12001532,
+            1460791,
+            476,
+            201820,
+            9542,
+            6833,
+            5927229,
+            3770891,
+            51463177
+          ],
+          "fp": [
+            1034206,
+            1457947,
+            5091107,
+            785832,
+            119249,
+            232005,
+            2111,
+            3630,
+            12896387,
+            2754974,
+            1438511
+          ]
+        },
+        "removal": {
+          "alarms": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "iou": [
+            95.63240759415486,
+            37.85377629299389,
+            62.24074270280256,
+            53.991912944064765,
+            0.10599279614478616,
+            28.340490306490704,
+            23.661448433462187,
+            4.3915557766446955,
+            29.05421379379207,
+            48.108561874744446,
+            74.85441549719211
+          ],
+          "positive_recall": [
+            97.06564004645979,
+            35.64106810676846,
+            70.8898864097812,
+            32.6847917500149,
+            1.9057872398386908,
+            43.71094501308121,
+            1.4118636130029225,
+            0.9290503024111227,
+            70.38413455920484,
+            54.399726002592004,
+            78.20642707892895
+          ],
+          "tp": [
+            72153218,
+            1945058,
+            12001532,
+            1537694,
+            580,
+            201820,
+            11079,
+            2825,
+            5927229,
+            3770891,
+            51462490
+          ],
+          "fp": [
+            1034206,
+            1438536,
+            5091107,
+            739718,
+            127947,
+            232005,
+            2495,
+            1840,
+            12896387,
+            2754166,
+            1438024
+          ]
+        },
+        "own": {
+          "alarms": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "iou": [
+            95.63240759415486,
+            37.82570683168578,
+            62.24074270280256,
+            53.68800804903251,
+            0.07132428526734502,
+            28.340490306490704,
+            20.547384741273497,
+            8.605747301201156,
+            29.05421379379207,
+            48.10360318010874,
+            74.85488452441422
+          ],
+          "positive_recall": [
+            97.06564004645979,
+            35.92711266993346,
+            70.8898864097812,
+            32.788587030839096,
+            1.8236499694300203,
+            43.71094501308121,
+            1.0473882251698081,
+            1.2365607154621467,
+            70.38413455920484,
+            54.399726002592004,
+            78.20729022389047
+          ],
+          "tp": [
+            72153218,
+            1952100,
+            12001532,
+            1541598,
+            383,
+            201820,
+            9542,
+            5660,
+            5927229,
+            3770891,
+            51463177
+          ],
+          "fp": [
+            1034206,
+            1460966,
+            5091107,
+            763111,
+            117724,
+            232005,
+            2111,
+            3282,
+            12896387,
+            2754974,
+            1438511
+          ]
+        },
+        "mean_contrast": {
+          "alarms": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "iou": [
+            95.63240759415486,
+            38.1225116684203,
+            62.24074270280256,
+            52.86452591219137,
+            0.08825601661289724,
+            28.340490306490704,
+            23.661448433462187,
+            10.334553374270245,
+            29.05421379379207,
+            48.10360318010874,
+            74.85488452441422
+          ],
+          "positive_recall": [
+            97.06564004645979,
+            36.57995987298699,
+            70.8898864097812,
+            32.78974293316535,
+            1.8479097842206818,
+            43.71094501308121,
+            1.4118636130029225,
+            2.1785175444483986,
+            70.38413455920484,
+            54.399726002592004,
+            78.20729022389047
+          ],
+          "tp": [
+            72153218,
+            1978261,
+            12001532,
+            1541602,
+            476,
+            201820,
+            11079,
+            6833,
+            5927229,
+            3770891,
+            51463177
+          ],
+          "fp": [
+            1034206,
+            1489410,
+            5091107,
+            807847,
+            120080,
+            232005,
+            2495,
+            3630,
+            12896387,
+            2754974,
+            1438511
+          ]
+        }
+      },
+      "delta": {
+        "all": {
+          "alarms": [
+            -7.0,
+            -12.0,
+            -3.0
+          ],
+          "negative_fpr": [
+            -29.166666666666668,
+            -50.0,
+            -11.764705882352946
+          ],
+          "positive_recall": [
+            -1.9259419003158769,
+            -2.4230661439146033,
+            -1.4529860991173962
+          ],
+          "macro_iou": [
+            -0.943349519854543,
+            -2.013582319232304,
+            -0.20325110203787283
+          ],
+          "tp": [
+            -176323.0,
+            -254446.7,
+            -108290.02500000001
+          ],
+          "fp": [
+            -486660.0,
+            -632371.375,
+            -355604.07500000007
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_fpr": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_recall": [
+            0.40405497065408724,
+            0.12110178785107842,
+            0.7671697427943539
+          ],
+          "macro_iou": [
+            0.5527644283709208,
+            0.07195148472224118,
+            1.3050393182918396
+          ],
+          "tp": [
+            124070.0,
+            35042.12500000001,
+            238506.8499999999
+          ],
+          "fp": [
+            54693.0,
+            6181.475000000001,
+            120160.59999999999
+          ]
+        },
+        "removal": {
+          "alarms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_fpr": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_recall": [
+            0.2074022344744506,
+            0.038306090905769176,
+            0.4407310631805536
+          ],
+          "macro_iou": [
+            0.4601926812939112,
+            -0.1448859298681027,
+            1.0610233932922217
+          ],
+          "tp": [
+            41702.0,
+            7593.475000000001,
+            87992.65
+          ],
+          "fp": [
+            114221.0,
+            9804.150000000001,
+            245456.12499999994
+          ]
+        },
+        "own": {
+          "alarms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_fpr": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_recall": [
+            0.18231613809751224,
+            0.031111612129689093,
+            0.41075901965445455
+          ],
+          "macro_iou": [
+            0.3939203814996972,
+            -0.0918912298526596,
+            1.1882931964060528
+          ],
+          "tp": [
+            28968.0,
+            1634.0,
+            69507.47499999998
+          ],
+          "fp": [
+            76268.0,
+            15415.75,
+            157080.025
+          ]
+        }
+      },
+      "changes": {
+        "all": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "positive_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            38,
+            0,
+            43,
+            79,
+            0,
+            77,
+            82,
+            0,
+            8,
+            4
+          ],
+          "changed_with_switch": 13,
+          "changed": 350
+        },
+        "geometry": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            4,
+            0,
+            4,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 2,
+          "changed": 10
+        },
+        "removal": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            3,
+            0,
+            3,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            1
+          ],
+          "positive_removed": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 5,
+          "changed": 13
+        },
+        "own": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            3,
+            0,
+            2,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 2,
+          "changed": 9
+        }
+      },
+      "point_criterion": true
+    },
+    "pooled": {
+      "images": 166,
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky"
+      ],
+      "positives": [
+        166,
+        166,
+        162,
+        145,
+        163,
+        166,
+        148,
+        166,
+        166,
+        162,
+        166
+      ],
+      "negatives": [
+        0,
+        0,
+        4,
+        21,
+        3,
+        0,
+        18,
+        0,
+        0,
+        4,
+        0
+      ],
+      "no_negative_draws": 0,
+      "nonempty": 1645,
+      "switched": 386,
+      "metrics": {
+        "all": {
+          "alarms": [
+            26.0,
+            16.0,
+            38.0
+          ],
+          "negative_fpr": [
+            52.0,
+            38.63636363636363,
+            65.0
+          ],
+          "positive_recall": [
+            46.94379919824574,
+            45.56017122934141,
+            48.303697036590265
+          ],
+          "macro_iou": [
+            42.32661342537903,
+            39.63301712583586,
+            44.81986292405924
+          ],
+          "tp": [
+            285392358.0,
+            276797975.75,
+            293670776.775
+          ],
+          "fp": [
+            53377772.0,
+            45085366.95,
+            61932331.55
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            12.0,
+            4.0,
+            21.0
+          ],
+          "negative_fpr": [
+            24.0,
+            11.11111111111111,
+            35.714285714285715
+          ],
+          "positive_recall": [
+            44.49176226844805,
+            43.176483536561236,
+            45.815042342696685
+          ],
+          "macro_iou": [
+            40.01493915857672,
+            37.06863298954323,
+            42.85136572497347
+          ],
+          "tp": [
+            284881653.0,
+            276295870.075,
+            293118073.425
+          ],
+          "fp": [
+            52409032.0,
+            44176988.425,
+            60936874.125
+          ]
+        },
+        "removal": {
+          "alarms": [
+            10.0,
+            3.0,
+            18.0
+          ],
+          "negative_fpr": [
+            20.0,
+            8.108108108108109,
+            30.88235294117647
+          ],
+          "positive_recall": [
+            44.72297044571702,
+            43.403171638425405,
+            46.05693677348999
+          ],
+          "macro_iou": [
+            40.949453322512525,
+            38.099839415285594,
+            43.481605605551934
+          ],
+          "tp": [
+            284990028.0,
+            276390414.975,
+            293268983.425
+          ],
+          "fp": [
+            52233794.0,
+            44038623.4,
+            60741794.5
+          ]
+        },
+        "own": {
+          "alarms": [
+            11.0,
+            4.0,
+            20.0
+          ],
+          "negative_fpr": [
+            22.0,
+            9.090909090909092,
+            33.333333333333336
+          ],
+          "positive_recall": [
+            44.736425339393506,
+            43.41284592464216,
+            46.061403029818116
+          ],
+          "macro_iou": [
+            40.952051091767,
+            37.932600194301166,
+            43.68646743078534
+          ],
+          "tp": [
+            285007097.0,
+            276415196.2,
+            293265143.09999996
+          ],
+          "fp": [
+            52368280.0,
+            44124143.05,
+            60916953.025
+          ]
+        },
+        "mean_contrast": {
+          "alarms": [
+            11.0,
+            4.0,
+            20.0
+          ],
+          "negative_fpr": [
+            22.0,
+            9.090909090909092,
+            33.333333333333336
+          ],
+          "positive_recall": [
+            44.90323409653867,
+            43.57041373078169,
+            46.237139411684275
+          ],
+          "macro_iou": [
+            41.223729559408774,
+            38.19575569837169,
+            43.88625636790823
+          ],
+          "tp": [
+            285064199.0,
+            276473930.8,
+            293345688.7
+          ],
+          "fp": [
+            52458357.0,
+            44207076.825,
+            60998239.75
+          ]
+        }
+      },
+      "by_class": {
+        "all": {
+          "alarms": [
+            0,
+            0,
+            4,
+            14,
+            1,
+            0,
+            3,
+            0,
+            0,
+            4,
+            0
+          ],
+          "iou": [
+            96.4342578731185,
+            35.16469324092962,
+            57.0401973111416,
+            51.25929597755054,
+            4.420772994185544,
+            30.413341781237676,
+            23.123687526249476,
+            16.525465439058163,
+            27.881145025432208,
+            50.87720985097973,
+            72.45268065928622
+          ],
+          "positive_recall": [
+            97.77867647704726,
+            34.2862589830305,
+            65.23326998044286,
+            38.46558922520021,
+            3.751976788670956,
+            47.771945865035605,
+            3.6409660546820772,
+            12.113279100080076,
+            73.5622771158043,
+            58.61156376595103,
+            75.33924124736535
+          ],
+          "tp": [
+            140599687,
+            3174742,
+            19186626,
+            3087779,
+            46029,
+            411852,
+            22023,
+            25182,
+            11577728,
+            8519169,
+            98741541
+          ],
+          "fp": [
+            1924772,
+            2798231,
+            11104183,
+            2015552,
+            316882,
+            455816,
+            16538,
+            48773,
+            27047580,
+            5101421,
+            2548024
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            0,
+            0,
+            4,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "iou": [
+            96.4342578731185,
+            34.2174141428253,
+            57.0401973111416,
+            50.26156375082524,
+            2.3640399556048837,
+            30.413341781237676,
+            11.807506218058975,
+            6.371689668034316,
+            27.881145025432208,
+            50.92052610577058,
+            72.45264891229462
+          ],
+          "positive_recall": [
+            97.77867647704726,
+            29.645928157150717,
+            65.23326998044286,
+            31.62088587536109,
+            1.8355345380853583,
+            47.771945865035605,
+            0.559078849921722,
+            1.1286295712202548,
+            73.5622771158043,
+            58.61156376595103,
+            75.33870227412875
+          ],
+          "tp": [
+            140599687,
+            2948918,
+            19186626,
+            2859503,
+            21087,
+            411852,
+            9542,
+            6833,
+            11577728,
+            8519169,
+            98740708
+          ],
+          "fp": [
+            1924772,
+            2388201,
+            11104183,
+            1680954,
+            167674,
+            455816,
+            2111,
+            3630,
+            27047580,
+            5087177,
+            2546934
+          ]
+        },
+        "removal": {
+          "alarms": [
+            0,
+            0,
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "iou": [
+            96.4342578731185,
+            34.160472170713035,
+            57.0401973111416,
+            53.79705338032795,
+            2.3527570035350753,
+            30.413341781237676,
+            22.310378039971106,
+            2.678994784257942,
+            27.881145025432208,
+            50.922985458754454,
+            72.45240371914825
+          ],
+          "positive_recall": [
+            97.77867647704726,
+            29.315481178759054,
+            65.23326998044286,
+            34.38490221140723,
+            1.8657160333462834,
+            47.771945865035605,
+            1.6895273774243658,
+            0.4813152169117865,
+            73.5622771158043,
+            58.61156376595103,
+            75.33825510264268
+          ],
+          "tp": [
+            140599687,
+            2933150,
+            19186626,
+            2979248,
+            21191,
+            411852,
+            18531,
+            2825,
+            11577728,
+            8519169,
+            98740021
+          ],
+          "fp": [
+            1924772,
+            2356408,
+            11104183,
+            1529649,
+            176372,
+            455816,
+            4358,
+            1840,
+            27047580,
+            5086369,
+            2546447
+          ]
+        },
+        "own": {
+          "alarms": [
+            0,
+            0,
+            4,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "iou": [
+            96.4342578731185,
+            34.32256934249735,
+            57.0401973111416,
+            52.67654993229098,
+            2.4813242029436613,
+            30.413341781237676,
+            20.55493734578354,
+            5.295064176926243,
+            27.881145025432208,
+            50.92052610577058,
+            72.45264891229462
+          ],
+          "positive_recall": [
+            97.77867647704726,
+            29.852120861399232,
+            65.23326998044286,
+            33.91086679610833,
+            1.9014354733416108,
+            47.771945865035605,
+            1.494976325810744,
+            0.6406278405406303,
+            73.5622771158043,
+            58.61156376595103,
+            75.33870227412875
+          ],
+          "tp": [
+            140599687,
+            2962232,
+            19186626,
+            2964120,
+            22321,
+            411852,
+            16994,
+            5660,
+            11577728,
+            8519169,
+            98740708
+          ],
+          "fp": [
+            1924772,
+            2400588,
+            11104183,
+            1618730,
+            175244,
+            455816,
+            3974,
+            3282,
+            27047580,
+            5087177,
+            2546934
+          ]
+        },
+        "mean_contrast": {
+          "alarms": [
+            0,
+            0,
+            4,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "iou": [
+            96.4342578731185,
+            34.567186960877834,
+            57.0401973111416,
+            52.58449964754539,
+            2.485153828072681,
+            30.413341781237676,
+            22.310378039971106,
+            6.371689668034316,
+            27.881145025432208,
+            50.92052610577058,
+            72.45264891229462
+          ],
+          "positive_recall": [
+            97.77867647704726,
+            30.501409726136323,
+            65.23326998044286,
+            34.43918730614022,
+            1.9140862970054526,
+            47.771945865035605,
+            1.6895273774243658,
+            1.1286295712202548,
+            73.5622771158043,
+            58.61156376595103,
+            75.33870227412875
+          ],
+          "tp": [
+            140599687,
+            2997495,
+            19186626,
+            2983156,
+            22414,
+            411852,
+            18531,
+            6833,
+            11577728,
+            8519169,
+            98740708
+          ],
+          "fp": [
+            1924772,
+            2441526,
+            11104183,
+            1664781,
+            177600,
+            455816,
+            4358,
+            3630,
+            27047580,
+            5087177,
+            2546934
+          ]
+        }
+      },
+      "delta": {
+        "all": {
+          "alarms": [
+            -15.0,
+            -23.0,
+            -8.0
+          ],
+          "negative_fpr": [
+            -30.0,
+            -45.09803921568627,
+            -17.647058823529413
+          ],
+          "positive_recall": [
+            -2.040565101707074,
+            -2.4167373491493507,
+            -1.6793246719759567
+          ],
+          "macro_iou": [
+            -1.1028838659702558,
+            -1.820634378098231,
+            -0.5314550375235566
+          ],
+          "tp": [
+            -328159.0,
+            -428858.075,
+            -237553.775
+          ],
+          "fp": [
+            -919415.0,
+            -1109959.5,
+            -740104.7250000001
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            -1.0,
+            -3.0,
+            0.0
+          ],
+          "negative_fpr": [
+            -2.0,
+            -6.976744186046513,
+            0.0
+          ],
+          "positive_recall": [
+            0.4114718280906189,
+            0.18782334208041737,
+            0.6709807686131176
+          ],
+          "macro_iou": [
+            1.2087904008320507,
+            0.2448656904603125,
+            2.3424476647295127
+          ],
+          "tp": [
+            182546.0,
+            70299.75,
+            317715.325
+          ],
+          "fp": [
+            49325.0,
+            -81371.675,
+            170184.5
+          ]
+        },
+        "removal": {
+          "alarms": [
+            1.0,
+            0.0,
+            3.0
+          ],
+          "negative_fpr": [
+            2.0,
+            0.0,
+            6.382978723404255
+          ],
+          "positive_recall": [
+            0.18026365082165086,
+            0.06488456437687073,
+            0.32305594306838564
+          ],
+          "macro_iou": [
+            0.2742762368962488,
+            -0.13368697153023507,
+            0.7273990286236585
+          ],
+          "tp": [
+            74171.0,
+            26791.05,
+            131460.82499999998
+          ],
+          "fp": [
+            224563.0,
+            67679.65000000001,
+            427160.17499999993
+          ]
+        },
+        "own": {
+          "alarms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_fpr": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_recall": [
+            0.1668087571451622,
+            0.04476947007372587,
+            0.32420909836964523
+          ],
+          "macro_iou": [
+            0.2716784676417774,
+            -0.019290153491048657,
+            0.7354176621319508
+          ],
+          "tp": [
+            57102.0,
+            12009.9,
+            118362.77499999998
+          ],
+          "fp": [
+            90077.0,
+            24722.95,
+            172791.97499999995
+          ]
+        }
+      },
+      "changes": {
+        "all": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            10,
+            1,
+            0,
+            3,
+            0,
+            0,
+            1,
+            0
+          ],
+          "positive_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            80,
+            0,
+            80,
+            154,
+            0,
+            144,
+            162,
+            1,
+            17,
+            10
+          ],
+          "changed_with_switch": 29,
+          "changed": 687
+        },
+        "geometry": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            8,
+            0,
+            6,
+            2,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 4,
+          "changed": 21
+        },
+        "removal": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            7,
+            0,
+            3,
+            2,
+            0,
+            0,
+            2,
+            0,
+            1,
+            1
+          ],
+          "positive_removed": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 6,
+          "changed": 19
+        },
+        "own": {
+          "alarm_added": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            5,
+            0,
+            3,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "changed_with_switch": 2,
+          "changed": 12
+        }
+      },
+      "point_criterion": true
+    },
+    "wild": {
+      "images": 400,
+      "classes": [
+        "road",
+        "sidewalk"
+      ],
+      "positives": [
+        391,
+        379
+      ],
+      "negatives": [
+        9,
+        21
+      ],
+      "no_negative_draws": 0,
+      "nonempty": 800,
+      "switched": 269,
+      "metrics": {
+        "all": {
+          "alarms": [
+            28.0,
+            18.0,
+            39.0
+          ],
+          "negative_fpr": [
+            93.33333333333333,
+            79.30675287356323,
+            100.0
+          ],
+          "positive_recall": [
+            82.08820115184662,
+            80.15154566497502,
+            83.96525545174032
+          ],
+          "macro_iou": [
+            63.63684666312943,
+            60.19491128065795,
+            67.2360826984181
+          ],
+          "tp": [
+            59200010.0,
+            56821238.85,
+            61621721.5
+          ],
+          "fp": [
+            12431345.0,
+            10422172.975,
+            14566765.924999999
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            19.0,
+            11.0,
+            28.0
+          ],
+          "negative_fpr": [
+            63.333333333333336,
+            44.44444444444444,
+            81.48148148148148
+          ],
+          "positive_recall": [
+            80.44808061471788,
+            78.4274793175586,
+            82.43815386955747
+          ],
+          "macro_iou": [
+            63.554457696054754,
+            60.12016124027566,
+            67.13804189661676
+          ],
+          "tp": [
+            59132825.0,
+            56750526.425,
+            61563856.95
+          ],
+          "fp": [
+            12378073.0,
+            10366730.475,
+            14520764.725
+          ]
+        },
+        "removal": {
+          "alarms": [
+            16.0,
+            9.0,
+            24.0
+          ],
+          "negative_fpr": [
+            53.333333333333336,
+            34.61538461538461,
+            72.72727272727273
+          ],
+          "positive_recall": [
+            78.71764352263816,
+            76.67223171721146,
+            80.81224511990384
+          ],
+          "macro_iou": [
+            63.18737665567211,
+            59.7794401954387,
+            66.76620191395645
+          ],
+          "tp": [
+            58912608.0,
+            56538438.05,
+            61353632.475
+          ],
+          "fp": [
+            12302631.0,
+            10284204.825,
+            14438107.899999999
+          ]
+        },
+        "own": {
+          "alarms": [
+            19.0,
+            11.0,
+            28.0
+          ],
+          "negative_fpr": [
+            63.333333333333336,
+            44.11764705882353,
+            81.48148148148148
+          ],
+          "positive_recall": [
+            79.91492210830148,
+            77.89472912431911,
+            81.92431662053589
+          ],
+          "macro_iou": [
+            63.52148776612961,
+            60.098034760061026,
+            67.09914787498343
+          ],
+          "tp": [
+            59114018.0,
+            56745699.775,
+            61530883.5
+          ],
+          "fp": [
+            12373407.0,
+            10361942.15,
+            14513572.325
+          ]
+        },
+        "mean_contrast": {
+          "alarms": [
+            19.0,
+            11.0,
+            28.0
+          ],
+          "negative_fpr": [
+            63.333333333333336,
+            44.11764705882353,
+            81.48148148148148
+          ],
+          "positive_recall": [
+            79.78388320210038,
+            77.76586867098429,
+            81.80094123032853
+          ],
+          "macro_iou": [
+            63.55224406847832,
+            60.129230302334655,
+            67.13563784996228
+          ],
+          "tp": [
+            59130712.0,
+            56760293.75,
+            61547810.1
+          ],
+          "fp": [
+            12375999.0,
+            10366099.8,
+            14515440.1
+          ]
+        }
+      },
+      "by_class": {
+        "all": {
+          "alarms": [
+            8,
+            20
+          ],
+          "iou": [
+            78.82368712858072,
+            48.45000619767816
+          ],
+          "positive_recall": [
+            93.52402495925878,
+            70.29029321332905
+          ],
+          "tp": [
+            47008705,
+            12191305
+          ],
+          "fp": [
+            10968992,
+            1462353
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            8,
+            11
+          ],
+          "iou": [
+            78.82368712858072,
+            48.2852282635288
+          ],
+          "positive_recall": [
+            93.52402495925878,
+            66.95812220122059
+          ],
+          "tp": [
+            47008705,
+            12124120
+          ],
+          "fp": [
+            10968992,
+            1409081
+          ]
+        },
+        "removal": {
+          "alarms": [
+            8,
+            8
+          ],
+          "iou": [
+            78.82368712858072,
+            47.55106618276351
+          ],
+          "positive_recall": [
+            93.52402495925878,
+            63.44245845214043
+          ],
+          "tp": [
+            47008705,
+            11903903
+          ],
+          "fp": [
+            10968992,
+            1333639
+          ]
+        },
+        "own": {
+          "alarms": [
+            8,
+            11
+          ],
+          "iou": [
+            78.82368712858072,
+            48.2192884036785
+          ],
+          "positive_recall": [
+            93.52402495925878,
+            65.87492418026909
+          ],
+          "tp": [
+            47008705,
+            12105313
+          ],
+          "fp": [
+            10968992,
+            1404415
+          ]
+        },
+        "mean_contrast": {
+          "alarms": [
+            8,
+            11
+          ],
+          "iou": [
+            78.82368712858072,
+            48.28080100837593
+          ],
+          "positive_recall": [
+            93.52402495925878,
+            65.60869737875231
+          ],
+          "tp": [
+            47008705,
+            12122007
+          ],
+          "fp": [
+            10968992,
+            1407007
+          ]
+        }
+      },
+      "delta": {
+        "all": {
+          "alarms": [
+            -9.0,
+            -15.0,
+            -4.0
+          ],
+          "negative_fpr": [
+            -29.999999999999993,
+            -48.148148148148145,
+            -14.277408637873867
+          ],
+          "positive_recall": [
+            -2.3043179497462347,
+            -3.3521785733335916,
+            -1.3684005406005293
+          ],
+          "macro_iou": [
+            -0.08460259465110909,
+            -0.17365134678296618,
+            -0.0103181175139053
+          ],
+          "tp": [
+            -69298.0,
+            -112731.65,
+            -33536.775
+          ],
+          "fp": [
+            -55346.0,
+            -90946.05,
+            -27131.800000000003
+          ]
+        },
+        "geometry": {
+          "alarms": [
+            0.0,
+            -3.0,
+            3.0
+          ],
+          "negative_fpr": [
+            0.0,
+            -10.0,
+            9.677419354838705
+          ],
+          "positive_recall": [
+            -0.6641974126174972,
+            -1.3313491747392905,
+            -0.11175634560402488
+          ],
+          "macro_iou": [
+            -0.0022136275764310653,
+            -0.07391074828208577,
+            0.06774126110238604
+          ],
+          "tp": [
+            -2113.0,
+            -39482.225,
+            34326.62499999999
+          ],
+          "fp": [
+            -2074.0,
+            -15735.5,
+            9076.05
+          ]
+        },
+        "removal": {
+          "alarms": [
+            3.0,
+            0.0,
+            7.0
+          ],
+          "negative_fpr": [
+            10.0,
+            0.0,
+            22.22222222222222
+          ],
+          "positive_recall": [
+            1.0662396794622282,
+            0.47065422004369106,
+            1.7887582169572789
+          ],
+          "macro_iou": [
+            0.3648674128062126,
+            0.10818515895675809,
+            0.6813222288134692
+          ],
+          "tp": [
+            218104.0,
+            84469.75,
+            382601.7
+          ],
+          "fp": [
+            73368.0,
+            24879.100000000002,
+            136483.075
+          ]
+        },
+        "own": {
+          "alarms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_fpr": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_recall": [
+            -0.13103890620109837,
+            -0.6820277641981534,
+            0.37255561102459184
+          ],
+          "macro_iou": [
+            0.030756302348713405,
+            -0.03398349198419214,
+            0.10394738689093899
+          ],
+          "tp": [
+            16694.0,
+            -18320.075,
+            55575.025
+          ],
+          "fp": [
+            2592.0,
+            -3488.025,
+            10221.05
+          ]
+        }
+      },
+      "changes": {
+        "all": {
+          "alarm_added": [
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            9
+          ],
+          "positive_added": [
+            0,
+            0
+          ],
+          "positive_removed": [
+            0,
+            23
+          ],
+          "changed_with_switch": 3,
+          "changed": 32
+        },
+        "geometry": {
+          "alarm_added": [
+            0,
+            1
+          ],
+          "alarm_removed": [
+            0,
+            1
+          ],
+          "positive_added": [
+            0,
+            5
+          ],
+          "positive_removed": [
+            0,
+            6
+          ],
+          "changed_with_switch": 1,
+          "changed": 13
+        },
+        "removal": {
+          "alarm_added": [
+            0,
+            3
+          ],
+          "alarm_removed": [
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            13
+          ],
+          "positive_removed": [
+            0,
+            0
+          ],
+          "changed_with_switch": 2,
+          "changed": 16
+        },
+        "own": {
+          "alarm_added": [
+            0,
+            0
+          ],
+          "alarm_removed": [
+            0,
+            0
+          ],
+          "positive_added": [
+            0,
+            4
+          ],
+          "positive_removed": [
+            0,
+            3
+          ],
+          "changed_with_switch": 0,
+          "changed": 7
+        }
+      },
+      "point_criterion": false
+    }
+  },
+  "joint": false
+}

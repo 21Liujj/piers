@@ -1,0 +1,7 @@
+{
+  "motivation": "R39 uses pre-exchange additive terms, keeps singleton strata and mixes eight CLIP-derived features with the runner-up text-mask statistic. This exploratory follow-up fixes the same weights, requests, thresholds and six overlapping DensePASS splits after seeing R39.",
+  "estimands": "Teacher disagreements, actual alarms after local actions, positive recall in percentage points after local actions, and mean positive query IoU in percentage points. Enumerate conditional action distributions exactly, not dataset-level macro IoU. Primary split 1,2.",
+  "comparisons": "R37 at the original threshold, zero extra calls, uniform matched image budgets and three no-self donor interventions. Within each requested class and test fold permute CLIP8 only, rival only, or both using the same donor for a joint permutation. Uniform derangements within each nonsingleton group, singleton rows untouched. Fixed base32. Average the two possible restoration orders to separate the two contributions. No causal claim.",
+  "check": "Recover the R39 unconditioned permutation means before local exchange as a cross-check. Validate actual rows against R36 and R37 cached replay. Separately compare R36 budget one, no calls and uniform choices at that same common threshold to keep the flexible-fallback upper bound. Do not extend the R37 guarantee to counterfactual actions.",
+  "limits": "Finite-data diagnostics only. No tuning on outcomes, new images, online GPU timing, null hypothesis p-values, retraining or clinical/deployment claims."
+}

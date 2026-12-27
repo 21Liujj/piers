@@ -4,6 +4,8 @@
 
 [AI 接手入口](AGENTS.md) · [当前进度](docs/research/HANDOFF.md) · [分模块技能](.agents/skills/)
 
+> **第 26–40 轮 · [I1 两阶段决策模型](docs/research/i1_theory.md)**　[实验总表](docs/research/round26_40.md) · [相邻秩证明](docs/research/round37_i1_sandwich.md) · [同秩反例](docs/research/round38_i1_counterexample.md)。DensePASS100 主划分离线回放中，追加特征请求从 955 项降至 60 项，与完整教师的门控一致。仍需在线测量 GPU 开销。
+
 > **第 25 轮 · [二值门控的限制](docs/research/round25_i1_consensus.md)**　15 种策略、6 种划分下，原有 13 项持续误报中的 10 项与 591 项正查询均被一致放行。只凭这些二值决定无法区分两组。多数票在 6 种划分中有 2 次同时少报且保住召回。
 
 > **第十七至二十四轮 · I1 文本协同**　[实验总表与复算](docs/research/round17_24.md) · [遮除差](docs/research/round18_i1_clip.md) · [SynPASS](docs/research/round19_i1_domain.md) · [WildPASS](docs/research/round20_i1_wild.md) · [自适应尺度](docs/research/round24_i1_adaptive.md)

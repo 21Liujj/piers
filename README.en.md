@@ -4,6 +4,8 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
+> **Rounds 26–40 · [Two-stage I1 decisions](docs/research/i1_theory.md)**　[Results](docs/research/round26_40.md) · [Adjacent-rank proof](docs/research/round37_i1_sandwich.md) · [Counterexample](docs/research/round38_i1_counterexample.md). Offline replay on the primary DensePASS100 split reduced extra feature requests from 955 to 60 and matched the full teacher's decisions. GPU savings remain unmeasured.
+
 > **Round 25 · [Limits of hard gate fusion](docs/research/round25_i1_consensus.md)**　Ten of 13 persistent false alarms and 591 positive queries were accepted by all 15 strategies under all six partitions. Their binary decisions alone cannot distinguish these cases. Majority voting reduced alarms without losing recall in two of six partitions.
 
 > **Rounds 17–24 · I1 text evidence**　[Results and replay](docs/research/round17_24.md) · [CLIP removal](docs/research/round18_i1_clip.md) · [SynPASS](docs/research/round19_i1_domain.md) · [WildPASS](docs/research/round20_i1_wild.md) · [Adaptive crops](docs/research/round24_i1_adaptive.md)

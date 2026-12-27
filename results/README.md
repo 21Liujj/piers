@@ -1,5 +1,7 @@
 # Result ledgers
 
+[R26–40 results and replay](../docs/research/round26_40.md) · [I1 theory](../docs/research/i1_theory.md) · [Teacher](round26/i1_scores/) · [Fold parameters](round35/i1_lazy/) · [Flexible fallback](round36/i1_envelope/) · [Adjacent ranks](round37/i1_sandwich/) · [Counterexample](round38/i1_counterexample/) · [Switches](round39/i1_value/) · [Matched controls](round40/i1_pairing/)
+
 [R25](round25/i1_consensus/) · [Which false alarms can gate fusion resolve?](../docs/research/round25_i1_consensus.md)
 
 [I1 replay and model comparisons](../docs/research/round17_24.md) · [R17](round17/) · [R18](round18/) · [R19](round19/) · [R20](round20/) · [R21](round21/) · [R22](round22/) · [R23](round23/) · [R24](round24/)

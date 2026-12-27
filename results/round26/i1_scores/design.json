@@ -1,0 +1,8 @@
+{
+  "scope": "Exploratory CPU study after R25 on the same 100 DensePASS images. Freeze before scoring. No new labels, encoder updates or test-set threshold search.",
+  "hypothesis": "Replacing R25 hard majority by the arithmetic mean of the same 15 continuous log-benefit-to-alarm ratios, followed by one independent fold calibration, can reject at least one of the 10 always-accepted negatives without dropping any of the 591 always-accepted positive queries. These groups are defined post hoc and never used for fitting.",
+  "primary": "index10. Folds, fixed macro exchange, ridge=4, eligibility >=16 and grouped 20% calibration from R13. Compare the original partition against centered32 for fewer alarms AND no loss in positive recall. Verify against semantic31 and R25 majority. Also report all six partitions.",
+  "controls": "Reproduce all 15 gates and their calibration cuts before fusion. Also compare a median of scores, not selected after scoring. Members share evidence and are not assumed independent. Arithmetic mean of unrounded member scores then round the final ranking to 7 decimals.",
+  "diagnostics": "Compare each of the 10 negatives only to the unanimous positives scored by the same fold model. Count such positive scores no higher than the negative, i.e. the inevitable cost of rejecting it with one higher scalar threshold. Sum per-fold minima to reject all ten and report separately. This is a retrospective bound, never a threshold for deployment.",
+  "uncertainty": "Paired 10000 image resamples of fixed predictions on the original partition only, seed 1234. No multiple-comparison correction."
+}

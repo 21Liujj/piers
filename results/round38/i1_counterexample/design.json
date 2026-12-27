@@ -1,0 +1,6 @@
+{
+  "purpose": "A finite exchangeable counterexample to calibrating and serving with the same empirical rank in U=max(T,S-q). This does not attack ordinary residual coverage or the unshifted max envelope.",
+  "population": "Use a uniformly random permutation of 41 fixed images with 11 eligible queries per image, exactly five absent. On 32 low-error images, one absent query has S=T=1 and the other absent scores are 0. On 5 further images all absent scores are 0. On four high-error images all five absent queries have S=2, T=0. For present queries S=T=0. Use 16 valid predicted pixels per absent query and no local edits. This is a mathematical construction only, not segmentation accuracy data.",
+  "estimand": "Enumerate each possible held-out image exactly once. Compare R37 ranks 36/37, reuse 37/37, unrestricted R36 max and teacher-only calibration. Also enumerate 1..11 absent queries and 0..37 low-error images with one positive score to test whether the proof survives across the family. Do not choose parameters using DensePASS results.",
+  "algebra": "Check the value-of-information identity for two possible future net benefits and the counterexample to treating small raw margin as optimal for unequal noise scales."
+}

@@ -1,0 +1,7 @@
+{
+  "scope":"New model after R26-R35, exploratory DensePASS100 CPU analysis. No new data, no target-specific tuning. Derive a false-alarm envelope for an entire family of budget-dependent routes.",
+  "scores":"Freeze R35 student32 and full 15-head teacher. Calibrate one threshold on U=max(S,T), before choosing routes, using R13 image-level excess loss with alpha=.20, min area=16. Verify replay against teacher gates and R34 exact requests on its own original cutoff.",
+  "routing":"Choose the full score only if the cheap score is within R34's calibration band. With a cap, take the closest eligible scores first, breaking ties by class index. Deploy with a strict > at the common threshold. Calibrate with both endpoints available but only fetch optional descriptors for selected queries at runtime.",
+  "primary":"Hard limit K=1 per panorama. Evaluate whether this reaches R26 teacher decisions at the same envelope cutoff while reducing actual requests, and whether fewer alarms with no recall loss hold against centered32. Other caps are diagnostic, never pick a winner by test labels. Include zero, two, unbounded band, full teacher at both cutoffs, union envelope endpoint.",
+  "proof_checks":"Check max dominance for each class and image, cutoff monotonicity, clipped-score identity under a half-open band, the leave-one-out inequality on all five 40+1 calibration blocks of every partition, and degenerate empty-budget cases. Image-level and per-query disagreements, not a probabilistic claim on reused data."
+}

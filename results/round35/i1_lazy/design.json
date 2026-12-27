@@ -1,0 +1,6 @@
+{
+  "scope":"Implementation and access audit of R34 on the same feature tables. Compare exact gated replay with R26, and a separately calibrated variant using R33's two affine heads. R26, R33 and R34 results are known. No independent accuracy claim.",
+  "required":"Separate model export from evaluation. Freeze the 30 evaluation fold bundles. The runtime receives only area and the 32 cheap descriptors. It may request nine extra descriptors only for the required pairs, using a callback with a sparse store containing no skipped rows. No gate from the reference may decide which rows are placed in the store. Score one image at a time.",
+  "arms":"Replicate R34 defer32 with all 15 expensive member scores on deferred queries. Also try a merged dual head on deferred queries using its own cutoff and image-residual band calibrated on the same 40-image source calibration split. Student weights and rank 37 remain fixed. Check gate identity against each teacher and report any changes against the R26 teacher.",
+  "limits":"Descriptor generation is outside this CPU replay. Report lookups, saved heavy queries and raw coefficient storage. Do not infer latency, power, edge readiness or actual encoder throughput."
+}
