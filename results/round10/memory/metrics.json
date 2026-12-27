@@ -1,0 +1,153 @@
+{
+  "mIoU": {
+    "dense": 44.18466048627325,
+    "1024": 43.18591473988161,
+    "flat": 43.14386791231509,
+    "fresh": 43.298172438115834,
+    "indexed": 43.594309714046474,
+    "idx_flat": 43.64517489999471,
+    "idx_quota": 43.59404977536213,
+    "idx_erp": 43.62980453046423,
+    "idx_fresh": 43.716859635375585
+  },
+  "delta_pp": {
+    "idx_fresh-fresh": [
+      0.4186871972597501,
+      0.22022078736018358,
+      0.5899494189231553
+    ],
+    "idx_flat-flat": [
+      0.5013069876796195,
+      0.2974595981601567,
+      0.6853443818368125
+    ],
+    "idx_quota-idx_flat": [
+      -0.05112512463257701,
+      -0.11818706948139628,
+      0.011270758439764142
+    ],
+    "idx_erp-idx_quota": [
+      0.035754755102097135,
+      -0.07940221383589012,
+      0.15395697948739248
+    ],
+    "idx_fresh-idx_erp": [
+      0.08705510491135726,
+      -0.05238110182020943,
+      0.2403891639885985
+    ],
+    "idx_fresh-idx_quota": [
+      0.1228098600134544,
+      -0.06572696449942139,
+      0.29667258154054904
+    ],
+    "idx_fresh-idx_flat": [
+      0.07168473538087738,
+      -0.1443943126459107,
+      0.2717879674087883
+    ],
+    "idx_fresh-indexed": [
+      0.12254992132911013,
+      -0.08084236154012422,
+      0.32645986449507886
+    ],
+    "idx_fresh-1024": [
+      0.530944895493974,
+      0.28820294268182495,
+      0.7642047654707311
+    ],
+    "idx_fresh-dense": [
+      -0.46780085089766743,
+      -0.7612513646042404,
+      -0.14526124709095492
+    ]
+  },
+  "phase_effect_fresh_minus_flat_pp": [
+    -0.08261979041986933,
+    -0.2587194161913079,
+    0.09126841198520373
+  ],
+  "mean_counts": {
+    "flat": {
+      "same_step_duplicate_ERP": 1537.2125,
+      "across_steps_same_index": 6082.0,
+      "unique_source_indices": 3134.0
+    },
+    "fresh": {
+      "same_step_duplicate_ERP": 26.0375,
+      "across_steps_same_index": 283.925,
+      "unique_source_indices": 8932.075
+    },
+    "idx_flat": {
+      "same_step_duplicate_ERP": 1615.4125,
+      "across_steps_same_index": 6082.0,
+      "unique_source_indices": 3134.0
+    },
+    "idx_quota": {
+      "same_step_duplicate_ERP": 1454.7375,
+      "across_steps_same_index": 4998.0,
+      "unique_source_indices": 4218.0
+    },
+    "idx_erp": {
+      "same_step_duplicate_ERP": 43.5,
+      "across_steps_same_index": 4858.225,
+      "unique_source_indices": 4357.775
+    },
+    "idx_fresh": {
+      "same_step_duplicate_ERP": 27.7,
+      "across_steps_same_index": 285.15,
+      "unique_source_indices": 8930.85
+    }
+  },
+  "primary": "idx_fresh minus R9 fresh, all 80 routes, fixed peak 576, pooled 13-class mIoU (pp)",
+  "secondary": "Ordered incremental ablations and historical controls. Effects depend on order.",
+  "data": "SynPASS13 historical",
+  "bootstrap": 10000,
+  "seed": 1234,
+  "unit": "route",
+  "n": 80,
+  "count_columns": [
+    "same_step_duplicate_ERP",
+    "across_steps_same_index",
+    "unique_source_indices"
+  ],
+  "interval": "Paired [estimate, p2.5, p97.5] in percentage points. Pointwise, no multiplicity correction.",
+  "score": "Pooled native confusion, 13 classes, IoU=0 at zero union. Recursion may change later picks.",
+  "code": "d755fe7c4aba1385a3eb7637d8ec1440f9b496bbe982173f312c7a9ffc972763",
+  "inference": "3a98b095e1cf6783bcbdf80295b068d9a4dfa2451ce4195324f3ca60759e05cd",
+  "index": "e1ec8e087ce6c3b0f72575e6417fa5561cf7d519d6fa3b5bb79e8e07f7cd1e6c",
+  "mapping": [
+    255,
+    2,
+    4,
+    255,
+    11,
+    5,
+    0,
+    0,
+    1,
+    8,
+    12,
+    3,
+    7,
+    10,
+    255,
+    255,
+    255,
+    255,
+    6,
+    255,
+    255,
+    255,
+    9
+  ],
+  "paired": "33e243d4f1b7c447023581318e672474da39687c97713ab5c6b152586e19ec54",
+  "controls": [
+    "5fe3932b5037b6cd99bff8d8861c1dd0adb0760e254f7d901a9d34f53e50b55a",
+    "7a08e43909da26cbb74a601cc17f841c45010693eebf39914c7baddd2c1b9989"
+  ],
+  "dense_rotation_checks": 512,
+  "physical_forwards": 5760,
+  "tokens": 9216,
+  "peak": 576
+}

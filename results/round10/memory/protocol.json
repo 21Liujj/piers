@@ -1,0 +1,1141 @@
+{
+  "sources": {
+    "round10_memory": "66fea6fc6262632da7fbc687c2f13b3532dd56e9dd3f9d4172cd89cc73a1800e",
+    "round9_i2": "31df49fcde7026fde0794188f4b23bcdb7fbdff49cd78e843f03751ce7b05056",
+    "round9_i2_rope": "4ef01c09b31d264a24a5d18ef1c1537a5f7f08160ef575fd0479f717fdc01eb9",
+    "study_controls": "d31a3097fb70f82947fb56218c03d5189343f6c720ea1ab11c6afc77662b91ed",
+    "study_inference": "67157a307ede173d866f358ec64fd6122cfa8c3d2b49d716d42159bb52cdfeeb"
+  },
+  "engine": "53a78713544a1ac6b5be2c30501aad13ff8e602af5ab6c94aabb5b5053736904",
+  "decisions": "54e0d8498cfbf803d59e6d3ca1178a2f94295f0e9b5dcda224a074f6c089dc6a",
+  "baseline": "cebd4b23429b83c226c0250c18ee454aa9fbff294de0dfbb43dd325017439941",
+  "rope": "30c5b7bca2052db68c9acbb50c6172b741a7f6f1f0ea4dfce091cc79197bcf9c",
+  "rows": [
+    {
+      "image": "image00518",
+      "route": "MAP_6_point101",
+      "rgb": "0dbb45a198551b84fe3c3c5db802ac284ce8cba5b57135f5222685deb3f77704",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4624853515625,
+      "texture": "low"
+    },
+    {
+      "image": "image00529",
+      "route": "MAP_6_point108",
+      "rgb": "5b27182103648ca4fce8aff2f5ef90a1033f84084886a216443d104cc0df2124",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.3042333984375,
+      "texture": "low"
+    },
+    {
+      "image": "image00538",
+      "route": "MAP_6_point115",
+      "rgb": "323168873573c520a4ddae41ba78dbd87da41deb5138b79f9d8386817d351c4d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.7044905598958333,
+      "texture": "high"
+    },
+    {
+      "image": "image00541",
+      "route": "MAP_6_point122",
+      "rgb": "20ba9cf5ccac4b11f4fe03851084416c77ccb399f0b9074eb97f52d4bdb5ca31",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4993684895833332,
+      "texture": "high"
+    },
+    {
+      "image": "image00573",
+      "route": "MAP_6_point143",
+      "rgb": "30fab126e8063eb13ef94b35ce184391d583b2c05cb318c022e9d1242442499e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4933650716145834,
+      "texture": "low"
+    },
+    {
+      "image": "image00586",
+      "route": "MAP_6_point150",
+      "rgb": "c9ec47ba573699d056b5d837cbcec0ea285901b659654dc88e50e6fcf231a8bd",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.3405867513020833,
+      "texture": "low"
+    },
+    {
+      "image": "image00600",
+      "route": "MAP_6_point164",
+      "rgb": "3159b81dcf6cb28f3911a49d213ceb2d8eca5cfcf1cb865a8ab4dab65c81f2e0",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.7656876627604168,
+      "texture": "high"
+    },
+    {
+      "image": "image00611",
+      "route": "MAP_6_point17",
+      "rgb": "d569c3cef592f57c0ae86ac7884f64c85c192e426112f09ea081f7cd2057b61c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.512666015625,
+      "texture": "high"
+    },
+    {
+      "image": "image00626",
+      "route": "MAP_6_point171",
+      "rgb": "cf7ab7072f1390d387d35e341e67b5bfb05acee07edf18de0692b36412595adb",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.5817399088541666,
+      "texture": "high"
+    },
+    {
+      "image": "image00654",
+      "route": "MAP_6_point224",
+      "rgb": "d4cbce616176aa853cce8b1d21290658863621aab44716e989cc78799c1c5c7d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.695400390625,
+      "texture": "low"
+    },
+    {
+      "image": "image00720",
+      "route": "MAP_6_point45",
+      "rgb": "0ce200f0ab5e6ece9932f8162de21897810701c2abd6a23e9c75ac3d35f98942",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.8397469075520834,
+      "texture": "high"
+    },
+    {
+      "image": "image00755",
+      "route": "MAP_6_point66",
+      "rgb": "a44d38f807b1aa46449938c9ba4b6f44c39101a4c5d3c822938b20968b89c171",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6678133138020834,
+      "texture": "high"
+    },
+    {
+      "image": "image00769",
+      "route": "MAP_6_point73",
+      "rgb": "44db1532cc6753a07dbf209877b9be9da32eba484f35efbfe86bef2069d94634",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.9550887044270833,
+      "texture": "high"
+    },
+    {
+      "image": "image00777",
+      "route": "MAP_6_point80",
+      "rgb": "768bbef188d162d429457e8cf32f98e5f72267fd3dd922fa72c523e48966f3fe",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.76892578125,
+      "texture": "high"
+    },
+    {
+      "image": "image00783",
+      "route": "MAP_6_point87",
+      "rgb": "ca95d5235ec325c15f680b2f95186260eef1dd8ccfa34ba45b567d9df77b83f2",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6077237955729167,
+      "texture": "high"
+    },
+    {
+      "image": "image00796",
+      "route": "MAP_6_point94",
+      "rgb": "3bf92faffca1930a32cf5f6ef6afcaffed215d4ec1501c125cef0aed9c212b93",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.5591634114583333,
+      "texture": "high"
+    },
+    {
+      "image": "image00807",
+      "route": "MAP_8_point11",
+      "rgb": "94203c08555b06bcb40cd26b732d44858afc5076c8f14b6b389ab95985e74edd",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 3.3443318684895833,
+      "texture": "high"
+    },
+    {
+      "image": "image00883",
+      "route": "MAP_8_point39",
+      "rgb": "572b125e26611101674ecd320f2f8145bd10b2666ed6c36f56f998236cfc035d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 2.625970865885417,
+      "texture": "high"
+    },
+    {
+      "image": "image00890",
+      "route": "MAP_8_point43",
+      "rgb": "e22a4261ae63fffc015b2a49363a35e41a506b5c7f029d2c0de647b57bd2804d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 3.002022298177083,
+      "texture": "high"
+    },
+    {
+      "image": "image00901",
+      "route": "MAP_8_point47",
+      "rgb": "5d40966daa33f1815c234364220ba82c1986b54328b4fa6a94dece874f95a297",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 3.093046875,
+      "texture": "high"
+    },
+    {
+      "image": "image00957",
+      "route": "MAP_6_point125",
+      "rgb": "4069cf8e91d1cfdcde2cb8c311a7d50acad7d1520c6d8181ab7877696424e71f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.95642578125,
+      "texture": "low"
+    },
+    {
+      "image": "image00968",
+      "route": "MAP_6_point13",
+      "rgb": "88c7a4b20c3a75513964f44c77e38c4fa2e4559bea0e2ea273cc665652ae0369",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.0501204427083333,
+      "texture": "low"
+    },
+    {
+      "image": "image00982",
+      "route": "MAP_6_point139",
+      "rgb": "42739156b9515f6e9b877f6afa1d7f2dee69a0d750cf353ec272edd56381c974",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.0105859375,
+      "texture": "low"
+    },
+    {
+      "image": "image01027",
+      "route": "MAP_6_point167",
+      "rgb": "b6a722236ede8c7c4fc85442036be6630d880f9e92ec870517a89db143bcb37d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.0570865885416667,
+      "texture": "low"
+    },
+    {
+      "image": "image01054",
+      "route": "MAP_6_point20",
+      "rgb": "d325829a41090dc1e59b6e4c94b24f96682782b3645a7aa0f4c41a4e82e2e4a6",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.0990275065104167,
+      "texture": "low"
+    },
+    {
+      "image": "image01087",
+      "route": "MAP_6_point223",
+      "rgb": "2db89c006f54edf73bc02adf332f66644f47bd4bf14de080067c9fd6bf6ed610",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.997734375,
+      "texture": "low"
+    },
+    {
+      "image": "image01098",
+      "route": "MAP_6_point233",
+      "rgb": "eed1782cc56de16fcb7f192d790a485e192e7ea8d80c63bcd6f2828ff03c939e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.7801188151041667,
+      "texture": "low"
+    },
+    {
+      "image": "image01106",
+      "route": "MAP_6_point253",
+      "rgb": "158427634613be1448cb2ea6d3b44ed870451c68e70964ff9fdb32962924b8cb",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.8249007161458334,
+      "texture": "low"
+    },
+    {
+      "image": "image01153",
+      "route": "MAP_6_point6",
+      "rgb": "ec21422f3ff3ea5e6077f7bcef1d7f941e824771c4182d928ce43eecdadc00f4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.9047412109375,
+      "texture": "low"
+    },
+    {
+      "image": "image01168",
+      "route": "MAP_6_point62",
+      "rgb": "12f4b25d86f61cf9fde278537342ba2d83e1dfc1e873e5d3729f737cf609debe",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.9518033854166666,
+      "texture": "low"
+    },
+    {
+      "image": "image01184",
+      "route": "MAP_6_point76",
+      "rgb": "f910b946fb1f8ee33a5c0180a9486c4d9a6e440df97ee92d1fde6049b16f3978",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.053056640625,
+      "texture": "low"
+    },
+    {
+      "image": "image01198",
+      "route": "MAP_6_point83",
+      "rgb": "7380c7b3d42a3045a4a8feddc2617554ecf2476cc098242bd8bb94370314203d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.918525390625,
+      "texture": "low"
+    },
+    {
+      "image": "image01201",
+      "route": "MAP_6_point90",
+      "rgb": "74f1643246608a9bfcb8d0ec82f7b1b644cd883deaca96c3a718873b2232873b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.9113028971354167,
+      "texture": "low"
+    },
+    {
+      "image": "image01210",
+      "route": "MAP_6_point97",
+      "rgb": "1d59df432fd67ceb16d8c33fc6e6df93074fe12b6e65b284e04744effa305257",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.950830078125,
+      "texture": "low"
+    },
+    {
+      "image": "image01242",
+      "route": "MAP_8_point17",
+      "rgb": "b7c2d11816e799f2e8d15d04b4aa8856bf799be0fe9ed1855a85466bcdc5f197",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.3543050130208334,
+      "texture": "low"
+    },
+    {
+      "image": "image01272",
+      "route": "MAP_8_point29",
+      "rgb": "99ef0d3c165581b06d875a2496850a0b8e87c312417db00f459399627c95eb95",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.1880037434895834,
+      "texture": "low"
+    },
+    {
+      "image": "image01300",
+      "route": "MAP_8_point41",
+      "rgb": "5eef26c129c92eaabf83dbb245589fc7f8c7427f41c0696762b2ba2d0c031160",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.2110530598958333,
+      "texture": "low"
+    },
+    {
+      "image": "image01312",
+      "route": "MAP_8_point45",
+      "rgb": "1086ec7e81ad5d7215a12736f45b309325b64459c554e267a1e5e59affc45cf7",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.24424072265625,
+      "texture": "low"
+    },
+    {
+      "image": "image01327",
+      "route": "MAP_8_point49",
+      "rgb": "e8d6cd1663371aa332e862a70dd9400c4f1561a091cffb93fe5c2dd8c95050b5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.3345760091145833,
+      "texture": "low"
+    },
+    {
+      "image": "image01346",
+      "route": "MAP_8_point9",
+      "rgb": "93aeaed7c7ce766a908d8872557ebb8adc54f704f893f827ecf86e07d93e6356",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.42198486328125,
+      "texture": "low"
+    },
+    {
+      "image": "image01366",
+      "route": "MAP_6_point112",
+      "rgb": "9b01a9a15a1022ca3ed45d6c2843f495115992ce4fe08e7f944141cbb85deb50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.5791080729166667,
+      "texture": "high"
+    },
+    {
+      "image": "image01384",
+      "route": "MAP_6_point133",
+      "rgb": "a20289c531248efa3237aca666354ee2455ee5be747836932881c93f2babbd52",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.5173649088541667,
+      "texture": "high"
+    },
+    {
+      "image": "image01397",
+      "route": "MAP_6_point14",
+      "rgb": "1541502962ceb2897be04a9909a5eabfd6206b7ae77ffa9cb95b4ce1568dedf8",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.59014404296875,
+      "texture": "high"
+    },
+    {
+      "image": "image01414",
+      "route": "MAP_6_point147",
+      "rgb": "5b8d185a41aa2837073c133c31b1b024bbdc62e2d123cc30249b17a62e22ed14",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.65463134765625,
+      "texture": "high"
+    },
+    {
+      "image": "image01431",
+      "route": "MAP_6_point161",
+      "rgb": "1008963a8592b5ab9919caf670d525a46eb49f90a8ad3202a5d34e701c7e5985",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6556380208333332,
+      "texture": "high"
+    },
+    {
+      "image": "image01440",
+      "route": "MAP_6_point168",
+      "rgb": "16e8cbcbefbfcd8d69cc016c0b5ee40cb8d68dc684152af7d10d252bfde31e0f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6380021158854168,
+      "texture": "high"
+    },
+    {
+      "image": "image01452",
+      "route": "MAP_6_point175",
+      "rgb": "564101da0857504ecca170e817f6f2cbe8d7d2f5955718c68bb5ed14d8dfead7",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4584912109375,
+      "texture": "low"
+    },
+    {
+      "image": "image01464",
+      "route": "MAP_6_point189",
+      "rgb": "3ce847bb4525f2ed5a9af25026ce763e863fcd4b252b2eecfb9b011c90977600",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6543098958333333,
+      "texture": "high"
+    },
+    {
+      "image": "image01475",
+      "route": "MAP_6_point202",
+      "rgb": "2fd98bdfa949a888a459270507401f776a82aa67289a9988b9720bf677bbc075",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.84572509765625,
+      "texture": "low"
+    },
+    {
+      "image": "image01497",
+      "route": "MAP_6_point212",
+      "rgb": "396c8a40962b4d64926904e5f747c3a517dd5df8c0973848017f3771bd71730c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.6637890625,
+      "texture": "low"
+    },
+    {
+      "image": "image01503",
+      "route": "MAP_6_point222",
+      "rgb": "940b7ebbbffc1eaedb5b7385cd5d485c44a0177c5ccdbfceea82a499a3e1594e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.7047770182291667,
+      "texture": "low"
+    },
+    {
+      "image": "image01539",
+      "route": "MAP_6_point28",
+      "rgb": "e78e3d76542b3b8003b822ccabe221fa2ab19aa30aaa449e5271e5740f0c43ca",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6375244140625,
+      "texture": "high"
+    },
+    {
+      "image": "image01543",
+      "route": "MAP_6_point35",
+      "rgb": "a68944235b33134a18e52b310f6cc0bead82894a8fa0ec6f3b00e1b9f76d1708",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6052897135416666,
+      "texture": "high"
+    },
+    {
+      "image": "image01583",
+      "route": "MAP_6_point63",
+      "rgb": "9ba0681a7c956b6c6908272404b3b5354240f32c1bfffba9e5e6109b99e855f5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6071484375,
+      "texture": "high"
+    },
+    {
+      "image": "image01601",
+      "route": "MAP_6_point70",
+      "rgb": "31d0c8006a872a61ca770b472fe82eab0b3a7058834a97c5a65e462c21411eaa",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4416756184895834,
+      "texture": "low"
+    },
+    {
+      "image": "image01620",
+      "route": "MAP_6_point84",
+      "rgb": "51d9c39b43e92f4fcbab26fd0371b21dcc8263ad059f6ed9f39c2df6c511b74a",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6565201822916666,
+      "texture": "high"
+    },
+    {
+      "image": "image01644",
+      "route": "MAP_6_point98",
+      "rgb": "03d9fd072e01473e610f89e4533b19718d97eb81f0da95f6cd6debee87521f50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6913338216145832,
+      "texture": "high"
+    },
+    {
+      "image": "image01726",
+      "route": "MAP_8_point34",
+      "rgb": "5bc60cff4c311b5c292e35b53b5d29d2e511d458ac66a73f960360f4b3df106c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.2704850260416667,
+      "texture": "low"
+    },
+    {
+      "image": "image01744",
+      "route": "MAP_8_point42",
+      "rgb": "562ba0a5b43ab51f034b572ec0c2b2140b8b25d5a5c6a8db9d77614d76696b61",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 2.3723128255208334,
+      "texture": "high"
+    },
+    {
+      "image": "image01762",
+      "route": "MAP_8_point50",
+      "rgb": "4374e2d4d768d2dad707ab95d769104fcf544098612f27c5808c91eb5806b8a4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 2.080885416666667,
+      "texture": "high"
+    },
+    {
+      "image": "image01782",
+      "route": "MAP_6_point1",
+      "rgb": "372393e38f0596adb9a6d4814f86f86077516949bb0009c6e0b0e68369932bf4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4192057291666667,
+      "texture": "low"
+    },
+    {
+      "image": "image01820",
+      "route": "MAP_6_point120",
+      "rgb": "0d57931ef49f68415d97a64db150a1060b53f5d4f262c9df321fef1775890ce6",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4444588216145833,
+      "texture": "low"
+    },
+    {
+      "image": "image01844",
+      "route": "MAP_6_point141",
+      "rgb": "8c07eb2fc8cf6388b16dc71af605cd4f1f53bb2d39acd2a848da4daa1d5d5e85",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4540226236979166,
+      "texture": "low"
+    },
+    {
+      "image": "image01850",
+      "route": "MAP_6_point155",
+      "rgb": "2273275ab382070b3f834793a3bfe800f8ce98d06aa9620765ba7212f1289333",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4417561848958333,
+      "texture": "low"
+    },
+    {
+      "image": "image01885",
+      "route": "MAP_6_point183",
+      "rgb": "f51b5ea6ff299f6dddce9078691f139d34fd40bfc94fbd4e5f121a4a4de1851b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.7205126953125,
+      "texture": "high"
+    },
+    {
+      "image": "image01893",
+      "route": "MAP_6_point190",
+      "rgb": "32947c5e0d93d9a1423bae1d38493e9f1644646e88c6f4d451b3f9cf69a2f636",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4420247395833334,
+      "texture": "low"
+    },
+    {
+      "image": "image01914",
+      "route": "MAP_6_point206",
+      "rgb": "724a93d63fa91c2cb041f47445cebb294c9bcc1ed6d445e8a25418bfed170468",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.7779036458333334,
+      "texture": "low"
+    },
+    {
+      "image": "image01928",
+      "route": "MAP_6_point21",
+      "rgb": "d36e517842d64d90f7c3b130223b635b888a6b95bcbaf1646f28b5dd7e86b9ba",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6251171875,
+      "texture": "high"
+    },
+    {
+      "image": "image01945",
+      "route": "MAP_6_point226",
+      "rgb": "114944ec12a48699c35aa232c1402cfe25170dceb064c1e14455ae11499e35cf",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.6478328450520834,
+      "texture": "low"
+    },
+    {
+      "image": "image01952",
+      "route": "MAP_6_point236",
+      "rgb": "0844bf82d7036b5a622024c4f9caba73c2bc1c9dd1d55fa030fccca465e34a0d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 0.7085929361979166,
+      "texture": "low"
+    },
+    {
+      "image": "image01978",
+      "route": "MAP_6_point31",
+      "rgb": "74d16ee17cb06fe1411d78478a014c099081a6b0cca175f18bdf88714ca6fc50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.85345703125,
+      "texture": "high"
+    },
+    {
+      "image": "image01988",
+      "route": "MAP_6_point41",
+      "rgb": "1c8664e1e2d634704456b6b5f667391e2205d5d09d48086a0eab3f6e3f18b30e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.601708984375,
+      "texture": "high"
+    },
+    {
+      "image": "image01995",
+      "route": "MAP_6_point51",
+      "rgb": "fcb03d774892408601e9d5e4158433bf6aa41484ea151fe01f8874b562a01aa9",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.6756136067708334,
+      "texture": "high"
+    },
+    {
+      "image": "image02003",
+      "route": "MAP_6_point57",
+      "rgb": "b4bf83729021456d4904fb8a4ec5f23d7f398d1cc4f3a51ed985976b84ea06c1",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.5410310872395834,
+      "texture": "high"
+    },
+    {
+      "image": "image02015",
+      "route": "MAP_6_point61",
+      "rgb": "1b3c8ba308baff3a1da476e8afed306e10457c5f9c3b41d2a1b18d20c3aa3c5a",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4797770182291667,
+      "texture": "low"
+    },
+    {
+      "image": "image02054",
+      "route": "MAP_6_point99",
+      "rgb": "c0076260ac616c27150d21b502efaa22ed851c73e6268260ce28a4e53bdfb124",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 1.4961002604166667,
+      "texture": "high"
+    },
+    {
+      "image": "image02067",
+      "route": "MAP_8_point0",
+      "rgb": "cd5832e95a3c9062aa9830d89d400b356f257ceda6347ce832057493570ffff1",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 2.53000732421875,
+      "texture": "high"
+    },
+    {
+      "image": "image02080",
+      "route": "MAP_8_point16",
+      "rgb": "32586bbd4e2e25681ae1b8e057f3ee51d06f5b4a2d705b255e4edbe84047c725",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 2.3980916341145835,
+      "texture": "high"
+    },
+    {
+      "image": "image02090",
+      "route": "MAP_8_point20",
+      "rgb": "2f127e193c0de43f7b38fce4efac55b2c16bea431b0064a9dfb436df88185970",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 2.4255411783854166,
+      "texture": "high"
+    },
+    {
+      "image": "image02178",
+      "route": "MAP_8_point48",
+      "rgb": "871a8c5d2a3f9b8cdf43232bc0bb0e6761f49ee0c975b11b3e61ef726a91fa07",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "gradient": 3.2916267903645835,
+      "texture": "high"
+    }
+  ],
+  "workers": 8,
+  "arms": [
+    "idx_flat",
+    "idx_quota",
+    "idx_erp",
+    "idx_fresh"
+  ],
+  "steps": 16,
+  "tokens": 9216,
+  "peak": 576,
+  "forwards": 18,
+  "quotas": {
+    "idx_flat": [
+      [
+        576
+      ],
+      [
+        288,
+        288
+      ],
+      [
+        192,
+        192,
+        192
+      ],
+      [
+        144,
+        144,
+        144,
+        144
+      ],
+      [
+        115,
+        115,
+        115,
+        115,
+        116
+      ],
+      [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      [
+        82,
+        82,
+        82,
+        82,
+        82,
+        83,
+        83
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      [
+        576
+      ],
+      [
+        288,
+        288
+      ],
+      [
+        192,
+        192,
+        192
+      ],
+      [
+        144,
+        144,
+        144,
+        144
+      ],
+      [
+        115,
+        115,
+        115,
+        115,
+        116
+      ],
+      [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      [
+        82,
+        82,
+        82,
+        82,
+        82,
+        83,
+        83
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ]
+    ],
+    "idx_quota": [
+      [
+        576
+      ],
+      [
+        192,
+        384
+      ],
+      [
+        144,
+        144,
+        288
+      ],
+      [
+        115,
+        115,
+        115,
+        231
+      ],
+      [
+        96,
+        96,
+        96,
+        96,
+        192
+      ],
+      [
+        82,
+        82,
+        82,
+        82,
+        82,
+        166
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        144
+      ],
+      [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        128
+      ],
+      [
+        576
+      ],
+      [
+        192,
+        384
+      ],
+      [
+        144,
+        144,
+        288
+      ],
+      [
+        115,
+        115,
+        115,
+        231
+      ],
+      [
+        96,
+        96,
+        96,
+        96,
+        192
+      ],
+      [
+        82,
+        82,
+        82,
+        82,
+        82,
+        166
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        144
+      ],
+      [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        128
+      ]
+    ],
+    "idx_erp": [
+      [
+        576
+      ],
+      [
+        192,
+        384
+      ],
+      [
+        144,
+        144,
+        288
+      ],
+      [
+        115,
+        115,
+        115,
+        231
+      ],
+      [
+        96,
+        96,
+        96,
+        96,
+        192
+      ],
+      [
+        82,
+        82,
+        82,
+        82,
+        82,
+        166
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        144
+      ],
+      [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        128
+      ],
+      [
+        576
+      ],
+      [
+        192,
+        384
+      ],
+      [
+        144,
+        144,
+        288
+      ],
+      [
+        115,
+        115,
+        115,
+        231
+      ],
+      [
+        96,
+        96,
+        96,
+        96,
+        192
+      ],
+      [
+        82,
+        82,
+        82,
+        82,
+        82,
+        166
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        144
+      ],
+      [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        128
+      ]
+    ],
+    "idx_fresh": [
+      [
+        576
+      ],
+      [
+        192,
+        384
+      ],
+      [
+        144,
+        144,
+        288
+      ],
+      [
+        115,
+        115,
+        115,
+        231
+      ],
+      [
+        96,
+        96,
+        96,
+        96,
+        192
+      ],
+      [
+        82,
+        82,
+        82,
+        82,
+        82,
+        166
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        144
+      ],
+      [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        128
+      ],
+      [
+        576
+      ],
+      [
+        192,
+        384
+      ],
+      [
+        144,
+        144,
+        288
+      ],
+      [
+        115,
+        115,
+        115,
+        231
+      ],
+      [
+        96,
+        96,
+        96,
+        96,
+        192
+      ],
+      [
+        82,
+        82,
+        82,
+        82,
+        82,
+        166
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        144
+      ],
+      [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        128
+      ]
+    ]
+  },
+  "allocation": "Cumulative ablation. All keys rotate at original local indices. Equal shares, then double newest weight, then prefer ERP cells unseen this step, then prefer unread source indices within each directional block. Class protection 15%.",
+  "primary": "idx_fresh minus R9 fresh, all 80 routes, fixed peak 576, pooled 13-class mIoU (pp)",
+  "secondary": "Ordered incremental ablations and historical controls. Effects depend on order.",
+  "contrasts": [
+    [
+      "idx_fresh",
+      "fresh"
+    ],
+    [
+      "idx_flat",
+      "flat"
+    ],
+    [
+      "idx_quota",
+      "idx_flat"
+    ],
+    [
+      "idx_erp",
+      "idx_quota"
+    ],
+    [
+      "idx_fresh",
+      "idx_erp"
+    ],
+    [
+      "idx_fresh",
+      "idx_quota"
+    ],
+    [
+      "idx_fresh",
+      "idx_flat"
+    ],
+    [
+      "idx_fresh",
+      "indexed"
+    ],
+    [
+      "idx_fresh",
+      "1024"
+    ],
+    [
+      "idx_fresh",
+      "dense"
+    ]
+  ],
+  "seed": 1234,
+  "bootstrap": 10000,
+  "unit": "route",
+  "pilot": false
+}

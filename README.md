@@ -2,9 +2,9 @@
 
 **简体中文** · [English](README.en.md)
 
-> **研究更新 · 第六至九轮**　[实验结果与强基线对照](docs/research/round9.md) · [前期实验](docs/research/round6.md) · [相关论文](docs/research/round9_related.md) · [离线复算](docs/research/round9_reproduce.md)
+> **研究更新 · 第十轮**　[三项模型与验证](docs/research/round10.md) · [离线复算](docs/research/round10_reproduce.md) · [第九轮对照](docs/research/round9.md) · [前期实验](docs/research/round6.md) · [相关论文](docs/research/round9_related.md)
 >
-> DensePASS100 上，空间修复相对直接求交提高了 2.85 个百分点的 11 类掩码宏 IoU，相对同范围语义投影提高 0.23 个百分点。固定每图读取总量，单步峰值从 1,024 降至 576 个 token。高分歧接缝组的学习选择器与直接居中补看表现接近。上述对照单独报告，保留原发布版主表。
+> 每图固定 18 次前向，对比相同窗内加权的线性扫描，环形交错扫描在两组地点互斥的 SynPASS 数据上，将接缝两侧各 128 列的 mIoU 分别提高 **2.55 和 1.85 个百分点**。主要收益来自跨缝覆盖。整图分别提高 0.33 和 0.75 个百分点，两组整图区间均含零。DensePASS 上的改善尚不确定。以下原发布版主表保持不变。
 
 基于 OmniSAM 的全景分割研究与演示系统，围绕 **I1 文本↔语义双向协同、I2 按需稀疏记忆检索、I3 预算约束的接缝重观测** 三项方法设计，研究室外跨数据集迁移与室内跨场景适配。
 

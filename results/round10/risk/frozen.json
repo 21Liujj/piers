@@ -1,0 +1,13 @@
+{
+  "protocol": "e42bd7ef2ad95aac7f1f1bd356ebb6dd0e84c1dcce57ee14f21f089d95236a71",
+  "records": {
+    "sparse": {
+      "gates": "c913b3b2a85d60a9eb4a5d35c3368e95a8ad56e501c3731f2443ff2f4d204bc5",
+      "reference": "844a75cf92dbbe94893146f9800fb7cc058241af96a1b6937515ed5b16acbbb1"
+    },
+    "dense": {
+      "gates": "3c50dd330eaf4f718441565fdf98c626857b8d0839de63e76c26b7d22b1f49e4",
+      "reference": "6d9202111f2e38162ccd395bf56fd3bf3d7fdf7952920318b0da9facd6e56e55"
+    }
+  }
+}

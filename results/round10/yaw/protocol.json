@@ -1,0 +1,1836 @@
+{
+  "code": "e30d5b614c2351b197eaa8c900e1ea8021bf817af6560e22f1745b8bf7e81d62",
+  "rows": [
+    {
+      "key": "image00518",
+      "profile": "syn",
+      "group": "MAP_6_point101",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00518.png",
+      "rgb": "0dbb45a198551b84fe3c3c5db802ac284ce8cba5b57135f5222685deb3f77704",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ee258a3324f68d437772dc811644615fdcba98e4c11c882f17175bf528c9ee9c",
+      "dense": "185976b4f258ddc65443b14f5c012539c510655ad9cfe5bbd1ce83d46c31544e"
+    },
+    {
+      "key": "image00529",
+      "profile": "syn",
+      "group": "MAP_6_point108",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00529.png",
+      "rgb": "5b27182103648ca4fce8aff2f5ef90a1033f84084886a216443d104cc0df2124",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "730e83125d2022a4ef3976cddbf9eb9031b0e0ded3318660a624bfa393bc1902",
+      "dense": "8744cb0308eae713647143003a956a9c64b688fd24a5918d8eef6b8560e6a803"
+    },
+    {
+      "key": "image00538",
+      "profile": "syn",
+      "group": "MAP_6_point115",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00538.png",
+      "rgb": "323168873573c520a4ddae41ba78dbd87da41deb5138b79f9d8386817d351c4d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "d52b2e7d5588de012cc2544c31f26378eb15949c96cf8b7e51cd560fbf8096f3",
+      "dense": "7faacc2f8ab5fd0b39c6ccc8dcbc89a04afb84386ca8aedf0cdb460ca1984639"
+    },
+    {
+      "key": "image00541",
+      "profile": "syn",
+      "group": "MAP_6_point122",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00541.png",
+      "rgb": "20ba9cf5ccac4b11f4fe03851084416c77ccb399f0b9074eb97f52d4bdb5ca31",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "19bf1feac69a4314ba360e1933c382fec9b74d6c719d02742da5736c58bbaac4",
+      "dense": "eaa4846aa00cd9e34e8e40068214ee753d9cc2d1d4fb4f0b35586b1d4b33d64e"
+    },
+    {
+      "key": "image00573",
+      "profile": "syn",
+      "group": "MAP_6_point143",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00573.png",
+      "rgb": "30fab126e8063eb13ef94b35ce184391d583b2c05cb318c022e9d1242442499e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f967ddb545300ad7a4ad1b3776243fbe35570fefbe5566b89409e3e4eb4b5233",
+      "dense": "7d8708558f5f8007ae3407df9341b048cd1ab006d01094a3b302d20dbf07c280"
+    },
+    {
+      "key": "image00586",
+      "profile": "syn",
+      "group": "MAP_6_point150",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00586.png",
+      "rgb": "c9ec47ba573699d056b5d837cbcec0ea285901b659654dc88e50e6fcf231a8bd",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5b9b0480b420cff37817bd15c90384eae7802a9229c52e0ec8d18fd8acc6f2f5",
+      "dense": "017e1edd4fd968a325b3035a8180729194addfbb6210349145da310bf171406c"
+    },
+    {
+      "key": "image00600",
+      "profile": "syn",
+      "group": "MAP_6_point164",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00600.png",
+      "rgb": "3159b81dcf6cb28f3911a49d213ceb2d8eca5cfcf1cb865a8ab4dab65c81f2e0",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "fdea56789f3f0c0d5b81d721ddeeba0d9afad05948afea06fe3c89fbca723750",
+      "dense": "9312760ad31afdf055e067adc28ae1c951842ed8a57e4239c24b76885bacaeeb"
+    },
+    {
+      "key": "image00611",
+      "profile": "syn",
+      "group": "MAP_6_point17",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00611.png",
+      "rgb": "d569c3cef592f57c0ae86ac7884f64c85c192e426112f09ea081f7cd2057b61c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "63d6535478cd4f668b5fbdcfbb143969517287fd68ccbecb774cb490ba378f55",
+      "dense": "0778eee0ef69e45bbfbb7ea105e3536167af5d3da51d37e442a62d48a8aa4321"
+    },
+    {
+      "key": "image00626",
+      "profile": "syn",
+      "group": "MAP_6_point171",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00626.png",
+      "rgb": "cf7ab7072f1390d387d35e341e67b5bfb05acee07edf18de0692b36412595adb",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "e03c2e9782fd1e76e9560d51fe4f16d0b77ebe76fd7e885194cf66f1aac39685",
+      "dense": "22920de2a2a88756ae3364d86c279e6a3af3d8de02ef3212cf11afd2a5b003e5"
+    },
+    {
+      "key": "image00654",
+      "profile": "syn",
+      "group": "MAP_6_point224",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00654.png",
+      "rgb": "d4cbce616176aa853cce8b1d21290658863621aab44716e989cc78799c1c5c7d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "89c3b9dff8f8a849aa506a7b2d5fecee0131e8f67879bceb1a1784e394ae465c",
+      "dense": "dbc3b48516eebda02aaf5210bc1948c11b65454c8286fe280e34a26507c89a8e"
+    },
+    {
+      "key": "image00720",
+      "profile": "syn",
+      "group": "MAP_6_point45",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00720.png",
+      "rgb": "0ce200f0ab5e6ece9932f8162de21897810701c2abd6a23e9c75ac3d35f98942",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "835b48e0989a86e00c0549cec96ef1f54c223e034b6492412bf4d7eeb7c6af52",
+      "dense": "bbe932d90085cecfa59e9299272bdb4e5fbd77df531308a3db31991a4088ec5a"
+    },
+    {
+      "key": "image00755",
+      "profile": "syn",
+      "group": "MAP_6_point66",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00755.png",
+      "rgb": "a44d38f807b1aa46449938c9ba4b6f44c39101a4c5d3c822938b20968b89c171",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "1433ad0b152bbecebb992816f5511bb25a2f16c2aa8668aaf43884090f3086fc",
+      "dense": "8dde673a255ad3f4b74b749ed9b194532f763a99d89a5d3fa9992dff761cbcbf"
+    },
+    {
+      "key": "image00769",
+      "profile": "syn",
+      "group": "MAP_6_point73",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00769.png",
+      "rgb": "44db1532cc6753a07dbf209877b9be9da32eba484f35efbfe86bef2069d94634",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "bdcbba045cf1b349f1712fc723cdd02003b1565ce8a007bead77bc5669fef7d3",
+      "dense": "04d0edcce83e3db515030e626b10430dfabfa45e021d238fd9dbfb2df830fcb3"
+    },
+    {
+      "key": "image00777",
+      "profile": "syn",
+      "group": "MAP_6_point80",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00777.png",
+      "rgb": "768bbef188d162d429457e8cf32f98e5f72267fd3dd922fa72c523e48966f3fe",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b0282b14768193eacf34de3cd8f59cb1c0ab5756e41f765d298e74cf4b5378c1",
+      "dense": "9bac47d5a98581e9555e77783547bb644d2c85061182d6f43a946dd7db2e023e"
+    },
+    {
+      "key": "image00783",
+      "profile": "syn",
+      "group": "MAP_6_point87",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00783.png",
+      "rgb": "ca95d5235ec325c15f680b2f95186260eef1dd8ccfa34ba45b567d9df77b83f2",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ff33a4d3dbb7e2a71e66cc18c35bb1ab4148e91e979225b7796b1985f9be5c0d",
+      "dense": "c16de90d0194bc7188ccd9fa4caf8d6d3b0fdac78ebb4804cf0b6cd93781e54d"
+    },
+    {
+      "key": "image00796",
+      "profile": "syn",
+      "group": "MAP_6_point94",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00796.png",
+      "rgb": "3bf92faffca1930a32cf5f6ef6afcaffed215d4ec1501c125cef0aed9c212b93",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "412423a02e859f40aedd980d9983a3071f5bda5e6954151528540fda0519937d",
+      "dense": "9a347f489ca32e417b6a3fd4d43684399385686ddb57468635cb08c500b91d0b"
+    },
+    {
+      "key": "image00807",
+      "profile": "syn",
+      "group": "MAP_8_point11",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00807.png",
+      "rgb": "94203c08555b06bcb40cd26b732d44858afc5076c8f14b6b389ab95985e74edd",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "44b2dd0b5c9de489c42dd7b086bf084b6b6714ac78addbe1d357c1603ebc78ed",
+      "dense": "93c488af78c51d35dcc512b1a2289fc29640388a16f2718035301243d4b7955c"
+    },
+    {
+      "key": "image00883",
+      "profile": "syn",
+      "group": "MAP_8_point39",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00883.png",
+      "rgb": "572b125e26611101674ecd320f2f8145bd10b2666ed6c36f56f998236cfc035d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "4b5672aee5046156281ae9c06c897117c3c7bdcb5c1a6342a0601e5722d84e85",
+      "dense": "eab99eca27209c5fc88bdab1c1e406b536344c00db52ad83543421f9c26b427c"
+    },
+    {
+      "key": "image00890",
+      "profile": "syn",
+      "group": "MAP_8_point43",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00890.png",
+      "rgb": "e22a4261ae63fffc015b2a49363a35e41a506b5c7f029d2c0de647b57bd2804d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b9543be9d45bf7b00ef863af02a343f3d882d1c3735834e7257f563cedc8da39",
+      "dense": "add0d802542c560f6442537a6463a916f61f4dbb757e89baaab817bc84a50bb3"
+    },
+    {
+      "key": "image00901",
+      "profile": "syn",
+      "group": "MAP_8_point47",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00901.png",
+      "rgb": "5d40966daa33f1815c234364220ba82c1986b54328b4fa6a94dece874f95a297",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ec2b2ef50ec31847296b8840ec67cf95428da08e55d82d5210470b7407c80933",
+      "dense": "fa306fa43a0429e524f1e3cc9aceab1cb04a7616b8593e81b8c2542a267decad"
+    },
+    {
+      "key": "image00957",
+      "profile": "syn",
+      "group": "MAP_6_point125",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00957.png",
+      "rgb": "4069cf8e91d1cfdcde2cb8c311a7d50acad7d1520c6d8181ab7877696424e71f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "624cacba3429d59965812d54a5f48dad06f254f86eb8742294f32e0e57c60ce8",
+      "dense": "4acce8df1466e0e15e31aff20864ff1bb66b4af215bbc8128d442f8e4ada3872"
+    },
+    {
+      "key": "image00968",
+      "profile": "syn",
+      "group": "MAP_6_point13",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00968.png",
+      "rgb": "88c7a4b20c3a75513964f44c77e38c4fa2e4559bea0e2ea273cc665652ae0369",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "9b820060e62d7debaf26f217312f69de6ccd4f0258c20a845d85d767cf889b1f",
+      "dense": "a7149a7684b0c029820b64cc51591f931062d350b76b3447e21a5fe965038909"
+    },
+    {
+      "key": "image00982",
+      "profile": "syn",
+      "group": "MAP_6_point139",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00982.png",
+      "rgb": "42739156b9515f6e9b877f6afa1d7f2dee69a0d750cf353ec272edd56381c974",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "301fa3a8fca848a378cb52b628a6d8061dcc6cafda48ac708f28639fcd4b7d6f",
+      "dense": "3ac9cb0e79be18c57efea4ce63d8d3883b4639c27ea35874cbd11f4b789e8349"
+    },
+    {
+      "key": "image01027",
+      "profile": "syn",
+      "group": "MAP_6_point167",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01027.png",
+      "rgb": "b6a722236ede8c7c4fc85442036be6630d880f9e92ec870517a89db143bcb37d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "9df9cff0fbb8d63f0e59432e5e3ed04745b91029fd2c327598afa5ccd73befdb",
+      "dense": "b04c15c3964e70d1768076e907393eb5aa889c9601c8bffb9c16f56abc160884"
+    },
+    {
+      "key": "image01054",
+      "profile": "syn",
+      "group": "MAP_6_point20",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01054.png",
+      "rgb": "d325829a41090dc1e59b6e4c94b24f96682782b3645a7aa0f4c41a4e82e2e4a6",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "bd23326e9ac45a2ba9fd98aba04f01288f8536e7c5cd8b40e247ec936bd86de4",
+      "dense": "9ed0e99867a318509452e24b3c20e9d4ee96de796775dc0c42ca0a8deb78bc13"
+    },
+    {
+      "key": "image01087",
+      "profile": "syn",
+      "group": "MAP_6_point223",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01087.png",
+      "rgb": "2db89c006f54edf73bc02adf332f66644f47bd4bf14de080067c9fd6bf6ed610",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "377ba86e93527851aa691467338563ca6a7dbe60fb6607454d5aa62cbb08bc78",
+      "dense": "5a274b94ca3f14dcdab671f9c757accc5061f2d72778785f4b6b27a3d73a0a3c"
+    },
+    {
+      "key": "image01098",
+      "profile": "syn",
+      "group": "MAP_6_point233",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01098.png",
+      "rgb": "eed1782cc56de16fcb7f192d790a485e192e7ea8d80c63bcd6f2828ff03c939e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b3f62535fe63d7d085748db030452a66883a49d7c09e6fd6d524a5bec21eef7f",
+      "dense": "470ec31a8244069a457293435fa2c00b5dbb56a492224d29cd933eae85b3d8e1"
+    },
+    {
+      "key": "image01106",
+      "profile": "syn",
+      "group": "MAP_6_point253",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01106.png",
+      "rgb": "158427634613be1448cb2ea6d3b44ed870451c68e70964ff9fdb32962924b8cb",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "d509895df555f12c6981898813e3bc9c0341a782bce07e5aca1cd060a5720c81",
+      "dense": "4a2dee21804986b1970d122f005968df9a6c6ddc96f4d285602dfc273ab22893"
+    },
+    {
+      "key": "image01153",
+      "profile": "syn",
+      "group": "MAP_6_point6",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01153.png",
+      "rgb": "ec21422f3ff3ea5e6077f7bcef1d7f941e824771c4182d928ce43eecdadc00f4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "67bd7016d7dd86b69d5fecf6b214f26a8c3803239ec5492e147e26ade07db0c7",
+      "dense": "9d4c1e53b9c0b89744a11504cb8175c660a2d9dbbcbf3da74ba5deccd520a7da"
+    },
+    {
+      "key": "image01168",
+      "profile": "syn",
+      "group": "MAP_6_point62",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01168.png",
+      "rgb": "12f4b25d86f61cf9fde278537342ba2d83e1dfc1e873e5d3729f737cf609debe",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "8c6f64e5be473da3a2a8ccaea70efec5213a77e6cc1df940c9a3c45f89b54d68",
+      "dense": "5b35c14574f07afad46e74fd825f5fab62d3dae0adb12c7abc73ab8aa0b0e0d6"
+    },
+    {
+      "key": "image01184",
+      "profile": "syn",
+      "group": "MAP_6_point76",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01184.png",
+      "rgb": "f910b946fb1f8ee33a5c0180a9486c4d9a6e440df97ee92d1fde6049b16f3978",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "e56aa621319a5613392dead51ff89530acee18006e3fb2b1517479a36cedc1df",
+      "dense": "47b172fb90291ef037ac728affbe3a937cfc55ac010dadfa41e6247864055bae"
+    },
+    {
+      "key": "image01198",
+      "profile": "syn",
+      "group": "MAP_6_point83",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01198.png",
+      "rgb": "7380c7b3d42a3045a4a8feddc2617554ecf2476cc098242bd8bb94370314203d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "0a91f1d360690afe5e450116cca6135c9cb7fed99495995e5e0323e7615cc2e8",
+      "dense": "3f5da81f4f8b2395ff550f467eb12a5a4b37fbc590b5abd1278149374a995d0d"
+    },
+    {
+      "key": "image01201",
+      "profile": "syn",
+      "group": "MAP_6_point90",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01201.png",
+      "rgb": "74f1643246608a9bfcb8d0ec82f7b1b644cd883deaca96c3a718873b2232873b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "125bf2bee64f741b076d82960d8b9d640d81d449e95171a5a8495d0534177234",
+      "dense": "da77594663161ca93dcc17f27580cd4b3b9f87e075aa2a58c709be0809f81407"
+    },
+    {
+      "key": "image01210",
+      "profile": "syn",
+      "group": "MAP_6_point97",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01210.png",
+      "rgb": "1d59df432fd67ceb16d8c33fc6e6df93074fe12b6e65b284e04744effa305257",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a49bcdcb18c5d5864fecac850f295a4fe2d20b38326ae0f2a5d694ea6fab9e32",
+      "dense": "6abe45bbb6f9926750a1059acb13a19de2c7cefb47d57005de166d4955d9ddd2"
+    },
+    {
+      "key": "image01242",
+      "profile": "syn",
+      "group": "MAP_8_point17",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01242.png",
+      "rgb": "b7c2d11816e799f2e8d15d04b4aa8856bf799be0fe9ed1855a85466bcdc5f197",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "bf419a33c6d53a36701ccd56e679034271e1e763293a00e2c16a6e94f5dc5521",
+      "dense": "56a1f21a06834d366dad0ae36ee55c56c8c3c7275122c294311a19219dabfeaa"
+    },
+    {
+      "key": "image01272",
+      "profile": "syn",
+      "group": "MAP_8_point29",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01272.png",
+      "rgb": "99ef0d3c165581b06d875a2496850a0b8e87c312417db00f459399627c95eb95",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "7a18807c7d53ea4b4e74ff77cc1e9ef43c0fc6c5c5032384d58962dbb857c74c",
+      "dense": "be03ad0a030a05f1bad5e4723761084675c8d46b6ad1ad3e17d71710a7ba445f"
+    },
+    {
+      "key": "image01300",
+      "profile": "syn",
+      "group": "MAP_8_point41",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01300.png",
+      "rgb": "5eef26c129c92eaabf83dbb245589fc7f8c7427f41c0696762b2ba2d0c031160",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "255ad2d2a917a3e951476925108984a1b079d5762e32c8630e0d6760d7959cd0",
+      "dense": "e6929de7f4c9a287e76912370b36c0ac619153054c481cb9b15e90a9538fd2a9"
+    },
+    {
+      "key": "image01312",
+      "profile": "syn",
+      "group": "MAP_8_point45",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01312.png",
+      "rgb": "1086ec7e81ad5d7215a12736f45b309325b64459c554e267a1e5e59affc45cf7",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "c83d1bdbbc8b6f430f7c37bf63dd79cffe7c20ef20ecdd4b3d4d047446c35a7a",
+      "dense": "674bc27eb1ac5c746c66fcc6661979027bb4da8dab876ef016ff63e909b7f92b"
+    },
+    {
+      "key": "image01327",
+      "profile": "syn",
+      "group": "MAP_8_point49",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01327.png",
+      "rgb": "e8d6cd1663371aa332e862a70dd9400c4f1561a091cffb93fe5c2dd8c95050b5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b4f091229a4659491f17c91634510bb32e9c90ad0326bc718d7f885e0173102d",
+      "dense": "abbb48ef29f2c7a355bf02286e95fd4b46fec6ba04576bbfa4eeecbf8df78481"
+    },
+    {
+      "key": "image01346",
+      "profile": "syn",
+      "group": "MAP_8_point9",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01346.png",
+      "rgb": "93aeaed7c7ce766a908d8872557ebb8adc54f704f893f827ecf86e07d93e6356",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f70e858b9203f1ab3f22971db13a93c9efbae48058dfdb8e46ecaf99daa3d326",
+      "dense": "4761bcf0dd8d4d8ca7137a4199fa55d5100912dcd3c2040c462c764d953c6e47"
+    },
+    {
+      "key": "image01366",
+      "profile": "syn",
+      "group": "MAP_6_point112",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01366.png",
+      "rgb": "9b01a9a15a1022ca3ed45d6c2843f495115992ce4fe08e7f944141cbb85deb50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5953d191fc53c1cd44dcbc616e39c7138f5fa92776e685c592449b23ae414833",
+      "dense": "cd86cc6251f25c2a1fe721a8a05f7cf97c12e1e5c6071a99b6bf187a01c2e2a9"
+    },
+    {
+      "key": "image01384",
+      "profile": "syn",
+      "group": "MAP_6_point133",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01384.png",
+      "rgb": "a20289c531248efa3237aca666354ee2455ee5be747836932881c93f2babbd52",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "659df2affaf521cccd59f14d7f525000cea556a6d07140b6eefe8cec6c88d44e",
+      "dense": "a9f877bfa0bce3f80293d54f3214136239e3e05e052e976edcd99a086497ed3b"
+    },
+    {
+      "key": "image01397",
+      "profile": "syn",
+      "group": "MAP_6_point14",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01397.png",
+      "rgb": "1541502962ceb2897be04a9909a5eabfd6206b7ae77ffa9cb95b4ce1568dedf8",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "85f85511fb900395bfd24130e54571ec84cbc094da3dbc2324aeb8f53bddb2b4",
+      "dense": "215341359bbaaccd45c1ff9cd1307cf78f394bed7dd7c064e9230b4c749f8231"
+    },
+    {
+      "key": "image01414",
+      "profile": "syn",
+      "group": "MAP_6_point147",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01414.png",
+      "rgb": "5b8d185a41aa2837073c133c31b1b024bbdc62e2d123cc30249b17a62e22ed14",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "dfa159cec9a169fc0284001f259da73f216d5c692849f62daa4bc039e930babd",
+      "dense": "502f1b6cff1fc41769f9ef84d8bf3b73434c9ae5a7bfdb399410e2c3e0e7fe74"
+    },
+    {
+      "key": "image01431",
+      "profile": "syn",
+      "group": "MAP_6_point161",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01431.png",
+      "rgb": "1008963a8592b5ab9919caf670d525a46eb49f90a8ad3202a5d34e701c7e5985",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b1258d5928c22559a6552d049916748d2a49873bd520b01902be766f79f6f8fc",
+      "dense": "cb35126572974d28294a68899bcf18c04d6a5e5fdd651f1cb506a02cd852e8f2"
+    },
+    {
+      "key": "image01440",
+      "profile": "syn",
+      "group": "MAP_6_point168",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01440.png",
+      "rgb": "16e8cbcbefbfcd8d69cc016c0b5ee40cb8d68dc684152af7d10d252bfde31e0f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a2f9ab02587e681c9f08f27b97cb368566835fc1e02efcc2dd456f8237f392be",
+      "dense": "3bf034f1c26deecdceaab52da33acd3013af67b572a650377264e8ad6ed9e106"
+    },
+    {
+      "key": "image01452",
+      "profile": "syn",
+      "group": "MAP_6_point175",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01452.png",
+      "rgb": "564101da0857504ecca170e817f6f2cbe8d7d2f5955718c68bb5ed14d8dfead7",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "4fa6beb5de4edc8bc584ebe6387f8dea54bf3ed2fb55f52d8e4906c695c71e92",
+      "dense": "30264392f6b529d78afb2862d4809cc3cb6bc6c1b88d6dc1aecef76a74c94271"
+    },
+    {
+      "key": "image01464",
+      "profile": "syn",
+      "group": "MAP_6_point189",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01464.png",
+      "rgb": "3ce847bb4525f2ed5a9af25026ce763e863fcd4b252b2eecfb9b011c90977600",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "fdc88eec79a31e18c2a6f9483c0a7f9265ede6289a1cd3622ea49861d8d5f6a5",
+      "dense": "43ae2deadfee84e19a523ec34eb1b9f68fdb58a3704a21e8dd33f2b5f970310c"
+    },
+    {
+      "key": "image01475",
+      "profile": "syn",
+      "group": "MAP_6_point202",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01475.png",
+      "rgb": "2fd98bdfa949a888a459270507401f776a82aa67289a9988b9720bf677bbc075",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "36cfeb341751fd6b0b5a6c673654d3b390c85e96a4441c2c9583dd9fd471314e",
+      "dense": "487a2bcef0f013d36f4fff317e498ced0c3d3a9fd066ff08b287139caa361b40"
+    },
+    {
+      "key": "image01497",
+      "profile": "syn",
+      "group": "MAP_6_point212",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01497.png",
+      "rgb": "396c8a40962b4d64926904e5f747c3a517dd5df8c0973848017f3771bd71730c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ca4a9985ec97b3584d12cf66500233c712019d88cb68ba6a84ec4df797c62218",
+      "dense": "f7b3f419ba170a30926705c024a3800f17147ecc4ac9f96ed497384f1f5e29d1"
+    },
+    {
+      "key": "image01503",
+      "profile": "syn",
+      "group": "MAP_6_point222",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01503.png",
+      "rgb": "940b7ebbbffc1eaedb5b7385cd5d485c44a0177c5ccdbfceea82a499a3e1594e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a90f66150e7783c6d7ae70e9aa95bef8e5349ce9fbc31532fd6d14743affada5",
+      "dense": "03dbd08e2cdc94bd1866b13a25759be6e8fbc9d7a081e89d5b7819d611b0d9ae"
+    },
+    {
+      "key": "image01539",
+      "profile": "syn",
+      "group": "MAP_6_point28",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01539.png",
+      "rgb": "e78e3d76542b3b8003b822ccabe221fa2ab19aa30aaa449e5271e5740f0c43ca",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ce22e3680c539571d09dcb92ff2b50e7541f15d02c548af814768f7ea369b341",
+      "dense": "5bcd1b6d6c678ebc08b39d27ae032894e09633456622349c3f82b66b16c60d71"
+    },
+    {
+      "key": "image01543",
+      "profile": "syn",
+      "group": "MAP_6_point35",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01543.png",
+      "rgb": "a68944235b33134a18e52b310f6cc0bead82894a8fa0ec6f3b00e1b9f76d1708",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "c3682a257f1cc9ed105e13db7037873636d2137c241802151e2edad33f83fa5e",
+      "dense": "90292e818aaf95eaf11e4bf1bd906843d59eee9f1c97e3d8d3cfe963a379a204"
+    },
+    {
+      "key": "image01583",
+      "profile": "syn",
+      "group": "MAP_6_point63",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01583.png",
+      "rgb": "9ba0681a7c956b6c6908272404b3b5354240f32c1bfffba9e5e6109b99e855f5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "1ddbd6743e3af47c0ae78ff963500eb6b042022c5782928e538cff7d49905e08",
+      "dense": "b2424e612e5d770f6304bb9ec26aeef1764a8822aa60f7716ee71ef66185036c"
+    },
+    {
+      "key": "image01601",
+      "profile": "syn",
+      "group": "MAP_6_point70",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01601.png",
+      "rgb": "31d0c8006a872a61ca770b472fe82eab0b3a7058834a97c5a65e462c21411eaa",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "1d292d3be76e2918d446ed5dca88244082129bbce9da94756d643861eb7956ae",
+      "dense": "f7b7d6a921ad3c39ffb7c491325d5e8b3bb22df14227a034e75a608c5b2af4a6"
+    },
+    {
+      "key": "image01620",
+      "profile": "syn",
+      "group": "MAP_6_point84",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01620.png",
+      "rgb": "51d9c39b43e92f4fcbab26fd0371b21dcc8263ad059f6ed9f39c2df6c511b74a",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "4a5aa5720dcdb189ee61f03b556c11bbbdd70413aacc32e5c36a6dfb439f28ab",
+      "dense": "20836bce6cea02f75e94a9a44cfab44ebee0339c70baba78b723ed480afbdf9a"
+    },
+    {
+      "key": "image01644",
+      "profile": "syn",
+      "group": "MAP_6_point98",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01644.png",
+      "rgb": "03d9fd072e01473e610f89e4533b19718d97eb81f0da95f6cd6debee87521f50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "e42c0866b271d7564bcbd4409cac39e120757f70208d02b0fe635d060e6e09c3",
+      "dense": "e9af8d3674767cf9d825fc3ec4afd78c40cfd69a651e18230e00a302c7b25270"
+    },
+    {
+      "key": "image01726",
+      "profile": "syn",
+      "group": "MAP_8_point34",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01726.png",
+      "rgb": "5bc60cff4c311b5c292e35b53b5d29d2e511d458ac66a73f960360f4b3df106c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "907758096faebac5e5749b8694e009b42d78fdbca6a4387393b325b3f75feffc",
+      "dense": "cda746f5df3749cbbc6cdd1d1134f4195da62cb47f6c00d8a5f0d8f42a043a16"
+    },
+    {
+      "key": "image01744",
+      "profile": "syn",
+      "group": "MAP_8_point42",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01744.png",
+      "rgb": "562ba0a5b43ab51f034b572ec0c2b2140b8b25d5a5c6a8db9d77614d76696b61",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f34f621488ff34270804c66ead1c9714f49ade533f04eea2717f626c13e6b0d6",
+      "dense": "5ba0c23f38b95806d912afed3a80a063f0cedcd8b3a9ea0356aad0752e72583b"
+    },
+    {
+      "key": "image01762",
+      "profile": "syn",
+      "group": "MAP_8_point50",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01762.png",
+      "rgb": "4374e2d4d768d2dad707ab95d769104fcf544098612f27c5808c91eb5806b8a4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "65091eae818519fa8affb6b31187330fa9ff555d27564754846a13e7c4a20743",
+      "dense": "bbd93fd9cedfd466fc603350be19d86e74663705c0ffcc5098ceb45ff0bcbb52"
+    },
+    {
+      "key": "image01782",
+      "profile": "syn",
+      "group": "MAP_6_point1",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01782.png",
+      "rgb": "372393e38f0596adb9a6d4814f86f86077516949bb0009c6e0b0e68369932bf4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "1b6c2a6f064c25661af35337b007d714be3ed1619b76a9ffed66f8b4f3ccdad9",
+      "dense": "9db07ea41470e4a7aa6581cadc6acd39499c14d6a809d7bc516b9b297c135c13"
+    },
+    {
+      "key": "image01820",
+      "profile": "syn",
+      "group": "MAP_6_point120",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01820.png",
+      "rgb": "0d57931ef49f68415d97a64db150a1060b53f5d4f262c9df321fef1775890ce6",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "2b65d4da3faf0a0161bded273e950fb2faab4697f483f872ba6b06e956fa3784",
+      "dense": "30434bd9d28c092f4b30e1caa69c9129a917295521ff06f02e2e6ca24e8e691c"
+    },
+    {
+      "key": "image01844",
+      "profile": "syn",
+      "group": "MAP_6_point141",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01844.png",
+      "rgb": "8c07eb2fc8cf6388b16dc71af605cd4f1f53bb2d39acd2a848da4daa1d5d5e85",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "3d677906e2a228e0733bf596a81a10a9b45fa914483c87ae6448a8259fcfc61b",
+      "dense": "2579da02a013b0d70e1e7b5947ea338e00d98da86ff7cb88701b8f8052a6d164"
+    },
+    {
+      "key": "image01850",
+      "profile": "syn",
+      "group": "MAP_6_point155",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01850.png",
+      "rgb": "2273275ab382070b3f834793a3bfe800f8ce98d06aa9620765ba7212f1289333",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5d31b2257eb21b2fafdbf324f15551f0dc6e3812c4e06c87f74cc19998f2f6b8",
+      "dense": "e29835b3af1976c832621502245b0805f2b8751a10d37153e1d08183f0c95081"
+    },
+    {
+      "key": "image01885",
+      "profile": "syn",
+      "group": "MAP_6_point183",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01885.png",
+      "rgb": "f51b5ea6ff299f6dddce9078691f139d34fd40bfc94fbd4e5f121a4a4de1851b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b291c98d087781f77cfdc9a2c995dbb21a0f601d88d31c1572c092c234cad920",
+      "dense": "d0ab867c6b04093142952d2eada9fee6378c2afd6c50f433270c88b079a1f7db"
+    },
+    {
+      "key": "image01893",
+      "profile": "syn",
+      "group": "MAP_6_point190",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01893.png",
+      "rgb": "32947c5e0d93d9a1423bae1d38493e9f1644646e88c6f4d451b3f9cf69a2f636",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "fba99127d800aec0254c335119e66abb79b843961f747f2494b96ba66df0bd4a",
+      "dense": "b6b1a7fa59bf7952aba863aaf4c5bf90d30645cf2e465d890a50b6607aba87e0"
+    },
+    {
+      "key": "image01914",
+      "profile": "syn",
+      "group": "MAP_6_point206",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01914.png",
+      "rgb": "724a93d63fa91c2cb041f47445cebb294c9bcc1ed6d445e8a25418bfed170468",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "8835f98bd3f0be52a89943999769b59d778007a7554689c22dca8778554bf5de",
+      "dense": "0c75647feba78991890d321642b882bc0c6f3d9d36bd6402f6c55a07c8a5db38"
+    },
+    {
+      "key": "image01928",
+      "profile": "syn",
+      "group": "MAP_6_point21",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01928.png",
+      "rgb": "d36e517842d64d90f7c3b130223b635b888a6b95bcbaf1646f28b5dd7e86b9ba",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "e40c23b76716fdbd29d04fe587f890ff880b8b2f6f283c8debbf72af11ead479",
+      "dense": "3575f9bc7f5a8e1e1761e43285fff01ccce5c31ffbac24a75a18a9f64045cff7"
+    },
+    {
+      "key": "image01945",
+      "profile": "syn",
+      "group": "MAP_6_point226",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01945.png",
+      "rgb": "114944ec12a48699c35aa232c1402cfe25170dceb064c1e14455ae11499e35cf",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "39b88c7ac5ef0e055c39f6336304498ca61c8e1a57e3a44b71f1d82d7df65f54",
+      "dense": "fcab9fdcec4a3443237ca8dc796e968540fc5479e700310c1bb10db138309835"
+    },
+    {
+      "key": "image01952",
+      "profile": "syn",
+      "group": "MAP_6_point236",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01952.png",
+      "rgb": "0844bf82d7036b5a622024c4f9caba73c2bc1c9dd1d55fa030fccca465e34a0d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "71970aca4035879a907dddf52d80dd3f37e796a077e3d0c157cb34ff58cdb6e0",
+      "dense": "9f707cc7d314e23657abbc7e3c765bce46357f54b81bee68725fa3a6ca0458c0"
+    },
+    {
+      "key": "image01978",
+      "profile": "syn",
+      "group": "MAP_6_point31",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01978.png",
+      "rgb": "74d16ee17cb06fe1411d78478a014c099081a6b0cca175f18bdf88714ca6fc50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a67e9064d467f288dc8996d501dca9076d1f705351579be23077cdc263d36ed2",
+      "dense": "88574b1efd535fa2732995465d35bfdc933363cbb2a55c9f84407f63e0c6bd65"
+    },
+    {
+      "key": "image01988",
+      "profile": "syn",
+      "group": "MAP_6_point41",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01988.png",
+      "rgb": "1c8664e1e2d634704456b6b5f667391e2205d5d09d48086a0eab3f6e3f18b30e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "04da52b272922d307e0fd6c23d6716f6f119fa9a96e00ea144db4109ba8c6f5e",
+      "dense": "40d321d4816fa90daef022057903d47d4ee558968d392997f17d9c2bb71956ed"
+    },
+    {
+      "key": "image01995",
+      "profile": "syn",
+      "group": "MAP_6_point51",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01995.png",
+      "rgb": "fcb03d774892408601e9d5e4158433bf6aa41484ea151fe01f8874b562a01aa9",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "df9a031f2768977bdbc27b2681d3917c88bc6c5262d8d0bde6031dedf1c54d12",
+      "dense": "fb08b5789a079da6a7012af202132b8479b45af9267e4281b1f01b8eee5ba6e3"
+    },
+    {
+      "key": "image02003",
+      "profile": "syn",
+      "group": "MAP_6_point57",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image02003.png",
+      "rgb": "b4bf83729021456d4904fb8a4ec5f23d7f398d1cc4f3a51ed985976b84ea06c1",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "73373e9d35a640ad9ca35f5003c66120b52c8a617413f6a07b85edd97fb2de12",
+      "dense": "4f7321140a53d57c82c077691c87faf7f1c7d165101d382d715e5689793e1e47"
+    },
+    {
+      "key": "image02015",
+      "profile": "syn",
+      "group": "MAP_6_point61",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image02015.png",
+      "rgb": "1b3c8ba308baff3a1da476e8afed306e10457c5f9c3b41d2a1b18d20c3aa3c5a",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ba8ac095aa8e6ea8c6c543bc7cda9215443e4d309b4fcb42ec48e2f6325d6284",
+      "dense": "16f42a486667d6949636288c7098169f026203f0f2b45b5440d5d7cc6db990ff"
+    },
+    {
+      "key": "image02054",
+      "profile": "syn",
+      "group": "MAP_6_point99",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image02054.png",
+      "rgb": "c0076260ac616c27150d21b502efaa22ed851c73e6268260ce28a4e53bdfb124",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "c6a90070ae3b51c447230f2400ef3444a7c69e1b16abbdfdd047f98acaeaf312",
+      "dense": "88c664159323f583e7a77fc760c2ffbea6971f89c6ff9788abc4e98ff03a4634"
+    },
+    {
+      "key": "image02067",
+      "profile": "syn",
+      "group": "MAP_8_point0",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image02067.png",
+      "rgb": "cd5832e95a3c9062aa9830d89d400b356f257ceda6347ce832057493570ffff1",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ee4ec386d475a7acaeb4ae9d619334aa6335286f3baaf7c4d9de5c9aebd781fe",
+      "dense": "ef4fbca2c14fffcfb4264b047d286565f63e02ebaa1bbf68a562271498dd362d"
+    },
+    {
+      "key": "image02080",
+      "profile": "syn",
+      "group": "MAP_8_point16",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image02080.png",
+      "rgb": "32586bbd4e2e25681ae1b8e057f3ee51d06f5b4a2d705b255e4edbe84047c725",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "2d2a070916bc637eaee52a7eaee9fe50904bb84bb5a009e7730f492136194a6c",
+      "dense": "3f024b92eee05050b626753678ec2f15cea5691810593d1ecabe98cc3eac637a"
+    },
+    {
+      "key": "image02090",
+      "profile": "syn",
+      "group": "MAP_8_point20",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image02090.png",
+      "rgb": "2f127e193c0de43f7b38fce4efac55b2c16bea431b0064a9dfb436df88185970",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "599d3ef7109e68118adaf810da9dfb13dc77e10efb738eb806a2d010c0d599d6",
+      "dense": "05663de476f8af13bf2354a9cdb4526059e35863effc5870e370980190589f16"
+    },
+    {
+      "key": "image02178",
+      "profile": "syn",
+      "group": "MAP_8_point48",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image02178.png",
+      "rgb": "871a8c5d2a3f9b8cdf43232bc0bb0e6761f49ee0c975b11b3e61ef726a91fa07",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f180940dcfe31b43602ed3cd92e15d18a1f43a77f219dc5c55f5a15d6a47a178",
+      "dense": "ddca86583039a183d8bb75aca68290badff62cad005570cf046243494c7e82b0"
+    },
+    {
+      "key": "densepass_100",
+      "profile": "dense",
+      "group": "densepass_100",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/100_.png",
+      "rgb": "4360ed7c6f42119f9c3817f65d46865afce5461ef3762861eb59b9c2acc9715d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "7ba07459d960947b91ccd1409c2461595bd1f2f630ce3c742ff01224a81c1ae8",
+      "dense": "3edc5e3f5ea75b99fad37430925965ea69c16257d286dc622e375ad9c7aba976"
+    },
+    {
+      "key": "densepass_101",
+      "profile": "dense",
+      "group": "densepass_101",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/101_.png",
+      "rgb": "638bef799aa4222f9f9a6bbaee39c39b39414ca62c17c366313064870683532b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "60c497ef344e19a7840175b02a05708d8e16d2abb3660485bb1f8a349498cfe0",
+      "dense": "4118f97c9d781ce183eddf69dacf8843f2a9561a836ee23c902e8ada168cf861"
+    },
+    {
+      "key": "densepass_102",
+      "profile": "dense",
+      "group": "densepass_102",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/102_.png",
+      "rgb": "b876777bfc4f92a744598d8805db8bd51799b65eafe8ad69cbe8f143d384df6c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "98652991bcbb05aed4ee6c5c3dabebba1b14fe36cb756cd2abe05952bafe1413",
+      "dense": "65047f515dda5d97e9fb401500618bcba5ce525deb8966571d8145ca10565734"
+    },
+    {
+      "key": "densepass_103",
+      "profile": "dense",
+      "group": "densepass_103",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/103_.png",
+      "rgb": "ccb8786830d082ba4d52bc51ce85c6ef1527440fb945d9c2c4d236a9b2353271",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "39308ca075ce43ca9584a2638c9af78355428aa838a42613b0d414fd98b53bb0",
+      "dense": "2fdd65d583badd1720047a7be57f48c4d430c212924c4e2da6dcfe0882097e03"
+    },
+    {
+      "key": "densepass_104",
+      "profile": "dense",
+      "group": "densepass_104",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/104_.png",
+      "rgb": "e962951242bd2870e4bf910fd9936e703954e96a24360de9b26d4bbdf75a22fc",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b15f81f201982d0ca8464d6211ceb36f6f8fd397ed8be3a0d0a5cf6e98d50839",
+      "dense": "c0d688c56197f3ecf4283988c5dd296126e8fc820a493f9d275f25f18beddcb3"
+    },
+    {
+      "key": "densepass_105",
+      "profile": "dense",
+      "group": "densepass_105",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/105_.png",
+      "rgb": "a6d52300dccad292679c51196cb43a29f47660c1e7af090640233b4d6d12b5ba",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "3831c876341ad6e170ac907e46a6f8ac9a86a59e12208a374793370da55ce489",
+      "dense": "f504662dd3744980fb57331701c8fdfc68b168eb01a2ac12e71b1d8d7cf8bd4a"
+    },
+    {
+      "key": "densepass_106",
+      "profile": "dense",
+      "group": "densepass_106",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/106_.png",
+      "rgb": "d15eb8e50505f6b7495e82f5ae6f1b22e36b18bce1abe7a9c211f33905bd159a",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "965f411421c3f4a01666caf2fad13fcca81c01d41d92525b3697cc3b921b5e2b",
+      "dense": "b3e8f63e06c0d311390a1ef572f3a668dcd4c73746415965a23320003bb0154a"
+    },
+    {
+      "key": "densepass_107",
+      "profile": "dense",
+      "group": "densepass_107",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/107_.png",
+      "rgb": "2b182b9635bfccdeffd7243228ff6d9d00465f27240d08c91ca6f5a2298c6a69",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ce550cf154510a6b4160c60f256cc67eb0474ec61658121fcb1e6980e1c846e0",
+      "dense": "8a8635323ebcdc53d896034d68f293b598eedc6f6edf89d4c44b2b3715ceee53"
+    },
+    {
+      "key": "densepass_108",
+      "profile": "dense",
+      "group": "densepass_108",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/108_.png",
+      "rgb": "2c44e331bdaf24fcd801eda78bb0b5b3626fa7913a06678b9ad684ce00fc3708",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "bf4d0a0c556c4a009ad7e17430d4cd3f495430496e3dd87229a67014cdf35a20",
+      "dense": "7b89e4ca3c8f53c08f0d54ca97e86534cc4a39f2e14552b86c7af03a63cd620b"
+    },
+    {
+      "key": "densepass_109",
+      "profile": "dense",
+      "group": "densepass_109",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/109_.png",
+      "rgb": "8cadb8391c039433bbca842a96f4db5d062fc43beded0c3a1ee78f18df2ac933",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "4018829c694379b5ef93ea9db3ae74346106195e45705f09516932e6466499d5",
+      "dense": "c26a0cb0c037bc5314dfe962b405974922be2d89035edb98e12db1ccd41ebbf1"
+    },
+    {
+      "key": "densepass_10",
+      "profile": "dense",
+      "group": "densepass_10",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/10_.png",
+      "rgb": "bb3338a1262ffa63cd2d765553d7211d95c9c9937cbf099ecaf604996802eb02",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5200efba50e1ff670d5cf55843c209673f1efa39c7523ff193868d3d427fe664",
+      "dense": "919471a8d7e279e71c361dcce7271cec97dc8117ef1bac7e808131133162b40a"
+    },
+    {
+      "key": "densepass_110",
+      "profile": "dense",
+      "group": "densepass_110",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/110_.png",
+      "rgb": "81010e96483f63cdadee20359863a06825caf6c299e61882a5882ea7cba8d341",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "1473b34c4a20e801bff2ab759faef5181ed1c94d444fc94a17a3fef552e25369",
+      "dense": "29284a0b7eb0669adc04cd79504988080b43339a9d9be29c8e974cfda814c654"
+    },
+    {
+      "key": "densepass_111",
+      "profile": "dense",
+      "group": "densepass_111",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/111_.png",
+      "rgb": "7b79c76a5f0ddaaa407acb79f742a96bb6f8309a77faa585f93c9f674161e732",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ac143c49b0660f6bc72f742abbcb52c092bb33209ab4eaf3e7571d06050ee6ba",
+      "dense": "06326d0bc24bfd25812726be0526ac892fed29766cc90bce0777c63d29bd24cc"
+    },
+    {
+      "key": "densepass_112",
+      "profile": "dense",
+      "group": "densepass_112",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/112_.png",
+      "rgb": "0dfff7167beb73d7ee4d9b2dde9850ffb4e90b90575186270bb761915c9cb738",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a61afd2ea1e5a12151aa4ba4b3b8987d6ba165ba40da03da15d0f16077f3234e",
+      "dense": "7db8884c0768a7e99d682f2cb7dc4e11df4554e7e3f9e54a86c45b1af25f8184"
+    },
+    {
+      "key": "densepass_113",
+      "profile": "dense",
+      "group": "densepass_113",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/113_.png",
+      "rgb": "57af7fa7b24757b04c2929105a6ef0295401ebecd8c839914bb84c7d6a325585",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "d55696935122bcf980aae0f2a008ec3c924fb161912fd4eb98ff1bfbe0dcdc80",
+      "dense": "0739e2e6b18142b74a2b4f04213b80683a678003c40c579341e79144f8a9cf62"
+    },
+    {
+      "key": "densepass_114",
+      "profile": "dense",
+      "group": "densepass_114",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/114_.png",
+      "rgb": "336e8851cac13f7fdd44115579d2aa9d31f097be039d7f4d81e83ab5fbdab1e9",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "04a31e84071d3e9fabffc6b657aa52e1a23448b9050d83e3bd2036e80c3c200f",
+      "dense": "31d536997aca6fbf0461089225d61ffa57e2d454cb0e60bbb43c1ae5f49ec8ff"
+    },
+    {
+      "key": "densepass_115",
+      "profile": "dense",
+      "group": "densepass_115",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/115_.png",
+      "rgb": "a087b491255fc218c08691d448ccc87b95e4486c95ba98f792daf9420ad4f3b5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "96c246e9083c4fae2a2aad41d51711f0c9b110030bc12f4b413b7f673f04aec6",
+      "dense": "deeae4396aa55b67a26fd6cbc225f25caf3a00d18cc1560eb8e633ad5e6fd66b"
+    },
+    {
+      "key": "densepass_116",
+      "profile": "dense",
+      "group": "densepass_116",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/116_.png",
+      "rgb": "5b58c5b3f84ad3cc332fc4382f7ee96b9eeb5477178d5f764ba258ae080e3117",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "8de74ee5f821cf0b287bec6cf77d5a472ce2e54d0c63d880acb6d48d9d4b244f",
+      "dense": "e4daf0a3c533e13d589e307bdc928cd6bb9b0446484a5b10af63a85573923e04"
+    },
+    {
+      "key": "densepass_117",
+      "profile": "dense",
+      "group": "densepass_117",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/117_.png",
+      "rgb": "32f76036534b350b7f4efd91be02ac6f4ca3310f0a29f427c84b882b273571f9",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "cf9b6fe9c4e53888cd95d25b885ca8a2700d36b3abccd4c0c56da42871e64167",
+      "dense": "e2c7455eb2b63d354024b045a02f9df23af6c143eb4ad60a86e089bf8f2e579e"
+    },
+    {
+      "key": "densepass_118",
+      "profile": "dense",
+      "group": "densepass_118",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/118_.png",
+      "rgb": "f754723534441e2770645cc14c1b68e80af5080eda48d8811e9df2a3f107174e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "4db96e8d2735b215f48045da871df9bcb8283b4871ecc7df9f73fd6e8a1edc49",
+      "dense": "c53a86995f1fc544b684616359411a6073cc19adedd5fb9c6d5b4239e3731cc9"
+    },
+    {
+      "key": "densepass_119",
+      "profile": "dense",
+      "group": "densepass_119",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/119_.png",
+      "rgb": "28972616599e97c3939220ce59c4c78760a572cc62b3e9f73fdd3f60c6f9e10b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "830f0801d714ea673a07dce47cd7dfe400fdb3231a5ae275159926262f8a4e6f",
+      "dense": "061b631ce2391a0cbacbecdbada2854c94a62c59b9de5468747ded021204ec6d"
+    },
+    {
+      "key": "densepass_11",
+      "profile": "dense",
+      "group": "densepass_11",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/11_.png",
+      "rgb": "a8e034ba2165034ffce0a8eeb0d126e23ec7e7978b5a30c5e8f78b9214c5048c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "d9f1bc8605be22245cb1f22cc2916a08458284cadf3e33fd446dd0431eb166aa",
+      "dense": "d92eb8c1f0da6554bf09fa87c471378b2748c77fdc5ab151c8ea8e8eb8f26ab0"
+    },
+    {
+      "key": "densepass_120",
+      "profile": "dense",
+      "group": "densepass_120",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/120_.png",
+      "rgb": "154c2d775b6c48b819950e7c66e9fe56a32bbfd297012a6513d8c5cfbd19ea64",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "9568368966f684dcba72459d9406f93b3a038a7fdf949c6fe164f315fffc7616",
+      "dense": "cb737a3b3c62a3a2e26858eae5a3256504435bd2b9ae24381adcc97efbddb2be"
+    },
+    {
+      "key": "densepass_121",
+      "profile": "dense",
+      "group": "densepass_121",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/121_.png",
+      "rgb": "568b5e5106a6778b98ed3ba1edb669b3170e000a3620db9a4c0035012cff731e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f7add364a238def06afb06c80e2215d0e448cd8cf280197f9093af43146bcc58",
+      "dense": "68fd0822f71a2d12c00701f6241b3e905db1ea4a643d7557b0cfbab61e1f5de1"
+    },
+    {
+      "key": "densepass_122",
+      "profile": "dense",
+      "group": "densepass_122",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/122_.png",
+      "rgb": "d2b5399cb2da2ff68c3d063540e7126be5c9f38f5a2957f852c74e5e9d44cc4c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a073728f1ec09b74e6599f4637cd709ce05b36021f771f980cafaccebdf471fa",
+      "dense": "15ba037a1f499f7bd01ae2a49e6bb899ba5347715459f7f3312ecded5545fd72"
+    },
+    {
+      "key": "densepass_123",
+      "profile": "dense",
+      "group": "densepass_123",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/123_.png",
+      "rgb": "5bfc62d0482828111b30e32cef43a92e13e1087d9786ef2032e14d85e9bf39e5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "af07776ecc677c25703625f7552236a171cdf306e32fe25469dba65d92c8035d",
+      "dense": "278b7058f8f21a798bde06e5f6349b787f497a101ad1c4d06ebde0ef5697d6b8"
+    },
+    {
+      "key": "densepass_124",
+      "profile": "dense",
+      "group": "densepass_124",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/124_.png",
+      "rgb": "456e1141fe4a7e62db5d6300b269c8e4959c50eb2476a6b02d17156473eef470",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "469b8f3c293d8462e8eb59b6d6e36c143d47b7f2bc8449a234e9bd899bae942c",
+      "dense": "322f4cfa220a8e1bba556ec9c5b29bf3e6c62f55b0f0795b24a39a3641b9716d"
+    },
+    {
+      "key": "densepass_125",
+      "profile": "dense",
+      "group": "densepass_125",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/125_.png",
+      "rgb": "d4893eff5c63fdbfe26822f88bea4b0ef9919eaa787ea8e7d31e0f7fa13535c6",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b63981bdfd47cb9e2c04ad5accec7a6b3009e82af78ebda8555ea726649a8c9b",
+      "dense": "4d698bce6667893ff771ccc66ce17cb17d745f449ba8909fb1b36af1ad172f61"
+    },
+    {
+      "key": "densepass_126",
+      "profile": "dense",
+      "group": "densepass_126",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/126_.png",
+      "rgb": "c1c63812214c1b771702c529c2df12c5675e9725456a522c25158c4db939d29c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "90b7995c3dae39aa29984fbc97fd751aedbd66d9513e9b429f3f951c363724df",
+      "dense": "eb8d4a271884387f3dfd24dd237647151ce20fd7ddce21045d84a76416a11637"
+    },
+    {
+      "key": "densepass_12",
+      "profile": "dense",
+      "group": "densepass_12",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/12_.png",
+      "rgb": "c19a3a511e617164a58183096e0c81cd796d49c3b7f1d0b8f604fcee9f2b06e0",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a13fd2d4eb8e5a3400a9c84b93bcb13fc695ad1436c197d4f1850d81182cff80",
+      "dense": "25beaa057d8e337eefaa41ab5fce2b358dc1a91394f7d6a4bcfea7bb284ccdef"
+    },
+    {
+      "key": "densepass_147",
+      "profile": "dense",
+      "group": "densepass_147",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/147_.png",
+      "rgb": "1ad9443be190ba83318d0247571ceb7d5de9155972765479e6525593e1ef2673",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "79959f23cd339ee934ec4efced123905a5fc23215a423e19b4a1d954ab8a6c1f",
+      "dense": "2271c6ae1be7aed42cd51ba69f557b2fd8246221a2733a185232b449860bb4ae"
+    },
+    {
+      "key": "densepass_155",
+      "profile": "dense",
+      "group": "densepass_155",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/155_.png",
+      "rgb": "8bb2c58a86a6e8d2c28ad7f3555530fa2118aa28d1de7b564ac040818fc05c36",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "9fb63b5036d6aba4fab2f14f8d78a6233740b59361958375a2299609484158a0",
+      "dense": "80a929dbbfe36ff59d3d2484e94e112bfac977de9c0f5b35538a5ba7f92458cb"
+    },
+    {
+      "key": "densepass_161",
+      "profile": "dense",
+      "group": "densepass_161",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/161_.png",
+      "rgb": "c55c5a28267f54401353f7c310453baa7228e0765c045caeab575b357e4029d6",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "49090208cff017ed292953b6c83edf116ddc9d974018982c287c1fab987319fc",
+      "dense": "205d97d4dca321dba885cbbb5809121ac34aebbdd90d769eb65d19529212ad8d"
+    },
+    {
+      "key": "densepass_162",
+      "profile": "dense",
+      "group": "densepass_162",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/162_.png",
+      "rgb": "c8a4b0333c0723ebe7943e097051add121bc4d3cd8066cfd3105d4b4917414ed",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "8e5c224093c9a0c665f475c83a9d603935d027d3faea556e774eeedc7c636261",
+      "dense": "2ab993545c83cb158ef0894030385746630af45265747c61b05e142fc015fc37"
+    },
+    {
+      "key": "densepass_163",
+      "profile": "dense",
+      "group": "densepass_163",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/163_.png",
+      "rgb": "4bc4bea21f6699d22bc0f608c809c62290e1f85f49024d1be7cf909cc05a7104",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "4ec0996ad317aa8777164f4f4e875fc8bd4ea76ebff43db4c5275a2af14fdc15",
+      "dense": "891819ea9b87554bc02ee334d36a1e049010d21950301c02e606ae8338bcdc97"
+    },
+    {
+      "key": "densepass_170",
+      "profile": "dense",
+      "group": "densepass_170",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/170_.png",
+      "rgb": "551ab4660a7331b772c10a338c984cec5ee14eede374c4aa896c0bc714386d02",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "e26669fc0e7d54f425e10b74bff01e60746eeb2c5c25c726d2b4f389e0ed6663",
+      "dense": "88912d8628b9acb1dff6126d7acec1f7b30b1ca7098418c51d8090017e4b58fb"
+    },
+    {
+      "key": "densepass_183",
+      "profile": "dense",
+      "group": "densepass_183",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/183_.png",
+      "rgb": "4a5cebb3708e2a8fc56baa470f27e945e6bb6f10972d44a24ba4bd90f0e62892",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "19ee78261da98eb3c848ba895a7ff99c0c8511cf63bdfbfdfc2669ee137c2322",
+      "dense": "3d2262bab364acf5d8719133ddefa7091eae96c053b0da59025eb33fc13eda31"
+    },
+    {
+      "key": "densepass_188",
+      "profile": "dense",
+      "group": "densepass_188",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/188_.png",
+      "rgb": "254c590fb2698b8b3ceebe7c9d06b629d4002cbf33b4523c170dd977e94582d5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "2e4e22790e61aa749544d0e357d55d6a03977686b282977ee68a63d89380efda",
+      "dense": "fa1e80f4047e600a46a6a8bde6c741543c65c99099b5af18f96fe4452d0a0f44"
+    },
+    {
+      "key": "densepass_196",
+      "profile": "dense",
+      "group": "densepass_196",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/196_.png",
+      "rgb": "f80ef3d1700f7003d91c3850ff22f262b221ee0c138e156de54360d61e58afe8",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "69696b8e6acec3de42b87f7e7930f90a6d01be856221c0574bd87877ad3839d8",
+      "dense": "634a59c79e7779a9684a1c32d2c0c8cfa49386059b266b83cf09516b4b0ce2ae"
+    },
+    {
+      "key": "densepass_197",
+      "profile": "dense",
+      "group": "densepass_197",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/197_.png",
+      "rgb": "d6f0bf0fea587f9e737205c7efd90c2da1a0e82a18ebaa86625203342f0be6a5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "c4a5ef80b274b98b18041d9317906c35bf7edff82a1e31912d769e89f53dc836",
+      "dense": "4efb7ec40b633eee6406d62e5b68aca4036e872f45e6acc5bec5834e65e33957"
+    },
+    {
+      "key": "densepass_1",
+      "profile": "dense",
+      "group": "densepass_1",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/1_.png",
+      "rgb": "d90e5674a5cba45bcbfeea31cc06de910d6eab69decf0ba43dbbbaa043a44754",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "8787531dc6d17768bc04addb09599e235828c8626e975fad5b04850240a0c0aa",
+      "dense": "508938f0a10a6495d5f3a3651925eb9c001d17238d97a8ccd801f48f6fed8838"
+    },
+    {
+      "key": "densepass_201",
+      "profile": "dense",
+      "group": "densepass_201",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/201_.png",
+      "rgb": "190cfd45ca8ac9c54f7cae175a9682893cd3193ea8fde49a9ba14b8bdc90e490",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "cc9eccfee9bd8d88e5867129746d88c28d53b6626f3f29fd7870c334fff28c67",
+      "dense": "47471aadf6a7736fe8849744559bbbd6fbd7f72bbac2a2f6a4221c3764ac8aa3"
+    },
+    {
+      "key": "densepass_202",
+      "profile": "dense",
+      "group": "densepass_202",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/202_.png",
+      "rgb": "e8053c23a8d94b8c2f484339dbd12cb8a3325cf69739c895cd5d81f80dc1a16f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "37fb728f833e1a82c0fcb4c878869ec1c82aa5818b8ac3e10bfc8b42cf721229",
+      "dense": "7690bbea6b104a0edc187b4556565a99710289b09324957f8922fe7f08f10943"
+    },
+    {
+      "key": "densepass_204",
+      "profile": "dense",
+      "group": "densepass_204",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/204_.png",
+      "rgb": "cbf2fe839422037426d895cc6edfb4c8bedd57ff11e1c5310ae6f23e7b55c616",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "7f7137b951e54283d8c1dfd0ee08555e0b326f08eea5717b909e8c722510991e",
+      "dense": "9f9c87f0dfa7c5a94db6c67e6a4b210c8fba0d55dc1fd5fdd6a1eff069f96573"
+    },
+    {
+      "key": "densepass_210",
+      "profile": "dense",
+      "group": "densepass_210",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/210_.png",
+      "rgb": "2cf8db58f2eac3fd42ae47537f861c96cfcb5b57be4c05e676e0f396308123cb",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "2415fce2c158e70d54e02fbd1de94f3c5ee20a7148746a3a4d08d37f8d8c5265",
+      "dense": "3b24a320e566a69a371ea59672bebceee3e05f27c79ec0b34b10d4d02b2b7ff1"
+    },
+    {
+      "key": "densepass_21",
+      "profile": "dense",
+      "group": "densepass_21",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/21_.png",
+      "rgb": "4a103fecb14f91af7ce22c3c745eeade94bb4f850fd12f105b029dd6a2af69af",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f0e59be5cd5ba7810e86ca2234f24a35112c68d6b3a9de4d8f5cabb2f3a1a299",
+      "dense": "37dc243bb2fb9ba69ec34894dd20672819308386bc2dab37e998116d5e83d0a4"
+    },
+    {
+      "key": "densepass_225",
+      "profile": "dense",
+      "group": "densepass_225",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/225_.png",
+      "rgb": "12e2b7c55a67d3d6d8e74648ccfb45876ba9276e233e9e4d817b3acbae04702f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b5f495a5cbea1e0456249697e9cd28744499986970028d04929c55990d3e91ed",
+      "dense": "adc83a729adfaacb2d3d91b3d1eff36601b439b419fcfa95b3487ac95b797abf"
+    },
+    {
+      "key": "densepass_226",
+      "profile": "dense",
+      "group": "densepass_226",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/226_.png",
+      "rgb": "0718cad9516e41f63225b2d335176f5deff94f9efb0cdbc641908d17d906b694",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "7ea64e5967d7c507158bbc3137bdb511e7c4c420a2c2c482c42a435450d97157",
+      "dense": "5129f692dd0e42ffebd3c9229c3f9540c87db2025809b3672665ba63711d5b3e"
+    },
+    {
+      "key": "densepass_228",
+      "profile": "dense",
+      "group": "densepass_228",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/228_.png",
+      "rgb": "9b6b738d7b6154328c2f506e6051654b1ecfe7cdc8915691929ea0ec4f97d79d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "300cada4a62c7677cc72c627a8b38672919d5fb46f576d1318a57d8407b0e438",
+      "dense": "f7c547f3122b1e217a00a693b63c5ac4ee7c54d4529a752d6067ebe4078b6869"
+    },
+    {
+      "key": "densepass_22",
+      "profile": "dense",
+      "group": "densepass_22",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/22_.png",
+      "rgb": "9859e1422f3602fba7edea74b83e4f9de4d1ce097bb25979b683674e0e13d92d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "1e3ad879907a84801644c2a5d97334d462d652a19d664064197ed8a73ed12fe4",
+      "dense": "a908395056ca245666a3f3f4a49b0f4b76b49ff6a9794b9b5a1f9612b04a74fa"
+    },
+    {
+      "key": "densepass_231",
+      "profile": "dense",
+      "group": "densepass_231",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/231_.png",
+      "rgb": "3fcebc4a6ff9c1f3fada8eb849a647e1b33882b8c8b774551479b94154af8385",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "eea643b13cf13b064af1ee5a64c64c48802697f58e4926cb50b135ef4c19efbd",
+      "dense": "6e8cf2d09e28802916fd29dd0c1b337db9ede05bb8a8d65e33c683320af311b7"
+    },
+    {
+      "key": "densepass_246",
+      "profile": "dense",
+      "group": "densepass_246",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/246_.png",
+      "rgb": "a6339bf7412d6bb6bef9ac3dac85876d62ff73ddc91abdf184ab9f8c505ecbb0",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "64f53a07b2e078e58747ddc8247c3aec19ca3db2f21cec1419ec4babc82a50f0",
+      "dense": "3bd137b38736258d6e066f3f820aa931f9e5d4fcd492677e53a2d993354103f2"
+    },
+    {
+      "key": "densepass_247",
+      "profile": "dense",
+      "group": "densepass_247",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/247_.png",
+      "rgb": "629ab1f11317eba910ea3abb86bb715f0cdd44dea2dd492900f18197bdc34bef",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "34e4ab762fa8ec687659353dbafcfd51f14b9187c511295249c59d64e0fab45c",
+      "dense": "b2a9a7a80503dddf0fe8559c9d1f0a5dc4215fe2f709989126748611f859cfa5"
+    },
+    {
+      "key": "densepass_24",
+      "profile": "dense",
+      "group": "densepass_24",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/24_.png",
+      "rgb": "9bbc6ba57ec3669d7d1aa9baf5911a40e0230a97cccf9e029bdcb019890f5949",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "be2c1480b6c91f1946316036d493dd3596ca45e498bcf644d4566ac1e9d01754",
+      "dense": "b29abc9ac1f2446eb8b5c592f6c3dc4a038501d1a17bc61c043919a7ba126736"
+    },
+    {
+      "key": "densepass_252",
+      "profile": "dense",
+      "group": "densepass_252",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/252_.png",
+      "rgb": "9ba7f218bd2bb981411bc01cc2dc721850fef8be57dae8957e5c746c2b8a9330",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "e9cd44c6c6c15acd09e1a3c01b85491dc3ef5e8845e5ebf2d8ff59f65c02f8e6",
+      "dense": "4f3cd570b4efb61742645816c2105a75045be89733cce7866eea2678698eddcc"
+    },
+    {
+      "key": "densepass_258",
+      "profile": "dense",
+      "group": "densepass_258",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/258_.png",
+      "rgb": "b9e3b8c66f5051eb65b9ecbbbee3c5c2e3e8e4021c51d8c99f936af9b27ee256",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a69b97e055d7757bcbd0b55873372540ae2d156a340a9e0e317f422c9358c1ea",
+      "dense": "7593c6fb4afcdd04e585c6763e517f2ac213e19769f4a9a1430469214ff5a8a1"
+    },
+    {
+      "key": "densepass_263",
+      "profile": "dense",
+      "group": "densepass_263",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/263_.png",
+      "rgb": "ddd4bc5d37955b6e34f8fd147b8723e2e819eb01683a22638b322e1e53a4a064",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "aef48f7d3e0aec873b1f106c3546a787796d0a9a7c36e2b5eb567bcff43e0681",
+      "dense": "71dfc0e7f1aa9d72720683f9426d1fd2b522150f11abf22650297c76f3923323"
+    },
+    {
+      "key": "densepass_265",
+      "profile": "dense",
+      "group": "densepass_265",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/265_.png",
+      "rgb": "863c1e865b49a3835a6ea816974bb8e8114f95c37e5ff9e6fd36204b601aec4d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "336e9c4e0e12767cd5a9606889deb20c996ec0a17f658596fec711274f0b08c8",
+      "dense": "5583c96323ac4aa367ba3031ec6e1f320c9085ebc5d43a20b4f987e84372c06d"
+    },
+    {
+      "key": "densepass_267",
+      "profile": "dense",
+      "group": "densepass_267",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/267_.png",
+      "rgb": "bd37c5990118c282d44b43b78f3795904bd2f8914fcafaa920da62aef08ceba0",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "61266c20c03f54c72004816a4b40304ca0371190cbd6240129e0d4c0663e4f78",
+      "dense": "82dd2fce6d90a9895f1e49afab5aa4395af7cb488c1248055d4cc7abdc051041"
+    },
+    {
+      "key": "densepass_272",
+      "profile": "dense",
+      "group": "densepass_272",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/272_.png",
+      "rgb": "709f147b245b96c8a8362ec3cdcb8ae3b3cb4a4dc96eadb7a277bc74f34d37b5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "a87f70e3428ffae5f1705e10b7f4560aaf24035cb16258397629d6a0eecb6247",
+      "dense": "5eb07065df7ea40af24635efb58457857201e76d4f5a69907fd59214213f5508"
+    },
+    {
+      "key": "densepass_281",
+      "profile": "dense",
+      "group": "densepass_281",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/281_.png",
+      "rgb": "c851547be5e9090b2636fcfb26b8f8f7220127e76e8c88a147b5d31b8bbe205e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f01c4fd0d0915a4518924c47af1af69145781b1c6566187e292dbc18c047ac20",
+      "dense": "5b66a74a06010605592840c347b971e8478288228930645345f3f811b21b5f86"
+    },
+    {
+      "key": "densepass_286",
+      "profile": "dense",
+      "group": "densepass_286",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/286_.png",
+      "rgb": "b5b739513b1253e71afa9ad0a5dcca64b7bbf20d6e637de6a48d12451605d2ab",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "c40c36fbb034b7061d3cf253bc129ae5e9414c3e843b051bf27863ef925f8fd8",
+      "dense": "6c2538ba96b707bcef4c922e5f3304f79d0cadc7e00b9746ec17bf11727ec6d4"
+    },
+    {
+      "key": "densepass_289",
+      "profile": "dense",
+      "group": "densepass_289",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/289_.png",
+      "rgb": "2d2dbd68fc5c08f1ea7378fad9f8c0da84472e6860762a6bef7890242a016782",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "dbe11dbe29d56cfd599b850e550854e60bc529a812fa8af099a15e2786281eeb",
+      "dense": "baf99bccdc4044e73d832905159bc9c4d2a67ef5e4bacc326d342ffae2539836"
+    },
+    {
+      "key": "densepass_294",
+      "profile": "dense",
+      "group": "densepass_294",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/294_.png",
+      "rgb": "62288072f66793e5d7c131c896d33958cd021cc22aa4d910e9ce26614da0efd7",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "9117abbe4a0daabe50a49e5bdb3b3aedeed46fc33b136d22d297ef2e4d7138fa",
+      "dense": "b82b473b87bf8c2a2a6eac64f3f27d81c5606917f2b69ffc33f6349c88ef3202"
+    },
+    {
+      "key": "densepass_305",
+      "profile": "dense",
+      "group": "densepass_305",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/305_.png",
+      "rgb": "cd703a3dfb478d3e03bf36f6bd4b2f1405e93355df30e0cab1daf3ed3e5c35fe",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "eec83068e392056a324b7e3c092cc24414799daf61038aefbaf7bc2871f301b8",
+      "dense": "0834598b575568c15f0e73d1a5bee24db1448a7f93906aacc987e5dec2796287"
+    },
+    {
+      "key": "densepass_307",
+      "profile": "dense",
+      "group": "densepass_307",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/307_.png",
+      "rgb": "e9f59b9abdc4b7ce39643f8d63e96c204a5c2c892c93a02ceb1198eb282a921c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f0853d4e77f637ec4972bb4bc92b6a5d7883c1cfe3b569ddfed3d7e57319c0cb",
+      "dense": "104687bd47b821f0f774f6063bdadff4da3a31fe847368f1af95fc90c9e6853c"
+    },
+    {
+      "key": "densepass_309",
+      "profile": "dense",
+      "group": "densepass_309",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/309_.png",
+      "rgb": "93dcbf74c8658a6bd5b0d29115c5d2a036bac06af8f2736f54219879986dd171",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f45f9603771b81358062db520e9e6230939e947cdf8088c05e3cb1811a7908f1",
+      "dense": "93be0b50e6ab7c9c6fc5167a518583e4a6f74f35590f38887ec81bdb3090dfc0"
+    },
+    {
+      "key": "densepass_319",
+      "profile": "dense",
+      "group": "densepass_319",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/319_.png",
+      "rgb": "c5b4288de475dacf5c924f9a54b0df24116e52b7d45bc91c8247228220dc89da",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "6b44e72af4b4d91f40ee4ecfca6c9841d83dcf364ea144ba403ddcd5f37a7827",
+      "dense": "781fc672e9b0d6f55bef8f2ebba73474eac213aff21b9e93667834dc9a1baebf"
+    },
+    {
+      "key": "densepass_342",
+      "profile": "dense",
+      "group": "densepass_342",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/342_.png",
+      "rgb": "3fca1b8bfad4f374af5dff53c7e18f85548b89e67620afe7b8b48e123228f3ef",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "9dac41127e49639b936b278928d7b5f12aa58a60a09915626048d700aab5c868",
+      "dense": "7bbc15cc50bb7e990023f26e1449ce10292ca9c58ba8758b45a610fd3744a4b2"
+    },
+    {
+      "key": "densepass_343",
+      "profile": "dense",
+      "group": "densepass_343",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/343_.png",
+      "rgb": "ef0df1a527566800731a451418df30a94cebba11c9a9af577c330bd49d742f51",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "258b80172d78f54e144063bd58d879d4df57e81eae1f0ffd5d7a1c63895a6afe",
+      "dense": "3a266aefec1ea1cc32d5cf59d0f56d648c5368e1e2247da1b7237c4312f093c5"
+    },
+    {
+      "key": "densepass_344",
+      "profile": "dense",
+      "group": "densepass_344",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/344_.png",
+      "rgb": "362f63c9aad3cb96f29e43a3d858e625ec3b6855aa68d05c1be892aa123fa577",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "d5a0ff0e709b9956977daf2986d9baecb840579b14fa04889928e472cf231f11",
+      "dense": "48f70889773c73c00e993709b6b33ee7871d98a8d2b4787b7bac407b91f70940"
+    },
+    {
+      "key": "densepass_346",
+      "profile": "dense",
+      "group": "densepass_346",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/346_.png",
+      "rgb": "d616f328aa94a5be8f882bab6d9ed950e56b11668e7dfa8a3d979df775187b11",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "c1f8e3ad7802cf781c3a7a7222a6d5ab0893357f701a1c134a9c648c52362f44",
+      "dense": "76a5e31094aada4008755b7040abc03237eaa47bb2c78529fe96ef2a1dc24e48"
+    },
+    {
+      "key": "densepass_361",
+      "profile": "dense",
+      "group": "densepass_361",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/361_.png",
+      "rgb": "4c46a8f8b4afa960a1ff7c6886a31c4db483100bc9e6d5a2d2c7e30be4b88e28",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5c73ee99b4959e9578253f0292d96f64121b9d139545d6e57cb1b661e563f21b",
+      "dense": "d1f77262d8584131d8cc28c145d18021764e135ca22405e8ae797e2646c61b20"
+    },
+    {
+      "key": "densepass_363",
+      "profile": "dense",
+      "group": "densepass_363",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/363_.png",
+      "rgb": "031d319ae491ce301fceade41e383b77425428c5697a2ffd0073fce67eeca01e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "6511cd5bc4b739c00856f41c478053e42a9c90edc7c55713c3d09f6fd99e9ec7",
+      "dense": "eb1723cce4628770b1efd4b79dd0ff9f3aaf3bb1cb315e4575baf6c4c8b16ca8"
+    },
+    {
+      "key": "densepass_364",
+      "profile": "dense",
+      "group": "densepass_364",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/364_.png",
+      "rgb": "3d1f2243abf644076b4bcf896cd08e14e3b978c4ba50b8febdd7604712159372",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "9dd75e0972a90536536beec5064d30dc5743557ace2ed74bb0d68ebc9aa4cc49",
+      "dense": "8317519ca41be8355acaf566d15f7b486e1837e0226bd1b8ea04aa51a19806ef"
+    },
+    {
+      "key": "densepass_366",
+      "profile": "dense",
+      "group": "densepass_366",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/366_.png",
+      "rgb": "7aa20c8283875949909a9aeb4889c2d0c5daf1b6f0aaa5e68e9ec51e0dc89bf8",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ccfd52bfeb890f97c31d027ce9357d20cbae4e1fd9aed4edd219c317940e2d32",
+      "dense": "62a81550d447abf289e5ba912ec14d2c2411fb381d090287bb47cd586658349e"
+    },
+    {
+      "key": "densepass_382",
+      "profile": "dense",
+      "group": "densepass_382",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/382_.png",
+      "rgb": "c0cadf05a7c1725cf714885381446fd0126894e757cc719e3bc0f4e4e7eb4f72",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "271a673516f726231c4fd28f19f81999bd11d8bdc4f656022094c4dcc09771b6",
+      "dense": "f27ba8dcd8c56ff8ed019060e90687bec6e7e06a5480cb5a09ee84b83d579a54"
+    },
+    {
+      "key": "densepass_383",
+      "profile": "dense",
+      "group": "densepass_383",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/383_.png",
+      "rgb": "b0d0644b3c90032b5c020903a3b3099206fe53935591cdf2b53a5d1346f926ac",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "71a13d5a3c92b5243750951f62320a01f4ce40c58b51b0c2488216c0885b4011",
+      "dense": "132bcda3d44678bed52af235981c1a5de2b255040f4c27f9710f69b8a15c0835"
+    },
+    {
+      "key": "densepass_386",
+      "profile": "dense",
+      "group": "densepass_386",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/386_.png",
+      "rgb": "e819f69f1ef74bb5e0ca599dbd7d88b591992bbccadfb505b11a5155136170de",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "d63a1d659854d074a2a271b495ee28d29ddadfc7d3902f758afbe74accba2c3f",
+      "dense": "c64984d743a3f1d5a52e08e5af5e3e06e143091e58ff26c6c3ee33f28f71760a"
+    },
+    {
+      "key": "densepass_38",
+      "profile": "dense",
+      "group": "densepass_38",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/38_.png",
+      "rgb": "d97a78fe4627c6f61bacca8d47c696f88925dffc5656c9eb4f08fcfdc16ef9cb",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "80e7d11282c5cac1fe2a010f6a4ca196a0268c8b1ba48cb8aabf783c2f59d1f9",
+      "dense": "1696b225e527eed07fdd5f4c423afbec6ab35925a0d2d518cdde4625f69fc197"
+    },
+    {
+      "key": "densepass_390",
+      "profile": "dense",
+      "group": "densepass_390",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/390_.png",
+      "rgb": "6716a6d8e5ca2b79c62df79befffd1427fba6f51a933074816637fede14728d2",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "dbe2ee4881087961b76f91ec3cac4939c6dea807131f974c6a8aafe03f08bb91",
+      "dense": "bd3f410d351fbdf222e97c30f71ce6eb9fec216097a0eb0c5a2b69e646d6bd7d"
+    },
+    {
+      "key": "densepass_402",
+      "profile": "dense",
+      "group": "densepass_402",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/402_.png",
+      "rgb": "eac53e6c6f51b150f47d255249162d6fffc01ee47225909dd9899fd712f9389c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "aa0ed5371902162332afceada4da5f8772e3379cbf4ec4ce8c8a357b0bf7e962",
+      "dense": "0b5c9a5925cb94d61baf45688eaa049ca1445093d68eb6d8d850b1e07338e809"
+    },
+    {
+      "key": "densepass_410",
+      "profile": "dense",
+      "group": "densepass_410",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/410_.png",
+      "rgb": "56050c35615853e4fced74ea4e5926b9793de333203869af6a8ac2b9d3ff48ae",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5674dbd2422e54553b0df802f0f2fb5863a049277178f08f1294736efc1383ea",
+      "dense": "9ed263cfee6a8c64e1f91a88abca3a1d42fc24d9a9ad62e103aa958cae6869ed"
+    },
+    {
+      "key": "densepass_443",
+      "profile": "dense",
+      "group": "densepass_443",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/443_.png",
+      "rgb": "e03b4318eb9c3fb01ef2ffa545801bc3bc4c18bd1e10da3d4a7957530fa61812",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5f83f51e161d3de0b08c3a34a932ca68382b2d202f86b6fe88bca133480ff010",
+      "dense": "20e415174727416f9bb4d614d9f19e25219583f2a8a58dcd6b80aebe3c4fa9ee"
+    },
+    {
+      "key": "densepass_44",
+      "profile": "dense",
+      "group": "densepass_44",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/44_.png",
+      "rgb": "ee7bc8fe9210e75e7e498c65f90b5a95f66856256bb3e83af1a8ba5d405c96f5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "fbc60abee4e112ae715dea4a348cbfb7381e7aa9ec777fc4ab3b4f506dcd6904",
+      "dense": "15c2f2371e49429020ed8ba38aead138724aa14379c8d4ae31d024279bdfdfb5"
+    },
+    {
+      "key": "densepass_457",
+      "profile": "dense",
+      "group": "densepass_457",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/457_.png",
+      "rgb": "6e0f2467b7d70225d0cce9365eb147d44042d947b3d5948a10c15a45d7553865",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b4d71e9a0e6b760054a40fec8cdaa3ec649616ad704bf4800f9b04d581ff8295",
+      "dense": "ff1f8aad9280f5c31461b87a3c2a23648a49c2d414c4aa04e737db45a4e0442c"
+    },
+    {
+      "key": "densepass_463",
+      "profile": "dense",
+      "group": "densepass_463",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/463_.png",
+      "rgb": "47b937bcc124cdeac5237175b3eaf12dd122fe4afb03e8373539389ec8be9b44",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "aa4a2f32bebfdceed216de4c968ba3eef5e4af3a504173948304dff291169a41",
+      "dense": "46bc3dc9b63fd146f2b561b0a253bcd145b050b294b6a3b0f5efe02fbd4ffa46"
+    },
+    {
+      "key": "densepass_468",
+      "profile": "dense",
+      "group": "densepass_468",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/468_.png",
+      "rgb": "7577836d5240c505fc0cb547c324d904aa2456a1e03d9a595978005767aa2764",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "6326884f297d374e2720288fb7386f2630012d5199f2e75f9c1c21a5c0f30d28",
+      "dense": "f94ec1adc49c476bf717a7511ba6eec466fe7658ca043067dc6421725e43481b"
+    },
+    {
+      "key": "densepass_46",
+      "profile": "dense",
+      "group": "densepass_46",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/46_.png",
+      "rgb": "2c68e71e419c1f19b1bbfeda14dc03e96626410b7625529da0d27a2719d3080d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "785844e9c2d0bbc7e8a47b8c5b80fb891921c21a17899238c3edb94e49115d23",
+      "dense": "6c4218d54b56ea84a6f274a029f2314f9d88c04fd44c450b0f586074a5f97cb5"
+    },
+    {
+      "key": "densepass_496",
+      "profile": "dense",
+      "group": "densepass_496",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/496_.png",
+      "rgb": "3464fb997d95a864f318673b6b060aa3a7e9e24f1758e2f87a7e50eb3c3fe373",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "654106539d8d8f16544b5967abce53a9e3589dd9b45b5544ae4fa457aab5a653",
+      "dense": "01a2cc3989e20af0115ba9cdf0d5721033ba5dd1fdcde643f4be0b481599bf30"
+    },
+    {
+      "key": "densepass_500",
+      "profile": "dense",
+      "group": "densepass_500",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/500_.png",
+      "rgb": "d0a2ecd61d412a42542979f521f20857d877a6f822ecd3ec2bd3345c68517a05",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "459c3f0090455bab25750c092c934ed52ae7e1da66943954b133cf925b54abba",
+      "dense": "3098bbb6e306f9b5afcba542c24cc0b37dbaa2c05650e1471d8c575a9f1bc17d"
+    },
+    {
+      "key": "densepass_54",
+      "profile": "dense",
+      "group": "densepass_54",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/54_.png",
+      "rgb": "859d4512788d75334d2c7d837fffa543178a7abdaad8de8650dbedd408be3993",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "2c85a1a67904fc17e7b33e9380fec6dd6af2c1cbc17741b96faf4744563ab678",
+      "dense": "0ee693eaf40b90a9a050e80616134e18b7f8f73c1ef57f9c6992f17646b3bb69"
+    },
+    {
+      "key": "densepass_59",
+      "profile": "dense",
+      "group": "densepass_59",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/59_.png",
+      "rgb": "624b0437fec4dcd8e1d26ec1e64deb538fe788879301b72f636ed7e0df7df100",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "e10261bf60237511171eb4f29c2d8e642a4be81eb9b4dd6a73d4fc562c47a4ea",
+      "dense": "bfb48319e9682f4079992e5173d2843ade3a4c0aeb1ca660e3de9e1f4582a900"
+    },
+    {
+      "key": "densepass_65",
+      "profile": "dense",
+      "group": "densepass_65",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/65_.png",
+      "rgb": "7be96e1766ad9d6b1c72e9364c3700dc9efde142341437e3786fa80a18745942",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "1dea8d4c046b84e1a62f881ee1565a4a27ae31185152c341a985244a4e9a6cd9",
+      "dense": "3142fcae3eb0a2ba195daf904e075a627b384d44cb6b58ba7711a996a27dbbb0"
+    },
+    {
+      "key": "densepass_66",
+      "profile": "dense",
+      "group": "densepass_66",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/66_.png",
+      "rgb": "aced2052f44d53853bc1d5389389042091d233c85db9bc769efb25cd49e68a9f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5b5e0863035d2cf50ad28c3a2345b190f2a8766a5cee72e52a4e988de68ec964",
+      "dense": "0173674d4e940f3812595780157f925bd6aceae784830d0069cf6d0ed398efc1"
+    },
+    {
+      "key": "densepass_67",
+      "profile": "dense",
+      "group": "densepass_67",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/67_.png",
+      "rgb": "7b53bb074fcfde2461704d1583086d61146b2574d8f5b9bb86079a096bc836be",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "02c3a71f9de050d92454851d604b56e1022aca86e59556c1537b26553b418992",
+      "dense": "c28d6e4e5aca9133c8e3eb33d96a1474526d0029d5a87f2f0e10c35d2c7b6161"
+    },
+    {
+      "key": "densepass_68",
+      "profile": "dense",
+      "group": "densepass_68",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/68_.png",
+      "rgb": "78fcc885687e81baa3470527c4ccbc3e6249efe2555c39ca45c60b50684bad78",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5ecce8478f64eab15d096c87e30e4e4489bb3d7962f9d748c68b0e71a65eab5f",
+      "dense": "140c6fe75e331503d138030c5e8acb7e20b573cfded1495cf2378105f32e3c85"
+    },
+    {
+      "key": "densepass_81",
+      "profile": "dense",
+      "group": "densepass_81",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/81_.png",
+      "rgb": "5f4a1b6eb597ddc692cfd252d1c87b5551905641e11f9afa3a1988777ff9c98b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "13145f9391a2511d0b2f890f7730548c3d898758342d33c60e7c2c60565a4e53",
+      "dense": "ed18dc103cd513ee91c80e74150ea59e761507cb32e01474e217990f1e45d268"
+    },
+    {
+      "key": "densepass_92",
+      "profile": "dense",
+      "group": "densepass_92",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/92_.png",
+      "rgb": "991f5dbb36cf582cc379d28eb49cd8cc60d671f5a6b796ed31e4e01aa4ea3b54",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "857a4ab4ee28c2414bab4d95a72d81780b3845552703666652e9d5fe0334f497",
+      "dense": "fa607b1efc979db01b8e88441ddb380b29c322ac8ad84c7c233340b7a5bd506f"
+    },
+    {
+      "key": "densepass_99",
+      "profile": "dense",
+      "group": "densepass_99",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/99_.png",
+      "rgb": "3910b9c2e2730859090a21faa31945833e6d3390d6d23646a2f94d774ae44a9a",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "733c6b3f214a3d079e1b414b579e59e5b61f04d6dd05ed82273e32f79a256c6f",
+      "dense": "ea062cc733fa81fdc5eb50620b3a376807a2c867852b6e84cc2bd76c3d440870"
+    }
+  ],
+  "workers": 8,
+  "roll": 1024,
+  "tokens": [
+    128,
+    256,
+    384,
+    512,
+    640,
+    768,
+    896,
+    1024,
+    128,
+    256,
+    384,
+    512,
+    640,
+    768,
+    896,
+    1024
+  ],
+  "arms": [
+    "original",
+    "indexed",
+    "yaw",
+    "yaw_indexed"
+  ],
+  "bootstrap": 10000,
+  "seed": 1234,
+  "prior": "30c5b7bca2052db68c9acbb50c6172b741a7f6f1f0ea4dfce091cc79197bcf9c",
+  "primary": "Whole-image yaw_indexed vs yaw on each historical dataset. Both shifted +1024.",
+  "secondary": "Original and relocated seam region (128 columns per side), yaw sensitivity, fraction of class predictions changed on 400x2048, no new independent scenes."
+}

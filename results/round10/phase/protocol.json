@@ -1,0 +1,38 @@
+{
+  "code": "f66e30a5852ba3d8e5eb45106c853bc6a8272c24d5daa429ad41a47af51c2701",
+  "ids": [
+    "image00957",
+    "image01744",
+    "image00982",
+    "image00968",
+    "image01312",
+    "image01168",
+    "image01978",
+    "image01452",
+    "image01885",
+    "image00890",
+    "image01098",
+    "image01440",
+    "densepass_121",
+    "densepass_319",
+    "densepass_103",
+    "densepass_126",
+    "densepass_246",
+    "densepass_102",
+    "densepass_162",
+    "densepass_101",
+    "densepass_110",
+    "densepass_118",
+    "densepass_188",
+    "densepass_44"
+  ],
+  "reference": "763decb0a2084fe14c340428dfcd46df77be6cca75169f4e68158546e917ac76",
+  "workers": 4,
+  "model": "Counterfactual at fixed indexed-path state. Same Q, K and selected indices.",
+  "sample": "12 per cohort by SHA rank, every layer, 64 fixed query sites, every selected key.",
+  "columns": [
+    "logit_span",
+    "attention_tv",
+    "argmax_changed"
+  ]
+}
