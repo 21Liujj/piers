@@ -5,9 +5,10 @@ description: 研究 PIERS 语义与文本协同、条件误报、双头门控、
 
 # I1 判决与证据
 
-在根目录先复算相关对照。CPU 只需 Python 和 NumPy。其余轮次见[实验索引](../../../docs/research/round17_24.md)。
+在根目录先复算相关对照。CPU 只需 Python 和 NumPy。参见[二值判决的限制](../../../docs/research/round25_i1_consensus.md)和[实验索引](../../../docs/research/round17_24.md)。
 
 ```bash
+python -B scripts/paper/round25_i1_consensus.py verify
 python -B scripts/paper/round18_i1_clip.py verify
 python -B scripts/paper/round19_i1_domain.py verify
 ```

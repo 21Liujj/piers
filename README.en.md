@@ -4,6 +4,8 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
+> **Round 25 · [Limits of hard gate fusion](docs/research/round25_i1_consensus.md)**　Ten of 13 persistent false alarms and 591 positive queries were accepted by all 15 strategies under all six partitions. Their binary decisions alone cannot distinguish these cases. Majority voting reduced alarms without losing recall in two of six partitions.
+
 > **Rounds 17–24 · I1 text evidence**　[Results and replay](docs/research/round17_24.md) · [CLIP removal](docs/research/round18_i1_clip.md) · [SynPASS](docs/research/round19_i1_domain.md) · [WildPASS](docs/research/round20_i1_wild.md) · [Adaptive crops](docs/research/round24_i1_adaptive.md)
 >
 > Removing the predicted region for CLIP scoring reduced false alarms by one and improved mean positive-query recall by 0.330 percentage points on the original DensePASS split. Only one of six splits met both targets. Relative to geometry alone, alarms fell on both transfer sets, but WildPASS recall fell 1.730 points. The previous dual head remains the reference. I2 and I3 benchmarks are unchanged.

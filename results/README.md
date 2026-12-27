@@ -1,5 +1,7 @@
 # Result ledgers
 
+[R25](round25/i1_consensus/) · [Which false alarms can gate fusion resolve?](../docs/research/round25_i1_consensus.md)
+
 [I1 replay and model comparisons](../docs/research/round17_24.md) · [R17](round17/) · [R18](round18/) · [R19](round19/) · [R20](round20/) · [R21](round21/) · [R22](round22/) · [R23](round23/) · [R24](round24/)
 
 Compact, versionable records of every number reported in the paper. These

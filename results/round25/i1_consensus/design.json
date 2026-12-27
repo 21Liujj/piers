@@ -1,0 +1,8 @@
+{
+  "scope": "Post-hoc CPU replay after R17-R24. No new test set. Test a hard-decision bottleneck, not all possible I1 models. Keep all image identities, nominal single-model calibration, macro exchange and six split assignments unchanged.",
+  "sources": {"24": ["semantic31","centered32","adaptive","removal","mean","compete","joint"], "22": ["s100","s200","joint"], "21": ["control","joint"], "18": ["semantic_removal","full","only"]},
+  "primary": "Per split, use a strict simple majority of 15 hard gates (>=8). Compare to centered32. Require fewer false alarms and no loss in positive-query mean recall. This does not inherit a calibrated risk guarantee.",
+  "diagnostics": "All 15 must accept (intersection), or any one accepts (union). Also report the semantic31 control. Do not select a threshold on the test cases.",
+  "audit": "For the 13 R16 persistent false alarms compute the minimum number of supporting gates per split, unanimity over 15 gates and 6 partitions, and the unedited valid pixel count minus all possible outgoing macro mass. Only call an alarm unavoidable under unanimous-preserving fusion if that lower bound is >=16 and all votes are positive. Test per-query total and separate complete from partial agreement.",
+  "uncertainty": "10,000 image-paired resamples of the original partition with all decisions fixed. Repeated splits reused the same images."
+}
