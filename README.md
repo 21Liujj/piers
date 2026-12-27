@@ -2,6 +2,10 @@
 
 **简体中文** · [English](README.en.md)
 
+> **第十四轮 · 纯视觉性能对照**　[同权重主表与复算](docs/research/round14.md) · [I1 理论](docs/research/round14_i1_theory.md) · [I2 理论](docs/research/round14_i2_theory.md) · [I3 理论](docs/research/round14_i3_theory.md)
+>
+> 关闭 I1 和新增校准，仅开启 I2＋I3。与同权重的室内 OmniSAM 稠密基线相比，SPAN8 Area5 的 373 张图上 mIoU 从 37.65% 升至 46.23%。在 A800 上另测 12 张配对图，平均耗时从 579.17 降至 208.64 ms，峰值已分配显存从 901.09 降至 534.13 MiB。端侧设备尚待实测。
+
 > **研究更新 · 第十三轮**　[结果与复算](docs/research/round13.md) · [室内微调](docs/research/round13_transfer.md) · [七类场景](docs/research/round13_rooms.md) · [同预算消融](docs/research/round13_factor.md) · [第十二轮联合实验](docs/research/round12_joint.md)
 >
 > SPAN8 的 373 张 Area5 图上，复用已发布的室内模型与 LoRA，仅用 104 张训练区域校准图拟合输出层。12 窗主方案的八类 mIoU 从 46.23% 升至 53.09%，相同校准方法下较旧 18 窗高 **2.37 个百分点**。类别平衡对照达到 54.45%。在 12 张配对图上，含主方案输出校准的 A800 单图耗时从旧版 628.68 ms 降至 202.74 ms。计时含软件实现差异，不含文本生成。下方历史发布结果保留原实验口径。

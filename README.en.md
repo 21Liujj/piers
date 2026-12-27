@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · **English**
 
+> **Round 14 · Semantic inference only**　[Matched OmniSAM comparison](docs/research/round14.md) · [I1 theory](docs/research/round14_i1_theory.md) · [I2 theory](docs/research/round14_i2_theory.md) · [I3 theory](docs/research/round14_i3_theory.md)
+>
+> With the same indoor weights, I1 disabled and no new calibration, I2 + I3 raised mIoU from 37.65% to 46.23% on 373 Area 5 panoramas. On 12 paired images, mean A800 latency fell from 579.17 to 208.64 ms and peak allocated memory from 901.09 to 534.13 MiB. Edge hardware remains untested.
+
 > **Research update · Round 13**　[Results and verification](docs/research/round13.md) · [Indoor adaptation](docs/research/round13_transfer.md) · [Seven scene types](docs/research/round13_rooms.md) · [Matched ablation](docs/research/round13_factor.md) · [Round 12](docs/research/round12_joint.md)
 >
 > With the released indoor checkpoint and LoRA frozen, we fitted output calibrators on 104 training-area images. Across 373 SPAN8 Area 5 images, 12-window mIoU rose from 46.23% to 53.09%, **2.37 points** above the older 18-window path with matched calibration. A class-balanced control reached 54.45%. On 12 paired images, mean A800 latency including macro calibration fell from 628.68 ms to 202.74 ms. This measures two software paths, including their different overheads. Text generation is excluded. Historical release results below retain their original protocols.
