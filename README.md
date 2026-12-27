@@ -2,6 +2,10 @@
 
 **简体中文** · [English](README.en.md)
 
+> **研究更新 · 第十三轮**　[结果与复算](docs/research/round13.md) · [室内微调](docs/research/round13_transfer.md) · [七类场景](docs/research/round13_rooms.md) · [同预算消融](docs/research/round13_factor.md) · [第十二轮联合实验](docs/research/round12_joint.md)
+>
+> SPAN8 的 373 张 Area5 图上，复用已发布的室内模型与 LoRA，仅用 104 张训练区域校准图拟合输出层。12 窗主方案的八类 mIoU 从 46.23% 升至 53.09%，相同校准方法下较旧 18 窗高 **2.37 个百分点**。类别平衡对照达到 54.45%。在 12 张配对图上，含主方案输出校准的 A800 单图耗时从旧版 628.68 ms 降至 202.74 ms。计时含软件实现差异，不含文本生成。下方历史发布结果保留原实验口径。
+
 > **研究更新 · 第十一轮**　[三项研究结论](docs/research/round11.md) · [A800 速度和精度](docs/research/round11_gpu.md) · [离线复算与单图推理](docs/research/round11_reproduce.md)
 >
 > DensePASS 100 张开发图上，给逐像素语义对照增加局部文本证据，困难边界准确率从 54.00% 升至 61.77%，全图 11 类宏 IoU 从 58.35% 升至 59.18%。负查询仍有同一组 68/231 触发报警。独立测试的 13 类语义分支采用 10 窗、半圈对称历史和真实记忆坐标，权重文件 42.82 MB，A800 单图平均 362.96 ms，较 18 窗 FP32 流式基线快 **2.69 倍**。8 位仅用于存储，推理恢复 BF16，计时不含文本生成。

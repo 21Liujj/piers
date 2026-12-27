@@ -1,0 +1,183 @@
+{
+  "protocol": "121fa95f4dc1c37bca13da4363bd7fde5f4137ca62c0e40898eb4ff3bcfa8ad3",
+  "blocks": [
+    "b9c93533b40e62b50b30fdb863bad4abb4fad61db5116a426921981c92b41c32",
+    "ce0720f3795bbaf48e0ecb940233224b7380d3c6e9409d35b7193d0459a7653e",
+    "23df134cab167fd636430fdc754955e8bc1c105279e0cd709dc1bbc6178e9311",
+    "150906f97330512b8341ae713076de4b3061f16c085b5ad1f22ef0108ee7e79e",
+    "392ffdc17b841472bf17af2b18089080c7cb279ebb56868cd057ada3ec2a89f1",
+    "daf8e41ce2e6a7506af892158fb3f8543dff7b3dbbbc1c0ff6cdb4d1f622efee",
+    "f4b661b46976e9a976018553e2874056498b5a91ea84b9da187a1fa00da21592",
+    "0acba0193b894c997b6ffd8d9845ef09aa71941bd02d7d80278b295dcfdd8be4",
+    "f91266016feb5c912708c5376946f5083ec04e3b3856ad2d2fa4416faa2c4cea",
+    "57c06608eea36f6f4c7b17dea5d45fd6fe8fb726518f3caf172282851df69ff5"
+  ],
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "images": 12,
+  "passes": 2,
+  "primary": "FP32 c4_index vs legacy18, ratio of paired mean end-to-end times.",
+  "scope": "CUDA synchronization around warm-cache PNG read, PIL RGB, preprocessing, inference, fusion, CPU hard labels and in-path audits. Excludes weight loading, external checks, process inspection, labels and text. legacy18 retains the original in-memory BMP bridge, CPU transfer of window logits, probability return, diagnostic timers, peak reset and zero-budget seam pass. A comparison of concrete software paths. No architectural-only speed claim. NVIDIA process list sampled outside timings. Two reversed blocks per policy. 24 timed observations, 12 paired units.",
+  "arms": {
+    "legacy18": {
+      "windows": 18,
+      "tokens": 4608,
+      "peak_tokens": 512,
+      "mean_ms": 541.2919947023814,
+      "p50_ms": 539.8037019767798,
+      "p95_ms": 561.9310996204149,
+      "block_ms": [
+        538.0941868255226,
+        544.4898025792403
+      ],
+      "fps": 1.8474317185308273,
+      "peak_alloc_mib": 901.10009765625,
+      "peak_reserved_mib": 1106.0
+    },
+    "c2": {
+      "windows": 12,
+      "tokens": 768,
+      "peak_tokens": 128,
+      "mean_ms": 200.6700965236329,
+      "p50_ms": 198.72035551816225,
+      "p95_ms": 216.4634023909457,
+      "block_ms": [
+        200.00891471863724,
+        201.3312783286286
+      ],
+      "fps": 4.983303528147903,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0
+    },
+    "c4": {
+      "windows": 12,
+      "tokens": 768,
+      "peak_tokens": 128,
+      "mean_ms": 205.68591577951642,
+      "p50_ms": 200.7923069759272,
+      "p95_ms": 223.65448330529034,
+      "block_ms": [
+        201.04736566039114,
+        210.3244658986417
+      ],
+      "fps": 4.861781596518952,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0
+    },
+    "c4_index": {
+      "windows": 12,
+      "tokens": 768,
+      "peak_tokens": 128,
+      "mean_ms": 198.6590802068046,
+      "p50_ms": 195.35339949652553,
+      "p95_ms": 210.38841582485475,
+      "block_ms": [
+        196.48035366359787,
+        200.8378067500113
+      ],
+      "fps": 5.033749270151646,
+      "peak_alloc_mib": 534.1318359375,
+      "peak_reserved_mib": 576.0
+    },
+    "c2_index10": {
+      "windows": 10,
+      "tokens": 1280,
+      "peak_tokens": 256,
+      "mean_ms": 184.31591408443637,
+      "p50_ms": 178.53117105551064,
+      "p95_ms": 204.43488695309497,
+      "block_ms": [
+        188.01944449660368,
+        180.61238367226906
+      ],
+      "fps": 5.425467491330636,
+      "peak_alloc_mib": 506.140625,
+      "peak_reserved_mib": 562.0
+    }
+  },
+  "speedup": {
+    "c2_vs_legacy18": [
+      2.697422306958593,
+      2.6530406995724922,
+      2.741549830389041
+    ],
+    "c4_vs_legacy18": [
+      2.631643458187072,
+      2.590300856786114,
+      2.6757114226967627
+    ],
+    "c4_index_vs_legacy18": [
+      2.7247281832720414,
+      2.6838939032367777,
+      2.7625755088030144
+    ],
+    "c2_index10_vs_legacy18": [
+      2.936762120575285,
+      2.8516989747733463,
+      3.0177427398159375
+    ],
+    "c4_vs_c2": [
+      0.9756141822502802,
+      0.9542286397305646,
+      0.9996156318676812
+    ],
+    "c4_index_vs_c4": [
+      1.0353713284356139,
+      1.0191985975894566,
+      1.0509863121011043
+    ],
+    "c4_index_vs_c2": [
+      1.0101229519170976,
+      0.9952834268938457,
+      1.0267656524095057
+    ],
+    "c4_index_vs_c2_index10": [
+      0.9278000979998652,
+      0.904534122331957,
+      0.9530232876843885
+    ]
+  },
+  "paired_ms": {
+    "c2-legacy18": [
+      -340.62189817874855,
+      -347.48724371602293,
+      -334.1475931381865
+    ],
+    "c4-legacy18": [
+      -335.606078922865,
+      -342.26569054905366,
+      -328.80060013533995
+    ],
+    "c4_index-legacy18": [
+      -342.63291449557687,
+      -349.1190324669636,
+      -335.7757565311961
+    ],
+    "c2_index10-legacy18": [
+      -356.97608061794506,
+      -365.06740592133923,
+      -348.1505635861443
+    ],
+    "c4-c2": [
+      5.015819255883514,
+      0.0778059342943894,
+      9.520945727247929
+    ],
+    "c4_index-c4": [
+      -7.026835572711832,
+      -10.092795414432961,
+      -3.8339638650844297
+    ],
+    "c4_index-c2": [
+      -2.011016316828318,
+      -5.292550731489115,
+      0.9425551185510486
+    ],
+    "c4_index-c2_index10": [
+      14.343166122368217,
+      9.298766675055958,
+      19.072840035854224
+    ]
+  }
+}

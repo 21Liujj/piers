@@ -1,0 +1,9 @@
+{
+  "purpose": "Exploratory R13 query gating after seeing R12 and R13 I1, including the failure of local policies to change alarm counts. No new held-out data.",
+  "primary": "index10, 20 percent goal, aligned full spatial features vs confidence-only and half-turn text. Report alarms, positive recall, mask and full mIoU. Preserve macro action.",
+  "sensitivity": "30 percent goal, fp18 and ring10, all six ordered choices of a 2-fold calibration set among the four non-test folds. Test k, primary calibration k+1 and k+2 modulo 5. No voting or selection.",
+  "policies": ["dual40", "confidence", "text_size", "rotated", "aligned", "centered"],
+  "features": "R13 dual model, add nine continuous semantic statistics, text area and presence, joint overlap with confidence and a latitude-conditioned null. Centered control adds only partial correlation to confidence.",
+  "risk": "Image-level calibration using the R13 loss. Independent scoring model training on 40 images and cutoff calibration on 40. Hold local action fixed across gating comparisons.",
+  "interval": "10000 paired image bootstrap draws with fixed fitted policies, pointwise. No correction for selecting a prior architecture or repeated development-set analysis."
+}

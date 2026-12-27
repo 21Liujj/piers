@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · **English**
 
+> **Research update · Round 13**　[Results and verification](docs/research/round13.md) · [Indoor adaptation](docs/research/round13_transfer.md) · [Seven scene types](docs/research/round13_rooms.md) · [Matched ablation](docs/research/round13_factor.md) · [Round 12](docs/research/round12_joint.md)
+>
+> With the released indoor checkpoint and LoRA frozen, we fitted output calibrators on 104 training-area images. Across 373 SPAN8 Area 5 images, 12-window mIoU rose from 46.23% to 53.09%, **2.37 points** above the older 18-window path with matched calibration. A class-balanced control reached 54.45%. On 12 paired images, mean A800 latency including macro calibration fell from 628.68 ms to 202.74 ms. This measures two software paths, including their different overheads. Text generation is excluded. Historical release results below retain their original protocols.
+
 > **Research update · Round 11**　[Research findings](docs/research/round11.md) · [A800 benchmarks](docs/research/round11_gpu.md) · [Verification and inference](docs/research/round11_reproduce.md)
 >
 > On 100 DensePASS development images, adding local text evidence to a pixel-confidence control improved accuracy on ambiguous boundary candidates from 54.00% to 61.77% and whole-image 11-class macro IoU from 58.35% to 59.18%. The same 68 of 231 negative queries triggered alarms. In a separate 13-class semantic benchmark, a 10-view model with half-turn symmetry and indexed memory used a 42.82 MB checkpoint and took 362.96 ms per panorama on one A800, **2.69× faster** than the 18-view FP32 stream. The 8-bit file is restored to BF16 for inference. Timings exclude text proposal generation.

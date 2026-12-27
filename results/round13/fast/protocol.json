@@ -1,0 +1,22 @@
+{
+  "code": "87a0c629a4b7130c82eb0d213165a9f81404748fab65fc53b0b0ee948cc19197",
+  "predict": "afc8fddda5fa921095240589feeba7ab6f7353a20c12316e1d4e3acbb5208ab5",
+  "model": "0570047fce78b5fbcffb2ab2ef1f6b49c9a1871ee080d0a7e25458d7fcdbd36b",
+  "decisions": "e3218e0a5e82f98a6ed5075259a939d54de72c592aa7f35411b5e0fe356d088c",
+  "posterior": "5b3045a0e0f23c0e9fb33fafb9f1b1660a9e56486d00eb30ca460c371003213c",
+  "timing": "121fa95f4dc1c37bca13da4363bd7fde5f4137ca62c0e40898eb4ff3bcfa8ad3",
+  "order": [
+    "legacy18_macro",
+    "cpu_macro",
+    "gpu_macro",
+    "gpu_balanced",
+    "gpu_balanced",
+    "gpu_macro",
+    "cpu_macro",
+    "legacy18_macro"
+  ],
+  "gap": 0.0001,
+  "seed": 1234,
+  "draws": 10000,
+  "scope": "FP32 warm PNG through CPU class IDs, calibrated. Two reversed passes, 12 paired images, batch one. Excludes labels, text, model load and PNG write. CPU export includes hard-map and posterior diagnostics. No other GPU workers observed at per-image boundaries. Frozen posterior replay is not timed."
+}

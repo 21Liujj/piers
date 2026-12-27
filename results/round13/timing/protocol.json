@@ -1,0 +1,109 @@
+{
+  "code": "95357f4b20b09a763c1e78d29e6a4cea22bbdb6d02f4df19c6fd07acf3f2e39f",
+  "indoor": "6efc8a78f35e9433e1b2b13b9b932e2b0717cc90501ac6163383d38d6f079b37",
+  "rows": [
+    {
+      "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+      "group": "hallway_14",
+      "rgb": "59a2b7e37226c2085b14c0a90877d4b2f3d51ebc20effd76e4c8745e214e565f",
+      "reference": "f3ecb84eb70473fa3b27855d799cb1725feeca415c2e366418125b85a89bd003"
+    },
+    {
+      "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+      "group": "office_38",
+      "rgb": "c7f8488f6ed98669bf13ac06a17e340cd70d731c1faf0f983e772d5b3743d00e",
+      "reference": "186f1cd3ca7252f17038bcc812478c9ce23c3d4dc0b34bf5b78a69a8de11cb10"
+    },
+    {
+      "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+      "group": "office_16",
+      "rgb": "01e2985de2a6d6ce8d432d090cbd62dcb7ce3fc09c33c44fe4812aa26ba7b68e",
+      "reference": "34c634cd1b1bb9c0137afe2e50cc6ece4790839378346e50d923252784ed2375"
+    },
+    {
+      "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+      "group": "office_4",
+      "rgb": "135786ced6d4e7a49bacf40f34ad6f9b98e2505519ae11556d5ddda3158e760c",
+      "reference": "9447b5e5d4c0863e19d3b92d0b398f0a17aafdb496488815526bf2ab308d46cd"
+    },
+    {
+      "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+      "group": "office_42",
+      "rgb": "bff745ad4958c0fe9e9a6e24149760727168b85a4228842bfcceb7ae88348ef7",
+      "reference": "af8935e8d22713baf30220d6643e301fd5a5362c9e8dfa54d057291ba5bf0b14"
+    },
+    {
+      "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+      "group": "hallway_12",
+      "rgb": "e7c98ceea7c7bc3dcc5d3691a75f639b65821b0358b3650e2e62dd845654abeb",
+      "reference": "5a3b31824345e1885d63d9b91202d6c1b799615ba2a95948f35b8eec386f9f78"
+    },
+    {
+      "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+      "group": "hallway_1",
+      "rgb": "bbcd7540ddd571359a496d314e9965880c5f1de2c842ad0e1d7f517c0aa4934f",
+      "reference": "31c45a67d749eb05618401016d3ffe289aec847551a9c9938a2b535ebf66a9ee"
+    },
+    {
+      "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+      "group": "office_5",
+      "rgb": "aa9b7e301d9b0193d3ff023ff71a0363e78150caf79d1a3646eacc312425627d",
+      "reference": "692596b5d32b76ddfa1adec18834dda7b3e5798c2960d28424cfe24e5d032212"
+    },
+    {
+      "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+      "group": "pantry_1",
+      "rgb": "699840d57ed6f6e414a7668a3e50fd1440d940395c5812cc7f8baf5ae86be489",
+      "reference": "f448d5644ab7879f372f0cc1330f1138b6192d778a30a7c2f0b3acbb73f9ed02"
+    },
+    {
+      "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+      "group": "office_27",
+      "rgb": "d962b4a3bf0af1a69860b42269e83ae27798a9f9535bcac4ff6afa94e388b235",
+      "reference": "d79a033a2094c1003af9eb61fcb7626a0cc26eb964a926d47cc84748911f96e9"
+    },
+    {
+      "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+      "group": "storage_2",
+      "rgb": "f8ee7529057346c313afa4c91f04dd8239cddeb2623b981be5c719fbb9b17752",
+      "reference": "f390f1d9be4e13ab274ae50e47f94266b00f185a7e89cb5fe28cff91bfe84902"
+    },
+    {
+      "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+      "group": "office_22",
+      "rgb": "af73b132966d040b3dc49d0eed0ccf90654d10a1b241df0eb06e39637f085834",
+      "reference": "bccd8249ca4579974dfadb5b08ebaac9361d3c9644e81218034e365d6d450f75"
+    },
+    {
+      "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+      "group": "office_29",
+      "rgb": "a1dafa1ce394209235c5066bd8f2c27f07a8dd2abd278cce4c9e8ffaecef1e63",
+      "reference": "6c3c3baf0729808d50c185476005613b349ea54c53cb174f4de7cb5d9f5c0017"
+    },
+    {
+      "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+      "group": "hallway_15",
+      "rgb": "27e22defb4326aee8f4bc624dee04ae1977fefbb7a52349d9c89f401f19a226d",
+      "reference": "0001f567911e6071b2728f748ccb56261cb8ace2cdf7027fc213333789c598f6"
+    }
+  ],
+  "order": [
+    "legacy18",
+    "c2",
+    "c4",
+    "c4_index",
+    "c2_index10",
+    "c2_index10",
+    "c4_index",
+    "c4",
+    "c2",
+    "legacy18"
+  ],
+  "warm": 2,
+  "batch": 1,
+  "seed": 1234,
+  "bootstrap": 10000,
+  "checkpoint": "b3bfc7f54181e62dcababce9cc47709adbc655d9ae423b85e3d37e717749ac02",
+  "primary": "FP32 c4_index vs legacy18, ratio of paired mean end-to-end times.",
+  "scope": "CUDA synchronization around warm-cache PNG read, PIL RGB, preprocessing, inference, fusion, CPU hard labels and in-path audits. Excludes weight loading, external checks, process inspection, labels and text. legacy18 retains the original in-memory BMP bridge, CPU transfer of window logits, probability return, diagnostic timers, peak reset and zero-budget seam pass. A comparison of concrete software paths. No architectural-only speed claim. NVIDIA process list sampled outside timings. Two reversed blocks per policy. 24 timed observations, 12 paired units."
+}

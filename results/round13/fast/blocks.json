@@ -1,0 +1,2176 @@
+{
+  "protocol": "8ca947bed4619b002a5731dbb4c0bd044ce31b48f026edd653a85b7f650d7da0",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "blocks": [
+    {
+      "path": "legacy18_macro",
+      "rows": [
+        {
+          "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+          "ms": 1403.9851661073044,
+          "peak_mib": 904.10205078125,
+          "changed": 0,
+          "sha": "e20a875b4d7101e47b915c4eeccc2a2e2da41a2f09c870461a45ec88341c9d96",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+          "ms": 650.3328689141199,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "577e9bf5c3790ec139df73b583d730e18bd1bf77a92318e7712d35dcaf087259",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+          "ms": 622.0083499792963,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "406c9634fe735cafcafa0e0af668cd614df06ea533a5d19e8a50bf9eca1d060c",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+          "ms": 642.733886023052,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "c437b13fd1cc484e4d806a425d0f88f8f165aacc83f7917b18f9b24d13a3190c",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+          "ms": 636.6034280508757,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "b1683e92a8164be48a04585c7d40defbec3fbe7d9aee585c5cc73fa3f0aaa1a1",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+          "ms": 625.0158550683409,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "ce271955b1a16f164fa7bd99e2a9e39d22ea24445a446b9670c3fc0906808788",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+          "ms": 614.3223779508844,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "ad560752b5b4d3c2d26554fcae1f2b5d80b7c4ff96e07e11a645a7e85ce85838",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+          "ms": 609.4342269934714,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "831cecbaeb583038c45122519c1b0349e2e2400d6b44ca9226a261e6bfef07c9",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+          "ms": 617.609258973971,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "e941172f24d7f18e2b1c8a74b1cd3236d52c76e08ce44df8602962c9d73def82",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+          "ms": 611.8179679615423,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "f0a0507630df4da89f0725aa8b0a682a2de93adb8541a6c2d3b30ec1d027addd",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+          "ms": 608.1899279961362,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "aa9ba94886bab87bb3d47c03a0c7030fd9390989f6e9a97c5e6b8bae2a631657",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+          "ms": 667.6355310482904,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "623918c7d5b0ff3e61a5f30596ac5982275dc0fbe776a9494cd84c3a8170a1ae",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+          "ms": 672.099151997827,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "6c8abc8c0b3064c2bec12cdeda019fb4a47eea61bc8fbcb9dd5193ae46b3d108",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+          "ms": 617.6191099220887,
+          "peak_mib": 898.22705078125,
+          "changed": 0,
+          "sha": "bbdd496345d0b9c77b625bbf66322b136c95e20684a346c51e1072ec099c5593",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "path": "cpu_macro",
+      "rows": [
+        {
+          "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+          "ms": 324.3499849922955,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "3d2197cb48cf335f1024fccabf45da20dc83c3115e15071122abc6c643824e41",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+          "ms": 306.53464898932725,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "6ace6750ad70d5279c68069b4607f84d8354944069d93e101c11c3c905f95ac1",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+          "ms": 287.16768394224346,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "f2f031204199e3240e919ef51f26a29cea2c409b2d7462224e17f99f3e93ec26",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+          "ms": 300.81690289080143,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "63f30ef50685592bdb9c2264d99ba35edec652435298d3ac63f7b4f5673365dd",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+          "ms": 288.31416007597,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "df9f025e4c791281f56dfcf7a6ba1d3b21980634edfa170c04ad609b9e268de7",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+          "ms": 299.8795449966565,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "a70267dfeeff7935098918074f741b361ab8451a57c5bb00f12b469f7b57868a",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+          "ms": 291.89737897831947,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "aa880e603598ec4ebaf8fd9ff236cc16e34488ee20231c70c59ecdd284d483af",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+          "ms": 288.926100009121,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "635f42df1d8f7074de8a7ac047e223fc1d65fedf10db0f7b67c91c7205830a05",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+          "ms": 303.8403370883316,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "40cc5ee2a5da2bf4ccaf5513e9a6458dbecc5881fd7a7e3c94358e315863fc78",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+          "ms": 288.6495180428028,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "bde2a935b7dea2efe4c61cc9397de8d247517ddb1a913cd0c3bc0a5dc8689f7f",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+          "ms": 289.6724690217525,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "14ecf226772ca9cfa11b4a50edc147fa68b3ad0550901e5ae5c02f279e5c81e3",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+          "ms": 302.57297202479094,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "1f6657ce839e16c1266323dd210c64670f7d795d332493c1bc47fd3944291123",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+          "ms": 300.833601038903,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "36fc204c239089f04a1e938d4794d033a618f7b9cb99f6b83283d281da56ae02",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+          "ms": 303.9577850140631,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "36ef1e290a2f1e2dbc9d08f47e539813c9b6742c235d8df8bf15c93f526bccc8",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "path": "gpu_macro",
+      "rows": [
+        {
+          "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+          "ms": 202.57902098819613,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "3d2197cb48cf335f1024fccabf45da20dc83c3115e15071122abc6c643824e41",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+          "ms": 197.7276720572263,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "6ace6750ad70d5279c68069b4607f84d8354944069d93e101c11c3c905f95ac1",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+          "ms": 211.78043994586915,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "f2f031204199e3240e919ef51f26a29cea2c409b2d7462224e17f99f3e93ec26",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+          "ms": 196.75360899418592,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "63f30ef50685592bdb9c2264d99ba35edec652435298d3ac63f7b4f5673365dd",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+          "ms": 205.48867899924517,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "df9f025e4c791281f56dfcf7a6ba1d3b21980634edfa170c04ad609b9e268de7",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+          "ms": 194.86080796923488,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "a70267dfeeff7935098918074f741b361ab8451a57c5bb00f12b469f7b57868a",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+          "ms": 211.0989410430193,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "aa880e603598ec4ebaf8fd9ff236cc16e34488ee20231c70c59ecdd284d483af",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+          "ms": 198.97130399476737,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "635f42df1d8f7074de8a7ac047e223fc1d65fedf10db0f7b67c91c7205830a05",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+          "ms": 199.29688598494977,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "40cc5ee2a5da2bf4ccaf5513e9a6458dbecc5881fd7a7e3c94358e315863fc78",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+          "ms": 212.66751398798078,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "bde2a935b7dea2efe4c61cc9397de8d247517ddb1a913cd0c3bc0a5dc8689f7f",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+          "ms": 197.54732598084956,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "14ecf226772ca9cfa11b4a50edc147fa68b3ad0550901e5ae5c02f279e5c81e3",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+          "ms": 197.85269000567496,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "1f6657ce839e16c1266323dd210c64670f7d795d332493c1bc47fd3944291123",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+          "ms": 197.28194002527744,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "36fc204c239089f04a1e938d4794d033a618f7b9cb99f6b83283d281da56ae02",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+          "ms": 205.96283697523177,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "36ef1e290a2f1e2dbc9d08f47e539813c9b6742c235d8df8bf15c93f526bccc8",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "path": "gpu_balanced",
+      "rows": [
+        {
+          "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+          "ms": 197.181576048024,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "52813801ef48cee7b0122245e5d36d893a48e9d82ba253f7290be26f5b9705fb",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+          "ms": 197.41857005283237,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "8ccef0d7d4ed77a999ad2aab9c8433c35e51740f6a063b56ca6aa03615da829c",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+          "ms": 200.7438460132107,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "b90f7636b5be625b102417ea0dfbfdc98f0b8f72991437d6def1134caec22edf",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+          "ms": 209.07030999660492,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "b5a17147a663309ba29e9e958f7fdc3051403ade523ec8654bf9a8e0371459e4",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+          "ms": 197.89352698717266,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "0ad7cbbe2549a3b8ce0b4a95e16a35cda4508c9563ed1b005537573f4796e570",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+          "ms": 195.73563197627664,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "9a993f6e714bab6e0bb5246a59e253e438ac0148c6ef040877c53cffe915cd9f",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+          "ms": 195.75948896817863,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "18c085847cc31846f76bbdd0029317325d6e3525548d912d30df39eeffd0df18",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+          "ms": 205.49032790586352,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "e097893e5e84e1c1faa8df36ff5af2e406d5c1d43f619b2f821be402e46f1a9b",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+          "ms": 201.90253108739853,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "8d79ea627547aa258b826acaaad76e2da49b8d9caa0cfdd099f8e6e6a473aebb",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+          "ms": 198.47818999551237,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "37e4579b345394a1aded877272befe51b3476c9948929cde3847c77cb7a01caa",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+          "ms": 215.8909150166437,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "237580fba59eb71d0c6ce19a6f1739f7aaa33db39226fda35b646755b7f46b7a",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+          "ms": 198.07845202740282,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "7f249e4a1e86aabdde3b412b45176763874119130f1aee51fd2e37c5ad6581cc",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+          "ms": 197.57391000166535,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "0be0c6e2705916f9a61bd2983553265e01295f923fa66acf402e73e25b03ab80",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+          "ms": 197.31970492284745,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "c44ff6dff034c8e91ff6284f08cfcfe4f63e122ac13fece0c7de1e3e2601e435",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "path": "gpu_balanced",
+      "rows": [
+        {
+          "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+          "ms": 197.59187498129904,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "52813801ef48cee7b0122245e5d36d893a48e9d82ba253f7290be26f5b9705fb",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+          "ms": 197.54758791532367,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "8ccef0d7d4ed77a999ad2aab9c8433c35e51740f6a063b56ca6aa03615da829c",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+          "ms": 196.45132799632847,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "b90f7636b5be625b102417ea0dfbfdc98f0b8f72991437d6def1134caec22edf",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+          "ms": 197.2182410536334,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "b5a17147a663309ba29e9e958f7fdc3051403ade523ec8654bf9a8e0371459e4",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+          "ms": 199.30726697202772,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "0ad7cbbe2549a3b8ce0b4a95e16a35cda4508c9563ed1b005537573f4796e570",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+          "ms": 205.96671698149294,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "9a993f6e714bab6e0bb5246a59e253e438ac0148c6ef040877c53cffe915cd9f",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+          "ms": 195.03099599387497,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "18c085847cc31846f76bbdd0029317325d6e3525548d912d30df39eeffd0df18",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+          "ms": 199.63579496834427,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "e097893e5e84e1c1faa8df36ff5af2e406d5c1d43f619b2f821be402e46f1a9b",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+          "ms": 195.80058800056577,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "8d79ea627547aa258b826acaaad76e2da49b8d9caa0cfdd099f8e6e6a473aebb",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+          "ms": 214.84132704790682,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "37e4579b345394a1aded877272befe51b3476c9948929cde3847c77cb7a01caa",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+          "ms": 196.70453004073352,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "237580fba59eb71d0c6ce19a6f1739f7aaa33db39226fda35b646755b7f46b7a",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+          "ms": 195.6668479833752,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "7f249e4a1e86aabdde3b412b45176763874119130f1aee51fd2e37c5ad6581cc",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+          "ms": 214.51827802229673,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "0be0c6e2705916f9a61bd2983553265e01295f923fa66acf402e73e25b03ab80",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+          "ms": 196.9492909265682,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "c44ff6dff034c8e91ff6284f08cfcfe4f63e122ac13fece0c7de1e3e2601e435",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "path": "gpu_macro",
+      "rows": [
+        {
+          "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+          "ms": 211.67467790655792,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "3d2197cb48cf335f1024fccabf45da20dc83c3115e15071122abc6c643824e41",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+          "ms": 197.23388808779418,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "6ace6750ad70d5279c68069b4607f84d8354944069d93e101c11c3c905f95ac1",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+          "ms": 198.22434289380908,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "f2f031204199e3240e919ef51f26a29cea2c409b2d7462224e17f99f3e93ec26",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+          "ms": 212.20605995040387,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "63f30ef50685592bdb9c2264d99ba35edec652435298d3ac63f7b4f5673365dd",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+          "ms": 196.59122300799936,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "df9f025e4c791281f56dfcf7a6ba1d3b21980634edfa170c04ad609b9e268de7",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+          "ms": 196.26534497365355,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "a70267dfeeff7935098918074f741b361ab8451a57c5bb00f12b469f7b57868a",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+          "ms": 214.2095660092309,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "aa880e603598ec4ebaf8fd9ff236cc16e34488ee20231c70c59ecdd284d483af",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+          "ms": 215.26656404603273,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "635f42df1d8f7074de8a7ac047e223fc1d65fedf10db0f7b67c91c7205830a05",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+          "ms": 199.26140492316335,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "40cc5ee2a5da2bf4ccaf5513e9a6458dbecc5881fd7a7e3c94358e315863fc78",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+          "ms": 200.55109891109169,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "bde2a935b7dea2efe4c61cc9397de8d247517ddb1a913cd0c3bc0a5dc8689f7f",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+          "ms": 197.00718601234257,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "14ecf226772ca9cfa11b4a50edc147fa68b3ad0550901e5ae5c02f279e5c81e3",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+          "ms": 195.89978992007673,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "1f6657ce839e16c1266323dd210c64670f7d795d332493c1bc47fd3944291123",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+          "ms": 213.48703699186444,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "36fc204c239089f04a1e938d4794d033a618f7b9cb99f6b83283d281da56ae02",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+          "ms": 197.1778409788385,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "36ef1e290a2f1e2dbc9d08f47e539813c9b6742c235d8df8bf15c93f526bccc8",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "path": "cpu_macro",
+      "rows": [
+        {
+          "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+          "ms": 283.32781104836613,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "3d2197cb48cf335f1024fccabf45da20dc83c3115e15071122abc6c643824e41",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+          "ms": 302.90453892666847,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "6ace6750ad70d5279c68069b4607f84d8354944069d93e101c11c3c905f95ac1",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+          "ms": 298.62439807038754,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "f2f031204199e3240e919ef51f26a29cea2c409b2d7462224e17f99f3e93ec26",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+          "ms": 293.26722293626517,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "63f30ef50685592bdb9c2264d99ba35edec652435298d3ac63f7b4f5673365dd",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+          "ms": 285.5257590999827,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "df9f025e4c791281f56dfcf7a6ba1d3b21980634edfa170c04ad609b9e268de7",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+          "ms": 301.72803392633796,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "a70267dfeeff7935098918074f741b361ab8451a57c5bb00f12b469f7b57868a",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+          "ms": 283.326850971207,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "aa880e603598ec4ebaf8fd9ff236cc16e34488ee20231c70c59ecdd284d483af",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+          "ms": 287.54741104785353,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "635f42df1d8f7074de8a7ac047e223fc1d65fedf10db0f7b67c91c7205830a05",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+          "ms": 282.28838299401104,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "40cc5ee2a5da2bf4ccaf5513e9a6458dbecc5881fd7a7e3c94358e315863fc78",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+          "ms": 293.92179602291435,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "bde2a935b7dea2efe4c61cc9397de8d247517ddb1a913cd0c3bc0a5dc8689f7f",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+          "ms": 283.5263420129195,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "14ecf226772ca9cfa11b4a50edc147fa68b3ad0550901e5ae5c02f279e5c81e3",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+          "ms": 287.5381769845262,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "1f6657ce839e16c1266323dd210c64670f7d795d332493c1bc47fd3944291123",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+          "ms": 283.53771404363215,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "36fc204c239089f04a1e938d4794d033a618f7b9cb99f6b83283d281da56ae02",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        {
+          "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+          "ms": 282.84961893223226,
+          "peak_mib": 533.1337890625,
+          "changed": 0,
+          "sha": "36ef1e290a2f1e2dbc9d08f47e539813c9b6742c235d8df8bf15c93f526bccc8",
+          "tokens": [
+            64,
+            128,
+            64,
+            128,
+            64,
+            128,
+            64,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "path": "legacy18_macro",
+      "rows": [
+        {
+          "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+          "ms": 614.1795649891719,
+          "peak_mib": 900.22705078125,
+          "changed": 0,
+          "sha": "e20a875b4d7101e47b915c4eeccc2a2e2da41a2f09c870461a45ec88341c9d96",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+          "ms": 602.5517779635265,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "577e9bf5c3790ec139df73b583d730e18bd1bf77a92318e7712d35dcaf087259",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+          "ms": 624.0728970151395,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "406c9634fe735cafcafa0e0af668cd614df06ea533a5d19e8a50bf9eca1d060c",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+          "ms": 638.8356540119275,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "c437b13fd1cc484e4d806a425d0f88f8f165aacc83f7917b18f9b24d13a3190c",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+          "ms": 655.8364799711853,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "b1683e92a8164be48a04585c7d40defbec3fbe7d9aee585c5cc73fa3f0aaa1a1",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+          "ms": 629.709615954198,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "ce271955b1a16f164fa7bd99e2a9e39d22ea24445a446b9670c3fc0906808788",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+          "ms": 616.5079550119117,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "ad560752b5b4d3c2d26554fcae1f2b5d80b7c4ff96e07e11a645a7e85ce85838",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+          "ms": 609.7896170103922,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "831cecbaeb583038c45122519c1b0349e2e2400d6b44ca9226a261e6bfef07c9",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+          "ms": 644.4854729343206,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "e941172f24d7f18e2b1c8a74b1cd3236d52c76e08ce44df8602962c9d73def82",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+          "ms": 617.3472600057721,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "f0a0507630df4da89f0725aa8b0a682a2de93adb8541a6c2d3b30ec1d027addd",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+          "ms": 606.4286279724911,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "aa9ba94886bab87bb3d47c03a0c7030fd9390989f6e9a97c5e6b8bae2a631657",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+          "ms": 654.8302100272849,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "623918c7d5b0ff3e61a5f30596ac5982275dc0fbe776a9494cd84c3a8170a1ae",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+          "ms": 627.0462779793888,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "6c8abc8c0b3064c2bec12cdeda019fb4a47eea61bc8fbcb9dd5193ae46b3d108",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        },
+        {
+          "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+          "ms": 618.3005549246445,
+          "peak_mib": 899.22705078125,
+          "changed": 0,
+          "sha": "bbdd496345d0b9c77b625bbf66322b136c95e20684a346c51e1072ec099c5593",
+          "tokens": [
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "arm": "c4_index",
+  "method": "macro",
+  "calls": 12,
+  "tokens": 768,
+  "checkpoint": "b3bfc7f54181e62dcababce9cc47709adbc655d9ae423b85e3d37e717749ac02",
+  "rgb": "0ec0348a50cae6cd250f82fe1e1792d3133623797001886651c5df4e79031c6c",
+  "verified": true,
+  "adapter": "0570047fce78b5fbcffb2ab2ef1f6b49c9a1871ee080d0a7e25458d7fcdbd36b",
+  "counts": {
+    "ceiling": 163652,
+    "chair": 9800,
+    "door": 16446,
+    "floor": 145244,
+    "sofa": 0,
+    "table": 18964,
+    "wall": 164962,
+    "window": 5220
+  },
+  "png": "d53bcd1e9d3cbc675b193fc7fc3735730adb8ff160626d4742da37b503e1918e"
+}

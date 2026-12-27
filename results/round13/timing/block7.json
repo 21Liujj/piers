@@ -1,0 +1,277 @@
+{
+  "arm": "c4",
+  "protocol": "121fa95f4dc1c37bca13da4363bd7fde5f4137ca62c0e40898eb4ff3bcfa8ad3",
+  "records": [
+    {
+      "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+      "warm": true,
+      "wall_ms": 940.2377899968997,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "ba0c0ba35326420b04cbef5dcb124c1b3c09d307069f97df54a6d19650b8c262",
+      "matched": true
+    },
+    {
+      "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+      "warm": true,
+      "wall_ms": 200.66935091745108,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "a494b9ec6eb04b4ec2a48460958c9fa29207990aab16c77b06aecf9f5beefd2c",
+      "matched": true
+    },
+    {
+      "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 216.0549769178033,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "52ae2d20c336779b2109f7f02a1c4fa2769714927a2bf58abd7ae313b27d1998",
+      "matched": true
+    },
+    {
+      "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 198.19635094609112,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "c144fd21875df441a36981069299bd38df2027ea7a1ccc233be16f9095d33454",
+      "matched": true
+    },
+    {
+      "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 212.72460697218776,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "0e2f108fe0eb564abdc51aacbdf8d93d85f10f2812840c753ba2500a59f54df6",
+      "matched": true
+    },
+    {
+      "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 195.03645005170256,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "e96a1b398e098228ae7829a727dd1f4ea8b4c44aae125b22165d713604ca055e",
+      "matched": true
+    },
+    {
+      "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 217.5919000292197,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "f15cbfdf5b13f1e84088b68cbb6148434fa3c5d406e5151a900afd0f66b67223",
+      "matched": true
+    },
+    {
+      "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 202.5323649868369,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "9b414af91262aa15d5097df9e058a8047faf92972802405153644fdc512b639f",
+      "matched": true
+    },
+    {
+      "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 199.3054369231686,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "fbb27d9f334824db4620acf921d9b2015091dff85ce0706177548eac63209159",
+      "matched": true
+    },
+    {
+      "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 205.95110196154565,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "c2d4b195042547ea406b224544039b9f83592dccf58f316d7c082263c868210e",
+      "matched": true
+    },
+    {
+      "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 215.11624089907855,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "1fe053d9c1473e0e5491c903a13205718510b8cfa02fd0410f34c1f9bef21896",
+      "matched": true
+    },
+    {
+      "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 230.73409695643932,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "0b04a17330f3910d9a649373d52f3986a93aed008f98e0c52da3a15f6be37038",
+      "matched": true
+    },
+    {
+      "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 224.10667105577886,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "47911f03b0f57f5c19fa0d60f5b75a26f3dd7083e1921a2d4d78f5b56734714f",
+      "matched": true
+    },
+    {
+      "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "wall_ms": 206.54339308384806,
+      "peak_alloc_mib": 534.130859375,
+      "peak_reserved_mib": 576.0,
+      "tokens": [
+        64,
+        128,
+        64,
+        128,
+        64,
+        128,
+        64,
+        128
+      ],
+      "prediction": "c4abd85aba42bf8256476f2035f4a4a0d75becafffb580473515b50e91c738fd",
+      "matched": true
+    }
+  ],
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "exclusivity_checks": 30,
+  "single_visible_process": true
+}
