@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · **English**
 
+[Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
+
+> **Rounds 17–24 · I1 text evidence**　[Results and replay](docs/research/round17_24.md) · [CLIP removal](docs/research/round18_i1_clip.md) · [SynPASS](docs/research/round19_i1_domain.md) · [WildPASS](docs/research/round20_i1_wild.md) · [Adaptive crops](docs/research/round24_i1_adaptive.md)
+>
+> Removing the predicted region for CLIP scoring reduced false alarms by one and improved mean positive-query recall by 0.330 percentage points on the original DensePASS split. Only one of six splits met both targets. Relative to geometry alone, alarms fell on both transfer sets, but WildPASS recall fell 1.730 points. The previous dual head remains the reference. I2 and I3 benchmarks are unchanged.
+
 > **Round 16 · Outdoor controls**　[Accuracy, seams, A800 costs and replay](docs/research/round16.md) · [I1 joint errors](docs/research/round16_i1_audit.md) · [Local adjacency](docs/research/round16_i1_local.md) · [Circular ranks](docs/research/round16_i1_yaw.md)
 >
 > [Original I3 with extra observations](docs/research/round16_extra.md)　Holding I2 fixed, DensePASS100 mIoU was 60.196%, 60.448% and 60.512% with zero, one and two extra views. Both SynPASS samples also improved over I2 alone, while remaining below the dense baseline.

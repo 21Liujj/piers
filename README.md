@@ -2,6 +2,12 @@
 
 **简体中文** · [English](README.en.md)
 
+[AI 接手入口](AGENTS.md) · [当前进度](docs/research/HANDOFF.md) · [分模块技能](.agents/skills/)
+
+> **第十七至二十四轮 · I1 文本协同**　[实验总表与复算](docs/research/round17_24.md) · [遮除差](docs/research/round18_i1_clip.md) · [SynPASS](docs/research/round19_i1_domain.md) · [WildPASS](docs/research/round20_i1_wild.md) · [自适应尺度](docs/research/round24_i1_adaptive.md)
+>
+> DensePASS 主划分中，CLIP 遮除差相对原双头少报一次，正查询平均召回提高 0.330 个百分点。六种划分仅一次同时少报且召回不降。相对几何门控，SynPASS 与 WildPASS 误报均减少，但 WildPASS 正查询召回下降 1.730 个百分点。保留原双头作为对照，I2、I3 性能表不变。
+
 > **第十六轮 · 室外四组对照**　[精度、接缝、A800 开销及复算](docs/research/round16.md) · [I1 共同误报](docs/research/round16_i1_audit.md) · [局部邻接](docs/research/round16_i1_local.md) · [偏航秩](docs/research/round16_i1_yaw.md)
 >
 > [原 I3 补看对照与两种模式说明](docs/research/round16_extra.md)　固定 I2，分别补看 0、1、2 窗。DensePASS100 全图 mIoU 为 60.196%、60.448%、60.512%。两组 SynPASS 也有增益，仍低于原始稠密基线。

@@ -1,0 +1,1845 @@
+{
+  "valid": 89234637,
+  "truth": [
+    48668798,
+    23700296,
+    1651254,
+    15214289
+  ],
+  "support": {
+    "road": {
+      "positive": 391,
+      "negative": 9,
+      "no_positive_draws": 0,
+      "no_negative_draws": 1
+    },
+    "sidewalk": {
+      "positive": 379,
+      "negative": 21,
+      "no_positive_draws": 0,
+      "no_negative_draws": 0
+    },
+    "pooled": {
+      "positive": 770,
+      "negative": 30,
+      "no_positive_draws": 0,
+      "no_negative_draws": 0
+    }
+  },
+  "zero_union_draws": {
+    "all": {
+      "macro": 0,
+      "by_class": [
+        0,
+        0
+      ]
+    },
+    "area": {
+      "macro": 0,
+      "by_class": [
+        0,
+        0
+      ]
+    },
+    "geometry": {
+      "macro": 0,
+      "by_class": [
+        0,
+        0
+      ]
+    },
+    "removal": {
+      "macro": 0,
+      "by_class": [
+        0,
+        0
+      ]
+    },
+    "full": {
+      "macro": 0,
+      "by_class": [
+        0,
+        0
+      ]
+    },
+    "only": {
+      "macro": 0,
+      "by_class": [
+        0,
+        0
+      ]
+    }
+  },
+  "arms": {
+    "all": {
+      "macro_iou": [
+        63.63684666312943,
+        60.19491128065795,
+        67.2360826984181
+      ],
+      "alarms": [
+        28.0,
+        18.0,
+        39.0
+      ],
+      "negative_fpr": [
+        93.33333333333333,
+        79.30675287356323,
+        100.0
+      ],
+      "positive_recall": [
+        82.08820115184662,
+        80.15154566497505,
+        83.96525545174033
+      ],
+      "retained": [
+        798.0,
+        794.0,
+        800.0
+      ],
+      "tp": [
+        59200010.0,
+        56821238.85,
+        61621721.5
+      ],
+      "fp": [
+        12431345.0,
+        10422172.975,
+        14566765.924999999
+      ],
+      "road_iou": [
+        78.82368712858072,
+        75.4770577866691,
+        82.07991751727428
+      ],
+      "road_alarms": [
+        8.0,
+        3.0,
+        14.0
+      ],
+      "road_tp": [
+        47008705.0,
+        44423785.925,
+        49622790.975
+      ],
+      "road_fp": [
+        10968992.0,
+        8951107.5,
+        13094246.275
+      ],
+      "road_retained": [
+        399.0,
+        397.0,
+        400.0
+      ],
+      "road_negative_fpr": [
+        88.88888888888889,
+        62.5,
+        100.0
+      ],
+      "road_positive_recall": [
+        93.52402495925878,
+        92.05161934514265,
+        94.84807662879344
+      ],
+      "sidewalk_iou": [
+        48.45000619767816,
+        44.53387871309662,
+        52.689369282715845
+      ],
+      "sidewalk_alarms": [
+        20.0,
+        12.0,
+        29.0
+      ],
+      "sidewalk_tp": [
+        12191305.0,
+        11169145.05,
+        13262015.424999999
+      ],
+      "sidewalk_fp": [
+        1462353.0,
+        1265395.55,
+        1676974.7999999998
+      ],
+      "sidewalk_retained": [
+        399.0,
+        397.0,
+        400.0
+      ],
+      "sidewalk_negative_fpr": [
+        95.23809523809524,
+        84.21052631578948,
+        100.0
+      ],
+      "sidewalk_positive_recall": [
+        70.29029321332908,
+        67.20181345435212,
+        73.35033961248625
+      ]
+    },
+    "area": {
+      "macro_iou": [
+        63.62998060192954,
+        60.18869278505862,
+        67.22389025719094
+      ],
+      "alarms": [
+        25.0,
+        16.0,
+        35.0
+      ],
+      "negative_fpr": [
+        83.33333333333333,
+        66.66666666666667,
+        96.96969696969697
+      ],
+      "positive_recall": [
+        81.62877305709866,
+        79.65934483219418,
+        83.52360577003897
+      ],
+      "retained": [
+        789.0,
+        781.0,
+        795.0
+      ],
+      "tp": [
+        59193833.0,
+        56818478.425,
+        61617379.425
+      ],
+      "fp": [
+        12425726.0,
+        10417632.35,
+        14557350.849999998
+      ],
+      "road_iou": [
+        78.82368712858072,
+        75.4770577866691,
+        82.07991751727428
+      ],
+      "road_alarms": [
+        8.0,
+        3.0,
+        14.0
+      ],
+      "road_tp": [
+        47008705.0,
+        44423785.925,
+        49622790.975
+      ],
+      "road_fp": [
+        10968992.0,
+        8951107.5,
+        13094246.275
+      ],
+      "road_retained": [
+        399.0,
+        397.0,
+        400.0
+      ],
+      "road_negative_fpr": [
+        88.88888888888889,
+        62.5,
+        100.0
+      ],
+      "road_positive_recall": [
+        93.52402495925878,
+        92.05161934514265,
+        94.84807662879344
+      ],
+      "sidewalk_iou": [
+        48.43627407527836,
+        44.51540530902642,
+        52.6703833212699
+      ],
+      "sidewalk_alarms": [
+        17.0,
+        10.0,
+        26.0
+      ],
+      "sidewalk_tp": [
+        12185128.0,
+        11161626.175,
+        13257390.6
+      ],
+      "sidewalk_fp": [
+        1456734.0,
+        1258696.725,
+        1672063.3
+      ],
+      "sidewalk_retained": [
+        390.0,
+        383.0,
+        396.0
+      ],
+      "sidewalk_negative_fpr": [
+        80.95238095238095,
+        61.53846153846154,
+        95.83333333333333
+      ],
+      "sidewalk_positive_recall": [
+        69.35689048785166,
+        66.17499419891938,
+        72.45082179828326
+      ]
+    },
+    "geometry": {
+      "macro_iou": [
+        63.554457696054754,
+        60.12016124027566,
+        67.13804189661676
+      ],
+      "alarms": [
+        19.0,
+        11.0,
+        28.0
+      ],
+      "negative_fpr": [
+        63.333333333333336,
+        44.44444444444444,
+        81.48148148148148
+      ],
+      "positive_recall": [
+        80.4480806147179,
+        78.4274793175586,
+        82.43815386955748
+      ],
+      "retained": [
+        767.0,
+        755.0,
+        778.0
+      ],
+      "tp": [
+        59132825.0,
+        56750526.425,
+        61563856.95
+      ],
+      "fp": [
+        12378073.0,
+        10366730.475,
+        14520764.725
+      ],
+      "road_iou": [
+        78.82368712858072,
+        75.4770577866691,
+        82.07991751727428
+      ],
+      "road_alarms": [
+        8.0,
+        3.0,
+        14.0
+      ],
+      "road_tp": [
+        47008705.0,
+        44423785.925,
+        49622790.975
+      ],
+      "road_fp": [
+        10968992.0,
+        8951107.5,
+        13094246.275
+      ],
+      "road_retained": [
+        399.0,
+        397.0,
+        400.0
+      ],
+      "road_negative_fpr": [
+        88.88888888888889,
+        62.5,
+        100.0
+      ],
+      "road_positive_recall": [
+        93.52402495925878,
+        92.05161934514265,
+        94.84807662879344
+      ],
+      "sidewalk_iou": [
+        48.2852282635288,
+        44.35473879140969,
+        52.5080104014826
+      ],
+      "sidewalk_alarms": [
+        11.0,
+        5.0,
+        18.0
+      ],
+      "sidewalk_tp": [
+        12124120.0,
+        11093519.7,
+        13200297.225
+      ],
+      "sidewalk_fp": [
+        1409081.0,
+        1212572.825,
+        1623974.675
+      ],
+      "sidewalk_retained": [
+        368.0,
+        357.0,
+        378.0
+      ],
+      "sidewalk_negative_fpr": [
+        52.38095238095238,
+        30.0,
+        73.91304347826087
+      ],
+      "sidewalk_positive_recall": [
+        66.95812220122059,
+        63.57846154449282,
+        70.35066501308027
+      ]
+    },
+    "removal": {
+      "macro_iou": [
+        63.18737665567211,
+        59.7794401954387,
+        66.76620191395645
+      ],
+      "alarms": [
+        16.0,
+        9.0,
+        24.0
+      ],
+      "negative_fpr": [
+        53.333333333333336,
+        34.61538461538461,
+        72.72727272727273
+      ],
+      "positive_recall": [
+        78.71764352263818,
+        76.67223171721149,
+        80.81224511990385
+      ],
+      "retained": [
+        750.0,
+        736.0,
+        763.0
+      ],
+      "tp": [
+        58912608.0,
+        56538438.05,
+        61353632.475
+      ],
+      "fp": [
+        12302631.0,
+        10284204.825,
+        14438107.899999999
+      ],
+      "road_iou": [
+        78.82368712858072,
+        75.4770577866691,
+        82.07991751727428
+      ],
+      "road_alarms": [
+        8.0,
+        3.0,
+        14.0
+      ],
+      "road_tp": [
+        47008705.0,
+        44423785.925,
+        49622790.975
+      ],
+      "road_fp": [
+        10968992.0,
+        8951107.5,
+        13094246.275
+      ],
+      "road_retained": [
+        399.0,
+        397.0,
+        400.0
+      ],
+      "road_negative_fpr": [
+        88.88888888888889,
+        62.5,
+        100.0
+      ],
+      "road_positive_recall": [
+        93.52402495925878,
+        92.05161934514265,
+        94.84807662879344
+      ],
+      "sidewalk_iou": [
+        47.55106618276351,
+        43.58411663225063,
+        51.80910314269981
+      ],
+      "sidewalk_alarms": [
+        8.0,
+        3.0,
+        14.0
+      ],
+      "sidewalk_tp": [
+        11903903.0,
+        10853524.375,
+        12988795.225
+      ],
+      "sidewalk_fp": [
+        1333639.0,
+        1136782.7,
+        1548832.3499999999
+      ],
+      "sidewalk_retained": [
+        351.0,
+        338.0,
+        363.0
+      ],
+      "sidewalk_negative_fpr": [
+        38.095238095238095,
+        17.647058823529413,
+        60.0
+      ],
+      "sidewalk_positive_recall": [
+        63.442458452140414,
+        59.931440448218815,
+        67.00233600033874
+      ]
+    },
+    "full": {
+      "macro_iou": [
+        63.6011019268317,
+        60.16249450469235,
+        67.18831447890295
+      ],
+      "alarms": [
+        18.0,
+        10.0,
+        27.0
+      ],
+      "negative_fpr": [
+        60.0,
+        41.02564102564103,
+        78.57142857142857
+      ],
+      "positive_recall": [
+        80.48115545142439,
+        78.48020662655883,
+        82.45425927488871
+      ],
+      "retained": [
+        770.0,
+        759.0,
+        780.0
+      ],
+      "tp": [
+        59156194.0,
+        56787323.575,
+        61583954.5
+      ],
+      "fp": [
+        12377959.0,
+        10366995.725,
+        14519411.05
+      ],
+      "road_iou": [
+        78.82368712858072,
+        75.4770577866691,
+        82.07991751727428
+      ],
+      "road_alarms": [
+        8.0,
+        3.0,
+        14.0
+      ],
+      "road_tp": [
+        47008705.0,
+        44423785.925,
+        49622790.975
+      ],
+      "road_fp": [
+        10968992.0,
+        8951107.5,
+        13094246.275
+      ],
+      "road_retained": [
+        399.0,
+        397.0,
+        400.0
+      ],
+      "road_negative_fpr": [
+        88.88888888888889,
+        62.5,
+        100.0
+      ],
+      "road_positive_recall": [
+        93.52402495925878,
+        92.05161934514265,
+        94.84807662879344
+      ],
+      "sidewalk_iou": [
+        48.37851672508269,
+        44.4473226154214,
+        52.62225517137654
+      ],
+      "sidewalk_alarms": [
+        10.0,
+        4.0,
+        17.0
+      ],
+      "sidewalk_tp": [
+        12147489.0,
+        11117771.275,
+        13223050.925
+      ],
+      "sidewalk_fp": [
+        1408967.0,
+        1211566.5,
+        1624265.95
+      ],
+      "sidewalk_retained": [
+        371.0,
+        361.0,
+        381.0
+      ],
+      "sidewalk_negative_fpr": [
+        47.61904761904762,
+        26.08695652173913,
+        69.23076923076923
+      ],
+      "sidewalk_positive_recall": [
+        67.02531909901474,
+        63.691212334353835,
+        70.37241201718484
+      ]
+    },
+    "only": {
+      "macro_iou": [
+        63.58325513200316,
+        60.1552298318916,
+        67.16892324374062
+      ],
+      "alarms": [
+        18.0,
+        10.0,
+        27.0
+      ],
+      "negative_fpr": [
+        60.0,
+        40.90909090909091,
+        78.94736842105263
+      ],
+      "positive_recall": [
+        80.10967291255929,
+        78.0804051964937,
+        82.10848241376104
+      ],
+      "retained": [
+        765.0,
+        753.0,
+        776.0
+      ],
+      "tp": [
+        59134822.0,
+        56757605.575,
+        61559463.225
+      ],
+      "fp": [
+        12352289.0,
+        10337605.975,
+        14483313.674999999
+      ],
+      "road_iou": [
+        78.82368712858072,
+        75.4770577866691,
+        82.07991751727428
+      ],
+      "road_alarms": [
+        8.0,
+        3.0,
+        14.0
+      ],
+      "road_tp": [
+        47008705.0,
+        44423785.925,
+        49622790.975
+      ],
+      "road_fp": [
+        10968992.0,
+        8951107.5,
+        13094246.275
+      ],
+      "road_retained": [
+        399.0,
+        397.0,
+        400.0
+      ],
+      "road_negative_fpr": [
+        88.88888888888889,
+        62.5,
+        100.0
+      ],
+      "road_positive_recall": [
+        93.52402495925878,
+        92.05161934514265,
+        94.84807662879344
+      ],
+      "sidewalk_iou": [
+        48.34282313542561,
+        44.41975829372513,
+        52.55714813866502
+      ],
+      "sidewalk_alarms": [
+        10.0,
+        4.0,
+        17.0
+      ],
+      "sidewalk_tp": [
+        12126117.0,
+        11094284.7,
+        13197250.525
+      ],
+      "sidewalk_fp": [
+        1383297.0,
+        1186287.875,
+        1598631.45
+      ],
+      "sidewalk_retained": [
+        366.0,
+        355.0,
+        376.0
+      ],
+      "sidewalk_negative_fpr": [
+        47.61904761904762,
+        25.80414746543779,
+        69.56521739130434
+      ],
+      "sidewalk_positive_recall": [
+        66.27059204116217,
+        62.84935274112872,
+        69.6483756546859
+      ]
+    }
+  },
+  "delta": {
+    "removal-all": {
+      "macro_iou": [
+        -0.4494700074573217,
+        -0.7802990353592119,
+        -0.18133939206339997
+      ],
+      "alarms": [
+        -12.0,
+        -19.0,
+        -6.0
+      ],
+      "negative_fpr": [
+        -39.99999999999999,
+        -58.620689655172406,
+        -22.22222222222223
+      ],
+      "positive_recall": [
+        -3.3705576292084345,
+        -4.598596097948522,
+        -2.2713215918773115
+      ],
+      "retained": [
+        -48.0,
+        -61.0,
+        -36.0
+      ],
+      "tp": [
+        -287402.0,
+        -456672.625,
+        -149666.32500000004
+      ],
+      "fp": [
+        -128714.0,
+        -199639.35,
+        -70802.95
+      ],
+      "road_iou": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_alarms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_tp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_retained": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_negative_fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_positive_recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sidewalk_iou": [
+        -0.8989400149146434,
+        -1.5605980707184237,
+        -0.36267878412678645
+      ],
+      "sidewalk_alarms": [
+        -12.0,
+        -19.0,
+        -6.0
+      ],
+      "sidewalk_tp": [
+        -287402.0,
+        -456672.625,
+        -149666.32500000004
+      ],
+      "sidewalk_fp": [
+        -128714.0,
+        -199639.35,
+        -70802.95
+      ],
+      "sidewalk_retained": [
+        -48.0,
+        -61.0,
+        -36.0
+      ],
+      "sidewalk_negative_fpr": [
+        -57.142857142857146,
+        -78.26086956521739,
+        -35.0
+      ],
+      "sidewalk_positive_recall": [
+        -6.847834761188665,
+        -9.333059676037568,
+        -4.615880104046065
+      ],
+      "road_tp_effect": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp_effect": [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "sidewalk_tp_effect": [
+        -1.1480496374221631,
+        -1.836903858941865,
+        -0.5899711099601653
+      ],
+      "sidewalk_fp_effect": [
+        0.24910962250752614,
+        0.1317962384911032,
+        0.4036985475993504
+      ]
+    },
+    "removal-area": {
+      "macro_iou": [
+        -0.44260394625742805,
+        -0.7719431069562136,
+        -0.173656755567901
+      ],
+      "alarms": [
+        -9.0,
+        -15.0,
+        -4.0
+      ],
+      "negative_fpr": [
+        -29.999999999999993,
+        -47.37171052631579,
+        -14.277408637873867
+      ],
+      "positive_recall": [
+        -2.9111295344604713,
+        -4.070011895909979,
+        -1.887469217638289
+      ],
+      "retained": [
+        -39.0,
+        -51.0,
+        -28.0
+      ],
+      "tp": [
+        -281225.0,
+        -449535.775,
+        -142941.35
+      ],
+      "fp": [
+        -123095.0,
+        -194733.075,
+        -65166.675
+      ],
+      "road_iou": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_alarms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_tp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_retained": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_negative_fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_positive_recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sidewalk_iou": [
+        -0.885207892514849,
+        -1.5438862139124274,
+        -0.3473135111357814
+      ],
+      "sidewalk_alarms": [
+        -9.0,
+        -15.0,
+        -4.0
+      ],
+      "sidewalk_tp": [
+        -281225.0,
+        -449535.775,
+        -142941.35
+      ],
+      "sidewalk_fp": [
+        -123095.0,
+        -194733.075,
+        -65166.675
+      ],
+      "sidewalk_retained": [
+        -39.0,
+        -51.0,
+        -28.0
+      ],
+      "sidewalk_negative_fpr": [
+        -42.857142857142854,
+        -64.28571428571429,
+        -21.42857142857143
+      ],
+      "sidewalk_positive_recall": [
+        -5.914432035711243,
+        -8.251689994557697,
+        -3.8436940060111007
+      ],
+      "road_tp_effect": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp_effect": [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "sidewalk_tp_effect": [
+        -1.1233751305977266,
+        -1.807686662680526,
+        -0.5683186224756784
+      ],
+      "sidewalk_fp_effect": [
+        0.2381672380828819,
+        0.12178614760890587,
+        0.3924799517038129
+      ]
+    },
+    "removal-geometry": {
+      "macro_iou": [
+        -0.36708104038264366,
+        -0.6852136173724557,
+        -0.10146870561742145
+      ],
+      "alarms": [
+        -3.0,
+        -7.0,
+        0.0
+      ],
+      "negative_fpr": [
+        -10.0,
+        -22.22222222222222,
+        0.0
+      ],
+      "positive_recall": [
+        -1.7304370920797112,
+        -2.672723929092741,
+        -0.9070380755064492
+      ],
+      "retained": [
+        -17.0,
+        -26.0,
+        -9.0
+      ],
+      "tp": [
+        -220217.0,
+        -389110.3,
+        -83395.70000000001
+      ],
+      "fp": [
+        -75442.0,
+        -138426.775,
+        -26774.52500000001
+      ],
+      "road_iou": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_alarms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_tp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_retained": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_negative_fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_positive_recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sidewalk_iou": [
+        -0.7341620807652873,
+        -1.3704272347449185,
+        -0.2029374112348429
+      ],
+      "sidewalk_alarms": [
+        -3.0,
+        -7.0,
+        0.0
+      ],
+      "sidewalk_tp": [
+        -220217.0,
+        -389110.3,
+        -83395.70000000001
+      ],
+      "sidewalk_fp": [
+        -75442.0,
+        -138426.775,
+        -26774.52500000001
+      ],
+      "sidewalk_retained": [
+        -17.0,
+        -26.0,
+        -9.0
+      ],
+      "sidewalk_negative_fpr": [
+        -14.285714285714285,
+        -31.25,
+        0.0
+      ],
+      "sidewalk_positive_recall": [
+        -3.5156637490801756,
+        -5.421564209179833,
+        -1.8408170110928814
+      ],
+      "road_tp_effect": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp_effect": [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "sidewalk_tp_effect": [
+        -0.8796739306065946,
+        -1.5515209099250877,
+        -0.3306462542511355
+      ],
+      "sidewalk_fp_effect": [
+        0.145511849841311,
+        0.05029617971007043,
+        0.278358278054719
+      ]
+    },
+    "removal-full": {
+      "macro_iou": [
+        -0.413725271159592,
+        -0.7324891075170212,
+        -0.15171070609093928
+      ],
+      "alarms": [
+        -2.0,
+        -5.0,
+        0.0
+      ],
+      "negative_fpr": [
+        -6.666666666666664,
+        -17.142857142857146,
+        0.0
+      ],
+      "positive_recall": [
+        -1.763511928786201,
+        -2.683285576556376,
+        -0.9568532397338232
+      ],
+      "retained": [
+        -20.0,
+        -29.0,
+        -12.0
+      ],
+      "tp": [
+        -243586.0,
+        -410307.75,
+        -108132.95000000006
+      ],
+      "fp": [
+        -75328.0,
+        -138675.5,
+        -26989.450000000008
+      ],
+      "road_iou": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_alarms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_tp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_retained": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_negative_fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_positive_recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sidewalk_iou": [
+        -0.8274505423191769,
+        -1.4649782150340491,
+        -0.3034214121818855
+      ],
+      "sidewalk_alarms": [
+        -2.0,
+        -5.0,
+        0.0
+      ],
+      "sidewalk_tp": [
+        -243586.0,
+        -410307.75,
+        -108132.95000000006
+      ],
+      "sidewalk_fp": [
+        -75328.0,
+        -138675.5,
+        -26989.450000000008
+      ],
+      "sidewalk_retained": [
+        -20.0,
+        -29.0,
+        -12.0
+      ],
+      "sidewalk_negative_fpr": [
+        -9.523809523809526,
+        -24.0,
+        0.0
+      ],
+      "sidewalk_positive_recall": [
+        -3.582860646874323,
+        -5.451762046993662,
+        -1.9393487457699525
+      ],
+      "road_tp_effect": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp_effect": [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "sidewalk_tp_effect": [
+        -0.973023218283502,
+        -1.6416452555774546,
+        -0.42695857470152565
+      ],
+      "sidewalk_fp_effect": [
+        0.1455726759643272,
+        0.0510196317183151,
+        0.278017295234405
+      ]
+    },
+    "removal-only": {
+      "macro_iou": [
+        -0.395878476331049,
+        -0.7218077987000017,
+        -0.12859733819954128
+      ],
+      "alarms": [
+        -2.0,
+        -6.0,
+        2.0
+      ],
+      "negative_fpr": [
+        -6.666666666666664,
+        -20.000000000000007,
+        5.555555555555557
+      ],
+      "positive_recall": [
+        -1.392029389921106,
+        -2.349526721036,
+        -0.5201340382279103
+      ],
+      "retained": [
+        -15.0,
+        -25.0,
+        -6.0
+      ],
+      "tp": [
+        -222214.0,
+        -390687.25,
+        -85203.40000000001
+      ],
+      "fp": [
+        -49658.0,
+        -122521.575,
+        14753.824999999973
+      ],
+      "road_iou": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_alarms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_tp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_retained": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_negative_fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_positive_recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sidewalk_iou": [
+        -0.791756952662098,
+        -1.4436155974000102,
+        -0.2571946763990829
+      ],
+      "sidewalk_alarms": [
+        -2.0,
+        -6.0,
+        2.0
+      ],
+      "sidewalk_tp": [
+        -222214.0,
+        -390687.25,
+        -85203.40000000001
+      ],
+      "sidewalk_fp": [
+        -49658.0,
+        -122521.575,
+        14753.824999999973
+      ],
+      "sidewalk_retained": [
+        -15.0,
+        -25.0,
+        -6.0
+      ],
+      "sidewalk_negative_fpr": [
+        -9.523809523809526,
+        -28.571428571428573,
+        8.333333333333336
+      ],
+      "sidewalk_positive_recall": [
+        -2.8281335890217605,
+        -4.776918822326329,
+        -1.0565169795899636
+      ],
+      "road_tp_effect": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp_effect": [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "sidewalk_tp_effect": [
+        -0.8876511023936109,
+        -1.5647057914520757,
+        -0.3386312388541479
+      ],
+      "sidewalk_fp_effect": [
+        0.09589414973151304,
+        -0.028113370913560563,
+        0.2429058667552066
+      ]
+    },
+    "geometry-all": {
+      "macro_iou": [
+        -0.08238896707467802,
+        -0.17187373058142333,
+        -0.00965786018040796
+      ],
+      "alarms": [
+        -9.0,
+        -15.0,
+        -4.0
+      ],
+      "negative_fpr": [
+        -29.999999999999993,
+        -48.0,
+        -14.285714285714278
+      ],
+      "positive_recall": [
+        -1.6401205371287233,
+        -2.4983115193858962,
+        -0.8972014351079837
+      ],
+      "retained": [
+        -31.0,
+        -42.0,
+        -21.0
+      ],
+      "tp": [
+        -67185.0,
+        -111070.8,
+        -31043.650000000005
+      ],
+      "fp": [
+        -53272.0,
+        -88512.475,
+        -26082.450000000008
+      ],
+      "road_iou": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_alarms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_tp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_retained": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_negative_fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_positive_recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sidewalk_iou": [
+        -0.16477793414935604,
+        -0.34374746116285326,
+        -0.019315720360829954
+      ],
+      "sidewalk_alarms": [
+        -9.0,
+        -15.0,
+        -4.0
+      ],
+      "sidewalk_tp": [
+        -67185.0,
+        -111070.8,
+        -31043.650000000005
+      ],
+      "sidewalk_fp": [
+        -53272.0,
+        -88512.475,
+        -26082.450000000008
+      ],
+      "sidewalk_retained": [
+        -31.0,
+        -42.0,
+        -21.0
+      ],
+      "sidewalk_negative_fpr": [
+        -42.85714285714286,
+        -64.70588235294117,
+        -21.73913043478261
+      ],
+      "sidewalk_positive_recall": [
+        -3.332171012108489,
+        -5.076707328702469,
+        -1.8241740773487007
+      ],
+      "road_tp_effect": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "road_fp_effect": [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "sidewalk_tp_effect": [
+        -0.2675693626329319,
+        -0.45226878735721765,
+        -0.12122811301242116
+      ],
+      "sidewalk_fp_effect": [
+        0.1027914284835785,
+        0.048544973826961706,
+        0.1753727905272908
+      ]
+    }
+  },
+  "changes": {
+    "removal-all": {
+      "masks_added": [
+        0,
+        0
+      ],
+      "masks_removed": [
+        0,
+        48
+      ],
+      "alarms_added": [
+        0,
+        0
+      ],
+      "alarms_removed": [
+        0,
+        12
+      ],
+      "added": {
+        "positives": [
+          0,
+          0
+        ],
+        "tp": [
+          0,
+          0
+        ],
+        "fp_positive": [
+          0,
+          0
+        ],
+        "fp_negative": [
+          0,
+          0
+        ]
+      },
+      "removed": {
+        "positives": [
+          0,
+          36
+        ],
+        "tp": [
+          0,
+          287402
+        ],
+        "fp_positive": [
+          0,
+          62409
+        ],
+        "fp_negative": [
+          0,
+          66305
+        ]
+      }
+    },
+    "removal-area": {
+      "masks_added": [
+        0,
+        1
+      ],
+      "masks_removed": [
+        0,
+        40
+      ],
+      "alarms_added": [
+        0,
+        0
+      ],
+      "alarms_removed": [
+        0,
+        9
+      ],
+      "added": {
+        "positives": [
+          0,
+          1
+        ],
+        "tp": [
+          0,
+          1040
+        ],
+        "fp_positive": [
+          0,
+          1017
+        ],
+        "fp_negative": [
+          0,
+          0
+        ]
+      },
+      "removed": {
+        "positives": [
+          0,
+          31
+        ],
+        "tp": [
+          0,
+          282265
+        ],
+        "fp_positive": [
+          0,
+          60213
+        ],
+        "fp_negative": [
+          0,
+          63899
+        ]
+      }
+    },
+    "removal-geometry": {
+      "masks_added": [
+        0,
+        2
+      ],
+      "masks_removed": [
+        0,
+        19
+      ],
+      "alarms_added": [
+        0,
+        0
+      ],
+      "alarms_removed": [
+        0,
+        3
+      ],
+      "added": {
+        "positives": [
+          0,
+          2
+        ],
+        "tp": [
+          0,
+          11167
+        ],
+        "fp_positive": [
+          0,
+          1226
+        ],
+        "fp_negative": [
+          0,
+          0
+        ]
+      },
+      "removed": {
+        "positives": [
+          0,
+          16
+        ],
+        "tp": [
+          0,
+          231384
+        ],
+        "fp_positive": [
+          0,
+          38767
+        ],
+        "fp_negative": [
+          0,
+          37901
+        ]
+      }
+    },
+    "removal-full": {
+      "masks_added": [
+        0,
+        0
+      ],
+      "masks_removed": [
+        0,
+        20
+      ],
+      "alarms_added": [
+        0,
+        0
+      ],
+      "alarms_removed": [
+        0,
+        2
+      ],
+      "added": {
+        "positives": [
+          0,
+          0
+        ],
+        "tp": [
+          0,
+          0
+        ],
+        "fp_positive": [
+          0,
+          0
+        ],
+        "fp_negative": [
+          0,
+          0
+        ]
+      },
+      "removed": {
+        "positives": [
+          0,
+          18
+        ],
+        "tp": [
+          0,
+          243586
+        ],
+        "fp_positive": [
+          0,
+          42359
+        ],
+        "fp_negative": [
+          0,
+          32969
+        ]
+      }
+    },
+    "removal-only": {
+      "masks_added": [
+        0,
+        5
+      ],
+      "masks_removed": [
+        0,
+        20
+      ],
+      "alarms_added": [
+        0,
+        1
+      ],
+      "alarms_removed": [
+        0,
+        3
+      ],
+      "added": {
+        "positives": [
+          0,
+          4
+        ],
+        "tp": [
+          0,
+          21133
+        ],
+        "fp_positive": [
+          0,
+          18190
+        ],
+        "fp_negative": [
+          0,
+          11269
+        ]
+      },
+      "removed": {
+        "positives": [
+          0,
+          17
+        ],
+        "tp": [
+          0,
+          243347
+        ],
+        "fp_positive": [
+          0,
+          44285
+        ],
+        "fp_negative": [
+          0,
+          34832
+        ]
+      }
+    },
+    "geometry-all": {
+      "masks_added": [
+        0,
+        0
+      ],
+      "masks_removed": [
+        0,
+        31
+      ],
+      "alarms_added": [
+        0,
+        0
+      ],
+      "alarms_removed": [
+        0,
+        9
+      ],
+      "added": {
+        "positives": [
+          0,
+          0
+        ],
+        "tp": [
+          0,
+          0
+        ],
+        "fp_positive": [
+          0,
+          0
+        ],
+        "fp_negative": [
+          0,
+          0
+        ]
+      },
+      "removed": {
+        "positives": [
+          0,
+          22
+        ],
+        "tp": [
+          0,
+          67185
+        ],
+        "fp_positive": [
+          0,
+          24868
+        ],
+        "fp_negative": [
+          0,
+          28404
+        ]
+      }
+    }
+  },
+  "design": "82af8ec9939433d211042bced387dda4def80589b4b2f5d912e7656b82406094",
+  "code": "9a412148f8bc7cd20bdc31e6b3015ea7a64bc7c6e94bda0b32b686dc20a9d85d",
+  "paired": "69a58b5e385c70254cb724f19dacce230076d5c508055d575493c296a1f34978",
+  "frozen": "3749dfebe8e0046bd6acec7a6a4794665eb87120cb4a358546c915091949a008",
+  "d18": "e5bb2682f73adc808d737fee4b6a740dd7be0927e01eb51cb615055fe19298b9",
+  "source": "4052d466ff545c4b1813f30f83b8fb3c03495803d1a3647bbaf31e944ee1a94f",
+  "prior_support": "1dd5f48530ec77d950ad3e4ecf74701cbe8e396911f92aba77a5aa3b46764abb",
+  "sources": {
+    "round13_wild": "5e5657c508576256a1cbebd7675f965b02a356febd53d18a8e1bfc4dbd016e15",
+    "round13_wild_score": "ff6e0066f75589f161e410ec1dc817ffd061d55c858b87a1b3d57c611f37830e",
+    "round18_i1_clip": "cfb88046ebc539e4e8eedcb75436caa4b9379b73a6152b3afd0b4e74adcc3a47",
+    "round19_i1_domain": "6030a471b911cc4be8f128d2cdaee729c50b8adb2037c5c77478cfc6200cf546",
+    "round20_wild_extract": "fa4f99f08d7dced7e321715d006852ecf1b2e674e1f538aee4c756f8e41c78f4",
+    "round20_wild_predict": "ac390cacad9f9ac69780239405033312e8987f8d2027da4bba88e78328d11328"
+  },
+  "seed": 1234,
+  "draws": 10000,
+  "primary": "Removal minus geometry in percentage points of two-class mask macro IoU. Sum gated TP and FP and all annotated positives over images per class, then average the two class IoUs equally. A positive point difference describes direction only. Report the paired 95 percent interval. Always compare both to all, the ungated d18 control.",
+  "images": 400,
+  "classes": [
+    "road",
+    "sidewalk"
+  ],
+  "gate_order": [
+    "all",
+    "area",
+    "geometry",
+    "removal",
+    "full",
+    "only"
+  ],
+  "gates_shape": [
+    6,
+    400,
+    11
+  ],
+  "gates_hex": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0fd1ff3f46e0bb1e93f87e4f89fc2f45f4fc1fa3f45fcbf17e2fc5edfd17d3f65e4bf1790f45fdff1ff3f47e03c9792ee7ecfdb7a3f87f0fe97a3f47e4ff1fb3f47f0fe1fa3f07e0fc1fe2f01e8bc9fe3f05ecbc1792f45e0bc0782f85e03c97c3f07f8fc9f83f87e0fd9793f05e0fc9783f25e8bd1ea2f07e8ff1f83f07e8fe17f7f25f0fc9f83f45f89f9783f65e0de9f92ff5e4bc9794fe1e8bf97b0f61e43c07b0f07e03e97a3f05e0bc979af25e5bc17f3f21f4bcdfb3f47fcbd17b2f05e0bc17e3f65e4bc1782f05e5fc97a3f25e0bd1793f65e0fc9797fa5a0bf9ff2fa7e8ff97f2f05a8bc1f92f65e0bd1fa2f0dfcb41782f85f0ff1f82fc7e8bf1fc2f05e0ff1fe2f85e4bf1fd3f05f8fc16a3f25e0fd1782f25e0bc97d3f01e0bc9792f05e8bc1f82f05e43c1780f25e0bd1fb2f27e0de17b7f05ecfc07e3fc5e83c1b83f07f8bc0783e27fcfd9fa3f07e0be1fa3f27e8fc1fa3f05e4bf9f83f85f4fc9fc2fc5f8bc9f82f47e4bc17d2f65e8b49f93f27e4bd17f2f67f4fc9fe2f05e0bd1fe2f07e43c1f83f47e0fe9f82fc5ecbf1fa3f27f8fc9fa3dc7fcfc97b3f25e43c97f3f87e8fc1fa3f67ecfe9fb3f05ecfd1f92f87e0fc0782fc5e5bc17f3f47e0fd9f92f2fecfc17d3f25e4bc8792f25e4bdb7b3f25e4bc17b2f25e8bc1fc3f65ecbc9797fe7f4fe1f82fc5f8bf9792f47e0fd9fb3fa7f8fd1fb2f67f8ff97c3f45e0bc17b3f05e8ff1e82f65e8bc07a2e87e8ff9ba2f27e0fcb783f67e4bd9703f07f4fd9fb3f67e4bd9e93fa7e6fc9fd2f67f5fc9fb7f65fcff97f3fe5edfd97f3f6de6bf9796f27fdff9ffff67e4bc9f97fe7edfdb7b3fa7f4fe9fa3f67f4ff9f97f67f4fe9f93f27e4fc9ff2f21e5bcbfb3f25e5bc9792f25e4bc8792f25e4bc97d3f27fcfcff93fa7e5fc9793f27e4fcbf93f27e4f49e92f27ecf79f93f27e4fe9fb7f3fb0fc9f93d6ffcbcbf93f67e4dc9f92f75e4bc9794f65ecbdbfb0f65e4b49792f27e43c97b3f25e4bcbf9ef25e4bc97f3f25e4bcdf93f67e4bd9fb2f27a4bc97f7f2de4bc9f92f25e5fc9fb3f25e4bd9f93f67e4fcb797fa7a4ff9fbffafecfc97b2d2dacfc9f96f65e4bdbeb2f2dfcb49792fa7e4fd9f93f6fe4ff9ed3f25e4f79ff2d27a6bfff9bd25fcfc9eb3f25e5fd9792f2fe4bc97d7f25e4bc9792f2dedfc9f92f25e5bc9790f25e4fd9fb3f27e4de97b7f27ecfc87b3fe7ecbc9f93f27f4fc9793f27edfd9fb3f27e4fc9fb3f2fedfc9eb3f25e6ffbf93f25f4fc9ff2fe7ecbc9f92f67e4bcb7d3f25ecb49f93f27e4b597d2f67e5fcbff2f27e4fd9ff6f27e4349f93f67e4febf92f67e5bfbfb3f27ecfc9fb3de7fcfc9fb3f2fe43c97b3f27ecfc9fb3f67ecfe9fb3f27e4fd9f96fa7e4fc9792f67e5fc97b7f67e5fc9f93f2fecfc97d3f2de4fcb793f25e4bdbfb3f2de4bc9793f25e4bc9e93f6fe4bcb797de7f4fe9f93de7b8bfb79ef67e4fd9f93fa7fcfd9fbbf27edff9f93f25e4fc97b3d25e4fc9e92f67e4fc9fb2fe7edfd9fb2f37e4fcb793f67e7bd9e93f2ff4fd9fb3f67e4b59e93fa7e6fc9fd2f67f5fc9fb7f65fcff97b3fe5edfd97f3f65e4bf9796f27fdff9ffff67e4bc9f97fe7edfdb7b3fa7f4fe9fa3f67e4ff9f97f67f4fe9fb3f27e4fc9ff2d29e5bcbfb3d35e5bc9792f25e4bc8792f35e4bc97dbf27fcfcff93fa7e5fc9793f27e4fcbf97f27e4f49e92f27ecf79f97f27e4fe9fb7f3fb0fc9fb3d6ffcfcbf93f65e4dc9f92f75e4bc9794f65ecbdbeb0f65e4b497b2f27e43c97b7f25e4bcbf9ef2de4bc97f3f25e4bcdf93f67ecbc9fb2f27a4bc97f7f2de4bc9f92f25e5fc9fb3f25e4bd9f93f67e5fcb79bf27a4ff9fbff6fecfc97b2d2dacbc9f96f65e4bdbeb2f2dfcb49792da7a4fd9e93de7e4ff9ed3d25e4f79fb2d27a6b5ffbbd25bcf49eb3d25a5fd9792f2fe4bc97d7f25e4bc9792f2dedfc9f92f25e5bc9790f25e4fd9fb3f37e4de97b7f27e4fc87b3fe7ecb49f93f27fcfc9793d27edfd9fb3f27e4fc9fb3f3fedfcbeb3f25e6fd9f93f25f4fc9fd2fe7ecbc9f92f67e4bc97d3f25ecb49f93f27a4bc97d2f67e5fcbff2f27e4fd9fb6f27e4349f93f67e4febf92f67e5bfbfb3f2fecfc9fb3de7fcfc9f93f2fe43c9793fa7e4fc9fb3f67ecfe9fb3f27e4fd9f9efa7e4fc9792f67e5fc96b7f67e5fcbf93f2fecfc97d3f2de4bcbf93f25e4bdbfb3f25e4bc9793f25e4bc9e93f67ecbc9797de7f5fe9f93de5b0bfb79ef67e4fd9f93fa7ecfc9fbbf27edfe9f97f25e4fc97b3d25e4fd9f92f65e4fc9fb2fa7edfd9fb2d37e4fcb793f2fe5bd9e93f2ff4fd9fb3f67e4b59e93fa7e6fc9fd2f67f5fc9fb7f65fcff97f3fe5edfd97f7f6de6bf9796f27fdff9ffff67e4bc9f97fe7edfdb7b3fa7f4fe9fa3f67f4ff9f97f67f4fe9f93f27e4fc9ff2f29e5bcbfb3f25e5bc9792f25e4bc8792f35e4bc97d3f27fcfcff93fa7e5fc9793f27e4fcbf93f27e4f59e92f27ecf79f97f27e4fe9fb7f3fb0fc9f93d6ffcbcbf93f67e4dc9f92f75e4bc9796f65ecbdbfb0f65e4b49792f27e43c97b3f25e4bcbf9ef25e5bc97f3f25e4bcdf93f67e4bc9fb2f27a4bc9ff7f2de4bc9f92f25e5fc9fb3f25e4bd9f93f67e5fcb797fa7a4ff9fbffafecfc97b2d2dacfc9f96f65e4bdbfb2f2dfcb49792f37e4fd9f92f6fe4ff9ed3d25e4f69ff2d27a6bfff9bd25fcfc9eb3f25e5fd9792f2fe4bc97d7f25e4bc9792f2dedfc9f92f25e5bc9790f25e4fd9fb3f37e4de97b7f27ecfc87b3fe7ecbc9f93f27fcfc9793f27edfd9fb3f27e4fc9fb3f2fedfc9eb3f25e6ffbf93f25f4fc9ff2fe7edbc9f92f67e4bcb7d7f25ecb49f93f27e4bd97f2f67e5fcbff2f27e4fd9ff6f27e4349f93f67e4febf92f67e5bfbfb3f27ecfc9fb3de7fcfc9fb3f2fe43c97b3f27ecfc9fb3f67ecfe9fb3f27e4fd9f96fa7e4fcb792f67e5fc97b7f67e5fc9f93f2fecfc97d3f2de4fcb793f25e4bdbfb3f2de4bc9793f25e4bc9f93f6fe4bcb797fe7f4fe9f97de5b8bfb79ef67e4fd9f93fa7fcfd9fbbf27edff9f93f25e4fc97b3d25e4fc9f92f67e4fc9fb2fe7edfd9fb2f37e4fcb793f2fe7bd9e97f2ff4fd9fb3f67e4b59e93fa7e6fc9fd2f67f5f49fb7f65fcff97f3fe5edfd97f3f6de4bf9f96f25fdff9ffff67e4bc9f97fe7edfdb7b3fa7f4ff9fa3f67f4ff9f97f67f4fe9f93f27e4fc9ff2f29e4bcbff3f35a5bc9792f65e4bc8792f35e4bc9793d27fcfcff93fa7e5fc9793f27e4fcbf93f27e4f59e96f27ecff9f93f27ecfe9fb7f3fb0fc9f93d6ffcfcbf93f67e4dc9f92f75e4bc9796f65ecbdbfb0f65e4b497b2f27e43c97b3f25e4bcbf9ef2de5bc97f3f25e4bcdf93f67ecbc9fb2f27a4bc9ff7f2de4bc9f92f25e5fc9fb3f2de4bd9f93f67e5fcb797fa7a4ff9fbffafecfe97b2d2dacbc9f96f65e4bdbfb2f2dfcb49792f27edfd9e92f6fe4ff9ed3d25e4f69ff2d07a7bfffdbd25fcfc9eb3f25e5fd9792f2fe4bc97d7f25e4bc9792f2dedfc9f92f25e5bc9790f25e4bd9fb3f37e4de97b7f27ecfc87b3fe7ecbc9f93f27fcfc9793f27edfd9fb3f27e4fc9fb3f2fedfcbe93f25e6ffbf93f25f4fc9fd2fe7ecbc9f92f67e4bcb7d7f25ecb49f93f27e4b497f6f67e5fcbff2f27e4fd9fb6f27e43c9f93f67e4febf93f6fedbfbfb3f27ecfc9fb3de7fcfc9fb3f2fe43c97b3fa7e4fc9fb3f67ecfe9fb7f27ecfd9f96fa7e4fcb792f67e5fc97b7f67e5fc9f93f2fecfc96d3f2de4fcb797f25e4bdbfb3f25e4bc9793f25e4bc9f93f6decbcb797de7f4febf93de7b8bfb796f67ecfd9f93fa7ecfd9fbbf27edff9f97f25e4fc97b3d05e4fc9f92f67e4fc9fb6fe7edfd9fb2f37e4fcb793f27e7bdbe97f2f",
+  "format": "Point, lower and upper 95% paired percentiles. IoU and rates in percent; differences in percentage points. Masks counted on valid pixels only. Query order road, sidewalk."
+}
