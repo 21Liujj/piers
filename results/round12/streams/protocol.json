@@ -1,0 +1,1030 @@
+{
+  "arms": [
+    "fp18",
+    "ring10",
+    "index10"
+  ],
+  "rows": [
+    {
+      "key": "densepass_100",
+      "group": "densepass_100",
+      "rgb": "4360ed7c6f42119f9c3817f65d46865afce5461ef3762861eb59b9c2acc9715d",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/100_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "42e2c50ebcaa34906826389966d43924fa02faea1d7c6c8b8f861423f8f8f01b"
+    },
+    {
+      "key": "densepass_101",
+      "group": "densepass_101",
+      "rgb": "638bef799aa4222f9f9a6bbaee39c39b39414ca62c17c366313064870683532b",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/101_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "55ceeddd8e188e34f684b4647a5a59702320129015ebf89f45a109ff6b7f1971"
+    },
+    {
+      "key": "densepass_102",
+      "group": "densepass_102",
+      "rgb": "b876777bfc4f92a744598d8805db8bd51799b65eafe8ad69cbe8f143d384df6c",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/102_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "b596615be25852fee0273d00df0cfb8bf0c4f078d20b2b64799e14b5d427b42e"
+    },
+    {
+      "key": "densepass_103",
+      "group": "densepass_103",
+      "rgb": "ccb8786830d082ba4d52bc51ce85c6ef1527440fb945d9c2c4d236a9b2353271",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/103_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "bd3cadb9c9b9bc02e10942700e05e43fb891ddd71fed5fdafa51860a8573a4df"
+    },
+    {
+      "key": "densepass_104",
+      "group": "densepass_104",
+      "rgb": "e962951242bd2870e4bf910fd9936e703954e96a24360de9b26d4bbdf75a22fc",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/104_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "0d00ab257cb8d8b2d3daefd4614a5fa869b659ef8b57092fd9153f1669413736"
+    },
+    {
+      "key": "densepass_105",
+      "group": "densepass_105",
+      "rgb": "a6d52300dccad292679c51196cb43a29f47660c1e7af090640233b4d6d12b5ba",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/105_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "d346c45485a3655c2d76935c9b1d8d5f5614f1ef0607ed4b0eb7e5eea9fa69f4"
+    },
+    {
+      "key": "densepass_106",
+      "group": "densepass_106",
+      "rgb": "d15eb8e50505f6b7495e82f5ae6f1b22e36b18bce1abe7a9c211f33905bd159a",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/106_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "fd56ac925c81dc96a9fe57231acba07bf9285ee8dffb84c496e4651ac8ab5399"
+    },
+    {
+      "key": "densepass_107",
+      "group": "densepass_107",
+      "rgb": "2b182b9635bfccdeffd7243228ff6d9d00465f27240d08c91ca6f5a2298c6a69",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/107_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "1a6d7468f7deaae701167323c53a7e54840c61c5588de17b52142fc53cb575b6"
+    },
+    {
+      "key": "densepass_108",
+      "group": "densepass_108",
+      "rgb": "2c44e331bdaf24fcd801eda78bb0b5b3626fa7913a06678b9ad684ce00fc3708",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/108_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "97120defb51837caefe8bc4211587119ed5fa8f0ca96037ba3c817a0ecec7ba9"
+    },
+    {
+      "key": "densepass_109",
+      "group": "densepass_109",
+      "rgb": "8cadb8391c039433bbca842a96f4db5d062fc43beded0c3a1ee78f18df2ac933",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/109_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "56d913ce188fbcc6fa9ba560d5abbd4d01e084e979167167f4ef41593cdec4db"
+    },
+    {
+      "key": "densepass_10",
+      "group": "densepass_10",
+      "rgb": "bb3338a1262ffa63cd2d765553d7211d95c9c9937cbf099ecaf604996802eb02",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/10_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "a893afab1cda7e92fdc8d16d2ccb0d753f86435b13e2afd5232945637705c880"
+    },
+    {
+      "key": "densepass_110",
+      "group": "densepass_110",
+      "rgb": "81010e96483f63cdadee20359863a06825caf6c299e61882a5882ea7cba8d341",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/110_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "f017c470d2065f2763192f05c939aa6bfc3835b25ca69b3ddae7050a5559b653"
+    },
+    {
+      "key": "densepass_111",
+      "group": "densepass_111",
+      "rgb": "7b79c76a5f0ddaaa407acb79f742a96bb6f8309a77faa585f93c9f674161e732",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/111_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "5ffea0f9972b9efafcbd6dd3db3c2371645248d44f29616c0ea95fd3ab38e83d"
+    },
+    {
+      "key": "densepass_112",
+      "group": "densepass_112",
+      "rgb": "0dfff7167beb73d7ee4d9b2dde9850ffb4e90b90575186270bb761915c9cb738",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/112_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "dd79690de883a73b167e89c6b81a1a0dce167bd1c4edbe1a87a91dc0a7b34cba"
+    },
+    {
+      "key": "densepass_113",
+      "group": "densepass_113",
+      "rgb": "57af7fa7b24757b04c2929105a6ef0295401ebecd8c839914bb84c7d6a325585",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/113_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "f0882ce9bc407eabb70de90d7c42de1966cc2a5a188939154f9065f1f4975d71"
+    },
+    {
+      "key": "densepass_114",
+      "group": "densepass_114",
+      "rgb": "336e8851cac13f7fdd44115579d2aa9d31f097be039d7f4d81e83ab5fbdab1e9",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/114_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "e30756314749c30b24e522b4ddcc48908abcfbd1237a9f4f0385d0cf6c6bb1e4"
+    },
+    {
+      "key": "densepass_115",
+      "group": "densepass_115",
+      "rgb": "a087b491255fc218c08691d448ccc87b95e4486c95ba98f792daf9420ad4f3b5",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/115_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "da43655410f3f58c7c0984687cd4a60ed8358fc4e4a14acfa942de07b4d692bc"
+    },
+    {
+      "key": "densepass_116",
+      "group": "densepass_116",
+      "rgb": "5b58c5b3f84ad3cc332fc4382f7ee96b9eeb5477178d5f764ba258ae080e3117",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/116_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "f8aea0ebaf4ad4eaf55c9230dc9464cbfcb55384acf973d4a9916fee237d9cd0"
+    },
+    {
+      "key": "densepass_117",
+      "group": "densepass_117",
+      "rgb": "32f76036534b350b7f4efd91be02ac6f4ca3310f0a29f427c84b882b273571f9",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/117_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "6ecd6468a8fde782dc15d83df95f94665df11be5a55d5865638f9b65eaf942c5"
+    },
+    {
+      "key": "densepass_118",
+      "group": "densepass_118",
+      "rgb": "f754723534441e2770645cc14c1b68e80af5080eda48d8811e9df2a3f107174e",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/118_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "285e5c5b17a3c8a99d30c0da9efbbbc46a3e6c2fca3e64955feeb2403bd87f1d"
+    },
+    {
+      "key": "densepass_119",
+      "group": "densepass_119",
+      "rgb": "28972616599e97c3939220ce59c4c78760a572cc62b3e9f73fdd3f60c6f9e10b",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/119_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "c64956e237e5cf94373b8195b53bfc8f1674baebc0b63e2b45e8e114a7cfcdd0"
+    },
+    {
+      "key": "densepass_11",
+      "group": "densepass_11",
+      "rgb": "a8e034ba2165034ffce0a8eeb0d126e23ec7e7978b5a30c5e8f78b9214c5048c",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/11_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "73f72ca6d6e74244fe5f9983bba5624737458a10c6270aec5902abc1f16665ac"
+    },
+    {
+      "key": "densepass_120",
+      "group": "densepass_120",
+      "rgb": "154c2d775b6c48b819950e7c66e9fe56a32bbfd297012a6513d8c5cfbd19ea64",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/120_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "c750f84a21573899899ea192f470764fdae8a8c3a3d47558817b840b117b2a06"
+    },
+    {
+      "key": "densepass_121",
+      "group": "densepass_121",
+      "rgb": "568b5e5106a6778b98ed3ba1edb669b3170e000a3620db9a4c0035012cff731e",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/121_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "1fae9da481dc37e313b031e3056b0f0c0a8703c403c34ca484224c0a35092ab5"
+    },
+    {
+      "key": "densepass_122",
+      "group": "densepass_122",
+      "rgb": "d2b5399cb2da2ff68c3d063540e7126be5c9f38f5a2957f852c74e5e9d44cc4c",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/122_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "3cfbfe79a16df084a16c49663824c47a48fd6542625e461884e19a05e2b405ae"
+    },
+    {
+      "key": "densepass_123",
+      "group": "densepass_123",
+      "rgb": "5bfc62d0482828111b30e32cef43a92e13e1087d9786ef2032e14d85e9bf39e5",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/123_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "3affe7ccda85fe117d0ba4a15580f9fafb0e6ea842708281a43f4b2cad043270"
+    },
+    {
+      "key": "densepass_124",
+      "group": "densepass_124",
+      "rgb": "456e1141fe4a7e62db5d6300b269c8e4959c50eb2476a6b02d17156473eef470",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/124_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "c4460eabd62a10f40021e37c7627ee4bb720077842405172c33da9fcc4147fe6"
+    },
+    {
+      "key": "densepass_125",
+      "group": "densepass_125",
+      "rgb": "d4893eff5c63fdbfe26822f88bea4b0ef9919eaa787ea8e7d31e0f7fa13535c6",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/125_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "b58205b37c581d065182ee0d59c767a62260881bd072e18e532fce13dbfd900e"
+    },
+    {
+      "key": "densepass_126",
+      "group": "densepass_126",
+      "rgb": "c1c63812214c1b771702c529c2df12c5675e9725456a522c25158c4db939d29c",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/126_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "14cf56cee5048e72cbfd23827eea468e6b5c09bd1dc5f95d53b905fbd0d1c665"
+    },
+    {
+      "key": "densepass_12",
+      "group": "densepass_12",
+      "rgb": "c19a3a511e617164a58183096e0c81cd796d49c3b7f1d0b8f604fcee9f2b06e0",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/12_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "23ece53b78544c10117ed8ea1359ce80791209f7f4bcceab05dcccfc64ace424"
+    },
+    {
+      "key": "densepass_147",
+      "group": "densepass_147",
+      "rgb": "1ad9443be190ba83318d0247571ceb7d5de9155972765479e6525593e1ef2673",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/147_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "47371972642da18cf026298ca5dfc3db2c95d0575e286b4fe5075276b58caa7e"
+    },
+    {
+      "key": "densepass_155",
+      "group": "densepass_155",
+      "rgb": "8bb2c58a86a6e8d2c28ad7f3555530fa2118aa28d1de7b564ac040818fc05c36",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/155_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "fde6b8891c740507a8d102fe7bd6ba31e10168cbf159485bb9fea8fc31fdb2fc"
+    },
+    {
+      "key": "densepass_161",
+      "group": "densepass_161",
+      "rgb": "c55c5a28267f54401353f7c310453baa7228e0765c045caeab575b357e4029d6",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/161_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "eafe3ed8238ecd78db96d540a241d465fe6e7bef804cedcd8cef993af88f5c4e"
+    },
+    {
+      "key": "densepass_162",
+      "group": "densepass_162",
+      "rgb": "c8a4b0333c0723ebe7943e097051add121bc4d3cd8066cfd3105d4b4917414ed",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/162_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "4cae47133248b1461f9be608d276f3fa93e6624a89ee8f2c21b2f1fcef98cc7c"
+    },
+    {
+      "key": "densepass_163",
+      "group": "densepass_163",
+      "rgb": "4bc4bea21f6699d22bc0f608c809c62290e1f85f49024d1be7cf909cc05a7104",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/163_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "2b3fc804e07065883e368bc480b1ad6970c71fedb558171c27a58da629cf6fe7"
+    },
+    {
+      "key": "densepass_170",
+      "group": "densepass_170",
+      "rgb": "551ab4660a7331b772c10a338c984cec5ee14eede374c4aa896c0bc714386d02",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/170_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "5d14308bdf0e8969c77124630e0536a6008ba4e41050d49f6b88ab0086f479a6"
+    },
+    {
+      "key": "densepass_183",
+      "group": "densepass_183",
+      "rgb": "4a5cebb3708e2a8fc56baa470f27e945e6bb6f10972d44a24ba4bd90f0e62892",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/183_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "1fccd2028f998c6d8b246da16b1103935815d30da8537214fffe4442ed1a4d69"
+    },
+    {
+      "key": "densepass_188",
+      "group": "densepass_188",
+      "rgb": "254c590fb2698b8b3ceebe7c9d06b629d4002cbf33b4523c170dd977e94582d5",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/188_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "81466731c8143b049961a82f0dde75d4ba0e4f4b1963dd8ff4921b087982f0b4"
+    },
+    {
+      "key": "densepass_196",
+      "group": "densepass_196",
+      "rgb": "f80ef3d1700f7003d91c3850ff22f262b221ee0c138e156de54360d61e58afe8",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/196_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "0b11f35d08c74f22fcfa1f862dbf405d1eff707cf3a386290ff3f17c9bcb14dc"
+    },
+    {
+      "key": "densepass_197",
+      "group": "densepass_197",
+      "rgb": "d6f0bf0fea587f9e737205c7efd90c2da1a0e82a18ebaa86625203342f0be6a5",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/197_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "de58ca88473bc56315425fc9e445cf9bdd55b891687f64fca2596ec808976865"
+    },
+    {
+      "key": "densepass_1",
+      "group": "densepass_1",
+      "rgb": "d90e5674a5cba45bcbfeea31cc06de910d6eab69decf0ba43dbbbaa043a44754",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/1_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "c5ab4192563bff6e408f48404df99b10f9c05d762d84b23947ae5ff3583add9f"
+    },
+    {
+      "key": "densepass_201",
+      "group": "densepass_201",
+      "rgb": "190cfd45ca8ac9c54f7cae175a9682893cd3193ea8fde49a9ba14b8bdc90e490",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/201_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "721d28c994ac4fff21416378943559a7fff4d452b3e4a776d6255b0711786cb9"
+    },
+    {
+      "key": "densepass_202",
+      "group": "densepass_202",
+      "rgb": "e8053c23a8d94b8c2f484339dbd12cb8a3325cf69739c895cd5d81f80dc1a16f",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/202_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "cd02ffd1f1b3cb61e70f154f23129ad170fac20bda098b5060278c4be081c000"
+    },
+    {
+      "key": "densepass_204",
+      "group": "densepass_204",
+      "rgb": "cbf2fe839422037426d895cc6edfb4c8bedd57ff11e1c5310ae6f23e7b55c616",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/204_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "8863cd444e7547e8f56fca57d578109a5f65697f28d2bb5b7e7f7bde672a320c"
+    },
+    {
+      "key": "densepass_210",
+      "group": "densepass_210",
+      "rgb": "2cf8db58f2eac3fd42ae47537f861c96cfcb5b57be4c05e676e0f396308123cb",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/210_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "2fd5cdfa1ccb018bd10f8a3669d9528312c4b16fef05ce842e10ed219a781bcc"
+    },
+    {
+      "key": "densepass_21",
+      "group": "densepass_21",
+      "rgb": "4a103fecb14f91af7ce22c3c745eeade94bb4f850fd12f105b029dd6a2af69af",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/21_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "8c65b616e68a36fa4a638c8cd2003c08e1a6e83d19555126fbcfe44be4ec2f77"
+    },
+    {
+      "key": "densepass_225",
+      "group": "densepass_225",
+      "rgb": "12e2b7c55a67d3d6d8e74648ccfb45876ba9276e233e9e4d817b3acbae04702f",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/225_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "d4c257a17013e3d1a3d8e92350829d1d11337e7581a97934609e81a96cee03f8"
+    },
+    {
+      "key": "densepass_226",
+      "group": "densepass_226",
+      "rgb": "0718cad9516e41f63225b2d335176f5deff94f9efb0cdbc641908d17d906b694",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/226_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "8b87955b4edaf1c6cc477d93e6a382b83d3058a42d4d40e24ea92d862a359bf0"
+    },
+    {
+      "key": "densepass_228",
+      "group": "densepass_228",
+      "rgb": "9b6b738d7b6154328c2f506e6051654b1ecfe7cdc8915691929ea0ec4f97d79d",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/228_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "4fcb601cac04aebde71081a89a5cab6bfa6797cb433e6a45bfb34f910bc69ffd"
+    },
+    {
+      "key": "densepass_22",
+      "group": "densepass_22",
+      "rgb": "9859e1422f3602fba7edea74b83e4f9de4d1ce097bb25979b683674e0e13d92d",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/22_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "551c22018cdd74b6eb142005cb25c436522ccd91cefa38a474fdbaf132aa4464"
+    },
+    {
+      "key": "densepass_231",
+      "group": "densepass_231",
+      "rgb": "3fcebc4a6ff9c1f3fada8eb849a647e1b33882b8c8b774551479b94154af8385",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/231_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "0923e552c48439a4d120e848826ba61b148c4edca94fe1228fdd6e3134d7f8d3"
+    },
+    {
+      "key": "densepass_246",
+      "group": "densepass_246",
+      "rgb": "a6339bf7412d6bb6bef9ac3dac85876d62ff73ddc91abdf184ab9f8c505ecbb0",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/246_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "0159bd6e7bbf2f7c85e48ac1d7322d86a3df405645c917f03c6c3842c62a7e0c"
+    },
+    {
+      "key": "densepass_247",
+      "group": "densepass_247",
+      "rgb": "629ab1f11317eba910ea3abb86bb715f0cdd44dea2dd492900f18197bdc34bef",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/247_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "a2c1f5905a8d93fb847df910072f8b6b88f9574f9d9f5ece95a13e66519b6b47"
+    },
+    {
+      "key": "densepass_24",
+      "group": "densepass_24",
+      "rgb": "9bbc6ba57ec3669d7d1aa9baf5911a40e0230a97cccf9e029bdcb019890f5949",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/24_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "e3d5d0648a88a6caabd01466e7d31c67e2a2e8e3c3c0b5eb781a7fbf077cece0"
+    },
+    {
+      "key": "densepass_252",
+      "group": "densepass_252",
+      "rgb": "9ba7f218bd2bb981411bc01cc2dc721850fef8be57dae8957e5c746c2b8a9330",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/252_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "c89728ab501060df50db19237ff74cb2c3ed08502acce0ab36d5fcd1b34c939a"
+    },
+    {
+      "key": "densepass_258",
+      "group": "densepass_258",
+      "rgb": "b9e3b8c66f5051eb65b9ecbbbee3c5c2e3e8e4021c51d8c99f936af9b27ee256",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/258_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "7fdfec5e50c9cd3b005038fd0292acc20fa8fe4631cfba2e672c69d58e4fd41a"
+    },
+    {
+      "key": "densepass_263",
+      "group": "densepass_263",
+      "rgb": "ddd4bc5d37955b6e34f8fd147b8723e2e819eb01683a22638b322e1e53a4a064",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/263_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "a0b506b1c980c312d6deddeaade480cf1a960f939e923af8aa0022d502a36c39"
+    },
+    {
+      "key": "densepass_265",
+      "group": "densepass_265",
+      "rgb": "863c1e865b49a3835a6ea816974bb8e8114f95c37e5ff9e6fd36204b601aec4d",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/265_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "145c13089f84fc09494afc057db014854e7937ea2ca25ee56bea5b91bb9ef843"
+    },
+    {
+      "key": "densepass_267",
+      "group": "densepass_267",
+      "rgb": "bd37c5990118c282d44b43b78f3795904bd2f8914fcafaa920da62aef08ceba0",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/267_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "4c558aaa1cb54be44c3a8803ffc4a7d1df759254f6ac2bc61e8cb06bbd2c59ae"
+    },
+    {
+      "key": "densepass_272",
+      "group": "densepass_272",
+      "rgb": "709f147b245b96c8a8362ec3cdcb8ae3b3cb4a4dc96eadb7a277bc74f34d37b5",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/272_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "8dc88b3779e0836abbcb32a103eba139b9e4363612ae06d87a84e5b737ac16a5"
+    },
+    {
+      "key": "densepass_281",
+      "group": "densepass_281",
+      "rgb": "c851547be5e9090b2636fcfb26b8f8f7220127e76e8c88a147b5d31b8bbe205e",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/281_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "6a0e995eccbddfd724d43a05687bab4cc184851cb2435cf659fde77f494ddca7"
+    },
+    {
+      "key": "densepass_286",
+      "group": "densepass_286",
+      "rgb": "b5b739513b1253e71afa9ad0a5dcca64b7bbf20d6e637de6a48d12451605d2ab",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/286_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "652c6fdd701452d0910094606413ce202f614166e6c575c1ae37d01dfeb8a7bf"
+    },
+    {
+      "key": "densepass_289",
+      "group": "densepass_289",
+      "rgb": "2d2dbd68fc5c08f1ea7378fad9f8c0da84472e6860762a6bef7890242a016782",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/289_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "d9ec0f578e88155915d402387119fb9c03639bf0064e7ae368ddb9e4e32ce7d3"
+    },
+    {
+      "key": "densepass_294",
+      "group": "densepass_294",
+      "rgb": "62288072f66793e5d7c131c896d33958cd021cc22aa4d910e9ce26614da0efd7",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/294_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "685056c34c684a21a62d9f8903e7d5ec29e95c170e954fe0807a9b74ec620de6"
+    },
+    {
+      "key": "densepass_305",
+      "group": "densepass_305",
+      "rgb": "cd703a3dfb478d3e03bf36f6bd4b2f1405e93355df30e0cab1daf3ed3e5c35fe",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/305_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "b218b5ad45aef54eb6d246ce05a23573294513886c5b4c2da41244b1a3da015f"
+    },
+    {
+      "key": "densepass_307",
+      "group": "densepass_307",
+      "rgb": "e9f59b9abdc4b7ce39643f8d63e96c204a5c2c892c93a02ceb1198eb282a921c",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/307_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "ae0d800143fa620eafdc8b23ef2ee1d97a10501bf92c110f566ed4b3908e28c8"
+    },
+    {
+      "key": "densepass_309",
+      "group": "densepass_309",
+      "rgb": "93dcbf74c8658a6bd5b0d29115c5d2a036bac06af8f2736f54219879986dd171",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/309_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "322f171ef54aa2075ec124ee3a83aa857351e9a6d010cabd5c2301633c7e224a"
+    },
+    {
+      "key": "densepass_319",
+      "group": "densepass_319",
+      "rgb": "c5b4288de475dacf5c924f9a54b0df24116e52b7d45bc91c8247228220dc89da",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/319_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "9b25e649e9589b070577a67ea5c69b6bc269f2f37e985ace7bd7bf083ee9cf88"
+    },
+    {
+      "key": "densepass_342",
+      "group": "densepass_342",
+      "rgb": "3fca1b8bfad4f374af5dff53c7e18f85548b89e67620afe7b8b48e123228f3ef",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/342_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "4a9debb6e365d5544c799862bf1f77a2317ab72542bec63cb36be84e939aba7b"
+    },
+    {
+      "key": "densepass_343",
+      "group": "densepass_343",
+      "rgb": "ef0df1a527566800731a451418df30a94cebba11c9a9af577c330bd49d742f51",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/343_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "cbe27c951b40622b5a6eeff8af5bedae4b6497bffd7d0140977b62d051c77f67"
+    },
+    {
+      "key": "densepass_344",
+      "group": "densepass_344",
+      "rgb": "362f63c9aad3cb96f29e43a3d858e625ec3b6855aa68d05c1be892aa123fa577",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/344_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "aac2f23bcb74380af7754a6e5e6cdac0ba70ed93a33fffac8118b87dd437207c"
+    },
+    {
+      "key": "densepass_346",
+      "group": "densepass_346",
+      "rgb": "d616f328aa94a5be8f882bab6d9ed950e56b11668e7dfa8a3d979df775187b11",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/346_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "5cb09d1849d12d7b90e54145bcd5daa0f7a95d50fac9be8bf8c82be17b923521"
+    },
+    {
+      "key": "densepass_361",
+      "group": "densepass_361",
+      "rgb": "4c46a8f8b4afa960a1ff7c6886a31c4db483100bc9e6d5a2d2c7e30be4b88e28",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/361_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "0e3bc3f4c615120a064cc260dba1421aafdfc62ac1b6830ceeb1ffc88eaf027a"
+    },
+    {
+      "key": "densepass_363",
+      "group": "densepass_363",
+      "rgb": "031d319ae491ce301fceade41e383b77425428c5697a2ffd0073fce67eeca01e",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/363_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "2948b00cb4e5de5b7d8c6a4a7c77329606db4f95c40e4de979ca61cdb5c497a4"
+    },
+    {
+      "key": "densepass_364",
+      "group": "densepass_364",
+      "rgb": "3d1f2243abf644076b4bcf896cd08e14e3b978c4ba50b8febdd7604712159372",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/364_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "e99a326128e5061f7dda34480f06bb0779c465d2ca20aac1c0bcc94a653ceb99"
+    },
+    {
+      "key": "densepass_366",
+      "group": "densepass_366",
+      "rgb": "7aa20c8283875949909a9aeb4889c2d0c5daf1b6f0aaa5e68e9ec51e0dc89bf8",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/366_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "66be855787c76faf958276f7f9bc82cb71ea3d5c397eac7d63fb40bc4ce761e4"
+    },
+    {
+      "key": "densepass_382",
+      "group": "densepass_382",
+      "rgb": "c0cadf05a7c1725cf714885381446fd0126894e757cc719e3bc0f4e4e7eb4f72",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/382_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "d7b4f25809ffa579ea7613f82dfd067f6de623458de4cfacae564b9fb8f742e9"
+    },
+    {
+      "key": "densepass_383",
+      "group": "densepass_383",
+      "rgb": "b0d0644b3c90032b5c020903a3b3099206fe53935591cdf2b53a5d1346f926ac",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/383_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "0d5b145e90a53d2f7712f5dee804f99a3aaf16f4b625140e3b609191a1d91435"
+    },
+    {
+      "key": "densepass_386",
+      "group": "densepass_386",
+      "rgb": "e819f69f1ef74bb5e0ca599dbd7d88b591992bbccadfb505b11a5155136170de",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/386_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "747f577c62151aa2156d0b75ecfa59f28df830f8f6e3b1fe9aad0065e072e172"
+    },
+    {
+      "key": "densepass_38",
+      "group": "densepass_38",
+      "rgb": "d97a78fe4627c6f61bacca8d47c696f88925dffc5656c9eb4f08fcfdc16ef9cb",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/38_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "f610fa4e81bda519bdc3126680df5510ef9f2f49bf12ef22e328897b9cb63f72"
+    },
+    {
+      "key": "densepass_390",
+      "group": "densepass_390",
+      "rgb": "6716a6d8e5ca2b79c62df79befffd1427fba6f51a933074816637fede14728d2",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/390_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "66fad22847ca97f354a2b1413409947fada0d4b75cd76ee91b28df807b53f7d3"
+    },
+    {
+      "key": "densepass_402",
+      "group": "densepass_402",
+      "rgb": "eac53e6c6f51b150f47d255249162d6fffc01ee47225909dd9899fd712f9389c",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/402_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "e9d59882cb5d940f7fa0130453e92a1a63dcd8d4b1fc61b23e513af4038d789e"
+    },
+    {
+      "key": "densepass_410",
+      "group": "densepass_410",
+      "rgb": "56050c35615853e4fced74ea4e5926b9793de333203869af6a8ac2b9d3ff48ae",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/410_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "15eb27bdc1a558d15ced31cc0707c669e57307f69aeb9a970b788fe8e33e23b4"
+    },
+    {
+      "key": "densepass_443",
+      "group": "densepass_443",
+      "rgb": "e03b4318eb9c3fb01ef2ffa545801bc3bc4c18bd1e10da3d4a7957530fa61812",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/443_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "82e1e6303f19533b7bd5e5010929de2ec99dceed0442afa2a399b30098cdda4e"
+    },
+    {
+      "key": "densepass_44",
+      "group": "densepass_44",
+      "rgb": "ee7bc8fe9210e75e7e498c65f90b5a95f66856256bb3e83af1a8ba5d405c96f5",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/44_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "cce2fbfdd84549bca33ee63aadffe4432e7843480dc8d94507102a558e16f478"
+    },
+    {
+      "key": "densepass_457",
+      "group": "densepass_457",
+      "rgb": "6e0f2467b7d70225d0cce9365eb147d44042d947b3d5948a10c15a45d7553865",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/457_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "b73c8d4087257b3401a2e28fada1300c3ca2f23284f4870653a7419077fa18bf"
+    },
+    {
+      "key": "densepass_463",
+      "group": "densepass_463",
+      "rgb": "47b937bcc124cdeac5237175b3eaf12dd122fe4afb03e8373539389ec8be9b44",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/463_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "a113818bd0bbae423218721464836e55b8106de841fd0d75068e822fbfaf28eb"
+    },
+    {
+      "key": "densepass_468",
+      "group": "densepass_468",
+      "rgb": "7577836d5240c505fc0cb547c324d904aa2456a1e03d9a595978005767aa2764",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/468_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "17765fc1a44074570b12c99ad30394daea744bfaf43412ed31ccd985e7f1adc8"
+    },
+    {
+      "key": "densepass_46",
+      "group": "densepass_46",
+      "rgb": "2c68e71e419c1f19b1bbfeda14dc03e96626410b7625529da0d27a2719d3080d",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/46_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "19bb8460985968c40ab0f5ebd060e05092e2d4f46ae01dbd08fddea74064163d"
+    },
+    {
+      "key": "densepass_496",
+      "group": "densepass_496",
+      "rgb": "3464fb997d95a864f318673b6b060aa3a7e9e24f1758e2f87a7e50eb3c3fe373",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/496_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "d666d6cc527f9892bdb1f5a3a6d65e68e6e02b80f2ca648de44dd202c616f9fa"
+    },
+    {
+      "key": "densepass_500",
+      "group": "densepass_500",
+      "rgb": "d0a2ecd61d412a42542979f521f20857d877a6f822ecd3ec2bd3345c68517a05",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/500_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "bb4c11848dd841ede80caf39b835653d9732d145bc60cc04fdac6715b63c3e21"
+    },
+    {
+      "key": "densepass_54",
+      "group": "densepass_54",
+      "rgb": "859d4512788d75334d2c7d837fffa543178a7abdaad8de8650dbedd408be3993",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/54_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "8437a8a9a4c68bd1b7a70aa3950a52079665ae16d41e564ae80253aa403e5d1f"
+    },
+    {
+      "key": "densepass_59",
+      "group": "densepass_59",
+      "rgb": "624b0437fec4dcd8e1d26ec1e64deb538fe788879301b72f636ed7e0df7df100",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/59_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "4ce0fed525c0d8c3dc9b0784050afe9126e142da46d4326490d0d2a4c54d3b61"
+    },
+    {
+      "key": "densepass_65",
+      "group": "densepass_65",
+      "rgb": "7be96e1766ad9d6b1c72e9364c3700dc9efde142341437e3786fa80a18745942",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/65_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "f951ec2b8419643a3da0ae17275885473509d71aae8b224e0d9c32959145a102"
+    },
+    {
+      "key": "densepass_66",
+      "group": "densepass_66",
+      "rgb": "aced2052f44d53853bc1d5389389042091d233c85db9bc769efb25cd49e68a9f",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/66_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "a7fe4204223823921f255da47bacfcf831a7d3c23097df88f4bc01874e5cb1ff"
+    },
+    {
+      "key": "densepass_67",
+      "group": "densepass_67",
+      "rgb": "7b53bb074fcfde2461704d1583086d61146b2574d8f5b9bb86079a096bc836be",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/67_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "c67bc4a8ed51687dd9624459e926f96a013c07bdaf25bee38dfd50c61fe45527"
+    },
+    {
+      "key": "densepass_68",
+      "group": "densepass_68",
+      "rgb": "78fcc885687e81baa3470527c4ccbc3e6249efe2555c39ca45c60b50684bad78",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/68_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "ac37f5d37375d6bc8e2e0d5fcc49f8b49127af79561615ab5835a33a37d9d8be"
+    },
+    {
+      "key": "densepass_81",
+      "group": "densepass_81",
+      "rgb": "5f4a1b6eb597ddc692cfd252d1c87b5551905641e11f9afa3a1988777ff9c98b",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/81_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "866ee8f42529a05e947b3b7beb6a6e36d0039589442f6068172e28c68a5b5e40"
+    },
+    {
+      "key": "densepass_92",
+      "group": "densepass_92",
+      "rgb": "991f5dbb36cf582cc379d28eb49cd8cc60d671f5a6b796ed31e4e01aa4ea3b54",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/92_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "35713d2b0fa2794c73a872e09d7b8677df352f91ce12e370737d41b4c7b375f9"
+    },
+    {
+      "key": "densepass_99",
+      "group": "densepass_99",
+      "rgb": "3910b9c2e2730859090a21faa31945833e6d3390d6d23646a2f94d774ae44a9a",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/99_.png",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "part": "dense",
+      "folder": "ring",
+      "reference": "ff39ceb44f49cf0159f53ce8898ee577ffe6addc166dd3ee1c0c427b067ee1c0"
+    }
+  ],
+  "sources": {
+    "round12_streams": "30d8574973959496c3221004637c4c124766d7647a8d0142bd9d56db9504c512",
+    "round11_lite": "b36c44fc9f4dc00a3f586044514244ab20993fde8128f1516f89584fd5069449",
+    "round11_cyclic": "85dd4e6d2357853213664a28475e9037af2938b9d4ad2fbf7b72ea4b68b74f9d",
+    "round11_q8": "cfaca044ef52c2333891c787c532038339982c017e45e40354993690eac57b5b",
+    "round11_deploy": "aad8be8344a7ebdff93d7b1d2beba48b6f4c21c704729fd102ea3b859c952d74",
+    "round11_orbit": "d0d7d8575b42c73252f8e0fb6b007f81ad4878a0ec4d21c93bba4034a3fbf5d4"
+  },
+  "workers": 7,
+  "sha256": "862176703aed6d0e033eb1e0d372a800c8ff4fc205c304e793a20af23c0f6c9e",
+  "references": {
+    "lite": "8bc4243e8e5872cac0ce977c269291551da4c7f8274672c26bc4325133f8fbc8",
+    "cyclic": "91e6379ed2134c00cc5cea180fd09c4434ce5ef3bff2bd6db3a2a09526e007c9"
+  },
+  "shape": [
+    13,
+    400,
+    2048
+  ],
+  "dtype": "float16",
+  "scope": "R11 DensePASS development images. Frozen text evidence will be used after stream replay. No training, no labels. Independent checks against the stored argmax of each arm."
+}
