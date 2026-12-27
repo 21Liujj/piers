@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · **English**
 
+> **Round 16 · Outdoor controls**　[Accuracy, seams, A800 costs and replay](docs/research/round16.md) · [I1 joint errors](docs/research/round16_i1_audit.md) · [Local adjacency](docs/research/round16_i1_local.md) · [Circular ranks](docs/research/round16_i1_yaw.md)
+>
+> With I1 off, I2 + I3 changed full-image mIoU by −0.146, −0.089 and +0.361 percentage points on DensePASS100 and two disjoint SynPASS samples of 80 and 86 sites. All three intervals included zero. I3 alone improved seam mIoU by 1.842 and 1.298 points on the SynPASS samples. The combined path ran 3.64× faster than the dense baseline and used 62.72% less GPU energy per image on a matched 12-image benchmark.
+
 > **Round 15 · Visual inference and optional text decisions**　[Results, peak attribution and inference](docs/research/round15.md) · [Scene and class breakdown](docs/research/round15_scope.md) · [I1 risk and errors](docs/research/round15_i1_utility.md) · [I1 joint decisions](docs/research/round15_i1_joint.md)
 >
 > [Matched joint results and yaw tests](docs/research/round15_overview.md) · [Dataset coverage](docs/research/round15_coverage.md) · [I1 context](docs/research/round15_i1_context.md)

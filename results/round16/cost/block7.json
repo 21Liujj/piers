@@ -1,0 +1,138 @@
+{
+  "arm": "d18",
+  "protocol": "5c4f2c6fcbc960e475c51f0a6178dfada5c969160075c0365b330deab38dcdbb",
+  "rows": [
+    {
+      "key": "densepass_103",
+      "ms": 3123.737164074555,
+      "warm": true,
+      "allocated": 1463072768,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "0a2ecc5f47928beaa22d02c02e7763d54bf0d73a905b09073bc4d069843680dd"
+    },
+    {
+      "key": "image01414",
+      "ms": 2304.8783550038934,
+      "warm": true,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "986fc9848f10fc2de535b59574e1225bfbd3127b87d507d31078871ce57c7bc5"
+    },
+    {
+      "key": "densepass_24",
+      "ms": 2480.766818043776,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "f2482c0908bd24ea5ea8601ab0f884830427ddbe507863d8d46232dceeb5f56c"
+    },
+    {
+      "key": "image01914",
+      "ms": 2171.5875020017847,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "5ffa00940f62f8b6da5eeb328ffb8daaa68c0c7f3dc3e7fc152db4381027d4a8"
+    },
+    {
+      "key": "densepass_201",
+      "ms": 2478.838636074215,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "eef01af8c8e3dd3ca93aaf2430680ded5fb13159d81004ae96d6a09bca2865ad"
+    },
+    {
+      "key": "image02178",
+      "ms": 2569.0871770493686,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "686a43aaf203064a188757b048936d28b0c832756902a1d6c9285576d4f12100"
+    },
+    {
+      "key": "densepass_59",
+      "ms": 2593.7202610075474,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "032dae277e171b441bb51c1e3082750375ed6ce98270d4e0a17b5f3aa4a9f697"
+    },
+    {
+      "key": "image01168",
+      "ms": 2478.1914140330628,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "213bae161c1469418580d1a8a50e5a2fd9b033ba65c649ef1ea7966eb425f357"
+    },
+    {
+      "key": "densepass_116",
+      "ms": 2470.533932093531,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "6322d127ae1f70332a766e0027bc315980e3238b21c6fd3777ff93d8bf2b3726"
+    },
+    {
+      "key": "image00687",
+      "ms": 2178.4211170161143,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "30df88cee9eb6ef4a61f17bdb9c9ac6ac46af6ab53c018d1b477f17169be2027"
+    },
+    {
+      "key": "densepass_114",
+      "ms": 2556.639260961674,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "c7187b14dbfb5d9b182b4dcd4ff4f40ac7db43f98bfa34ecfd0078890394eb0b"
+    },
+    {
+      "key": "image00844",
+      "ms": 2528.072181972675,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "a0698326e3f8df4b9774d7d0c28d6ccb6a4968a4b6de66c4790bbcab8a8c161d"
+    },
+    {
+      "key": "densepass_402",
+      "ms": 2502.1650660783052,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "8b4ddd85122661cf0e560295c012dbb1c9add4f4cdbe580353a0c1f1f1a5a54f"
+    },
+    {
+      "key": "image01136",
+      "ms": 2531.5212489804253,
+      "warm": false,
+      "allocated": 1464121344,
+      "reserved": 1681915904,
+      "tokens": 294912,
+      "sha": "8f34e2fd0fd9f11d6bbe2c362e7d54922c3ad4295e3646f799ed9ee2aa3b809e"
+    }
+  ],
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "start_mj": 144279214090,
+  "stop_mj": 144284339517,
+  "elapsed_s": 29.55269240005873
+}

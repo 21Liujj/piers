@@ -1,0 +1,33 @@
+{
+  "code": "81833d52c3a767dfba21c255414181c3dc58d357aa94adc7951abc595a976f57",
+  "meter": "14d9930a144389ad18550a27c1da9ec1657aa582edc56b5b95406441129330ef",
+  "frozen": "d4e78c7619d4955e3639a35fb250238359f43b46c706802219717f9c99964363",
+  "sequence": [
+    "d18",
+    "s18",
+    "d12",
+    "s12",
+    "s12",
+    "d12",
+    "s18",
+    "d18"
+  ],
+  "warm": 2,
+  "queue": [
+    "densepass_103",
+    "image01414",
+    "densepass_24",
+    "image01914",
+    "densepass_201",
+    "image02178",
+    "densepass_59",
+    "image01168",
+    "densepass_116",
+    "image00687",
+    "densepass_114",
+    "image00844",
+    "densepass_402",
+    "image01136"
+  ],
+  "measurement": "Each block runs alone, loaded FP32 weights. Two warm-ups. Synchronized warm PNG through CPU class map per image, no I1, no output write. NVML meter brackets the twelve timed images including instrumentation. Device energy only, no idle subtraction."
+}
