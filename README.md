@@ -2,6 +2,12 @@
 
 **简体中文** · [English](README.en.md)
 
+> **第十五轮 · I2＋I3 性能与 I1 功能分开评估**　[主表、显存推导与单图入口](docs/research/round15.md) · [七类场景与失败案例](docs/research/round15_scope.md) · [I1 风险与误报](docs/research/round15_i1_utility.md) · [I1 联合选择](docs/research/round15_i1_joint.md)
+>
+> [两模块同图组合与 45°、90° 偏航实测](docs/research/round15_overview.md) · [数据集和场景覆盖](docs/research/round15_coverage.md) · [I1 全景上下文](docs/research/round15_i1_context.md)
+>
+> SPAN8 Area5 的 373 张图上，稠密、仅 I2、仅 I3、I2＋I3 的 mIoU 分别为 37.65%、42.55%、41.19%、46.23%。给稠密对照也做存储优化后，A800 上局部缓存联合方案平均加速 2.49 倍，每图 GPU 能耗降低 53.24%，峰值已分配显存仅降低 1.49%（515.15 → 507.48 MiB）。上一轮的大部分峰值降幅来自融合时的临时分配。
+
 > **第十四轮 · 纯视觉性能对照**　[同权重主表与复算](docs/research/round14.md) · [I1 理论](docs/research/round14_i1_theory.md) · [I2 理论](docs/research/round14_i2_theory.md) · [I3 理论](docs/research/round14_i3_theory.md)
 >
 > 关闭 I1 和新增校准，仅开启 I2＋I3。与同权重的室内 OmniSAM 稠密基线相比，SPAN8 Area5 的 373 张图上 mIoU 从 37.65% 升至 46.23%。在 A800 上另测 12 张配对图，平均耗时从 579.17 降至 208.64 ms，峰值已分配显存从 901.09 降至 534.13 MiB。端侧设备尚待实测。

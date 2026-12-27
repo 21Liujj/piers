@@ -1,0 +1,4481 @@
+{
+  "protocol": "e93314731fdd754ecc641950283a54b660c0fb1d0c872bb21b4acc9b86bf69f3",
+  "records": [
+    {
+      "dense12": {
+        "key": "camera_0000896878bd47b2a624ad180aac062e_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "dcb3c756e22fcac8fd1f4d7e5076f39645ff2dbbdebe6e41f47a7cb40d73b892",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0000896878bd47b2a624ad180aac062e_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "0cf6906a3c5f5aa47ed6be6807bce8e611b0a506e104b2ffb7cdd9b14edf28b8",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+        "sha": "3ea8b0d5d8cb6f24890d9b8971966a6e32d246ebd5c56a7380efae26c7ee1254",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+        "sha": "f5fd53168587f320a7b406471ad042cf57a6ec4ecbfac1712306975ddbf84daf",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_026953a8118c4f07ae9280975e7d9ffc_office_5_frame_equirectangular_domain_rgb",
+        "sha": "068c22609d6b7a8dd6112f6d05034b8b253c0b686ecbdd3a81fc255d31518922",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_026953a8118c4f07ae9280975e7d9ffc_office_5_frame_equirectangular_domain_rgb",
+        "sha": "78b9e1aa72e3ba14c6bb2d50760e4eadb5eeb1b05973195e36851d26448bda3b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_029bb1440fca47e2886a88559bbf8d00_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "b9ee7e561afa8935d97f3df6048705b9eddc395fb04dff019a9ae9773491ec54",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_029bb1440fca47e2886a88559bbf8d00_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "ee41bf7c60ecb4acab065311b6778ead918be0b88ed41374b8353b52034efa57",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_03dacd54ae8b4e838b1ee299f4727b74_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "ee43d141bce60449a70e585490131865c4dbe9c96fa07e85401491c0bc5ba888",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_03dacd54ae8b4e838b1ee299f4727b74_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "5bdad559f923030d9a9d2538a4735c1b8ac838ca8e7d71eb2ea174a625c8c8e7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_048e6c8522334a908a52e340053498d3_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "2916d78461e5814536c64ce1f8dd1b246cceafa2ab5e1e926095bc8f560ca93a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_048e6c8522334a908a52e340053498d3_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "beaa9c7ac641f0d8d41176650f3e5d559eae4386e31ea5d75501ad989f67c0bf",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0597c4df4ffe454cab30c6cd4ac091bd_office_38_frame_equirectangular_domain_rgb",
+        "sha": "1e2a08ef93b76735515445189e2041c2ccbbecc1870ac7072ad9673d63ab497a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0597c4df4ffe454cab30c6cd4ac091bd_office_38_frame_equirectangular_domain_rgb",
+        "sha": "3f71bbf968759aaeef375ab88c3871bf6e98411a8b4702ff4176a9dc24bcab91",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0625ddcd59274de78620d0059a15a63f_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "31ee388cbd7694c66a97d69e40aa2f8f15b4a12b21893fa268297c83bde58803",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0625ddcd59274de78620d0059a15a63f_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "b173d3f6ee1b37a08400ad2716aef39e0d57c5af67370ac595ae43d21a87e07c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_06889202154944f9b574e9396c6b8b10_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "bb70e2ec48873797e5b360e57d7aa2c5fa001a223e745c0ecc9ad9cd0321fe10",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_06889202154944f9b574e9396c6b8b10_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "c79516229950adc9061a5d2cd7aa9ecedd921267eb8124221e1b6c00b69bf656",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_06f90c3f0bb1447682361157b2d78b58_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "c63e7e31ff22aa3d02720bfa3d718ae75c0066dcbe3e2c47f886af6906474182",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_06f90c3f0bb1447682361157b2d78b58_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "5c767455f0ceda22db2ff643f345957194fa8a17f4431548890f505a11efac54",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0763d30c92824ef19ad53ab40d342eb4_office_13_frame_equirectangular_domain_rgb",
+        "sha": "7699a795ddfb472e8975112aee19b2736b9362371bf91814dbfddbb6691aaa92",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0763d30c92824ef19ad53ab40d342eb4_office_13_frame_equirectangular_domain_rgb",
+        "sha": "f9281d6db4e22b783bbf47a0bd5d10a2a678d5202090cb8b3ef3cf0e6c5e633f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_09d6fdea0db4443a8d81914d856ce82b_office_3_frame_equirectangular_domain_rgb",
+        "sha": "283a1c65fe5d8df4d44055e3bbc4c1736bf41266b7f5db136feadee0e086845d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_09d6fdea0db4443a8d81914d856ce82b_office_3_frame_equirectangular_domain_rgb",
+        "sha": "f8d180a893a851b00f1a2adbdf01d8d2fdc7fef2243ad667e1b7fdf2a2774a3e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_09e99df100cb4d59bdaabe5aa8f87ecc_office_42_frame_equirectangular_domain_rgb",
+        "sha": "808128d32f2b73753d5e338dbb06911bed56117bdeacccb722868d9b9c3bbdc7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_09e99df100cb4d59bdaabe5aa8f87ecc_office_42_frame_equirectangular_domain_rgb",
+        "sha": "dab1258fdb471ea1385259c6a2546dcf2230fac9b342b344b0fab86c60ab8593",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0a529ee09fc04037831902b83073862b_office_4_frame_equirectangular_domain_rgb",
+        "sha": "af4f28037a48572eb77d24104dfc248405b0b52d63ab82e70b23cea1f3a22e56",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0a529ee09fc04037831902b83073862b_office_4_frame_equirectangular_domain_rgb",
+        "sha": "1f7e7442f63b5375b3779e8b26a4b5a39293d6d291501e1e2f04dfbab33a770f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0b2396756adf4a76bbb985af92f534af_office_7_frame_equirectangular_domain_rgb",
+        "sha": "314278f08262c6eabbad6a68d8ea2aafe62ff3fc3df9205f8b22c1ad0c941725",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0b2396756adf4a76bbb985af92f534af_office_7_frame_equirectangular_domain_rgb",
+        "sha": "73e618f95f2d7237657d77a0eb50cf8ccf0f31f3c5b09acf1002e241bb1bbb0e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0badf64acbf040c8a08d988bd0c41492_office_19_frame_equirectangular_domain_rgb",
+        "sha": "5d21eba9493687149c7d0ed3df1d18196bb437a2b77b7e4aa5d83ed5646da107",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0badf64acbf040c8a08d988bd0c41492_office_19_frame_equirectangular_domain_rgb",
+        "sha": "ffb2403433d3a09025ce3a1e012b0c944403664526eb6334874895eda8122d4a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0c2610e800274e329f5fac53402855ef_office_32_frame_equirectangular_domain_rgb",
+        "sha": "22e308ce79e618c9e3c218b9d7a6bbfad2760858d1b1a2db2c751597519a7474",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0c2610e800274e329f5fac53402855ef_office_32_frame_equirectangular_domain_rgb",
+        "sha": "b716be21e461e960bd481c1d2258614370466681d4d4cf2448252ebac3dc4885",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0ee9bbb3ce5b4ed08665e65e60ea6f33_office_4_frame_equirectangular_domain_rgb",
+        "sha": "0ffc3908ff6175b3b4be7e4277a0e7d43a0ec8a9e73128c28438d36d9d7e8c9c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0ee9bbb3ce5b4ed08665e65e60ea6f33_office_4_frame_equirectangular_domain_rgb",
+        "sha": "bc5118f7de4ae453d9a2ab162341ad3d53241a941d97e33cdd7d62124699502f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_0ef0d00de14f4c4e9efeacf9056f0adb_office_24_frame_equirectangular_domain_rgb",
+        "sha": "297de1ccd4076317ac214018f7ced6216127bdb8d6f6e15d91893467ba47cabd",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_0ef0d00de14f4c4e9efeacf9056f0adb_office_24_frame_equirectangular_domain_rgb",
+        "sha": "f06507e16d3f8752c540144e2263225eb04333852dc9eb779008b036d295e708",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_10c9a804be7d49aa8b9143982c2927fd_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "595b893a05c0cb7a1e51c353e0ddd8b64f7fb8d848f73c9cdb53f3374a511006",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_10c9a804be7d49aa8b9143982c2927fd_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "fa53de58487115881df5622e8ad014705d9a6146cc65022c37b9ddaa2092af92",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1131b14759374a59876653e1c537efaf_storage_1_frame_equirectangular_domain_rgb",
+        "sha": "f542af507dc1286781f6f193566f27c17f73f18f45d9a1a0f189ad30bdfff77b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1131b14759374a59876653e1c537efaf_storage_1_frame_equirectangular_domain_rgb",
+        "sha": "4f5bcdc9cf4d1d836abc027463f19ac333c221d2320b8210829bb2a4a53e8d0d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_11f4a87d13e44fb3a5eff4752d3d825d_office_18_frame_equirectangular_domain_rgb",
+        "sha": "f4a74a30184f4f9699d7e59c08d32319f910b819c43a9fe98fad38dc3dbb84d9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_11f4a87d13e44fb3a5eff4752d3d825d_office_18_frame_equirectangular_domain_rgb",
+        "sha": "c60997f67efdb111022b36e0afb695e0517f9dd6874a8e8b9536e55dfc75d7d8",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_12a8e5e227b245e79d21e62dec80b6f0_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "30d91f9cf743b6fbb1bf85801e03c9688776287418acf42c3c437858d0d5f519",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_12a8e5e227b245e79d21e62dec80b6f0_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "8d1622afe18e4ca85ca76a273d065312c4642fb832736f5f3a1edce108d903ff",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_12efaef264364d8c9b0a19a98e8d78a1_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "378ecb1e5ce30ab20a4abbfb80f171aea24978a05cedc5a92591582e79e62c9c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_12efaef264364d8c9b0a19a98e8d78a1_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "bad425215864157e0b5e428b2ba75cfea1bda854a3e9dcf532cc215a818ef592",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_13f65a00e6ee42fcb731986585712bd5_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "31a9ec3e662f75bb2711c07f825f84f7fc3bc808def84dee0dce001f09cda677",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_13f65a00e6ee42fcb731986585712bd5_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "270dec288889feb439b6fd0718d3a8d5a416a31f032d37f34df173f6e6d6b9be",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1526c6de1c8e43c2a8f2cfccdb6ee6ca_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "74315863fd405c3d80dbc30783d169820e0b553b3f1f93ad5b0814cc30ef7817",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1526c6de1c8e43c2a8f2cfccdb6ee6ca_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "c59661fd695499e663917cf9e47b4e7ba505e9108a2ef486089f2655b27a01c1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_15bdfcd89a68457889dd0bb5ef0baf10_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "62c4278b2122211d90e95599c75be218b2dc2f0c6a7feef319ba6379abdff312",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_15bdfcd89a68457889dd0bb5ef0baf10_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "95421b01b7f0b49648fd60bf18ccd5b96cc28209ff175a0acda428ff2323ffb4",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_161010087d1647308daffc567d1a4ff4_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "fbfefde1522f65aaed765c243dfcb778a8bff0e1ee59881f55a030eb151f6929",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_161010087d1647308daffc567d1a4ff4_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "d7c215860ee3dda0d9f638de01d3918b4bd12fa1c4afd68c32201a3ee6eb452a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_175143a06538420290142e79cd935c00_office_36_frame_equirectangular_domain_rgb",
+        "sha": "974eb0f9f01ae9998fb3c8d1d100ce736a7c38989a9210968f533833c9593842",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_175143a06538420290142e79cd935c00_office_36_frame_equirectangular_domain_rgb",
+        "sha": "6ee738e1a1a61419e52603b503eeedb66952e56e6288f6ccd87af08cf8308473",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_18ba296bddf841d698fbdf67f0f56153_office_40_frame_equirectangular_domain_rgb",
+        "sha": "ec41e59af2ed5d75fca0f148cb3bab14d3b826e7b70c138149c98d258384fa9e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_18ba296bddf841d698fbdf67f0f56153_office_40_frame_equirectangular_domain_rgb",
+        "sha": "1c3f5ed4618cbce073acedabfabd7850991ef0a4a54c555090e3b61014cc84c6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_18cd28314797438aa6b3125ac8ca03e5_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "0f4c1d8f5a5a76ce548b4260bf0377cdd1fe4e11ab2984d857c38e822c62890b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_18cd28314797438aa6b3125ac8ca03e5_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "b6a93043a492ee2aca99a0f5eac8af9f944f18a5205ac6b95dc7079fe8aee1b1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_18f9f65c31ee4e33a7f6fdba7bb1913a_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "83bf446210c1beed0098f4bf2c0e896aa3942cf251cc5902c39474e73399132c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_18f9f65c31ee4e33a7f6fdba7bb1913a_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "3acc3ddfc6874b23b90c24bad40f077c1c1c9f77d6e46270bf0ed51343c54107",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1963161240204e6db30cf461cedc3a99_office_15_frame_equirectangular_domain_rgb",
+        "sha": "5120ba9fcbac407ba9448670ca9514ddfa0093ad8add31b841994d527c34b208",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1963161240204e6db30cf461cedc3a99_office_15_frame_equirectangular_domain_rgb",
+        "sha": "ab90dd9cbe2b967e961d6e9362436404c7c4c02f5019f7cac236dea0af7ee98f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1a081f6ead2e4812a265bb22ae7698ee_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "ad924d93c26c6840b25e1a75bf75f7bd097adf6fc2f9ef942af634a63c47879a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1a081f6ead2e4812a265bb22ae7698ee_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "72339ae075e479e02c31cd300d8759d0ba6bf9c52ea6801777c6cfdb2eab8ad6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1a2b3c7901434d88bba55d6f2b28a6d5_office_30_frame_equirectangular_domain_rgb",
+        "sha": "6e70038996472aebee5d03a62f5779413c686ce2fde1eca1a460029247f7422c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1a2b3c7901434d88bba55d6f2b28a6d5_office_30_frame_equirectangular_domain_rgb",
+        "sha": "5f1b69361b20529146f92b05375bc6e80dfb35202b0a58ad1412f4e4a47d1078",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1a4a9ee6e93a402bb7bdeca0f49bd2ee_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "4ab367bb8873741b1c6990a283882f9a87d71022ecb55d09dadf738c33a71dc2",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1a4a9ee6e93a402bb7bdeca0f49bd2ee_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "9c93ae64b22b029e911610002ea7bf670e077073a62d75c145a497d363abde5e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1b42665a061d4b11be75327b5721b651_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "b5dc09d06dc64845afdbc80d858084db2be08763b0b4b351f4f6cb46d2acefa8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1b42665a061d4b11be75327b5721b651_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "35411ce773d1fba0a19e021e3bb1df2aa658209e4b2e39b12ae428e53c41d714",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1b437e794e1044d9a33cb937fb775f95_office_34_frame_equirectangular_domain_rgb",
+        "sha": "8b1292d2d430a5a317929613bccb6a27c1070411af03644464ade7337a793e53",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1b437e794e1044d9a33cb937fb775f95_office_34_frame_equirectangular_domain_rgb",
+        "sha": "1c05a6cfe90e2a721951f06f6a11d614baa8eb2da2d4da2512d859c0a0ba0e74",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1b56111ebfda4b1985ed6fe1d8d99efc_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "c0e5fe670418ec1b3d2a1c27f804c666be857899ad626a255fdcb03aa35c1328",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1b56111ebfda4b1985ed6fe1d8d99efc_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "aa6219a15aaaf1dacb2e664e891daa26843ba6604c935c89ba1d104e5e099213",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1b803b9e4bd445069f04d97fde20f870_office_37_frame_equirectangular_domain_rgb",
+        "sha": "d00558daca47bb0e6cf2c09667ef8ae0a17f83f65201fba9897fce2679f9d015",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1b803b9e4bd445069f04d97fde20f870_office_37_frame_equirectangular_domain_rgb",
+        "sha": "390286bb87ad3170cdde076ac5ef76d61cf797c65d468b6ee6412a3a6b98e271",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1c0773eb95104dca813a78b8156de982_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "102216da024e7856735695077e5002ce20af5ed6e0cce1c623a292464f750202",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1c0773eb95104dca813a78b8156de982_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "e8f254f9647c648e27b98315baede456f1db7e43089816305bcf4e43947179a9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1c1170a7007b49378f5da41af7534cc2_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "a01b53e2dbdeeb50204c4a341798063929c488993a74e66a66a9b27cb23898ce",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1c1170a7007b49378f5da41af7534cc2_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "dabe0234b671c3b7aa295ca8ee6631e75062999bd15439bcbcf2b23c417edba1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1c724b9c61874f65847bc055fec59ed3_office_2_frame_equirectangular_domain_rgb",
+        "sha": "4d7290c5a2a4126bb51f2418a00555207898f03227019bdb2385b164815827d5",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1c724b9c61874f65847bc055fec59ed3_office_2_frame_equirectangular_domain_rgb",
+        "sha": "508145bb9e1f5b8054e1330431e0d843e8894173b29b43be9da8a3ca9ee26685",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1ce1d8a48ce249719c2e296a32f7dc49_office_13_frame_equirectangular_domain_rgb",
+        "sha": "618f3f9516e32e698c97a2f8a968ca9055cd7da765889b437f0ed413831f6fcf",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1ce1d8a48ce249719c2e296a32f7dc49_office_13_frame_equirectangular_domain_rgb",
+        "sha": "3d83dbfa1d32431d27b5fa66b38ed66ba24630ad3f967cbeeff673276dfe882d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1e1c3e2f36764585bc430ee33657fb24_office_39_frame_equirectangular_domain_rgb",
+        "sha": "2cde301267a57798625bdda0b5ee6d3fcc90450ca79b2f2cb40d5e7e97618c9f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1e1c3e2f36764585bc430ee33657fb24_office_39_frame_equirectangular_domain_rgb",
+        "sha": "e4c4ce3ed80cb0efe0ebd5eff083fda38a402d16eaf0b1c1d26977ac0c0a3cd3",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1e75d178ed5f471998dcfec3cdf7aa4d_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "57125ac58a14b1d62480ca1dcc1213f74e955ebe1259823871e67d1b8680774e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1e75d178ed5f471998dcfec3cdf7aa4d_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "6602d465e4b65779584a0572c8a875de11f954a4f22c2daa6a03b665cd80c7e1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1e795e08861b4f15abd143d30c9aa3d1_storage_4_frame_equirectangular_domain_rgb",
+        "sha": "a6fc4895d71e7ac84865a6a8c2bf61d1826b8a5288e1adaaf51ff9337b20f67a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1e795e08861b4f15abd143d30c9aa3d1_storage_4_frame_equirectangular_domain_rgb",
+        "sha": "faddb3f5a18616e76ab8831203701d8e0fadb628b93e27e76d944530db535595",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1e8c6029fe104543a175c4a80903d4b2_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "832325fd379719f05f898a14a441ef10d61f2e706cd6ac0a9b4cdce8cfff8f7a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1e8c6029fe104543a175c4a80903d4b2_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "e80d9693397729fc182d020cb58d23aa89543fc148db01ef00224fc84ff6675e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_1fd4845f66fb4985bb619e1be744c87b_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "19f9e40711d4a547ac0c01d017e8ab52d1d64480ec3395adc274fdf63dffbfa9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_1fd4845f66fb4985bb619e1be744c87b_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "ab850f913d7a7de18032a47e43f4f5614aa64f0d3ac8920e889ec0837bb99341",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_213493bf671d4a42b47a6ebddedcaba2_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "25a7b86a84e0c554756e5c550212fa910c9c0c818f916cafa86f5478967a005a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_213493bf671d4a42b47a6ebddedcaba2_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "77aa2f96d9a8f5446e1093c462ef7e476023fc6c2419ea1ba39f96602f202e9e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2238c138e74e45d9b47c3c76fd7df6b9_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "fe945549ace1399ec36be482d1389ae13b06d0fc24693bc3cd87346ba004f35c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2238c138e74e45d9b47c3c76fd7df6b9_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "a5155e6e270f81aa5023ae24028ab8937f33fc1ff8d36d45729bc443a1ebb5d2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2246dd3b08a94eb1a181dd32f172f0f8_office_26_frame_equirectangular_domain_rgb",
+        "sha": "da6e1e949caf1934352882430a19e6290ab4d44b2eb69f9aa6d95a7a5e673ce1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2246dd3b08a94eb1a181dd32f172f0f8_office_26_frame_equirectangular_domain_rgb",
+        "sha": "260c092599e8839bcd5d7722b5b9174242de991622277818d2aad6b1f182f8c7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2302cda036444182b441f42566c30cab_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "15d27d105a1654dd6dcdd9a2525e6ece4f0255de90bc10a210dabfa0c1e18101",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2302cda036444182b441f42566c30cab_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "ff74361cca57307c09aa339f6f8eb6d5e853efbebc97cbf17c1b227b0e8c4ac9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_24e0d1d147cf42c1bd2ccda0f368f33e_office_5_frame_equirectangular_domain_rgb",
+        "sha": "b2f6aa0f46436f5108595206a5f93cb3a5924c6cdbd3fda015a4fb3449286ff2",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_24e0d1d147cf42c1bd2ccda0f368f33e_office_5_frame_equirectangular_domain_rgb",
+        "sha": "5e6fd948d92071f0a114bb7a99753bcff230f6350c10674a00bd2520bd8044a8",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_256b7419bd784a17991b7053327df779_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "108206727ef6e5bc626b8348718579254fbf3fb1718cf806477230ffe28e5950",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_256b7419bd784a17991b7053327df779_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "130e0b7a963ee76cb42b4699c271ec9a44704bb8a72a1e1e31243b4e8f85493a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_25d20ce377ed4b999004d01291506c8b_office_12_frame_equirectangular_domain_rgb",
+        "sha": "cf345f86e26e54a55e75f6138b012ea9ab9985af949c8cca8fb88303b6ae84cb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_25d20ce377ed4b999004d01291506c8b_office_12_frame_equirectangular_domain_rgb",
+        "sha": "4454ea1e3627eee56b17249fdbad6ab1cb9e35cdb1fdaf807e2556bd4226cad3",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_270448008f5743f48f34539d36e4c4ae_office_14_frame_equirectangular_domain_rgb",
+        "sha": "3020da414dd2a667e59732e95789cb84baacffbe647fa77aac135e6b99911fde",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_270448008f5743f48f34539d36e4c4ae_office_14_frame_equirectangular_domain_rgb",
+        "sha": "0bafe892edd20bc6cfc1ac0052a23aed777bed642f6fdbce761e769556ef17d6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2781e6822d1742b0a4d346ca3159fbea_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "189f0ae00292a14ea237279378ff7e8b25595c1c8f365035cc3d8ea5d535b73e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2781e6822d1742b0a4d346ca3159fbea_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "49e14a4aafe7de1e8059acc5b8d0135a95d72d1fc5befb3e66704902550e4da0",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2a235024e6bc44808c695d3156672d26_WC_2_frame_equirectangular_domain_rgb",
+        "sha": "391962c21d6810a981970a4b04c2bc03a2b6db63501a4d999e38a748b2505232",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2a235024e6bc44808c695d3156672d26_WC_2_frame_equirectangular_domain_rgb",
+        "sha": "a60cd139d52a28dda002c3c63ee0326ca8eb247cb20623eb71d037aa7322bf1c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2abd59b4a4164f4b9dae1e66af46da83_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "90841fa6021cf9fcd48d3020fcb41f9d91c4cb65159341f509edb8a039e180a8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2abd59b4a4164f4b9dae1e66af46da83_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "f2912edcb1fe8e8daf5b8b5a5de1c89c2b001fdd9ed5c1c0842a8c00707b6eec",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2b19c89fce824abdbe5176fbb7081e32_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "2d1bcf197e20b730c65d4955d6a4ab8b98c9ebd417ede2cbc9141bf93504e460",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2b19c89fce824abdbe5176fbb7081e32_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "d99d7727ae6bd6086c80caeb750f28516d1873e369e82af491f081b9e546cce2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2b37c51dcc5b42678ed8ba024283b8aa_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "87966c715f96d61af06c6528e9b4967c004e8ec7fa07986a01cd45b71fede6f1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2b37c51dcc5b42678ed8ba024283b8aa_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "1d693de9d010215954c3cae878bb9c46eac5afe77da22381f2fb285e9042f388",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2ca50b46619a42f39fbd9a6e052feb56_office_34_frame_equirectangular_domain_rgb",
+        "sha": "89338b22d171c517b3e6777fb6cb3d0af39cf781ca166464cacdf904bf03e39e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2ca50b46619a42f39fbd9a6e052feb56_office_34_frame_equirectangular_domain_rgb",
+        "sha": "f2b00ebcbe69811a6bbe9070600f18bb2a303fc42681548e8a21b25bfefd9ec0",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+        "sha": "ee901b52714d1684f7e656afeb21c6cd11d77741b5d1a7c2fcae38ea1309f148",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+        "sha": "576d3e05add75d5000f3b171c71cfb781b982db4a0dd5a670ef361ae3ae73233",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2e496004ff7240d7ade2c14a3693eef8_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "5361f157b87b8b6702ecf955f0c0d1f9f5dbcf2fbcadbdd181f9865c08e58259",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2e496004ff7240d7ade2c14a3693eef8_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "c1a12b3797af890623812b26389b8c1845cbfa52ebbbe0412b90855bea06c50f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "d5e6b8556ef58723e5de9d1bb2a7e274541ec9304a96c9b46b74db83948285e6",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "767e8fdf530ca233e9d7f97f2342e11c22881fb8a9c0f339cfe9bb08a7c3431c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "66aa9cf0c332ab954a507b3f3b2d20f565b7c527d44c37a9b1e450e0708dfc12",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "4e833c5e5ba2050c6fe02c77007e92daa2b4a68e91707a816fd6e73046a1aaee",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_312dca46eacf4c409db923dd68940bc0_office_34_frame_equirectangular_domain_rgb",
+        "sha": "03a9ace63ac9652c4a00ecaf850237fbc7eba5fd03843764b673d5ebce896a30",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_312dca46eacf4c409db923dd68940bc0_office_34_frame_equirectangular_domain_rgb",
+        "sha": "fa57aa39556f10467e825dad7f6047d8ec2289cfcb7525e488208625b2bec39b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_31db68b6feca40218f6c32f5f0a1af0c_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "5f6ba7fe9a81e81f8b3a8a335c0e62dc68d5267f1a7d66ec4967107c4221622a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_31db68b6feca40218f6c32f5f0a1af0c_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "8e4240ba2e44bd88d5c3da856bb95615ffe3c5fec2c4945690077fe1811eee4a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_32303a7f0f344189bb2e5d97f394db53_WC_1_frame_equirectangular_domain_rgb",
+        "sha": "d54d1f5e1fb7914b2143dc7548dd43fec18e8edcd636d3c36c2da6952c75c44d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_32303a7f0f344189bb2e5d97f394db53_WC_1_frame_equirectangular_domain_rgb",
+        "sha": "76cb8307d319a827160526d4081c17c5942aff69c5b83824aa1a66f8e8244703",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_323d0940ee44448385543b16fe00e2c6_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "4089a31e7c88f8886fd91eec17781464b4d8635e536b0f000e99f0c810291ceb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_323d0940ee44448385543b16fe00e2c6_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "87d972d5d14025c343f432878adc8096282089205500b27c155f0186b3357707",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_32caf5752a4746c8b95f84e9acd9271d_office_29_frame_equirectangular_domain_rgb",
+        "sha": "9beea6289f982443639ff087e179ee7200cb801f2bd4afa0c1af4de6ce292dd6",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_32caf5752a4746c8b95f84e9acd9271d_office_29_frame_equirectangular_domain_rgb",
+        "sha": "b511c788927c8279b197404d716fc355f0bcd1a9034daf62feac062f8e1c39e5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+        "sha": "a87058ccaa4a61653d4760f00a23f54def0cb66ddb36db8d60acbcf9b552366d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+        "sha": "33684043eebce6ba7082c3f6943548362bea98c1923ad9fbc8a6d837d548923a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_35af012d804f4507950770a57990f0c5_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "b826af9305c0524b8bb09b30c001359cd8b6eddfdfda0fe7750ce2002663ad1f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_35af012d804f4507950770a57990f0c5_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "7d16ea7a7e2cd3b05c077190e8128dbeaced4184e2443d76215992b9fa11fdf1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_3793ea231cf848c5be47aaa1a464e66c_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "ba22166265dfa3beeecf88c58a14554fe93c44863393aad5fc86530ea2ace6c7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_3793ea231cf848c5be47aaa1a464e66c_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "544c8afacdfe3bf06e44b80c16d1f592fb0fdad922e0809e893c6e01e6f5d4f5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_380a110a45ad4c8d9f676360f207cff3_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "f27a6b2794104713481e826a3d27819f0e5d501d981fc0fc125620cee4f63645",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_380a110a45ad4c8d9f676360f207cff3_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "fc685de96ee5c26a7f9f24c8ce411cd41ba245a1eae4a1b3ddc17f1fbb0f9c7d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_3a08847872d8407f91c1f13c5a8e55cc_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "5fc6abc8e8610d677a4fe88f9c649c8920ba2c92255e06ced4eaf41d09e98380",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_3a08847872d8407f91c1f13c5a8e55cc_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "90d60f5a2ff8954743791af8414a7831e488d25a823dd890f77b7fe1963c2b36",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_3ccd26f2e4904e65b454c6d2b230b14f_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "09985461fabfd9cb082f5577a805a5d7d161a022e3e7f295ad2ab3bf1df6784d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_3ccd26f2e4904e65b454c6d2b230b14f_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "a46878740f42b3621397956d725296feb73958d66f0340e7b655eff988d02af2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_3d0bec9d47f440408559e1ad419d2d07_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "98284ada81cd29213ab790178bee611ce8808bdeca4a687dc20a257f03425a4a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_3d0bec9d47f440408559e1ad419d2d07_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "021dfbbd7a7d786e06b15b834bdaa569b01970c1db988d647371c593bc396307",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_3d0ec755a0254dadb84f8d9037adf5b3_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "e15a1a4063125c2127b91c46178fb4910dbb30cecb90e31231d4a6ef13e751c8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_3d0ec755a0254dadb84f8d9037adf5b3_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "68d58ef35ef8e6a17e14883b9647c134355abdc629a1f59cf29f39322fb8278c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_3dd8056b07d841fc86e1ff17d51d8eba_office_42_frame_equirectangular_domain_rgb",
+        "sha": "93cf9351f59ccd83d87f8b10dff2edd6603f1d161c66c143dc424970d92601a7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_3dd8056b07d841fc86e1ff17d51d8eba_office_42_frame_equirectangular_domain_rgb",
+        "sha": "844b861e6a75d987dfae2cd2dfc4ad806d4ff8eda8d36dd80530525b9a1d6694",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_3ee39945ca7c4849a3ccf3c27f2e99fc_office_38_frame_equirectangular_domain_rgb",
+        "sha": "6f8bf1ddaba2650924a9f559fdc6d52e5b1c0c3f083ac80eb748797023ea285b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_3ee39945ca7c4849a3ccf3c27f2e99fc_office_38_frame_equirectangular_domain_rgb",
+        "sha": "eb041621d0eb65d033d5a933869228d33388e117cf366776dfd889a6db998e4d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4032900109674270a65fb13a5fb41ec4_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "6eb87cde699d017c9c2297ea486d94ff29e6c13da1e05c06b21a65d7bee28a7b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4032900109674270a65fb13a5fb41ec4_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "39c9232992a34a5a1c58063a83310c5579b2a0bffd7964dfe9483020ecd2b0e1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_412ba0d035b5432abd88ed447716f349_office_30_frame_equirectangular_domain_rgb",
+        "sha": "6a22e4e96f0d02f5ee61a3b8c523a353981e2021e5fefa858d7b176219593e39",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_412ba0d035b5432abd88ed447716f349_office_30_frame_equirectangular_domain_rgb",
+        "sha": "8c341adf721b4768b163c4ccb85c6266a14dd8f6cdab8eb26f3376be5ce9296f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_429045d518da4f08a9b352f766323707_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "f08ffb283d0df2e2c44d8afd13c8cde8d3178449f9a8a467cbb800f338f17f32",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_429045d518da4f08a9b352f766323707_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "93f0b1b77d6af8ab1ea771a04505d5bd9057196aec91fc3aeca1fd7b56e03904",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_429feb1579cd4dae85ed4e9fd89f41ec_office_28_frame_equirectangular_domain_rgb",
+        "sha": "4c1cdea753d0e903d1120a03485a5100deb6b1753a7d01c4ed223593b5e10517",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_429feb1579cd4dae85ed4e9fd89f41ec_office_28_frame_equirectangular_domain_rgb",
+        "sha": "f8b00fb9e62930b900ee71eafcbf99fbdcb1ac8703e6af830f1fde8098c5181a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_42e98f38db964ac28718ea826d4c59c0_office_11_frame_equirectangular_domain_rgb",
+        "sha": "7af66bc3d6ef3a44e29d3f658d409ee8dd4150bfecc28e1057c6a71899eed1cb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_42e98f38db964ac28718ea826d4c59c0_office_11_frame_equirectangular_domain_rgb",
+        "sha": "d19f1b029a5187eff869521b56c97d13509eca034fb47d0b939cab1531610e8a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_43ac388527484ded999a2a6eba7c1292_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "a8554e962b44e257bb0a3aea783b2ec2c895ffa7ce999eaf6abc5f16649dce8a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_43ac388527484ded999a2a6eba7c1292_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "969ba9e1dfb41c3c9d2188f5ddebf5a502a1b147b6cfc8342349e58aacee766b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_44862b049770405f87a3a73d3261d847_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "5aded06f767c6ea67d6b9fd85b2cdf6394bc9dff24d0552dacde61f36061428b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_44862b049770405f87a3a73d3261d847_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "113e8e6ca6d860a0466165bf5bb9aa19b3579ffc7564c5c8530f9efddabeb5ee",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_44c9807c59694733a381509c8c578486_WC_2_frame_equirectangular_domain_rgb",
+        "sha": "8e4b22a00c09b08cb049247dc31f8697cd56bf8791cbf968657271edbe6c0a12",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_44c9807c59694733a381509c8c578486_WC_2_frame_equirectangular_domain_rgb",
+        "sha": "9b560ee001b855b3840ddc848379c69d7353286b139437c830b9bf6cc51e637b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4560e58a679e4efc9f57de4d2d5ed5b2_office_31_frame_equirectangular_domain_rgb",
+        "sha": "4ea3d14106da548d98e7e91d2009c3eddfa0a1269e9289d2e3534e22e4987bd0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4560e58a679e4efc9f57de4d2d5ed5b2_office_31_frame_equirectangular_domain_rgb",
+        "sha": "528f9ea25e71e25cb8970b74c2b66da2824420dd71beb7569b1925fe847099ea",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_459969a1822a4faa9cf13cd06305e95c_office_23_frame_equirectangular_domain_rgb",
+        "sha": "f9c8bc41050df7fd8253c26fad951b8d55ceeb0759c23394f72c9c45e26b13f2",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_459969a1822a4faa9cf13cd06305e95c_office_23_frame_equirectangular_domain_rgb",
+        "sha": "9a589f2c99faa5dbbbff716868cf7c6759c4c268c29a93a85fe479a6ca11213b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_46c2610649b14602b78db386f54dd74a_office_21_frame_equirectangular_domain_rgb",
+        "sha": "de123a2310a0a7e44512984b53d95809a71c4ba2da17f0c810e403ad10bb56cb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_46c2610649b14602b78db386f54dd74a_office_21_frame_equirectangular_domain_rgb",
+        "sha": "58d0214fd006f8be4df6a033766435b14b60a584442dee2e69ee9ae2273ab966",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_46f21cec71fb471dbd9a66ecc580f645_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "64234591dc5a351430bf6414a3b23907599add2993481f1192504915a01ec99b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_46f21cec71fb471dbd9a66ecc580f645_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "aa94c77687c936076b2b65c2fe3f2848438956c2826a6d5340250d321e9998b6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_49b4c4ba8a7d4c55bd70b81e3ded9f5a_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "cd1f1e459c372c89718388df65d618323e6ffdb2fd07f9c9aa3e256ec3cc6706",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_49b4c4ba8a7d4c55bd70b81e3ded9f5a_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "94a9567866e9127a2dc8902244b713f2c3c228d1b8fa9b47e6bfdd5183ec0f1d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4aaee51613ec4552a00045e9569eeb10_office_24_frame_equirectangular_domain_rgb",
+        "sha": "c92bac9cfb7304cea6dbc65023a3482eb3711e0eff121653710ddde45c4f107f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4aaee51613ec4552a00045e9569eeb10_office_24_frame_equirectangular_domain_rgb",
+        "sha": "eeb157b28ef987344d3987372049eedc6727216ec7b1c5eb9c5c3f1fa93eb4f2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4ad4a8b557ff4ab8b39222d38c08ff2a_office_40_frame_equirectangular_domain_rgb",
+        "sha": "86e63b44bb3ea5249ff682fd05af0dee83048ed1b0939d503ae4b9c0e76f7cc0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4ad4a8b557ff4ab8b39222d38c08ff2a_office_40_frame_equirectangular_domain_rgb",
+        "sha": "715cf75b540e06fe90963190d34e4b5fbe107a9719953fbd2173344f5fdf06ad",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4b231cab83e649409faa952af5ee5039_office_27_frame_equirectangular_domain_rgb",
+        "sha": "7bea0786e9aaa50e668740946192455957d3e6ed8305c397a2c3ff0fb30a5d22",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4b231cab83e649409faa952af5ee5039_office_27_frame_equirectangular_domain_rgb",
+        "sha": "ae9959e177178719f899725c0663a6241b9d3687dc44b3f8efd34296eeb03107",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4cc14e6290254e0d98050b0acceef4da_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "cefca748957d0479facaab77a1487be7e8c5eeb8c8b544076c1b3ceb8679a442",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4cc14e6290254e0d98050b0acceef4da_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "933a36dbf59d39b440b7d905105f3d7581652932cd71894395166c84341e27cd",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4d050fbcafb1431fb1913fa8e96879ac_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "11a9ef8b990c22e9b66915baad8e9eec763cadc05cc538028050cf141bcf85f8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4d050fbcafb1431fb1913fa8e96879ac_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "263774cd7e39993c260a8a0689d6ac46442f2546b2a38919784e2a394651e382",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4d59ff6d895c48258eb153a6f3591bca_office_36_frame_equirectangular_domain_rgb",
+        "sha": "367f4317c187800f370456d5535b99e485c728475d2fef0b79570d499bb581f9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4d59ff6d895c48258eb153a6f3591bca_office_36_frame_equirectangular_domain_rgb",
+        "sha": "6702b1e821faf08ff92b40f0d938ffa42e97b93aa6f8d445bc49e648d5469f54",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4d85a533118d40de8aae19a65e368a5c_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "4283b771f11b91683b680babae285f1f29d0e0793328149a6a7649538e7cdb77",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4d85a533118d40de8aae19a65e368a5c_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "ead3d4dd7fc5832286d054a8e7fb0785540b9fa2a90a5fe9452f0208594ce254",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4dd128fdd7b74405a321ec8e518c679a_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "5cba4a3d48642be44f6e01045c0fe13653878b759fe3bda17d542e947ed3cd91",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4dd128fdd7b74405a321ec8e518c679a_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "3faa407d53d1ff9db286a7a56df4f9e84cc17bcadbff2631d6cf26430b8e3c88",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4e7d4edf7c2a40ae93437d1fbde22043_office_6_frame_equirectangular_domain_rgb",
+        "sha": "602870295b55fde6b3c2544d9b2c98c52d7b186b6121a0cf441bb30165080e94",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4e7d4edf7c2a40ae93437d1fbde22043_office_6_frame_equirectangular_domain_rgb",
+        "sha": "8b423f249a61d20acfd0ae7560bd58b8c40a9bd61470591dc2498b59fccebbf9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4f5daf1861574c619838d4b4ed54c5d3_office_15_frame_equirectangular_domain_rgb",
+        "sha": "abacbeb46e62e8ba14fa4795b80b49b82e2937b9eb269e4f49ac6eedec149393",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4f5daf1861574c619838d4b4ed54c5d3_office_15_frame_equirectangular_domain_rgb",
+        "sha": "9c0efb93f13e65686a20179f8815e09e242f967cebc7d40ca7e3362e32c99f4f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4f63fe3b0fc1464d847adf6eeddebf3a_office_41_frame_equirectangular_domain_rgb",
+        "sha": "e120df17ffda465ebeefb2f3c7c20fb39199506a148f78a6d9e6da213be6dd77",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4f63fe3b0fc1464d847adf6eeddebf3a_office_41_frame_equirectangular_domain_rgb",
+        "sha": "8d62a2804f4d8e0b9fed9a515d03fc1102e84f0cccd0379623960e2eca020913",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4fabd9453f50409d875cc9389ceba533_pantry_1_frame_equirectangular_domain_rgb",
+        "sha": "2d350059afc18ef22ef74d8189127c7332dff7d17311d225fac5a12147ddbed8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4fabd9453f50409d875cc9389ceba533_pantry_1_frame_equirectangular_domain_rgb",
+        "sha": "56b4e88823077f6a8d50007e88cfdb2f8f3825ccc3bc37c9ec10ec9d22a59169",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4fce518ba90d4db88b5e98f4240032ed_office_21_frame_equirectangular_domain_rgb",
+        "sha": "6b0ca94714256898761d606e87c93e826bfd13783982e823679e6b449941040a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4fce518ba90d4db88b5e98f4240032ed_office_21_frame_equirectangular_domain_rgb",
+        "sha": "2e83474de4b1dfe192a35bb3ab3cf36dcab6330efcb4fccfa9ca8e3c54b583c9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_4ff7a6f42ef14a878584dc589644d9e2_office_21_frame_equirectangular_domain_rgb",
+        "sha": "f68f85383d3eb21a037fc83acbad8a4edde3f2049644ce8029471a1787bfd142",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_4ff7a6f42ef14a878584dc589644d9e2_office_21_frame_equirectangular_domain_rgb",
+        "sha": "ab10abf5640871a120b2aef3a91f4e9cebeab04014e6198a402aceef281133de",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5003381995884db4a128c0262f6755d0_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "1fc6943609805ef900d31edb76a1c93081e2c872a33b159fb0e18e5d0f663cb5",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5003381995884db4a128c0262f6755d0_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "74176b0d66c7aa9e165e5334b0f77eb1f61b7e53b4459f09760c88ba264fe2c9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_514bd77b98cc47ad904d6c8196f769b1_office_8_frame_equirectangular_domain_rgb",
+        "sha": "9f2381b82a9254e15fb791d7ebe8439ba815768571f90f812ca5148b2e99672d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_514bd77b98cc47ad904d6c8196f769b1_office_8_frame_equirectangular_domain_rgb",
+        "sha": "98ed593eaf16964f389306900dab385f70630bb93f83ededf38ab7d694ef142c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_51d1c7946769480286774569d6d5bcc1_office_6_frame_equirectangular_domain_rgb",
+        "sha": "0e3969cb6266486affa5416e9df94a9736a5fc92ff69b7fe33152936bce6447b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_51d1c7946769480286774569d6d5bcc1_office_6_frame_equirectangular_domain_rgb",
+        "sha": "013d94967fa57fb4e6a76cda40e55c762ea000933ea0a296c60355325e37738d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "bd9558a493a0105f387ed8f8f694fdb4033c53efcdd0aa196796dd18d83643c7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "80eac60b0f9f8d69ee0fb29d771ec87779589000e4a711e67f219eda3c57290c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_536040ca064b405bb88d4a5efe4110e6_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "cd5c0d437718212c90eb614cd2cf52eb8225d971d2ab12b74ed00e157a1c6e11",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_536040ca064b405bb88d4a5efe4110e6_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "b0ad9bab20f03ffdbbad3f4b615b52e3c0f39fc6f9420fa4edf21206a72b6596",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+        "sha": "872dbe9a4ec5e613d999b114e14b0051b4532d4852667710d71a33e48a739ac1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+        "sha": "e8930e48f2da6a2aad7a97797674df973bcc6bc64d66ed1b386d77d10cf4e776",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5493994a5e0a42d6a6279c63816e1080_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "5cb89590d53d24283979fe75b0c75473eadae176bd54d0a22e19a73297909555",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5493994a5e0a42d6a6279c63816e1080_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "3ae828aabd34db4e80387638cad40f90378d93951817e17286b04f9cf60236f0",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_54a51136e5394265941a6711ec3471ea_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "1dcdbcf7651f9bc76694fdc5703cee609fb1f6ccdc606d472429626ea3053bcc",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_54a51136e5394265941a6711ec3471ea_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "e4e646aba802eab6babab607ac6f04650607cb38bec259674d7303b09485b699",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_55d5a17a82e2486aa404ac9a8123e24a_office_37_frame_equirectangular_domain_rgb",
+        "sha": "df98c4125f89b1cadefd3120058e5175597bc88b036e3d89f91918a95179fe4c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_55d5a17a82e2486aa404ac9a8123e24a_office_37_frame_equirectangular_domain_rgb",
+        "sha": "7add17f1413833dc423d8f415033e37797cf6ea5fe4138688a46217d99ee3799",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_570f7c1213a447d3b95f21cd1a65244a_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "61785096bb8f0e9bb7d84d37279d3312a04220ac5e21dafadcdad15df66189fb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_570f7c1213a447d3b95f21cd1a65244a_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "d755538e5bd8d267bd67da371bbd2cbfe1131eb86ac26afefc4f2592bfd11c69",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_57a3ab35d4384dd68ceb46063a2b07ef_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "d1bb3857eab1f3af4bd36e8fed50aeca01ab492cc17cb33f930a386d8a9b0628",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_57a3ab35d4384dd68ceb46063a2b07ef_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "d695b9ccb957eaf1c0ea21fa6fe9ac61fd569af2209e137e3420eef033559678",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5817bfd4fd5b4b4f8cdd8373f3e7892c_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "02caa45868792e65a5999db1e44a7f74daebfe45d5bba5911ad358a0ad55b570",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5817bfd4fd5b4b4f8cdd8373f3e7892c_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "57a99765bd92634acda2e4b0d3696377b6d916474894b87570a3b9a55ca670e7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5870f52ac9f44cbb9cc05f44e61fd0bd_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "760730a04bf42a3b53c47596cb2d05bb1354cb4cc474aca78964bb638e6f42ee",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5870f52ac9f44cbb9cc05f44e61fd0bd_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "ce46b61dee3b733e7eed6477c924664c81b7585aaeaad99c21b30a9921a0e840",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5897649c60804e08bbdaddc056c3f54a_office_24_frame_equirectangular_domain_rgb",
+        "sha": "3f3f0e8793b17ef5b3d767ecd324853edf4eaa0c3a5893f8f3956cbf45c5812f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5897649c60804e08bbdaddc056c3f54a_office_24_frame_equirectangular_domain_rgb",
+        "sha": "e7fac72096aeda1c667ac45313bb9620bca54ead048bff2d5169ccfaac72d218",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5903bbbc80cf4320aaedaa8ad13628e8_office_39_frame_equirectangular_domain_rgb",
+        "sha": "3c99fc455a1509b07a196cd31fa3367422d691874b23e7690e1f4a305f27857c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5903bbbc80cf4320aaedaa8ad13628e8_office_39_frame_equirectangular_domain_rgb",
+        "sha": "68964420f694d83afd7692e9920e73976334e27ad7f5972b80afdd4cbb856793",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5aa9284671824e3a88b67c7fd4ab33e1_office_40_frame_equirectangular_domain_rgb",
+        "sha": "f967685d7bd1c193309d4bba35fc3fcb6415d926ebed25d46c14218f71d3f5fc",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5aa9284671824e3a88b67c7fd4ab33e1_office_40_frame_equirectangular_domain_rgb",
+        "sha": "0332d27205ac850f6c461fc7fcfa2f1c94fbaf3e57edeb50f737a6fe0c71cdd2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5ae7995d8869459dbed64f20d788d17a_office_37_frame_equirectangular_domain_rgb",
+        "sha": "99da214656e2c33e6c445fe0694b794edb27a856208356b7682d71c5b6c6a329",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5ae7995d8869459dbed64f20d788d17a_office_37_frame_equirectangular_domain_rgb",
+        "sha": "38546d497ecb9123d2a50f3e383011f7e8f14102865d266021c63408495b1186",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5b1558bf70184b60844d293011eaeb30_office_13_frame_equirectangular_domain_rgb",
+        "sha": "2cd42db4811b14d6cdbf23f9a3301fd473f5fa3ce665586c400877ea1323fb6b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5b1558bf70184b60844d293011eaeb30_office_13_frame_equirectangular_domain_rgb",
+        "sha": "9631870b6b2755808b601d83c08bf8e46cbd06fc48eba031cc91bdd595c73c64",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5b6a251514814f509d8f479c033d79f2_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "f4ec8400c9e683b8cbe5a55bcd6fd70eec8e128fc23ba52d0f9ae51e7bffc6b6",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5b6a251514814f509d8f479c033d79f2_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "1b3b12bd32a281398c8aa7f7bf5402bcc22ad01276fdd59d7afde0f7af5cb836",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5c145069ff514b94a58181e906415591_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "ea3d9f4f9930a5bd572587d18704d4c71527f394f69c524e0e630c90ad281fbd",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5c145069ff514b94a58181e906415591_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "955c017bf96ce970e2accf8b788de2f44ac24ffce0c39aa8cfcb7a368926eb9f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5c1f68e1b22e4d0899d990a25f2ce73d_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "1a28319f364295221c1cb57e7e03490906e66d1076044536e0fefe31670395a4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5c1f68e1b22e4d0899d990a25f2ce73d_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "fd0d37aa8dc9b68787a9ab334838c019cb6404fdd4fd101b46108f908b043849",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5ebbdebf62294e1aa68b629f323df288_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "1b7a783bde38f4cfcab2c8c53168832e89e29425d46c1461208c2d422b3ec2de",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5ebbdebf62294e1aa68b629f323df288_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "3affbce69f1bffcf86b7a57e813b9fc2a3e298cb3facd65557e28d69ed8b55a8",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5f4056ecb2034802a7f19b2e2464c608_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "2f9939ae228e7360a421275f949c254acb15eae43f6d4731b08ffa3051757c89",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5f4056ecb2034802a7f19b2e2464c608_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "7b00e2f984fc53f37ab8b5aeb22d62d5d48ebbba063bf07df9f916465591caa2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_5f67d870bc3545328ecd6a3ad1431326_office_37_frame_equirectangular_domain_rgb",
+        "sha": "31c27c7cf4f9fb1dbf73ece42cfd49cfd89ec2db89871c59027c1303baa1b6ab",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_5f67d870bc3545328ecd6a3ad1431326_office_37_frame_equirectangular_domain_rgb",
+        "sha": "2f265b24639641e18ff98060a3b5908311467764da751ab6e6cb88054c9628ad",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6058574438744a7c9d292e9c19505c12_hallway_14_frame_equirectangular_domain_rgb",
+        "sha": "ad9b24797aabd68162b6abfd156b94b893d19d0aa9a152f3862f877d012581f0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6058574438744a7c9d292e9c19505c12_hallway_14_frame_equirectangular_domain_rgb",
+        "sha": "a2e3f4b7b0dbe7b3c700637a6086392bf9b897ff2d02a55a6ab60e83def368d1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_60b6b81148414025ab3a0f68065fa868_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "d698abffb26931b968d252b6e34b451143ee0ee2043f3006c72e750ad7ebaf92",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_60b6b81148414025ab3a0f68065fa868_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "8ecd23497bb338af615bfaeb6a9025454545764f61a8f9b1a6cb872bd5384690",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_60b82bd4f7c0434cb15a661b3073ec99_office_40_frame_equirectangular_domain_rgb",
+        "sha": "4c15bfb4039b66a58582d8bb2d4550fd3c5f2d0c0578408cddbe8e2c02e1d021",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_60b82bd4f7c0434cb15a661b3073ec99_office_40_frame_equirectangular_domain_rgb",
+        "sha": "931f09972b7211a02715e6b007ce20b8d487bbfc7874dd3ea983e5204a20e86d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_60d217053e7d477098b755a96dba274a_office_21_frame_equirectangular_domain_rgb",
+        "sha": "efb2f675942c0cc26d7d43bc57e49535141a120647a1ab9e7676f075c2129a04",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_60d217053e7d477098b755a96dba274a_office_21_frame_equirectangular_domain_rgb",
+        "sha": "37ddf3171c684bbb4e55a814ca2a1e89df35fd0ebb2acaa4afdadeff7e389548",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_61c9d0b5a8ba4da0a8f45c44231c558a_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "4eb8a5781a6e46e80d73d11c9379e4e8a890d776813cc7d4216bb6b344e4dc01",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_61c9d0b5a8ba4da0a8f45c44231c558a_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "b146b10dfe2f1fdc8fd381a161d878a42f85fb5ec083a0f20c795c512ff27015",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_61da30ebec0a469493d9f78ecfeae04a_office_24_frame_equirectangular_domain_rgb",
+        "sha": "dacd909192f2523212bbe099e76231696a6306c844b49a4ef3f534b8789e85d4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_61da30ebec0a469493d9f78ecfeae04a_office_24_frame_equirectangular_domain_rgb",
+        "sha": "ab107f8b3f9dee4fc0b1c694574101fca801b1c6b9336ab92ddeded2a4d33a9d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+        "sha": "778d7f8d0c292e86f9bd0cba2d5a61813da88eb338200c809391cacd90132add",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+        "sha": "a36cc0686b4aaa11dd1f9c89d0313baa2b5e2e6ddb8fd28b3d5966ebf9cfb5b8",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_62d1ca8c4a1847fe8ccb776f8f4efa6e_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "e9f39fbdab108b482b663321d953248b0842835bbcfe37acc307482580c7eadc",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_62d1ca8c4a1847fe8ccb776f8f4efa6e_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "0fb9941cadcdda31312d535000c03578b9dc22e582f1c41b5a81a3bead8dee9d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6309e91acdbe4ed3b659d6093a6128ee_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "78ed71ea14344c579eb97f44a8f0b5e50342e839d622b8008434fcfcee4a7d35",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6309e91acdbe4ed3b659d6093a6128ee_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "fc886b970908074b88d4a8590db5e667fdcb4d7edf39b58c8a4cc7645bb13c4a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_63235e2ce5554da7976aed2090510fd2_storage_1_frame_equirectangular_domain_rgb",
+        "sha": "2f377d47c3327458c1c6e491c07fef49eec3db5a8af71a5c9a59a149bbb6ce63",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_63235e2ce5554da7976aed2090510fd2_storage_1_frame_equirectangular_domain_rgb",
+        "sha": "ee4343ff70204c2d71b6c286767e9b44296779bfd93b4ec1e14e80737c5a6fd7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_63eb2cd447b84c5abac846f79c51dfcd_office_14_frame_equirectangular_domain_rgb",
+        "sha": "4184c911f33c088feb8d3e45c54e91b6e2359697abb7578abc46f12b633a47f8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_63eb2cd447b84c5abac846f79c51dfcd_office_14_frame_equirectangular_domain_rgb",
+        "sha": "5fa38055a2a9ba5d7f0a1ee239bf469b3538c48d7707990c632ba47b333c4291",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6584ca43355e4f678853e3a80481511f_office_19_frame_equirectangular_domain_rgb",
+        "sha": "c5222da076a4059f0028d3025f1b4e8119b6d76c11a6477921b8f6b6579d7edf",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6584ca43355e4f678853e3a80481511f_office_19_frame_equirectangular_domain_rgb",
+        "sha": "977f9354b9c03b46be65f163e3992040861b54253ee88d0bfea90f83037e4485",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_662193bb545c451a84b90bec923b886e_office_14_frame_equirectangular_domain_rgb",
+        "sha": "768e2697321a07c41e12ddcb6d6383aa21c48bf71cbd3103587509d99a71d19b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_662193bb545c451a84b90bec923b886e_office_14_frame_equirectangular_domain_rgb",
+        "sha": "125e057c7cb97b9924cda8e664ffb26c43aea772b63811e9123eb835be5182ea",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6623dbb18d514202b728190abc3e0ec1_office_36_frame_equirectangular_domain_rgb",
+        "sha": "31617bd2395c42b5d8dd17b0630c8a8bb5cd1df7e6a5e9a2f11d13f02ad2085d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6623dbb18d514202b728190abc3e0ec1_office_36_frame_equirectangular_domain_rgb",
+        "sha": "9ee70b02e4da19b8112749d7814a16f5f88bd32e17f1db02f858cbc93c82d47b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6672daf9d8744674a74bd21fa0687c73_office_33_frame_equirectangular_domain_rgb",
+        "sha": "ddbc2e06e689da2c8d53a0a1ca621f15c07fd147a67abe44bc1f5dff61566405",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6672daf9d8744674a74bd21fa0687c73_office_33_frame_equirectangular_domain_rgb",
+        "sha": "656cc6868a7b422c8929a8926f16545800ef5b01fa8e0cf9b92037a7e1764eff",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_66fcfa68678347bc8ce9b3d49e3209f8_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "51c0417725459f2a6feea786625342c8248c89ca3d248894a20e0b937fd41c71",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_66fcfa68678347bc8ce9b3d49e3209f8_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "1fd554f2f0d8e90f874950d319caf6b195d5b14d601e6fb3eb21f317aefc6c5b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6854833e50674b93a74fcc2f19644f19_office_11_frame_equirectangular_domain_rgb",
+        "sha": "9092e865122d15073fe8063dba3d2f80a1508abaeac991917411d602cfda150e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6854833e50674b93a74fcc2f19644f19_office_11_frame_equirectangular_domain_rgb",
+        "sha": "3718c8f0dca07fc053db46dbaf9cb4c9b6de48b119f220a094f0c517ada89701",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_68f7059c17e44546ab43211aa5905936_office_38_frame_equirectangular_domain_rgb",
+        "sha": "4d04f467fd577d55dbf693b00874c8456ac8934ce9e97da529dbd07336cbff07",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_68f7059c17e44546ab43211aa5905936_office_38_frame_equirectangular_domain_rgb",
+        "sha": "055108598f59aa58131f367c83d8dca82633a66c2399f667fac263be31b207cd",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_69a2d78bbbc846bba59433dfdd0f08b1_office_37_frame_equirectangular_domain_rgb",
+        "sha": "0d1ee002a9b04cd7d04056775e23c248d08768fbb55a779cabf247826e99afb3",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_69a2d78bbbc846bba59433dfdd0f08b1_office_37_frame_equirectangular_domain_rgb",
+        "sha": "9689307de32d1df9557801959e5041bfe3ebb9914e0f6e77de65c10836d42d17",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6a82418b24c54b56b7b288f71e350b57_office_18_frame_equirectangular_domain_rgb",
+        "sha": "2e4f2ad71a1c7e8cd0e2acf561779d976d45ce8ae36aead6597c124655d40b9c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6a82418b24c54b56b7b288f71e350b57_office_18_frame_equirectangular_domain_rgb",
+        "sha": "537c2b82c91a50af736f534a4421e7bd899c91e500e35c3098ef490213c26f6e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6bc304b4b1834c22999e88bc44db4919_office_12_frame_equirectangular_domain_rgb",
+        "sha": "c641f0969c78bd9539aac02dadc60a4e1cb718b89c0c17a9b844120b2391ade6",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6bc304b4b1834c22999e88bc44db4919_office_12_frame_equirectangular_domain_rgb",
+        "sha": "757a599f22c1dc076fda12608abfc107d8ada338de852fba4c12d2a709379d56",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_6bebc180d92e4ea2a0989aa2383a4f3a_office_24_frame_equirectangular_domain_rgb",
+        "sha": "450b97ca6257d6117b42dcad9616c6c18f59e7bf1539c10929ea4c85ff042056",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_6bebc180d92e4ea2a0989aa2383a4f3a_office_24_frame_equirectangular_domain_rgb",
+        "sha": "3238b500cab6e5912856c7fc91c0a304c2bb455b2a69d0fe675a9b6de1027831",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_70b762689ad3409ab5abb444dc4e61d3_office_42_frame_equirectangular_domain_rgb",
+        "sha": "1448f63cc28f9afd2b5b48a9a092de7c83efdf45472e7776514ce7bf74ee29ef",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_70b762689ad3409ab5abb444dc4e61d3_office_42_frame_equirectangular_domain_rgb",
+        "sha": "aa4a4b85e091773615837782dc91e21f598a79f4afc7108cc48ea2f391f0898b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_70d7e33296aa4d71b3beaf454e7be150_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "c25e9de6a19e27f683bcd8c5cf11d663bf14287d8a39c103fae763039ed93477",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_70d7e33296aa4d71b3beaf454e7be150_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "dd04ad54cda8836e65036eb5b162133c26645240f409e3d275a017fdadb3f788",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_71aaf2ecaeba49f3a0841d8d6f086ffd_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "54d5c86eb796de5fee38422cb660f2ccc503f95b130f18cdbea8adbb4cf3b0f4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_71aaf2ecaeba49f3a0841d8d6f086ffd_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "c69e40481d44450a31903952b4aed8abefb6210e8108689b916c0c845ad3c3e7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_725f05878b89464fbb34f46eb47aa763_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "1a8efd29bb8111f4842a0d298e8a3a9aa9a4f57f277bf2efd54ca2e8013de4fe",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_725f05878b89464fbb34f46eb47aa763_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "490bc654138b015eab1726e0098e48395977dd73894112612e2d717adef1b335",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_72782496380c479e9e83d9ed35dfbba3_office_18_frame_equirectangular_domain_rgb",
+        "sha": "7f868a744feb9be3098fca8d45b665e9ed7a4b2aa0a11661654892d785b0166a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_72782496380c479e9e83d9ed35dfbba3_office_18_frame_equirectangular_domain_rgb",
+        "sha": "29de5d7d2a66ecdb4e762ed8c377474c7308616c18fd9810989665f9aaa47088",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7309342057eb473eb59d945dc9e904e7_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "2abd3f36bf8757a7189b64fcbdef6202b2a16b074fed429f5d715b8caad1048e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7309342057eb473eb59d945dc9e904e7_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "31f23285372bbd082b940095dbc16635a479c105712dfb6ac2f265fd92f82669",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_731a1370f15946efa6db179e3db1303e_office_29_frame_equirectangular_domain_rgb",
+        "sha": "3b553d3bfde5fc6b338acd39ee537eee81467ff7aafbbf037d1338713bf7ecf9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_731a1370f15946efa6db179e3db1303e_office_29_frame_equirectangular_domain_rgb",
+        "sha": "12b2a0a0f53ab99a88310f1f2152c95ea13040d201dfeaf8060af7ba79561f88",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_737b61db81b441a08dceb2d02f7b0b86_office_17_frame_equirectangular_domain_rgb",
+        "sha": "6c19ee900de7df08b10786b5c5cf12d34ce548b6e23cb0f8cba1361f935a05e7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_737b61db81b441a08dceb2d02f7b0b86_office_17_frame_equirectangular_domain_rgb",
+        "sha": "8919e19acbc07abddc26c045a7e39815eae8a59c13c1cbb2cedad10f74a418c5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7387d338904b4139b5c82f54bb40d8d3_office_15_frame_equirectangular_domain_rgb",
+        "sha": "246c9fee600a4a4b87a60f1befe220c9f43b15fcfc73e98c880b78f3515ffa48",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7387d338904b4139b5c82f54bb40d8d3_office_15_frame_equirectangular_domain_rgb",
+        "sha": "2e6a71c4efbb3fd6dae55f848e16ca3f5fa4e7de4188ac1218f8b652058b7f7a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_74289b89cd2b492190418f20077f0fa9_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "d986c3a619d11fd25d28738f0ae7496bcc8f8e03cd45006faf5076ea642bced0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_74289b89cd2b492190418f20077f0fa9_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "214477cd3608655bdf368236f72901a96ff6c0dd7de937061a590e34e03420cc",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_750a5b24ca984d2889c7cf61f2b91a7e_office_19_frame_equirectangular_domain_rgb",
+        "sha": "2752603801387c46874868a5ee1d92f6e6a354d9273a42aec4643424c14406ca",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_750a5b24ca984d2889c7cf61f2b91a7e_office_19_frame_equirectangular_domain_rgb",
+        "sha": "e6752a7a2710f184519465b6851765f7fe48c2f18a318fc1fbf76b6f95c1a7be",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_75467582e2b54415aa098fea84196023_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "9390b9c630f0ee43d77d3f187b7d2d0aef306c482446f3c159995b80675acfb0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_75467582e2b54415aa098fea84196023_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "68dfba5aa949bb59d18b1b9bf41484d64398fde990a28a4d67c57c629b58ad83",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+        "sha": "17c30f460cb12e13f4e5f6df3b85b9e17345d594faa669d69d88322db0bd886a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+        "sha": "340556a9e24e0e1479827dfcc74f31f5953411c4084291f8664e767fafb84bb6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_757f1be2415e40108d593a4adc339b74_office_14_frame_equirectangular_domain_rgb",
+        "sha": "0bf1dede37a06fea9eab3bf60c234e9c4a124f5ffcb9701b7a8b17d5b749c2e7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_757f1be2415e40108d593a4adc339b74_office_14_frame_equirectangular_domain_rgb",
+        "sha": "c3ebbf047077dc5c81cf9f372bbc8b725a99360ddcefce74be53e03d8dc8cd5c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7630b94e74b247d59deef2e58a88c985_office_29_frame_equirectangular_domain_rgb",
+        "sha": "ac617f7ceed5a1cddf248fb0078e92f3b79bffe439bbb1156fedd9a076e49779",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7630b94e74b247d59deef2e58a88c985_office_29_frame_equirectangular_domain_rgb",
+        "sha": "e995a39e7dd307a3c5ca7183196a5e7336e2e0b7bf935dbf74c752347c011e50",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7684141b373448d1b025fc76ccc849b9_office_23_frame_equirectangular_domain_rgb",
+        "sha": "375dbd5621e1c41a0d5ded9f3ceca17fa47dfb39106ab305ee07da183386edd6",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7684141b373448d1b025fc76ccc849b9_office_23_frame_equirectangular_domain_rgb",
+        "sha": "f4aa0bdbf5b3b46ef25b2faa0c6b223d5a642f0e131038db73a66e6566ef19dc",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_772f573175424d0aae01c4e315adc59f_office_19_frame_equirectangular_domain_rgb",
+        "sha": "136c9af61dfcccdf015c1f736d02f87f6f66b3af97c3c513d16b8b67d8092931",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_772f573175424d0aae01c4e315adc59f_office_19_frame_equirectangular_domain_rgb",
+        "sha": "12c93b0e60c844bcd9f25e6743e359467c91bf7eb46ed88d89e4627188fdd649",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7772824885c642e58fa7f9001ce3c6b9_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "439c2708f10cfe0f6fe606503124f7958a19aa92fa79cbbd34a1c4175abb74d0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7772824885c642e58fa7f9001ce3c6b9_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "5e6bf2830c5f2366e105cc37b7c4d5180450092220f618e7b4a9656671f733a2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_77a9bd3202674214b55976f127107d5c_office_35_frame_equirectangular_domain_rgb",
+        "sha": "a918bed56ade81f550933dd82643cc4027fd7da315165f9fc71b792d6afb9966",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_77a9bd3202674214b55976f127107d5c_office_35_frame_equirectangular_domain_rgb",
+        "sha": "9893e73606a2057006ca7f0d6002126b0b2e24277b74d43001b868f72e87508a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_78562165cddf48b4a68e4453a478795d_office_19_frame_equirectangular_domain_rgb",
+        "sha": "77c1280c2eff06aa8c4a3f448fcef1f8d42941383be35c3245ce912d328c773a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_78562165cddf48b4a68e4453a478795d_office_19_frame_equirectangular_domain_rgb",
+        "sha": "a897fc52613b3f588a9bf640419e5c9d76679d2a7de73d56b4b623526d54ef47",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_78bf2395cb8f4e0f8fd9b22141709975_office_18_frame_equirectangular_domain_rgb",
+        "sha": "8e23973b36580c62f08417d708f9460f9a3a7830f174a9acea90573def2e1f7a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_78bf2395cb8f4e0f8fd9b22141709975_office_18_frame_equirectangular_domain_rgb",
+        "sha": "e2d44bf8375e62d5bed6beae9ab5e98b5b53b1057164fbac6f2c214190318b2c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_78d7f1ea25b24a0b80ffb18c20226e2c_office_16_frame_equirectangular_domain_rgb",
+        "sha": "29cb92185000e87b4ec52c0b1c7d3218a3cf327b380a16b2c1782f106dbd0870",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_78d7f1ea25b24a0b80ffb18c20226e2c_office_16_frame_equirectangular_domain_rgb",
+        "sha": "67087deb872caaa4ee3fe240303e7902c7043098b59241637288d0a63576cd0d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_793b025f0d9442a9af195edb8a0d153a_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "c3dd2030988003cfa35b5c4044cf74557aff0c4d5412c5b84b6ddfed1d847d8f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_793b025f0d9442a9af195edb8a0d153a_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "0b6112e0b44a334b46505ed75bf620c5c8fb8995299e6763cd3c4486cd22bb48",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+        "sha": "73a3e8f79138ad6089b52cab762f5b62f3c465ba808398c037c0032cd50f0469",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+        "sha": "889def4e0b978e000b4680c86ca4d0ef4b71ea5f7b0994cab050eedf42ae7680",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7ba9c20cfedd4f8db4f0cb8534ee7b94_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "42be4843f7b602dca2c17a6c3ae70e8f6a5657cb0529fdb817a0c0b5a0f8a4b5",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7ba9c20cfedd4f8db4f0cb8534ee7b94_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "cb2dc2284a5d410ba9c4c350cd9446216f284073f98c05380419239055044629",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7c85e61bbf344fcf92afa7006b997a73_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "708dfd6411ef7594fcd663bd9748d652193cf4236aa05c83dcfb8e638cd29e97",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7c85e61bbf344fcf92afa7006b997a73_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "5adf91e43700c83b818447dc6c9234d5567c32f0ebb2e4b362835853f746c0a2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7d3de05eb1c24d24b5cdb355885beec6_office_31_frame_equirectangular_domain_rgb",
+        "sha": "02f97f63f168c83e6590070cd1e775fb54ab79219a7d97190ae1c92ca9310dc8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7d3de05eb1c24d24b5cdb355885beec6_office_31_frame_equirectangular_domain_rgb",
+        "sha": "7b9774d02c217d5e3d3319f6de1aef0cc0c14c54e26999f7eafc876c25777c70",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7e50259e1c514b929292254cedde4210_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "d937217785d25fb0a70e80172431440707438b7d259237c7fe6d803074985278",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7e50259e1c514b929292254cedde4210_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "212f083ddb99440e8c1bb65e59eb53873dc5563e87358a09538a1b41085be540",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7f0c20cc78f44522a5f21b6e0825f954_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "7f8657c338e82027521648d17beb9baf545085a4aab4cf5b6fd10e7830235701",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7f0c20cc78f44522a5f21b6e0825f954_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "40dc9e3e14a43b574bc6b209e44b7cba2bfebe6dfaba7c396d2e228b90170ce3",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7f4e9c74c5ac4c30b75a9fc8394cf90c_office_40_frame_equirectangular_domain_rgb",
+        "sha": "c3eb7cff23ff3cb0f56b22eaa31afa9dbbf97cb49d472bb6d637312427864cfe",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7f4e9c74c5ac4c30b75a9fc8394cf90c_office_40_frame_equirectangular_domain_rgb",
+        "sha": "00c8bf3ec3be76f245b01c6a4db16f63cb914d9548c41c9b50c20c0efc71c5b7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_7f555e1cbb6646bab448a5fec69f8eef_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "50436a8e24bf4d3523e1458e6d5b3ba6c9871fe35eb3b501766f0a8db48ce049",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_7f555e1cbb6646bab448a5fec69f8eef_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "23ebf5371b871b8c60bb40ee14306668f0edbf3d7f4d7630eb7ba20ba8cea7a9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_80cb44cbbf65472bbe4fd57107482aa5_office_20_frame_equirectangular_domain_rgb",
+        "sha": "78cbc980482b7715970c9a16515c1caadaac1fdfd370bace1cc538c3d2a554bf",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_80cb44cbbf65472bbe4fd57107482aa5_office_20_frame_equirectangular_domain_rgb",
+        "sha": "6941251fa4514e3854bec628c0a680471099ff17953c9c31e0cf112fc860c801",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_80f927b541e0429ead70b93dbd9aaa21_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "cfcce4c21ac340a6102d4491cc320491b89757df9f7ba3cc15f4486e5b3ff878",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_80f927b541e0429ead70b93dbd9aaa21_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "ea95082ca25115fc6ed06c0d569a09aec248de9bf87ffc56365e773e23856119",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_81a9c12c3adb409b8249684ca27f67a9_office_35_frame_equirectangular_domain_rgb",
+        "sha": "33092ef363091f3e8a677aad588e79167cba028e4f052c6c808dc0db59fec8b4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_81a9c12c3adb409b8249684ca27f67a9_office_35_frame_equirectangular_domain_rgb",
+        "sha": "98688c7d2e62f3473ef68a6d53cc5af5930b521eb270c8a5c08e72541fb7dafb",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_81c8dc154eb947aca715c912981cc5fa_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "1d4dfa7ca72c9286297270d7b35edafd7604432cae513cc8168ccef5937b544b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_81c8dc154eb947aca715c912981cc5fa_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "44831119f1c37b53d2c893c6baf5ee1fec2c97ebf4768d5cdb88b72af35ee7d1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_81cfedf377f2400ba09fa67bc1805c8d_office_38_frame_equirectangular_domain_rgb",
+        "sha": "7316152a2810f873bf4bd1fde827649f40db323be70b0bbfa1c0046873de800c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_81cfedf377f2400ba09fa67bc1805c8d_office_38_frame_equirectangular_domain_rgb",
+        "sha": "07d088213e69ac97288f4ce694afd3eb5f6ab8a52adefa45fef36827506d22f4",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_81ed3f42979d449295fc54b74513509c_office_19_frame_equirectangular_domain_rgb",
+        "sha": "38cebe7ac16814f2c43575ab26d319b897c0947efb67c4da56167a3bb89ed2bb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_81ed3f42979d449295fc54b74513509c_office_19_frame_equirectangular_domain_rgb",
+        "sha": "e8d0a3533ed1b3b4edcc404725c2d64c44d29a020922448ed1f5411418f7ca56",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_83a4ee798f9a4f63b0a128c479607c03_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "cc914ad4deac523326da25a1d2ee2271b6016399a4dc38bd304297586822202d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_83a4ee798f9a4f63b0a128c479607c03_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "8e68f0bada5bf1b9561b2c7f44a832c291fcd98ba222d738fbacde59eaf7723e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_853559b869864b3a8f230bc055ab02fb_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "4fe6374a8f62746d6784d42b7eafedd79aef45d9f1014f02abd359346a33544b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_853559b869864b3a8f230bc055ab02fb_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "6fbaa3bf1d043d911dc31746d9b860ab1b639fc6884f9213cbeaa667293e9630",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_8536c7dfd2574a9da0241b7c59d3f7ee_office_37_frame_equirectangular_domain_rgb",
+        "sha": "6e35664f3b77938fa02c1f43b4145a9ab86ef2abe9829e3dd0b382c857b70670",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_8536c7dfd2574a9da0241b7c59d3f7ee_office_37_frame_equirectangular_domain_rgb",
+        "sha": "671208b38fcc7be6d0839c12db0a4f3139f56511b89dde8e7e7a21d51a8ac9a9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_86af7eda4f0d419ebabf3c540fadad49_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "f161f3674dac9cc09fed27cf54731fd13fdf4188941a5b48317a151932523676",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_86af7eda4f0d419ebabf3c540fadad49_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "faeacb116e724ded26a939f2f8942caca16faf60ee374aa0a24a6345894649dc",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_87b014ab1d7140fbb235b67bc4aba01e_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "894cc820706de0c8f0b2e7688c06077c0ebc45d075cbdca528f757d0f0b994a8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_87b014ab1d7140fbb235b67bc4aba01e_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "597930724f4ef244d6ed6caa9741e861ed803e7692ed24d0cb2dbd354e5621c5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_892bee119c9842779c7557ba4fc2deff_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "99a9b44287508c38e528ea85dd556465d10b2415004dec1aebc31e28d62ba7f7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_892bee119c9842779c7557ba4fc2deff_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "2b168bdf679e62c34edc30da2e20348336a980b4fd18858f6761614e1a2d351a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_8959a387744d407c8910f8fc5e87d858_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "9dab9e71d209b13dbd2ba6e1d50ba6ce0bc92fb6dbc86812a2d6c6f454f0bfc1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_8959a387744d407c8910f8fc5e87d858_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "3c18906434e6d109ecc20ca888db65f4912433496fde51dce02adb27bb356913",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_8ab799ba05c848b5919389214b46d3cd_office_21_frame_equirectangular_domain_rgb",
+        "sha": "a9da83bf12eab32e121e6462b2bf9220f52b4a85c4cd0e0e3ecb80ccc384f3f5",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_8ab799ba05c848b5919389214b46d3cd_office_21_frame_equirectangular_domain_rgb",
+        "sha": "d2ad2254863dbbe0b5b3ec10e9e8e412e6f66a7dbd8923d368f2745445b662d1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_8b2db7dbe11d425a8e0eebbcd6103003_office_3_frame_equirectangular_domain_rgb",
+        "sha": "2cc4a4bc4f7282c400fa2a59cecba2ce9eea3298a41e3451c9d1c5380e2ac9ce",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_8b2db7dbe11d425a8e0eebbcd6103003_office_3_frame_equirectangular_domain_rgb",
+        "sha": "a36daa026960b5b1ce9861d3200f355139b45140a3f141744d6d6c3d7ec18313",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_8c2af4c04a524c24a37cd51a4c4f86a6_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "62ac0949982f049bdf417fcb9cd2a0d3f2444aacc29c6700ceda636ed0c5608b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_8c2af4c04a524c24a37cd51a4c4f86a6_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "dc5307a66a987a68acd838e22017069663fed998b46eee59aa24804342b0d098",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_8cbbb3e42c0e4e54b3b523b1fec6b3bc_office_33_frame_equirectangular_domain_rgb",
+        "sha": "f02b420c0e0d3d5de159d5f4df400ec206c715d0eabaef85189ceef35e6554ca",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_8cbbb3e42c0e4e54b3b523b1fec6b3bc_office_33_frame_equirectangular_domain_rgb",
+        "sha": "381b13382b5e1fadbde6b236a124bc643f84fa28c5778eb4a4fac3ea251f034b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_8f28df04e40941efa62500d4122ec938_office_21_frame_equirectangular_domain_rgb",
+        "sha": "563c6dd2f616d0a7ac4e9f3ca8e366aaf678fc59dab2399ace4865c78e45f027",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_8f28df04e40941efa62500d4122ec938_office_21_frame_equirectangular_domain_rgb",
+        "sha": "a44d8bd852b0411d3e60e05712e6f932b8d16346080763644fed1f9dddb85a59",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_905312511fdc47bba0a5624302a0a4ba_conferenceRoom_1_frame_equirectangular_domain_rgb",
+        "sha": "6437c82db4dc977e5d76728966de397e994642113ef0c97516ca7db043d5648e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_905312511fdc47bba0a5624302a0a4ba_conferenceRoom_1_frame_equirectangular_domain_rgb",
+        "sha": "d8376eab09e2871a487cd74bb97c03a84d7a0f034cba070dffcd5e54241f8774",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_90af0a7fe0ed4a7db2c2e05727560231_office_15_frame_equirectangular_domain_rgb",
+        "sha": "f76b1c2c94da5d5309a1b0bc31b2393efaf85c23874738309bc6fbaf6a038644",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_90af0a7fe0ed4a7db2c2e05727560231_office_15_frame_equirectangular_domain_rgb",
+        "sha": "54e7fc4ce47fd920d35c7c10274e38270c1a08771119d25ff32e6c97eaed8753",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_90d194522d2e40b68f5fcd46471e93c5_office_9_frame_equirectangular_domain_rgb",
+        "sha": "1933a53b0b9c92be0f6784c0d7b175d715a293009523d4d2e309c8f7391b0f23",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_90d194522d2e40b68f5fcd46471e93c5_office_9_frame_equirectangular_domain_rgb",
+        "sha": "7c85ca55ec93a4908603395d5af89901166ea0ecd629338a714d2bde40ce7faf",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9119486e91c14d588f7d46565b4e7fb3_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "724b0e39a0b77974581b35fdb0bd36179774cd1c9d70d83586b10aaf468aec77",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9119486e91c14d588f7d46565b4e7fb3_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "853f940b7296e063d565e38b0b219ae75222a1180ebeb7dc3db42668268f7703",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_914ef629a30841769716a00a88820b8f_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "9aace34ed64cbe1536459661e1be0c8407bd911fe61b9da77332a9b5bff8ade6",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_914ef629a30841769716a00a88820b8f_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "58852fbda12115a319d0a0a7e8cbb0509fa0fe8327f813a5db389f0793101e71",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_91aa0d2e202140bea149908a8a7dceb4_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "ecc66337345291641de14fef7cd958b9a7a6d0abce8402f96353633f4e6fc98d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_91aa0d2e202140bea149908a8a7dceb4_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "23251cafe105a5d893ef693a40bf90527c67e637def3095c27eae954a45a140a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_92143ba0cea146fbbef1ba8190021aff_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "bf316d0785872a23ab38b466f9f63a1841fdcddd9b453589c5bb86534b578126",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_92143ba0cea146fbbef1ba8190021aff_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "3b6a5cf8dd0d98e0722c82cc9c4fb9d201a8ce94adb09aba29e29a83d94a9aa9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_922956552a484b61a31c04d1388fda01_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "e39206e74a692358b3377e6cc42579cac78f8a5215ea2cccaa998a6580a14937",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_922956552a484b61a31c04d1388fda01_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "7988ddcafec476a91d1ec039f6ff452d61355cb56505a231c081a37dab1fbb24",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_92b04cf313ad47af8f9a4fed7f993e89_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "4f76944ee077098c77564c8ad0de3bc9eea3b06f3406cdccaba8da14234d05ce",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_92b04cf313ad47af8f9a4fed7f993e89_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "2161da5ece64ba3e0ee8b855ac6979d60b08a5213781af626403aae1c2a5596d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_92cbcdb6bbc04a88a7bff2490a89a427_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "fd3a596532c1db19bb0583da594023cb32e71f8cbd1ce9cafd6a33ee9558a629",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_92cbcdb6bbc04a88a7bff2490a89a427_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "c772d10f08b47fbc3db528a364d0ee70d38eea68faed2422b402f3888ca58021",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_93b6bc5e56864b839988a553b4c0e151_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "46097782c1de90a0745dc79e1d3d38af4679609c3f12b8378a5c05843ce936d0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_93b6bc5e56864b839988a553b4c0e151_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "234d73852523973833feb6e5246e03bd684baccdf097d85d69bf5ac87d11a365",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_93bb1e81100a4875bc91326ea9edfe24_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "6e6a324ec6abfab3b9f4512574274f662acd826dbd057922b552982f07faaeb3",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_93bb1e81100a4875bc91326ea9edfe24_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "99dcfd457d7b31e873a057fbf82d56ae243c5b8609b77c774f49173f9a6ffb0e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_94aafc317da746bfb29c347cb4d26786_office_34_frame_equirectangular_domain_rgb",
+        "sha": "60195ccdadaa4f85db38fda2323e30aca379ae766d4697735da797061e449b11",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_94aafc317da746bfb29c347cb4d26786_office_34_frame_equirectangular_domain_rgb",
+        "sha": "c300bd710b5757f02d715739d2db65de46efa9feef97d615a7325928059cc2d8",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_966ab9d06d2d4a4b8bc9c7241286a190_hallway_8_frame_equirectangular_domain_rgb",
+        "sha": "e32ba7bb68f13d0aee7ca79b13cfa3c6c9a4118059abc5f25e838a4d3cbbc82f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_966ab9d06d2d4a4b8bc9c7241286a190_hallway_8_frame_equirectangular_domain_rgb",
+        "sha": "74f8b53f421cbca40dd8cf7a462b0056d0cd37287b27e9d83cf9d79518783075",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_96a5e36cfb8845f2a41ca82e18416bde_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "f011cf192c9206fc069fdfeb301ec0bfad229c928252b3f64b3308f8693fb23e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_96a5e36cfb8845f2a41ca82e18416bde_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "8baf94c9262e703cb01e8cd437f3fe1753c3e3658dc3074d8f6cec48a0f939e0",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_96ed8b12c30346b5bf14457d2e6abdb2_office_2_frame_equirectangular_domain_rgb",
+        "sha": "84fb2fe501379e0fff7b232a9cbbcf68b5965163d1efe9b45b432b5d250605ba",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_96ed8b12c30346b5bf14457d2e6abdb2_office_2_frame_equirectangular_domain_rgb",
+        "sha": "b133dbb8c9e687cae5f11f3d456092fdfef1ae5c1d63bc906f37353b9efdb1c6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_980d0fb0a90e4a7fb40965e57c27f43c_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "44b5cd7fca9c9e2cd0a12130b708011322a9214db50c87ed8216dccd9e2d5b70",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_980d0fb0a90e4a7fb40965e57c27f43c_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "a1cc26a494b765ea2df2a0cda26907aa61a835ecdd76924d16938ae1e8bc7807",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_99c51016fd2a4226855b2f2c3628c415_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "9c68af3a72167acd25c50ce90a6ffae48ccd42590be91391d6800726031738e3",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_99c51016fd2a4226855b2f2c3628c415_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "9139fc5883df1c01fae373611182ad2b7e6ed7b55be7545565a920998b1f6af3",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9a8b777040024f63ba22c234145f3574_office_36_frame_equirectangular_domain_rgb",
+        "sha": "d09fcec6f61659eb7eb8c48b37ad8ea0d56a2bb6caa59f92705aeeab233c41d4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9a8b777040024f63ba22c234145f3574_office_36_frame_equirectangular_domain_rgb",
+        "sha": "c08e084832b5adb400782ce7a28aeb4cfcc702f155b6c1d9152e906caf0a4b2c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9ab5cc2e0ed04c0182d6d873cdb2342c_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "bc98db8afc8e61659247aae9548acf78f182055013f802f4169f46ea60c92820",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9ab5cc2e0ed04c0182d6d873cdb2342c_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "d7871cfb9585b3a3ec9ff546a5632831bd79be06983394c4f9559f6d6178ceea",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9af1802b9c0346afaf6bf1ef6e71d2d1_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "6d01022f56b2f668a8c0d44852b88a5c97ebd5bdf6b2e95dfacc32e5dc93c202",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9af1802b9c0346afaf6bf1ef6e71d2d1_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "f78273bf562ddeff346b497c7a3f8f147d344ca76ec2906c2bf905ac556da655",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9c04beb8a5cc4b73b792d3dfb89a0ef5_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "a3e00e8779125a3b168edf385999e58066c81a8ce02710b80fb4d5993303930e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9c04beb8a5cc4b73b792d3dfb89a0ef5_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "e82f247570af243ea6855ca5b3caba971a20cd97543a847f71604a96dd0f50ce",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9cb8899ca35d42a99acdbee7f0b26399_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "496bdc233c19d083218f831b9f3b02f3fe2b776e94894d0ead74e2664b60cea9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9cb8899ca35d42a99acdbee7f0b26399_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "15c43414960476ac1716699a4bed334e88643dd43d8716bf51ac330c1c4bb54e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9ccdc4fd6d3d40518d642291ce3ddf55_office_37_frame_equirectangular_domain_rgb",
+        "sha": "41e28b15476c9981bcea46ebca5917c3f4cb7bf4694753496383bbdb726dcec1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9ccdc4fd6d3d40518d642291ce3ddf55_office_37_frame_equirectangular_domain_rgb",
+        "sha": "438164e123091a5c9d156d1024305c26167231b809b3148cd937ddaeccd83574",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9ccf107570674f8ca83ea77beb81e3ec_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "10e0e19fcd1c9d81abe872118e069de99bd02b9a26a8daa98abb1425e888ec91",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9ccf107570674f8ca83ea77beb81e3ec_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "d37ffaa830b5b996b76dbdbc01c348bde53fd6a6264d0cfe16af0560ac941dc0",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_9f94671c781b4ab8932835a0eb86e5e6_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "405b1a8625cb10ffbeef7a7aa50fff831d6b71e943b5ff7a8cd58544c4abecc6",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_9f94671c781b4ab8932835a0eb86e5e6_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "b280989f458ce4cf32b511038a6b84af5ba824ad904aa8e83fbcd1e3346a6a57",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a12712521a2645b7b2cb8c3f8abe030d_office_12_frame_equirectangular_domain_rgb",
+        "sha": "6953fac840abea4def005b763ace722970bc29795ccd1a412d475ec5e99d931f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a12712521a2645b7b2cb8c3f8abe030d_office_12_frame_equirectangular_domain_rgb",
+        "sha": "87fd4d21bf61f19123771883835ae664d5a32815c1c9f33b0467f0b89ab67040",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a1dedb2e84de4283be5a90e99cc2183c_office_40_frame_equirectangular_domain_rgb",
+        "sha": "5dee17323eb964c667a688d564fdda5ef41cce1ccbd749f87501e46c316a165c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a1dedb2e84de4283be5a90e99cc2183c_office_40_frame_equirectangular_domain_rgb",
+        "sha": "206e2e6efcccfd9e1b4f9f9890b77e7f645ae55cc7f28ec729674641722b7a0e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a233767fad5644dc9d149c5629b410b4_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "5ab6473b0fd2d8f3dc461aabfeb31037f4a60ad5776c1f22b255ef9bce24b459",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a233767fad5644dc9d149c5629b410b4_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "44e5425fcd9dab1db69d56e073de8b4aa4bc8a91ebef0b92b0cbb8aa11a37b4a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a27a69c07e7344cfbdab5b65e5ea63c7_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "f48e184716405076ebc8f18456f582ad759deeac000246a1ca950ab19fa95fdb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a27a69c07e7344cfbdab5b65e5ea63c7_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "126fd2403746b26fa5f6ed46eba098dc1c124ca70c1e0a7cbae78746c638dde9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a2b9d807a17b476c9d535b87d77eca44_office_9_frame_equirectangular_domain_rgb",
+        "sha": "4d186226d3bb0f42cca640cf616320f63c6665d79e05fc6324b72a02f58d2136",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a2b9d807a17b476c9d535b87d77eca44_office_9_frame_equirectangular_domain_rgb",
+        "sha": "986880ad1f9bf69c1017c44ca2e7be7773da066c286223503c9b403a95e59efb",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a39f4a868cd84429a765324af21c6e6e_office_8_frame_equirectangular_domain_rgb",
+        "sha": "af49454404051fb395c4c760dd445f7b4c972140112970c2fad7cfd8083b8a26",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a39f4a868cd84429a765324af21c6e6e_office_8_frame_equirectangular_domain_rgb",
+        "sha": "c3eec6e01bd875daf652fb74546f0f635865e52a946d7f5915aafe0fefd0b534",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a4089d47a6eb482cba55b8ad7240c97c_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "80acb5b587624efaa61ffa86cf4e19eaed80f95f2e87cd26faa6537d29cfb5ed",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a4089d47a6eb482cba55b8ad7240c97c_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "f8ea43699d7c04cff667e54c88059d14e23df775233e272e822797202faf0ada",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a413d17092e7498685e7c3f9191387fa_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "22565f0d8257e04eb43dade9c6227af3ba97bf098672e2c39da5cea617cff6ab",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a413d17092e7498685e7c3f9191387fa_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "7115bb4f0c75eaf15aeb29c3df0da1c653fab18f2d0ed66fab89c1b02f9450e3",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a54171b4cd524640b6bcae1b16d8cf09_office_26_frame_equirectangular_domain_rgb",
+        "sha": "c9b3ee932dc70fc97eae059711fca27a7ce369356e56410a90dc8224583d2d2e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a54171b4cd524640b6bcae1b16d8cf09_office_26_frame_equirectangular_domain_rgb",
+        "sha": "13eaca57c4725644c2369609927e04a5eedc18c90f99093e6a40dd61ea17f681",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a57048a78b684a50917489a95dd4f138_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "2cba53071761dfcf8705169b4a8b32ad11358ee7a4d062ca8512aeeb6ab2b87e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a57048a78b684a50917489a95dd4f138_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "5bf18d2a347d5e74431243867d1a6c4b8d3d657bf69552ab4a8eac770dae2deb",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a58bfaf13d1a4c3ba03a72c1b6104188_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "dde8b131490e0893aed787918920c3bd66ac12ce29069c88ec925f030c72d031",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a58bfaf13d1a4c3ba03a72c1b6104188_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "0e13351032106c59ce43a8b59293ccca5976a39a21824f574446cda4288ffc46",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a6a76e8b0a1841d0a1e302f13b584715_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "5680b8f52e6cdf0ea2e9b635fe08990409c84daf65ec01e62c009d59f937d7cb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a6a76e8b0a1841d0a1e302f13b584715_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "d407b2717613fb43aa1a2ee55f1b2fb3b2de781541d74b2e9dfc97ac70eb88f5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a6d5736ebb0c4dd4b38b7cd056c86b1d_office_18_frame_equirectangular_domain_rgb",
+        "sha": "d54bcdedb6dc93a3ac9e44b4ef54b2dce58955614e9a0ace81cf65a0fce6fba1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a6d5736ebb0c4dd4b38b7cd056c86b1d_office_18_frame_equirectangular_domain_rgb",
+        "sha": "3af94a1d110777b6e126fd761ca1f66eea4e452ca3b9694948ee3b81bac76114",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a6dffd4b78d9445fb0b0f60e25ff70aa_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "99a31d0ae9a910539f73716547909e6115d38a35aba174324f4266b709b28ca3",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a6dffd4b78d9445fb0b0f60e25ff70aa_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "6df27250c31598eb750e35dbfaabc103e7dbd22082cc136556ed9c87c6cf4a1c",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a6f33fbef28f4ffd9a367c40d46287d5_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "8a3c35d734eba9327b602e43ad8ebbd78d69846e76faf41fd78b4364db491b8e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a6f33fbef28f4ffd9a367c40d46287d5_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "0fda0ed94119d5934a314b2410e214b283b481ad962f53a95150875d3d565b55",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a779bb1df30a44808d01bef9d2b93b87_hallway_14_frame_equirectangular_domain_rgb",
+        "sha": "cbbac445c0226de79aab8a7b99f894d1c8b7da258b7973a2079a747bfe503191",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a779bb1df30a44808d01bef9d2b93b87_hallway_14_frame_equirectangular_domain_rgb",
+        "sha": "a83089245b2dc626fd9c1eb3232182cf4d1624981b3e26a2c3b75375adbacc16",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a7c9f114a66b47e29e8979a5a1db2796_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "e7d9c0dd8872701fec7dfc4cd3d3bf251c0a5ea22a20ff760ec42c62f471c481",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a7c9f114a66b47e29e8979a5a1db2796_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "4dabba41128d3f5ad80e3d256e5304f57203391897cbe8fffc466f9440863cc4",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a85777f6602c4bb0ab31d9e37c8dcf79_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "9d157e5b9fa53cb74666f749933bec39cd57f0fdaba8ca3fcebb3dccd5be30a0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a85777f6602c4bb0ab31d9e37c8dcf79_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "487764b904e0241a41ce2a9ba6cdf9dc8a9527de999d6573ae4891d6d7143d1e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_a9ae18b52af342fa85a3ae98c5322590_conferenceRoom_1_frame_equirectangular_domain_rgb",
+        "sha": "b5be758d887af458329c6675d8ee93c1c139c20f4e505580ca8b1a63b7f53671",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_a9ae18b52af342fa85a3ae98c5322590_conferenceRoom_1_frame_equirectangular_domain_rgb",
+        "sha": "61ba35ce66048dc1ba12a58a07cb187d1f63648daec823506689bee6e117ea56",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_aa5645b71ec6434884dc2dd03ad044cd_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "1edd3b70a137c7c529ee320b5c0001508041c1a58a711c8bd7d02552d86d1d85",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_aa5645b71ec6434884dc2dd03ad044cd_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "164069c46d888ef6bf3fd38e42a2a0d792d6d21fa77793e2d8a5a144505f7eba",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_aaed42d303e941899efdcfc132a19e15_office_38_frame_equirectangular_domain_rgb",
+        "sha": "6b690f8a01918bc2ca7db2e0c4dcbad98cf4de2d11da22bc7c45d958f92751eb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_aaed42d303e941899efdcfc132a19e15_office_38_frame_equirectangular_domain_rgb",
+        "sha": "405167e2072ef0a78d2780fde0fde6eb5562067c721689afbd6dd225f0c6b5a8",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_aafdf5dd49f044cd8379fa618362537f_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "79c610ef189f681aa0f0dd6bd15b1c1c28a82c00fa185e1faea0937e4b679a04",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_aafdf5dd49f044cd8379fa618362537f_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "35e8c3e7869597a3a5c4023efcc50515f3bfae81ecd3dc85ee0421fe33635a1b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ab821ffb5aaa4ab7af1cae3c0b0b400c_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "fcaa8b620fa47ae9fe9465ac1eae584d7072543a1a35c963bcbda8c2419a4709",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ab821ffb5aaa4ab7af1cae3c0b0b400c_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "aa2b52b32d4300b1f4c81891185ff01cf436d39e40f74d233a7c283c980f80c7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_abe3c5d1cb864e65ac3ec9a7a9ecbd5e_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "7d1c7beeaf21a652ac040961b94f0dc860730d682d3760b06fca9a9766c22cc1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_abe3c5d1cb864e65ac3ec9a7a9ecbd5e_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "2d927774fd5e6cdca9c0e378147dc7f4f57ee447e9389b03d7e0b2754c51581f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+        "sha": "86d2c23cd84ca95cecaef42c79bd1827aed1ba86257fe1c43a1959bb8b7d81f3",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+        "sha": "1b4dd94275beaaee8a388a91d521653496a8012dcec17d85ca0ec8fc9fb3c647",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ad620e37577749a199792fa4ba4ebe93_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "770e4e5d0bdcc8f901e2a05b6a1cad9868b554ead21a7a09d2a35552c7e909b1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ad620e37577749a199792fa4ba4ebe93_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "c0b34eedd60a6a5d22ffc141b359f975da23c6e20d2a524c04033962aaa3be79",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ad7b345f8f124302937df62f82e1fd16_office_10_frame_equirectangular_domain_rgb",
+        "sha": "b0a288c232188978ed48452d0502ba3abee65c22a5329bf62f6b9f56e7654b68",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ad7b345f8f124302937df62f82e1fd16_office_10_frame_equirectangular_domain_rgb",
+        "sha": "b960f7fb1c9637f592124aac9d61f72982537255350931844ce92d7584544c68",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+        "sha": "58b9b0433c26ed335fa8fe235441659b8097b156dc36dda144840907681749f9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+        "sha": "730e8f8911cae83274557d08d687d08e264d697f955ce12aa0b1d8eb25cbc4f6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ae3c6efddd6949d5b90a2f5849c9b47c_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "e1d81f0d5dcba0dcec36529c3f0d0ab5ba5b26339fb69a2bb59f083c8192c194",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ae3c6efddd6949d5b90a2f5849c9b47c_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "0cd9c29d474458b8509e071f705b238bf6d70e18f86bf30fefe3f36f14483ad7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_afc1cb4df097418e99e0b7316931742b_conferenceRoom_1_frame_equirectangular_domain_rgb",
+        "sha": "95cbec06c3c947a5188122d7e9b8013439f9d9840317c0d61fd6e4b1d8f3e801",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_afc1cb4df097418e99e0b7316931742b_conferenceRoom_1_frame_equirectangular_domain_rgb",
+        "sha": "445a9fd55b2780d5913b533e4950719c0078c32fe9c3db7a57ee360782aec6e6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_afee7d8835f74f4b940ed56f888eac1d_storage_3_frame_equirectangular_domain_rgb",
+        "sha": "005d3462f23e358123eedda1f89aa5744e5709ec4959b2e899459b0b693742a7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_afee7d8835f74f4b940ed56f888eac1d_storage_3_frame_equirectangular_domain_rgb",
+        "sha": "4b1d021a8b0558a5b38d4155e147a306b39cdd7d7b03b4515799333ee028e962",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b074059b380e40999ee1d83b24fe85eb_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "469a85d1ed65f844ee8a061cacd7dab1e019496ea7d9cfa86262523eb714e02b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b074059b380e40999ee1d83b24fe85eb_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "ec3ce7a4dbd4f77255e80011579e4f4bb54acf4db7cab4b6e69ca8fe6f450677",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b11d56fa3b9343cbb6b331446fe1eee4_pantry_1_frame_equirectangular_domain_rgb",
+        "sha": "fa474daea34083e52c50e715ecd7f78e0c4d909ff0727147a0fe6d4ef7ec611e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b11d56fa3b9343cbb6b331446fe1eee4_pantry_1_frame_equirectangular_domain_rgb",
+        "sha": "2d9c32f3b4718bcff468f0354e619c34bfe87a2acb94541dfcf1c74ea6eabcac",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b129667900d94bde9324c8327ec60291_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "4dca404be7ce7e977f1582259f28df94958eb2ae769d2e9df7316fee1d5b4d1b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b129667900d94bde9324c8327ec60291_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "6fe8bf590c63a2e857c34a3849edac9b003dc5b8c1a1aadb42d6195a8fb2192d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b3c349e0ae6e405ea92d1a5fdc1a13cb_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "f1bffee67dad1031ab2e38a7df8c8b76453395336317facd34bb5a506f6ac843",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b3c349e0ae6e405ea92d1a5fdc1a13cb_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "855b06d166187b4154ae9b10f66986ba0a319daa1219b87f250580ad77e345ed",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b3d4cdd5f86c4df6b2b5dd5bbe5f8ee1_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "40a0b12937fd547c93e9efebb66447e82f68557e290d6c5404e964c260469e22",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b3d4cdd5f86c4df6b2b5dd5bbe5f8ee1_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "2511c395fb5919cc8c01c522765e61b52b7abf3dc11a851d3faf6d9a542afa3a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b50d7788eed546e7b5da9ccdc1c1b0b9_office_38_frame_equirectangular_domain_rgb",
+        "sha": "bffc19d65339a3136aef9ffe1b56634dcd11d5eb9ebd1952d84cd05f2988da60",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b50d7788eed546e7b5da9ccdc1c1b0b9_office_38_frame_equirectangular_domain_rgb",
+        "sha": "d0e54068955145f9b049271c7da6fc07f5833bc796ffa3d95f979264e7d2db50",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b5b79190d5004e318e6ab1289a242924_office_41_frame_equirectangular_domain_rgb",
+        "sha": "eae1785a77024f0e14d7f874a3a16fa5bbfada01d838b8e5ae34a7d05fad84be",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b5b79190d5004e318e6ab1289a242924_office_41_frame_equirectangular_domain_rgb",
+        "sha": "77e717fb7cc323a4caa8826007d7723593cceddf7c28b2f491a048ceb927d957",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b70d316adbc643549ef3bc1d01d5ec7a_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "2df674c03838fea303c69324b0e1393efd280a94517a51d7b40f6454d69d3e0f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b70d316adbc643549ef3bc1d01d5ec7a_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "7c08a618497cac4bf5973fab1f475f00517175bcc2ad07f16a3fb0acebbca448",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b8cc2a4986064adeab6e6bb3bcdbcf80_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "e5b54f197bb1bb0330e9bd6c7a68abb9705ac5ce9f68f3af61b1760b597c6e48",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b8cc2a4986064adeab6e6bb3bcdbcf80_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "3ffaba7918723de5a03eff86318ac30e3651c30424d452fe34ad3f219dddd3cc",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b8d3105507424b71bceb47dbb6e8022e_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "d291ff2174dc57fee9e675e4676dbafb1f163fffa479eea2f087353bdf91fa58",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b8d3105507424b71bceb47dbb6e8022e_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "81192cb84ba89da4c1686c3d47de652c7df84ab4e84ff8045d5216417b55d049",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b8f20eb339e4448cb54b698aae587ab9_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "6ae32931f29bdb7ea08700fee784e5f5b075093ad9e32b2b8dcbc0a20af9f6be",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b8f20eb339e4448cb54b698aae587ab9_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "2438de8d1616cdf0756c2ce3225978a7e473588a9f5dbe569858aaa7f1db2216",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b8f2f7794b564d989ed4027a888a1d87_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "c2d310623e6c88ad35545b65ff778c04f70c2aebe349b2ddd9880b91cdfab50a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b8f2f7794b564d989ed4027a888a1d87_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "2bb789c20f7135dd061db4d325836fa1ef118ae8500886143d037df05e5e0267",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b98bf2d88e5f4f34a05222ee51e72ad3_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "4aa69517825c926a34232dce42239af711641cacbe24225f6a8007a5eddd407d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b98bf2d88e5f4f34a05222ee51e72ad3_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "17c7ce8dd24cd6332f3149ff5978505eb2d428c3668e3ffad4879df4cc0c6ab7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_b9d0f3e92bd1478fac67f844e05d924b_office_16_frame_equirectangular_domain_rgb",
+        "sha": "4a562e6300f7ecf6b11006b9605cca929b0712571ef86f3653e66e8b7aeb8824",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_b9d0f3e92bd1478fac67f844e05d924b_office_16_frame_equirectangular_domain_rgb",
+        "sha": "c03e15fd85cc95c5e1176ab9d09b4735e67b10b68feb170ff59e3e0f328293cc",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ba298306a2b849fbb0587914e8952447_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "2bd6f357e07eb837e0ec50ef72ae72338b3735cd55d2a329f0d6a8b4f64e8812",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ba298306a2b849fbb0587914e8952447_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "ed32bf271cad7455a4968ad578db9943f38b474d25ebbae194e538ddbd717624",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_baa0667b68cb44cd94929bdca8e85413_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "bdf0d04d21eb0e056eff4b8511be6b540d7b441985982bc7ab1b5f1af2b4aa70",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_baa0667b68cb44cd94929bdca8e85413_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "0a382c9156034d4f3508ffd942faff4c18c806d20a59a8f03a31899bf41da4de",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_bb00d972b51d43639682eb816b1c3091_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "85d394b6c0d54e42cc504daa27fe8c89ec464ff6baf19204c56c44a52633d47b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_bb00d972b51d43639682eb816b1c3091_hallway_12_frame_equirectangular_domain_rgb",
+        "sha": "7d1deb343f5e4d1271e3ec38a894c8894578d8e5d071b601561bed8af6156540",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_be472337eca2415cb4d855c9f19b9877_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "c05b7dbd72af5533869ce45f59c89d1f299eee0a84879dc08cb2adf18adaeee2",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_be472337eca2415cb4d855c9f19b9877_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "76b476f188bf00763225ad2af89146890a5f55c307ef555e6dfa1b56c16345fb",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_bedd0867c82e4c10aef799f34a0673e8_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "927151ebdc897faff0a748ba9dd204ee492e47e8f19915413da5c7d04ca36356",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_bedd0867c82e4c10aef799f34a0673e8_hallway_9_frame_equirectangular_domain_rgb",
+        "sha": "61d427d00c03804a6c2f8f0b1772f90fbb2afea16d439c54a50229e32499110a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_bf57bad3bc1342fb8cef34137b9adb5b_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "1a47c9e92be7bbe2a66f4c106de2b27890a92dab64663effd450124fa2297ca4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_bf57bad3bc1342fb8cef34137b9adb5b_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "ebacf8d4c9090cf907ee6ddf65a77d8e5bd891bc80d425584bebe40813703989",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_bf90653610fd4d12a2eac8e41a27e3b6_office_29_frame_equirectangular_domain_rgb",
+        "sha": "42097f1c3033023879aa2c5bab9735155e13c5890886093b2e5f9959b83a9f64",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_bf90653610fd4d12a2eac8e41a27e3b6_office_29_frame_equirectangular_domain_rgb",
+        "sha": "771aee70138160bb8fd837354efd5b24b77edc6ec70255e30b5438a8f964863f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_bfee6a7b5b654c549f08cf5739c4acdf_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "67a46c99abf58e7a7e4270873174928d5d52a87e7e38eb4942bcd5bd100d9c87",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_bfee6a7b5b654c549f08cf5739c4acdf_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "b46663c991d4ce69c8a24cac1ef84d6f12e41401f2fbcfb52ff68307885db297",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c27597342ba0495fa9b5d394c10891f9_office_7_frame_equirectangular_domain_rgb",
+        "sha": "ea95a515d7e6fe3342e4b0868caa5f3a33a67b73083d271d8d65cd65838e02ae",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c27597342ba0495fa9b5d394c10891f9_office_7_frame_equirectangular_domain_rgb",
+        "sha": "ada4d5c626ebf0e78234a555ed623990c05c1bd43ff0adce29071bdc3d465e2d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c2a3376699364449ace649cec9a51f9b_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "1b7354ea5c143985e256e1597d54230919df4176da64b60f6920033b75af68ab",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c2a3376699364449ace649cec9a51f9b_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "b323925fd3b674cb806b5d4828274e725aae65007f6ed1d5041ca865e2a477f5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c35ac10b61d840d4adb35892924b7a5c_office_29_frame_equirectangular_domain_rgb",
+        "sha": "1069f7a0ee01aec5b9ff0e4aff9d5040820663d0154075c7485435bddc9e67ce",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c35ac10b61d840d4adb35892924b7a5c_office_29_frame_equirectangular_domain_rgb",
+        "sha": "3787de77a570063364d646f84482c4fdfda5d86443902983fec98dba6dc5aeff",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c41b8fd358254c479a52fd2b26c2a0e0_office_2_frame_equirectangular_domain_rgb",
+        "sha": "4837e5f486095b48cfeb8b8f7075d0f42c12a618b0a6ba205df4e24fa1d666a2",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c41b8fd358254c479a52fd2b26c2a0e0_office_2_frame_equirectangular_domain_rgb",
+        "sha": "1b0fd664d056232f9d1e0c8c8e5be48eb7cda48674ef6daea4bd7d8be4fb5ab3",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c520a9e9cb4947b7b728a0fbeab19877_office_39_frame_equirectangular_domain_rgb",
+        "sha": "b3d83c0c21e1bd87baf2c17ecb9c28d715c58834e8c583131c2d1defab5f9b01",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c520a9e9cb4947b7b728a0fbeab19877_office_39_frame_equirectangular_domain_rgb",
+        "sha": "6a5d556be8f0bb0b0043c0c203884aea597429dc9b33f7e6969830c2a84b84d1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c66cae38153a47c0a18294845f1cf1e2_office_32_frame_equirectangular_domain_rgb",
+        "sha": "e07e27c911f2a146971fd7b22a72241741904e4636f59181d9c766fff299ef5e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c66cae38153a47c0a18294845f1cf1e2_office_32_frame_equirectangular_domain_rgb",
+        "sha": "c762094de585918bfd2c1741ac1e5069051d227259b73f3aaa668a0e26fa9692",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c79d47c18dfa4d73b68f57af4e2d71ed_office_1_frame_equirectangular_domain_rgb",
+        "sha": "9889332ac39a143da6c2999a3faaede7379bab242fa974b290912374543adc30",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c79d47c18dfa4d73b68f57af4e2d71ed_office_1_frame_equirectangular_domain_rgb",
+        "sha": "77ed4b94030bd5f00497e251268c9591ad9e8acdd612ec3cbb6b676f50a20823",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c7d642c50d9b40a1b042c4c9d7708de1_office_13_frame_equirectangular_domain_rgb",
+        "sha": "fe512a600adc04b267e1de80bfd2ff44bb92af415b62b698fe9cc4ab91e08155",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c7d642c50d9b40a1b042c4c9d7708de1_office_13_frame_equirectangular_domain_rgb",
+        "sha": "5616cbea669a5afc5d339caf3a7ab4a2b2a9c5a8d661c9253f0123e79d512833",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c899022552ec481d8264e01f80426a1d_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "17172b169763f16705cffad364dd0120cc05a6418345ac19cd7b55d744ba682b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c899022552ec481d8264e01f80426a1d_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "34692a1f19519b34ddc03cfcc9b9bbe8a0da3e3f6ac8fab4a9dad4bb6b938802",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c8ea274895c041c1b56b951ddc919a1f_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "3dfdd270877606fdba113275b7bf6b014245e6aaa6ce83c23724a6b5d4e4efd8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c8ea274895c041c1b56b951ddc919a1f_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "6096183646eaa4809e55c61bed69f553fee8f500265a8d911b9d391e70c0236d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_c96c92b3a5bf45e8a935085a43b04502_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "0b6c3d12ae7704efa9f24ab3f3c72956ac1cc7fd44fa25622f9c5444a1782684",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_c96c92b3a5bf45e8a935085a43b04502_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "ddfa06ca5850dc427a182d4b92a729345f7d4b0a6d0cb0f99c8b52c414506cab",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_caeda65c0b18488998a5f1df6bd2f164_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "b175a0f0bf1046b9b63fb6c966f693b0cadc857fd5c3990fe06ac92f5c560542",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_caeda65c0b18488998a5f1df6bd2f164_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "8dba2e454fe7907a2c1ab6b00d04bb1df021678f4fab24e4599ea747d03895ab",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_cb77150d06d04b8695f261041ff16782_office_18_frame_equirectangular_domain_rgb",
+        "sha": "df80c0edf86b85221723a84161ecaf72310c5d62ad8b9d0583774561db095cc9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_cb77150d06d04b8695f261041ff16782_office_18_frame_equirectangular_domain_rgb",
+        "sha": "15c20c89ab7f7b5d3bf6e144bb0c61a0137b9aab0c05330c47fe2f2e6019fde9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_cd898af82f3f46fba98cb65b0981783f_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "a4fd48977323c793ae7efa660d42cde386052605a14563541543844d74e11dfb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_cd898af82f3f46fba98cb65b0981783f_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "f3c0c6c993e774ee653b0442b0b26593f28d2bfb7fc2683262741a277a66e346",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ce4f19e0326144cbb5bf43c93c2c5b34_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "cc4b894fa7332564c648c1344618254df3291bbd1358f9e781043ba9029c2577",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ce4f19e0326144cbb5bf43c93c2c5b34_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "b104186cb05e0732d3b1155b82a75341945b225a5200354664612447e938ff88",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_cf694c39f9934d76a0c69c7510e0b267_office_32_frame_equirectangular_domain_rgb",
+        "sha": "09c2b75ff9356ee6e6e2b34ec80e57ce117c790e54018ce5da661165c18a7167",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_cf694c39f9934d76a0c69c7510e0b267_office_32_frame_equirectangular_domain_rgb",
+        "sha": "fdf78707afa6cd62103999e8f0f54ce76eed92cfb7fe51843be5bfc100c87cff",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d06fe6ce6d6d4d77a1a73ac6cd49c017_office_9_frame_equirectangular_domain_rgb",
+        "sha": "761d315ccfc8f062c8bbac2d5a7ddd2343361a99d0623c469c39c2ee31eeb6da",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d06fe6ce6d6d4d77a1a73ac6cd49c017_office_9_frame_equirectangular_domain_rgb",
+        "sha": "158b84469d662f38e64ae3f61062ede16be7d4bc9138b7a2d4918b008011cfdc",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+        "sha": "722c162d93788266612758716fc40e84602ef65217c4cdc5d4ff0d910d6d6409",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+        "sha": "07b307039737cda2e82b4398571ff923cab831740795ae66247ddb1e22153d5e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d10f13c77bc2449ba50bf44f6454862a_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "d9ebf95ca3811b40ab6fcdcdeb8a083fc990a9603ae1164ea6a78e51bd6b9f97",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d10f13c77bc2449ba50bf44f6454862a_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "c2c781c4679607460d31b19d5d0d77160c728c3900219cf53ab7e73c5174afa4",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d162082c8f714aee8984195e0c5a7396_office_11_frame_equirectangular_domain_rgb",
+        "sha": "e2252154bcfa1e953d830710734e18eda189a2b2005e4b82f54eb69fe1aa5955",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d162082c8f714aee8984195e0c5a7396_office_11_frame_equirectangular_domain_rgb",
+        "sha": "0c41faf649e13514efcce04ce260658f8492213ccd6677a1343f534404d6391e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d210459049ad460988c2bd7d1feffbb1_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "45c137cf3732234c9446dc31a2dc534577531d7c2d9cc79f6278fe721e05b6bb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d210459049ad460988c2bd7d1feffbb1_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "7e40527ab8e002b4f5b8ecabb6f9c7d4e3a5f9741b9b664cb732be2168161f29",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d22891fbb15a46ed8e86b1300ba2f6d2_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "3ebb842f74ad230dbf495217e5bb4a57b165001d74d235eae4672dc808330080",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d22891fbb15a46ed8e86b1300ba2f6d2_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "5ab3cf87dec580a121576ecf68fe4bf94031c010cd588099c2c3088499004610",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d33a7b57f16e4e28a1ccf4099d296ac3_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "8e0b30333e401bff052d7ba907123b689e2988ccfe2b08e6149c3d809786994e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d33a7b57f16e4e28a1ccf4099d296ac3_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "afc2266d8a0c583492cdbc3b19a9a54e00bb50e4555bca12f66a6a42f4f4f134",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d37f444be93a4914b74fe34e35a89c62_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "4499003b44796fc8bb0e1e54f2e59f8e29dac96fa5794178b10b9140bdd29615",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d37f444be93a4914b74fe34e35a89c62_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "63b00a783d0f2a2c947f3f7b280d4a8910d393ea7880d16d2e7394a4e5b13380",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d5523998c10845d6b024d5da67423d99_office_40_frame_equirectangular_domain_rgb",
+        "sha": "4bd5f958a9d22393864051cdd1ce53d9be4703ffd79cb83fba8c28a484a59a7e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d5523998c10845d6b024d5da67423d99_office_40_frame_equirectangular_domain_rgb",
+        "sha": "3ec1a1f56cafc9a3f93fd3bcce6bf7ed96fecccee820a1d7967a1eb5b428b35f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d5852cf43d3c49fb8fe8832a816c5c0a_office_23_frame_equirectangular_domain_rgb",
+        "sha": "c736b8476407d18a66757b9c96c0628dcf892d48c97ba0f424ba0e815f19a244",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d5852cf43d3c49fb8fe8832a816c5c0a_office_23_frame_equirectangular_domain_rgb",
+        "sha": "36567496aa94f621b3f7375ea8fcbc00d612cf233e52f6ee5b59d9d80c008236",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d6ff09a8ef39497b8b85a469b69aeb12_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "654124c62cf405c17b1b4b948fc217577dc027a6e7201c56796ec4409804e777",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d6ff09a8ef39497b8b85a469b69aeb12_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "0125849371a4ce9234ef41cba81e9f7908dcb338b7df8500b12092ced93a449a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d74e6daabd3b4bc4aea4d1125a0f219d_conferenceRoom_1_frame_equirectangular_domain_rgb",
+        "sha": "70ac9ae8065d5de6743900e43b36012b08123cbadd7b03c791c176d45865ebb4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d74e6daabd3b4bc4aea4d1125a0f219d_conferenceRoom_1_frame_equirectangular_domain_rgb",
+        "sha": "4cfb311105022ba0b4bf3233f7cc9667c4c720799804da75fcbf2bedad7f02de",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d7e51b20df8c4e4eb6163813224c40d1_storage_4_frame_equirectangular_domain_rgb",
+        "sha": "137fd5778c43c4b9b10933b6935f0fcfed52c258d2b75ea75bcfece7cc216fad",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d7e51b20df8c4e4eb6163813224c40d1_storage_4_frame_equirectangular_domain_rgb",
+        "sha": "3831c24c65ce48636534ce505258838579d470a88923d52a165a937b412653e5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d800c730d0d94f66b7440ac1cef4c405_office_17_frame_equirectangular_domain_rgb",
+        "sha": "068cf831b12a91a62d31b2e3be8b0a08238c9c48763ad118e77c5f30ddf26974",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d800c730d0d94f66b7440ac1cef4c405_office_17_frame_equirectangular_domain_rgb",
+        "sha": "c2a053dcaab6cae354934de28c638aa1f119611adc6570d13c83ba1b6eeead96",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d987dc41c49741109c98f7c9260030a3_office_10_frame_equirectangular_domain_rgb",
+        "sha": "16f5e0e0d875ce581e3a0286554a219f971da857a782dbaca2d80d5a1dcb1f5f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d987dc41c49741109c98f7c9260030a3_office_10_frame_equirectangular_domain_rgb",
+        "sha": "2c09be43bf8bb9f07e0dc4b2de99c510f451391629a46f3870561c0934a565c9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d9aecec26c2c4c02961955849229d879_WC_1_frame_equirectangular_domain_rgb",
+        "sha": "19a8edb7b6b489e360f17bedc5292b2472ab175cf056efe9cecb7848200347b7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d9aecec26c2c4c02961955849229d879_WC_1_frame_equirectangular_domain_rgb",
+        "sha": "7285943b9cb1e74b74878c0d75f36ab13089a3b3f1662bc8c8223c1099d89562",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_d9b0098a6f204d6da925ca7c5021b8bc_office_25_frame_equirectangular_domain_rgb",
+        "sha": "18887cd990b26e849ca950b6b8f4121974f7deae9791e32e7396e26a3577d1a3",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_d9b0098a6f204d6da925ca7c5021b8bc_office_25_frame_equirectangular_domain_rgb",
+        "sha": "7430cc10f5e006b94f03648f38211e3769bdd74db2965ad6e0b0d48ebd8062b2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_da25e094fce64899b720eca548ce25c7_office_15_frame_equirectangular_domain_rgb",
+        "sha": "d355180686674f08c17269ad916752d28fef8400c48495721e12094e7d48c12c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_da25e094fce64899b720eca548ce25c7_office_15_frame_equirectangular_domain_rgb",
+        "sha": "25a3c9e4bf840a07e6693603fe51f5be4a2f957ba52673c850ffafd01356bd6f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_dbedc703b7784659985828dce490a041_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "d03d26ed16c222f8eb44bf2784e3aa7cedb69d9777e3d63d4693e268de31299e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_dbedc703b7784659985828dce490a041_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "85d1bc2d11faac1d2eb940205679b2a9470f944af010ccb7e8369205e29a9886",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ddcf23b53da948e296418014ee672498_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "98f049c2f371a65ef885a423c8d56d39a1aa962cf87a5c32321dbf5afe92c37c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ddcf23b53da948e296418014ee672498_hallway_15_frame_equirectangular_domain_rgb",
+        "sha": "122d21d2da140306df71fcc68c900396065ae20398c8aa2d1c57c97601ee64a7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ddf193a70cd547b1b2ea829ffe01b247_office_7_frame_equirectangular_domain_rgb",
+        "sha": "43b8e4b46fdbb6a7e7372a992282cab14df7f987d9db92ad8b5e47f426180f5e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ddf193a70cd547b1b2ea829ffe01b247_office_7_frame_equirectangular_domain_rgb",
+        "sha": "2f3921d7acf544502bb6a4eb6cebfebc2b77351edf6569d0e385f21a05696d0e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_de0e7c9fe07649be99b3011c608baba3_WC_1_frame_equirectangular_domain_rgb",
+        "sha": "beffa57de1f955c7d11a2dcec03e6cf307b50a865867e2f18bba9ef022ad2dff",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_de0e7c9fe07649be99b3011c608baba3_WC_1_frame_equirectangular_domain_rgb",
+        "sha": "6ec10cfe2714e762a0abf60de47a79dade1ff31bcf5817c8a13fdbadbe7c318b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_dec1aed07c7c4413abb134aea4939883_office_34_frame_equirectangular_domain_rgb",
+        "sha": "448b4ecfa12d8b93642fca39f3e8a23f4b01998fa6c9e7bed3d797325547604b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_dec1aed07c7c4413abb134aea4939883_office_34_frame_equirectangular_domain_rgb",
+        "sha": "a73ec2987a6dd8b5d0f2bad0b388ff0d190cb9c112b542c201e8da52fe4767bf",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_defd138ca864499fbb984b122f345e09_office_26_frame_equirectangular_domain_rgb",
+        "sha": "cc15646ec5780ff118e9a321d78d9f850d1a6e57cb2bb416796468e41df6d592",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_defd138ca864499fbb984b122f345e09_office_26_frame_equirectangular_domain_rgb",
+        "sha": "c193eb51f685a1352cbce2b9b0bbfd42416417d21beb40d90a919f69ccc3c985",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_df2066bb30b347088cb6d4229d2440b8_office_37_frame_equirectangular_domain_rgb",
+        "sha": "3fa032cfc31a7d890c36bca37bb7f034c34f31a5f2e109b63813204e66eaf9fd",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_df2066bb30b347088cb6d4229d2440b8_office_37_frame_equirectangular_domain_rgb",
+        "sha": "96642f848e86aac348e7b604f6610d154163a357c3896c6d940a1fe5b156bcec",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e0817f5730bf400d8afc504497f7edcb_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "96a59402b013ad5e8d81be2559955945391bc6939705677973b21d7e3e5524a8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e0817f5730bf400d8afc504497f7edcb_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "1ea0aad2facb691e7b77e0985b7552b3337ff46c64e610ff682c34ed9f15d944",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e085ab07f5044028b4d9fb4609595f7d_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "de7d1c0e3356a5a8b8835e1207c0078398d35dde3ac964aabe15dd105a38234b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e085ab07f5044028b4d9fb4609595f7d_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "9898c232777831934181cd0c3f7df40d3d8844e3c60d989e531dc9e9163cae43",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e0b18f005f1849d7a057cf4af2f2366c_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "3b79be4d08c7f497f3f89cb85470269d37d220e6554014cdd68db7b122afcac0",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e0b18f005f1849d7a057cf4af2f2366c_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "c3d6da6e54e832d2b981d8dbd3ef8a129d58585ae8645d93196c883d0125d3a5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e0d9ec778ff9483890246bf16cfb3d54_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "1b7aa448f27519fada2301609f6806ee27c0f34b8ff66f45837a60bef4cd84fe",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e0d9ec778ff9483890246bf16cfb3d54_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "a30115ac715cb79dfeca3b1c4dd462246e6eedc22dad539b9f23deeb0e2204f5",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e1955bfdc23142468d4e3c00b3b44087_office_41_frame_equirectangular_domain_rgb",
+        "sha": "57c0542f8f4f6404bd45c3eda0f5823bbac944f4aeac3bbbd02cc4cd4dbed3a9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e1955bfdc23142468d4e3c00b3b44087_office_41_frame_equirectangular_domain_rgb",
+        "sha": "f4fa31b95ac8a89d973e2c35dc19b383082dc4430ce5e8014f87d15c3e6ba924",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e19ec813b7d948cda8ca1736bcf9c4b3_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "b790cba27f7fa69ee0715a027238591e336922c201af51bbf092054c12c33126",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e19ec813b7d948cda8ca1736bcf9c4b3_conferenceRoom_3_frame_equirectangular_domain_rgb",
+        "sha": "99c4dc59606d6e66746d018c2de0277def0e4a3e18bc88d2a1dd554b1a1ca8de",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e1a5ebeb222848e19155f611f282920e_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "2818bb070ce19e9b84bbc5a2db0b585ab8ac1ae404a193cb6c50728f14950dbc",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e1a5ebeb222848e19155f611f282920e_hallway_13_frame_equirectangular_domain_rgb",
+        "sha": "0b82c11010a05001c84b1efe058b62c57cb0375580e22f2f6673a0247479a090",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e3b71681093945618304805844a9bcac_office_25_frame_equirectangular_domain_rgb",
+        "sha": "e3d2ad244e6b3eb5db7af9569fc8e97b0b40c0bffe477710713a5121c9f67d94",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e3b71681093945618304805844a9bcac_office_25_frame_equirectangular_domain_rgb",
+        "sha": "13aca25cae5ace54d8f18f9d1287ee481c53812c30476d56af4da323e4bd47b6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e3ce03cf3f834a9f90c25a4e0c237fa7_office_37_frame_equirectangular_domain_rgb",
+        "sha": "675af98b263bcf1e7a807630f0ccdfe0dbb9962d9abc57bbad0b2ae4daed458d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e3ce03cf3f834a9f90c25a4e0c237fa7_office_37_frame_equirectangular_domain_rgb",
+        "sha": "c3de16cfc6bfea412578df82a21e137212fa0c1bd033757f1b8aa9c503bf2a81",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e6db152edbdf46f391f4b6b600688e15_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "5ec4ba230e3fe424314d51d91fc7634acb8244feb5c86d02b3b84feeafd00a7f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e6db152edbdf46f391f4b6b600688e15_hallway_10_frame_equirectangular_domain_rgb",
+        "sha": "8218490b57f6d46e1bf07d89f39ecff02d230267e002060594f3512f5c1d3daf",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e73fc73d587c40d39125f1fa1e754554_WC_1_frame_equirectangular_domain_rgb",
+        "sha": "295d410c75fa1c7cda67392d75e2bf702bf59f6b86bd52ce15262166107e89a4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e73fc73d587c40d39125f1fa1e754554_WC_1_frame_equirectangular_domain_rgb",
+        "sha": "c74984908cf21b44f9d24129075d0da3351168a4b4ecf06b1a148e0d666d630b",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e7bdbc62535242e9830b29a7698d6b89_office_41_frame_equirectangular_domain_rgb",
+        "sha": "5f197a56e063cfd29dbe5d9c89d0ebee79cff5a98fb5ffd81d6e31b06ca454c9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e7bdbc62535242e9830b29a7698d6b89_office_41_frame_equirectangular_domain_rgb",
+        "sha": "c5c455a34e4b84ff37e791f7b4dcc7de52a1f63fee23e6332a1a3d242652dbee",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e7c078fec2414967b99f65c847b9d38a_office_11_frame_equirectangular_domain_rgb",
+        "sha": "70e1317fac7b6041e00fd72582787baa58e762a507b242540fc09501b9ca80c4",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e7c078fec2414967b99f65c847b9d38a_office_11_frame_equirectangular_domain_rgb",
+        "sha": "6fbebfee228b0499a1a34198aea42fbe7ce59b70e9c13a0afa55c3b16729bda4",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e7ec4100308d4606a0539e39e97172f9_office_41_frame_equirectangular_domain_rgb",
+        "sha": "9f706a9c2404afc920c626feee461562212718cbac085978b19b5b1a1d32137e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e7ec4100308d4606a0539e39e97172f9_office_41_frame_equirectangular_domain_rgb",
+        "sha": "6de1615232958d15f0d3e6864f2c2c93de42e35325f5449dec226220cde8c369",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_e8407bf23cf3407581f50afe20bf7d95_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "bc14b42c0782ec8102b6527feb8a27f543a3e72fcdada49e2bee6f4be5cf0794",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_e8407bf23cf3407581f50afe20bf7d95_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "710c02976d7f8a514a57c265ae59a907f8bd0df6749bd595751d3755f1a985e6",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_eb88696548384461a21d90edab571033_storage_4_frame_equirectangular_domain_rgb",
+        "sha": "6272f5e0e2f539cd904cb682d5f15fff7a5a4ea0ca5ca2c631a1769fd7e38949",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_eb88696548384461a21d90edab571033_storage_4_frame_equirectangular_domain_rgb",
+        "sha": "0120002566ef1d364f10896d3925aa1d1cbb6c0ac45826f2c4ca9672a05c19c0",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ec67275366194132925d3bfed33de82c_office_24_frame_equirectangular_domain_rgb",
+        "sha": "b097bbca963789cb876c09b61654721a2affdd903ab1b6b46ea19cf62225e048",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ec67275366194132925d3bfed33de82c_office_24_frame_equirectangular_domain_rgb",
+        "sha": "0a8ce17fe1b0f280f5984118105f46e7523ba1b9ede377609417ca59be0b0631",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_edec4b8baaeb49db938626e192ac214c_office_35_frame_equirectangular_domain_rgb",
+        "sha": "ec1bfb8c03a176c380b68e348d6560658ea34518634b75341f5ca96c835a6e53",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_edec4b8baaeb49db938626e192ac214c_office_35_frame_equirectangular_domain_rgb",
+        "sha": "655f26755733f473649cad8a23b68761f61d3d3526aec355c95db5c6d707102d",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "7735f2cb7d69f27882f8889cf2694715448f37eb8eaf6235ae01f9b1dc70bea9",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "1b3783dc868cbf60cc32092a1397da3f1d4d333ae5d6d40da8e01e37ad30ffad",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_eee317c155b74fd3b67f9bcdbd4e0bf9_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "c1638c970458b93d9dd0d94e2b2c1cc34aadde2da0b41b0fad0f15fed2a67df5",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_eee317c155b74fd3b67f9bcdbd4e0bf9_hallway_1_frame_equirectangular_domain_rgb",
+        "sha": "0b6f6ac660a44f06fb84e840e60b5ff774f8884315557ae5bf7ca203e0b0e494",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ef269a7a67cd43328b689d1511c4a3a4_office_26_frame_equirectangular_domain_rgb",
+        "sha": "518ac5b0101267edbb41a544efc3c9daed80b5a76bb23c873676d450fd1cb8fe",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ef269a7a67cd43328b689d1511c4a3a4_office_26_frame_equirectangular_domain_rgb",
+        "sha": "aa2ce52487c82460966a25eff55dc67918f84b76a435df3c32d8b86e4ef7b3ea",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ef3a955716cf4d58b0700ba9b91d5ff7_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "d2a8a4f81c140490a67259e287c923af12d201e5940bfe2b73d1c0b92c58b2d7",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ef3a955716cf4d58b0700ba9b91d5ff7_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "22fe3462f465a3ecddc6b871746bf652917a36992017e56eb4f72453e5abdf0f",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ef94ba3f1d3c4382810f4df99ce38d75_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "f1a49f7b0db86f09786f4366ec1dfb46989ed7638d25661b464ea729b74d43b1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ef94ba3f1d3c4382810f4df99ce38d75_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "e2cb4cdf722726522701b1ac4a5598acf23e4b3e00f5fd54b97097ae1c1df043",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f19059d81ac446cb846d0a9e5c4a42b1_office_31_frame_equirectangular_domain_rgb",
+        "sha": "740752f93e66208d93c0e92bd4124179608210b62e34ba9db65fb198d18664e8",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f19059d81ac446cb846d0a9e5c4a42b1_office_31_frame_equirectangular_domain_rgb",
+        "sha": "2d63817d329130e7619f26f33cb1b08bad1d7417ee6ff308fc74a7182be98e03",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f2c5a7a0b61d46649ca8a228c7ba604a_office_1_frame_equirectangular_domain_rgb",
+        "sha": "f620d37e642e37fbb7ca78882952cc7287ae285c99e20035bcb1103d8fc1ca60",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f2c5a7a0b61d46649ca8a228c7ba604a_office_1_frame_equirectangular_domain_rgb",
+        "sha": "217065f44e9c7f009359b17f73a831cac2b69da4e3210ae500905746df6a1e32",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f2cdc3c4d5624e3f8da4265cc7c3ec88_WC_2_frame_equirectangular_domain_rgb",
+        "sha": "29e240651c4524c90271ae5865e6c639ddb199dd220182b2510344163b86f576",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f2cdc3c4d5624e3f8da4265cc7c3ec88_WC_2_frame_equirectangular_domain_rgb",
+        "sha": "446187dc6a654f65612510157473114030e176898ad397e3bebd934a15fc2593",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f3303e70e1124075bb4ffabb387c55b2_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "862c725d5f44cec0b92ddfa719ac6caece3e11fde280e70bb485261e13c8027f",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f3303e70e1124075bb4ffabb387c55b2_lobby_1_frame_equirectangular_domain_rgb",
+        "sha": "dc5cc23175ecf96a5e55fdd908b9da90c6e418b2d55e5f364b39f4111407cd83",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f3e124259afa4919841eeb17b57688e0_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "547eca77ce63758202dfe00f8735eef42e3bd51ade5d06eac7e35842d5f01c0e",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f3e124259afa4919841eeb17b57688e0_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "8d781f494fa037b501dbe89076e13a3b1e2a55c9b7b2e9bf64b60c6615cb12f7",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f418ccf901684ee19633278f74e54bdb_office_21_frame_equirectangular_domain_rgb",
+        "sha": "2858ba57b211b0b81a609ec8689c70b80e9ab22e948629302f8ada5024b42c2d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f418ccf901684ee19633278f74e54bdb_office_21_frame_equirectangular_domain_rgb",
+        "sha": "1317f73db012de4a4f7bbe1931cf0a73f72e2b2e6c3200e0dcd6f6b599bc886a",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f50131ec27cd473f90642f4405a4a524_office_28_frame_equirectangular_domain_rgb",
+        "sha": "38381251fc86b1ccfadde98c8e2f3409759fcf2cdb5a38dcf76614555ae0a297",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f50131ec27cd473f90642f4405a4a524_office_28_frame_equirectangular_domain_rgb",
+        "sha": "f596d065fcefe68eba917ddc5284762631785fef12c8a571b4dbaa901c31b3ee",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f56d1c6b2618459f936c460c043b0011_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "7184b059fa08448271eb8de25042ff94c5ee43397bfc79f62ee6b1df0dd504c1",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f56d1c6b2618459f936c460c043b0011_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "6080c3ae089f0beb54ca29d289154928a4a3fcecc40e641b0afddec9aaebfbce",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f7cb917ede0e4e70866bf4da9f53a632_storage_1_frame_equirectangular_domain_rgb",
+        "sha": "7d99ee487bab55e80f99b524a12f2ed869eb06d41172a77b4c9071a5079edb75",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f7cb917ede0e4e70866bf4da9f53a632_storage_1_frame_equirectangular_domain_rgb",
+        "sha": "79976b883e39e013f492dac2de89c85d71bc77640930b53514237ef91f78b3f3",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f8434ceb0ff04342bd5b337a7c8cde87_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "16d74a219952fb1e9a259078fb59d6e4de79dbe2415c01aeaa266740241d6a3c",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f8434ceb0ff04342bd5b337a7c8cde87_hallway_6_frame_equirectangular_domain_rgb",
+        "sha": "96d8feb5dabcaac81533e86fe33229659031562fd501e948d3898b20eaae5a2e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f86fae4f39c04093a47acc94e21e4d84_office_32_frame_equirectangular_domain_rgb",
+        "sha": "cebe73116b41300dfc054a3e06f573591494cb66a2bca1c5000325b75b698678",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f86fae4f39c04093a47acc94e21e4d84_office_32_frame_equirectangular_domain_rgb",
+        "sha": "765299281cb14751e14e1ceedc23a2da3b737808fce39057d3fda2c6c4be22c1",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f8bc4fda442e465aa7a255981405f6de_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "7483ae0afc507a25b536e92f54e3adfa89299a53377c4bd82beb6df73e5936b5",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f8bc4fda442e465aa7a255981405f6de_hallway_2_frame_equirectangular_domain_rgb",
+        "sha": "4a99390d3902575bf40b858ffbc60289b48621523c070ad295f5178bb2ac5d29",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_f93ba632e40f4fdfa038d5bc3115e214_office_3_frame_equirectangular_domain_rgb",
+        "sha": "4f5d9615eb421fe90c0f975dc91f5d756ed4dcf19e5e31d4cafa45121c1eedb5",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_f93ba632e40f4fdfa038d5bc3115e214_office_3_frame_equirectangular_domain_rgb",
+        "sha": "c581396ccd32bb156919fa922c00b35132e98d0f103ada347a2e43d4c5166b06",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fa186959fbd343e985eb88f417320a74_hallway_14_frame_equirectangular_domain_rgb",
+        "sha": "8738a3224533631776bc6fa658c3baf1bdad24067b768257e5b6ff7bdc71bf7d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fa186959fbd343e985eb88f417320a74_hallway_14_frame_equirectangular_domain_rgb",
+        "sha": "5392ba5d21c6534603fe3257172ced36468fcc4a704a0c1cd8b3bc04a77ee0a4",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fa5999b058a94d5d91281998ac4cba60_office_22_frame_equirectangular_domain_rgb",
+        "sha": "44a462c3be102e7962111b609d10859201de7745aa97221216d2c92b3d0abbe2",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fa5999b058a94d5d91281998ac4cba60_office_22_frame_equirectangular_domain_rgb",
+        "sha": "d9815190bc2ab5d438429fc277fff00dcca39efb7294a917db52e6847f13b1fc",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_facf1d5d27914e7594965c96efd7065d_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "1db0ed50ad0c9342d4e86868755e6a92fe01f0b632c341e9a4de5f34102aea8d",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_facf1d5d27914e7594965c96efd7065d_hallway_11_frame_equirectangular_domain_rgb",
+        "sha": "168021ed093273659918755afeb5d40f393e1e71d9f129c1489612e423a39b17",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fb0a6f0b186b4bd2b84a31a67f0b3cf6_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "ad25b76354f4d1f90f8ab51da38294eb21b3cc09a7d12bf4a5ca32a389603f14",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fb0a6f0b186b4bd2b84a31a67f0b3cf6_storage_2_frame_equirectangular_domain_rgb",
+        "sha": "c6fb72853111477d33d99d32d8331c9be60fbcbebd649df56650dbff8036d390",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fb772e02c7214e00b83c0bc2261b7079_office_8_frame_equirectangular_domain_rgb",
+        "sha": "b0dfc95e143bf3df616cf1793c234fc03ee721601b95dee6f2ddfff03ecb31eb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fb772e02c7214e00b83c0bc2261b7079_office_8_frame_equirectangular_domain_rgb",
+        "sha": "8f0d7e8685882aa4f54098529a23352168b6b2d90a9705050e225aa013254b99",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fbf9fb1e43e34ee3bbda6b7c5e5ca7a6_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "a410d0f93a61100f841917ad3a97fcf4236fbe4572d6f505a8c461f9701913cb",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fbf9fb1e43e34ee3bbda6b7c5e5ca7a6_conferenceRoom_2_frame_equirectangular_domain_rgb",
+        "sha": "1045ef0772eacf21395fcafc862221607d57b54898800cab5b0e7b3440b3ecde",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fc45afab6b874e68b3db81f010ac39cb_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "f494296cf4ae64c9398e04c45e05e3132b8773c1acd8ab888737f3345afff58a",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fc45afab6b874e68b3db81f010ac39cb_hallway_4_frame_equirectangular_domain_rgb",
+        "sha": "837a6ee79d8bffd66526596f8216ce17dc5952ee98abc87b0943ce363e962249",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fcaba36dc46c4c0187148810cc7b76ad_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "2c02e0ea4a8f78e9e56728f14c139b525997a4660783354bbc814b550d9d2be3",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fcaba36dc46c4c0187148810cc7b76ad_hallway_5_frame_equirectangular_domain_rgb",
+        "sha": "36b398b56e129c57616ddbea0794c0d16270533e063673c3e9c9c799672f6f68",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fd03a200c52a4659939176a29cb20066_office_39_frame_equirectangular_domain_rgb",
+        "sha": "100320a1bfd931cf6e718660fb0a2662eeebfde9edf6183c148b97117f08e165",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fd03a200c52a4659939176a29cb20066_office_39_frame_equirectangular_domain_rgb",
+        "sha": "08619564e5cd40defbffe64e83a4919e33edabdec61aaf2a5dc096937dd6ddbc",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fda1d1e05a3e4a8c9f081aa5a131572c_hallway_8_frame_equirectangular_domain_rgb",
+        "sha": "2463ab7eb982c1feb2d322ce11aea6ffccf8114714060739da293ab47fa50060",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fda1d1e05a3e4a8c9f081aa5a131572c_hallway_8_frame_equirectangular_domain_rgb",
+        "sha": "62eaefbbbabc621b78d63ba93e8c256c38ceafe61f7e6613ec44787ff89570f9",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fdc4a017418842698b9a1df2a2a722f2_office_19_frame_equirectangular_domain_rgb",
+        "sha": "c65949a1136e6e65b6f41f3e29446b0e6b09e3780b65ac6215944391dcd9c73b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fdc4a017418842698b9a1df2a2a722f2_office_19_frame_equirectangular_domain_rgb",
+        "sha": "8d83d6338ae52a4a6f786876a6f40d11ea288b6cad42714b460b32debd9dc7b2",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_fef5433d4a7343d0813246e628b54e39_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "60d07c508f0438db69264aca87ac2f0237a14b31ebe34e86da896f4c806e43fc",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_fef5433d4a7343d0813246e628b54e39_hallway_3_frame_equirectangular_domain_rgb",
+        "sha": "d1eecdf54fb77dd1c73aa8fed1cbc9f16559dd129ed744edd30681e54df1c58e",
+        "changed": 0
+      }
+    },
+    {
+      "dense12": {
+        "key": "camera_ff5f377af3b34354b054536db27565ae_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "c9c46b139d7e6e407c1546cee3045104b4dcff2190ae8ebd6b27b8af227fd76b",
+        "changed": 0
+      },
+      "paired12": {
+        "key": "camera_ff5f377af3b34354b054536db27565ae_hallway_7_frame_equirectangular_domain_rgb",
+        "sha": "2ccef4c95daa8a8dece01c3058ca423355b71f77d659e9706c8dc7d12fb72205",
+        "changed": 0
+      }
+    }
+  ]
+}

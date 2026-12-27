@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · **English**
 
+> **Round 15 · Visual inference and optional text decisions**　[Results, peak attribution and inference](docs/research/round15.md) · [Scene and class breakdown](docs/research/round15_scope.md) · [I1 risk and errors](docs/research/round15_i1_utility.md) · [I1 joint decisions](docs/research/round15_i1_joint.md)
+>
+> [Matched joint results and yaw tests](docs/research/round15_overview.md) · [Dataset coverage](docs/research/round15_coverage.md) · [I1 context](docs/research/round15_i1_context.md)
+>
+> On 373 SPAN8 Area 5 panoramas the dense, I2, I3 and I2 + I3 paths scored 37.65%, 42.55%, 41.19% and 46.23% mIoU. On the A800, I2 + I3 with local buffers ran 2.49× faster than a storage-optimized dense control, using 53.24% less GPU energy per image and 1.49% less peak allocated memory (515.15 → 507.48 MiB). Fusion workspace explains most of the larger peak reduction reported in round 14.
+
 > **Round 14 · Semantic inference only**　[Matched OmniSAM comparison](docs/research/round14.md) · [I1 theory](docs/research/round14_i1_theory.md) · [I2 theory](docs/research/round14_i2_theory.md) · [I3 theory](docs/research/round14_i3_theory.md)
 >
 > With the same indoor weights, I1 disabled and no new calibration, I2 + I3 raised mIoU from 37.65% to 46.23% on 373 Area 5 panoramas. On 12 paired images, mean A800 latency fell from 579.17 to 208.64 ms and peak allocated memory from 901.09 to 534.13 MiB. Edge hardware remains untested.

@@ -1,0 +1,135 @@
+{
+  "protocol": "6d72674e0ae745ab27ecd7a0e827dcd3fa3ef93b38e71ce758a86a89cdbfdcaa",
+  "name": "d18",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "rows": [
+    {
+      "key": "camera_01d25d1241b14f61bd143df9c758b914_hallway_14_frame_equirectangular_domain_rgb",
+      "warm": true,
+      "sha": "c7649ea1265ff31cc0c268e9e9a6cb95c082f60ff800392bb1a36d242a06bdca",
+      "ms": 1290.5326049076393,
+      "allocated": 947094016,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_2d2e8d7e14e2417cb8798898c54b6c4a_office_38_frame_equirectangular_domain_rgb",
+      "warm": true,
+      "sha": "a91609992809b2036bb0d1027ff22c96053d8fb5d5ca36e5f540c0155fcefef2",
+      "ms": 591.1722469609231,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "e7cbb83e8b5ca51d372b0319ed3a33a88513dafd0407462096f5ed76dec11735",
+      "ms": 606.8873719777912,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "6fa61536d01f01279095737ca65b7e6ce69b8ad2846e1bcf6a1acccc099965d7",
+      "ms": 581.9001930067316,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "413dd0c7894b47eeab1ed697a0b04f874b6bb4999c96f1bc68177746ad018890",
+      "ms": 612.0166969485581,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_530b6f3c4f4e4d609204df34dd87b31e_hallway_12_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "b6c057441cf372ff4ca0b4902c7f42d92bd686b91e469c7842de737ecbad16b7",
+      "ms": 570.0184230227023,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_2f2de24885924f21ba82946849aed6e3_hallway_1_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "b8d6c36293ed7ecdbc4026abaf9e5814defa887a26ecdabc6868abb6905f77e8",
+      "ms": 598.0315519263968,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_335447050fa644f6af2f6c7a59f182c0_office_5_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "e7d2a117281dfadabe4ca01e916eec052e0c9162ee2015e7ebb9bdbe09e3534f",
+      "ms": 577.3731080116704,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_ae15578a7fe24877bf9a51a43006f4a0_pantry_1_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "02444419acec395410916ab6c9b0a7db461529e74cc72f9ae9304dd303de3dce",
+      "ms": 599.05064990744,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_542f34630f6840e799002f6a223424ec_office_27_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "5de75015e160442d7ab300aad7ece3e4a81851aca9455bd9fcf0bcea604b39db",
+      "ms": 569.4345949450508,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_eed6d2ba290d4631a6eead600df043fb_storage_2_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "25db4c812f38fcc51268ec869643d10ba523848d917ea1ca488b267387f3394b",
+      "ms": 538.3956449804828,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_7a42df17b40c4c15bfd6301823b6a476_office_22_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "15aaae6e7cc7f3d7b7b44939515e0ac3f0e10d7c2e62f2428c0c2630698c647e",
+      "ms": 623.0859049828723,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_d0c0c3f07b0b415ea7b0965e8d6f243b_office_29_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "9c3b837a64d0861f4e5537674f42ea6386475852b26bf3f6fa1ceacf15d36b78",
+      "ms": 564.3210459966213,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    },
+    {
+      "key": "camera_30ceaf9f152c49f6980db264581ad5e1_hallway_15_frame_equirectangular_domain_rgb",
+      "warm": false,
+      "sha": "83c96d275758cf881b99ebd45c4045ea9906ea3cf06fb189b50f54ea0719e984",
+      "ms": 564.4178600050509,
+      "allocated": 944865792,
+      "reserved": 1159725056,
+      "tokens": 73728
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 584" role="img" aria-labelledby="title desc">
+<title id="title">Peak allocated GPU memory for visual segmentation</title>
+<desc id="desc">Pair fusion removes the 901 MiB merge bottleneck. With common storage improvements the dense control uses 515 MiB and paired I2 plus I3 uses 507 MiB.</desc>
+<rect width="1000" height="584" rx="16" fill="#f7fafc"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="32" y="41" fill="#152f43" font-size="28" font-weight="700" text-anchor="start">Where does peak GPU memory fall?</text>
+<text x="32" y="70" fill="#455d71" font-size="16" font-weight="400" text-anchor="start">SPAN8  /  A800  /  FP32  /  batch 1  /  I1 off</text>
+<text x="965" y="70" fill="#455d71" font-size="16" font-weight="600" text-anchor="end">Peak allocated (MiB)</text>
+<rect x="295.0" y="110" width="1.000" height="420" rx="0" fill="#d9e3ea"/>
+<text x="295.0" y="100" fill="#455d71" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="409.0" y="110" width="1.000" height="420" rx="0" fill="#d9e3ea"/>
+<text x="409.0" y="100" fill="#455d71" font-size="14" font-weight="400" text-anchor="middle">200</text>
+<rect x="523.0" y="110" width="1.000" height="420" rx="0" fill="#d9e3ea"/>
+<text x="523.0" y="100" fill="#455d71" font-size="14" font-weight="400" text-anchor="middle">400</text>
+<rect x="637.0" y="110" width="1.000" height="420" rx="0" fill="#d9e3ea"/>
+<text x="637.0" y="100" fill="#455d71" font-size="14" font-weight="400" text-anchor="middle">600</text>
+<rect x="751.0" y="110" width="1.000" height="420" rx="0" fill="#d9e3ea"/>
+<text x="751.0" y="100" fill="#455d71" font-size="14" font-weight="400" text-anchor="middle">800</text>
+<rect x="865.0" y="110" width="1.000" height="420" rx="0" fill="#d9e3ea"/>
+<text x="865.0" y="100" fill="#455d71" font-size="14" font-weight="400" text-anchor="middle">1000</text>
+<text x="32" y="127" fill="#152f43" font-size="17" font-weight="700" text-anchor="start">18 views with I2</text>
+<text x="32" y="352" fill="#152f43" font-size="17" font-weight="700" text-anchor="start">Matched controls</text>
+<text x="32" y="169" fill="#152f43" font-size="16" font-weight="400" text-anchor="start">Old fusion</text>
+<rect x="295" y="152" width="513.624" height="22" rx="4" fill="#bb571e"/>
+<text x="965" y="169" fill="#bb571e" font-size="17" font-weight="700" text-anchor="end">901.09</text>
+<text x="32" y="212" fill="#152f43" font-size="16" font-weight="400" text-anchor="start">Release histories</text>
+<rect x="295" y="195" width="487.439" height="22" rx="4" fill="#bb571e"/>
+<text x="965" y="212" fill="#bb571e" font-size="17" font-weight="700" text-anchor="end">855.16</text>
+<text x="32" y="255" fill="#152f43" font-size="16" font-weight="400" text-anchor="start">Fuse one pair at a time</text>
+<rect x="295" y="238" width="306.121" height="22" rx="4" fill="#00786e"/>
+<text x="965" y="255" fill="#00786e" font-size="17" font-weight="700" text-anchor="end">537.05</text>
+<text x="32" y="298" fill="#152f43" font-size="16" font-weight="400" text-anchor="start">Apply both changes</text>
+<rect x="295" y="281" width="293.635" height="22" rx="4" fill="#00786e"/>
+<text x="965" y="298" fill="#00786e" font-size="17" font-weight="700" text-anchor="end">515.15</text>
+<text x="32" y="394" fill="#152f43" font-size="16" font-weight="400" text-anchor="start">Dense 18, both changes</text>
+<rect x="295" y="377" width="293.635" height="22" rx="4" fill="#152f43"/>
+<text x="965" y="394" fill="#152f43" font-size="17" font-weight="700" text-anchor="end">515.15</text>
+<text x="32" y="445" fill="#152f43" font-size="16" font-weight="400" text-anchor="start">I2 + I3, full buffers</text>
+<rect x="295" y="428" width="304.455" height="22" rx="4" fill="#455d71"/>
+<text x="965" y="445" fill="#455d71" font-size="17" font-weight="700" text-anchor="end">534.13</text>
+<text x="32" y="496" fill="#152f43" font-size="16" font-weight="400" text-anchor="start">I2 + I3, local buffers</text>
+<rect x="295" y="479" width="289.261" height="22" rx="4" fill="#00786e"/>
+<text x="965" y="496" fill="#00786e" font-size="17" font-weight="700" text-anchor="end">507.48</text>
+<rect x="32" y="320" width="933.000" height="1" rx="0" fill="#c6d6e1"/>
+<text x="32" y="561" fill="#455d71" font-size="16" font-weight="400" text-anchor="start">Peak = max(forward, fusion).  These values exclude reserved memory and driver overhead.</text>
+</g></svg>

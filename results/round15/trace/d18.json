@@ -1,0 +1,6544 @@
+{
+  "code": "43e2935eda00ce5199f9915330b64ec1673995313eb16fca1430d62303486418",
+  "merger": "33592c602ecf18cea2c6003b06bdfd437a4493999991a6337c8a1ccd81b4a2af",
+  "arm": "d18",
+  "reference": "93a3359e0f8f0a06dd230c74c9e304972c99a119ca3ff8b97271832d970fdc35",
+  "columns": [
+    "function",
+    "line",
+    "next_statement",
+    "event",
+    "allocated_bytes",
+    "preceding_peak_bytes"
+  ],
+  "rows": [
+    {
+      "key": "camera_621eece602414076b8d4ecf354aeec50_office_16_frame_equirectangular_domain_rgb",
+      "sha": "e7cbb83e8b5ca51d372b0319ed3a33a88513dafd0407462096f5ed76dec11735",
+      "before": 315744256,
+      "peak": 944865792,
+      "records": [
+        [
+          "legacy",
+          89,
+          "from utils.tools import merge_width_scatter_np",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          90,
+          "model = self.model; mb = model.memory_bank",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          91,
+          "with Image.open(image) as pil:",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          92,
+          "assert pil.size == (INDOOR_W, INDOOR_H), pil.size",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          93,
+          "rgb = np.asarray(pil.convert('RGB')).copy()",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          91,
+          "with Image.open(image) as pil:",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          94,
+          "tensor = ((torch.from_numpy(rgb).permute(2, 0, 1).float()/255-self.mean)/self.std).cuda()",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          96,
+          "self.trace.clear()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          97,
+          "torch.cuda.synchronize(); started = time.perf_counter()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          98,
+          "torch.cuda.reset_peak_memory_stats()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          99,
+          "logs = np.empty((1, 18, 8, INDOOR_H, INDOOR_WIN), np.float32)",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          100,
+          "contexts = []; calls = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          101,
+          "starts = semantic_starts()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          103,
+          "mb._init_output_dict_source(); labels = {}",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          326230016,
+          326230016
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          326230016,
+          326230016
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          351924224,
+          487710720
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          351924224,
+          351924224
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          357167104,
+          357167104
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          357167104,
+          357167104
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          363855872,
+          518647808
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          355467264,
+          363855872
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          361758720,
+          361758720
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          361758720,
+          361758720
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          367529984,
+          523239424
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          358223872,
+          367529984
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          363466752,
+          363466752
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          363466752,
+          363466752
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          371204096,
+          525996032
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          362815488,
+          371204096
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          368058368,
+          368058368
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          368058368,
+          368058368
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          372781056,
+          529539072
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          363474944,
+          372781056
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          368717824,
+          368717824
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          368717824,
+          368717824
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          376455168,
+          531247104
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          368066560,
+          376455168
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          373309440,
+          373309440
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          373309440,
+          373309440
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          378032128,
+          534790144
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          368726016,
+          378032128
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          375017472,
+          375017472
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          375017472,
+          375017472
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          380788736,
+          536498176
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          372400128,
+          380788736
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          383414272,
+          539123712
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          375025664,
+          383414272
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          103,
+          "mb._init_output_dict_source(); labels = {}",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          374497280,
+          377122816
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          383414272,
+          539123712
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          375025664,
+          383414272
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          380268544,
+          380268544
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          380268544,
+          380268544
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          386957312,
+          541749248
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          378568704,
+          386957312
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          383811584,
+          383811584
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          383811584,
+          383811584
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          389582848,
+          545292288
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          380276736,
+          389582848
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          386568192,
+          386568192
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          386568192,
+          386568192
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          392339456,
+          548048896
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          383950848,
+          392339456
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          389193728,
+          389193728
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          389193728,
+          389193728
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          396013568,
+          552640512
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          387624960,
+          396013568
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          392867840,
+          392867840
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          392867840,
+          392867840
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          397590528,
+          554348544
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          389201920,
+          397590528
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          394444800,
+          394444800
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          394444800,
+          394444800
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          401264640,
+          556974080
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          392876032,
+          401264640
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          398118912,
+          398118912
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          398118912,
+          398118912
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          403759104,
+          560517120
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          395370496,
+          403759104
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          401661952,
+          401661952
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          401661952,
+          401661952
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          405467136,
+          563142656
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          397078528,
+          405467136
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          112,
+          "mb._init_output_dict_source()",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          113,
+          "sums = merge_width_scatter_np(logs, (INDOOR_H, INDOOR_W), INDOOR_WIN, 64, 2, 'cuda', True)[0]",
+          "line",
+          399564800,
+          400093184
+        ],
+        [
+          "merge",
+          26,
+          "N, B, C, H_patch, Wp = logits_np.shape",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          27,
+          "H_full, W_full = orig_size",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          28,
+          "assert Wp == W_patch, \"W_patch mismatch\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          29,
+          "assert H_patch == H_full, \"Current implementation assumes no vertical splitting\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          32,
+          "L = (W_full - W_patch) // stride_w + 1",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          33,
+          "assert B % L == 0, f\"B={B}, L={L}, passes={passes} mismatch\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          34,
+          "assert B // L == passes, f\"passes={passes} inconsistent with input\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          37,
+          "logits = torch.from_numpy(logits_np).to(device=device, dtype=torch.float32)  # (N,B,C,H,Wp)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          40,
+          "probs = torch.softmax(logits, dim=2)  # (N,B,C,H,Wp)",
+          "line",
+          550559744,
+          550559744
+        ],
+        [
+          "merge",
+          43,
+          "probs = probs.view(N, passes, L, C, H_patch, W_patch)",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          46,
+          "if passes == 1:",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          48,
+          "elif passes == 2:",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          49,
+          "forward  = probs[:, 0]                   # (N,L,C,H,Wp)",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          50,
+          "backward = probs[:, 1].flip(1)           # Reverse to match forward order",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          51,
+          "probs = 0.5 * (forward + backward)       # (N,L,C,H,Wp)",
+          "line",
+          777052160,
+          777052160
+        ],
+        [
+          "merge",
+          57,
+          "out = torch.zeros((N, C, H_full, W_full), device=device, dtype=probs.dtype)",
+          "line",
+          852549632,
+          928047104
+        ],
+        [
+          "merge",
+          60,
+          "starts = torch.arange(0, W_full - W_patch + 1, stride_w, device=device)  # (L,)",
+          "line",
+          869326848,
+          869326848
+        ],
+        [
+          "merge",
+          62,
+          "offs = torch.arange(W_patch, device=device)  # (Wp,)",
+          "line",
+          869327360,
+          869327360
+        ],
+        [
+          "merge",
+          64,
+          "idx = starts[:, None] + offs[None, :]        # (L, Wp)",
+          "line",
+          869331456,
+          869331456
+        ],
+        [
+          "merge",
+          68,
+          "vals = probs.permute(0, 2, 3, 1, 4)          # (N,C,H,L,Wp)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          70,
+          "idx_exp = idx.view(1, 1, 1, L, W_patch).expand_as(vals)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          73,
+          "vals_r = vals.reshape(N, C, H_full, L * W_patch)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          74,
+          "idx_r  = idx_exp.reshape(N, C, H_full, L * W_patch)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          77,
+          "out.scatter_add_(3, idx_r, vals_r)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          79,
+          "if return_probs:",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          80,
+          "return out.cpu().numpy()  # (N,C,H,W)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          80,
+          "return out.cpu().numpy()  # (N,C,H,W)",
+          "return",
+          944865792,
+          944865792
+        ],
+        [
+          "legacy",
+          114,
+          "probs = sums/np.maximum(sums.sum(0, keepdims=True), 1e-8)",
+          "line",
+          399564800,
+          944865792
+        ],
+        [
+          "legacy",
+          115,
+          "label = sums.argmax(0).astype(np.uint8)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          117,
+          "probs = probs.astype(np.float16)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          118,
+          "del logs, sums",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          123,
+          "self.budget, min_separation=INDOOR_WIN//4)[0] if self.budget else []",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          122,
+          "plan = choose(semantic_risk(probs), candidates, INDOOR_WIN,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          124,
+          "extras = []",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          125,
+          "for pas, start in enumerate(plan):",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          134,
+          "mb._init_output_dict_source()",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          135,
+          "probs, result, fusion = fuse(probs, label, extras, base_coverage())",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          136,
+          "assert calls == 18+self.budget",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          137,
+          "if not self.budget: assert np.array_equal(label, result)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          138,
+          "torch.cuda.synchronize()",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          142,
+          "'memory_audit': dict(self.audit), 'attention_token_lengths': list(self.trace),",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          142,
+          "'memory_audit': dict(self.audit), 'attention_token_lengths': list(self.trace),",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          143,
+          "'elapsed_s': time.perf_counter()-started,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          144,
+          "'peak_allocated_mib': torch.cuda.max_memory_allocated()/2**20,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          145,
+          "'weights_updated': False, 'ground_truth_reads': 0,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          145,
+          "'weights_updated': False, 'ground_truth_reads': 0,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          146,
+          "'merge': 'upstream_softmax_probability_merge', 'text_logit_branch': False}",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          146,
+          "'merge': 'upstream_softmax_probability_merge', 'text_logit_branch': False}",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          147,
+          "return probs.astype(np.float16), result, report",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          147,
+          "return probs.astype(np.float16), result, report",
+          "return",
+          399564800,
+          399564800
+        ]
+      ]
+    },
+    {
+      "key": "camera_ad37d64f3036448da1332d3590ca877c_office_4_frame_equirectangular_domain_rgb",
+      "sha": "6fa61536d01f01279095737ca65b7e6ce69b8ad2846e1bcf6a1acccc099965d7",
+      "before": 315744256,
+      "peak": 944865792,
+      "records": [
+        [
+          "legacy",
+          89,
+          "from utils.tools import merge_width_scatter_np",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          90,
+          "model = self.model; mb = model.memory_bank",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          91,
+          "with Image.open(image) as pil:",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          92,
+          "assert pil.size == (INDOOR_W, INDOOR_H), pil.size",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          93,
+          "rgb = np.asarray(pil.convert('RGB')).copy()",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          91,
+          "with Image.open(image) as pil:",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          94,
+          "tensor = ((torch.from_numpy(rgb).permute(2, 0, 1).float()/255-self.mean)/self.std).cuda()",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          96,
+          "self.trace.clear()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          97,
+          "torch.cuda.synchronize(); started = time.perf_counter()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          98,
+          "torch.cuda.reset_peak_memory_stats()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          99,
+          "logs = np.empty((1, 18, 8, INDOOR_H, INDOOR_WIN), np.float32)",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          100,
+          "contexts = []; calls = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          101,
+          "starts = semantic_starts()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          103,
+          "mb._init_output_dict_source(); labels = {}",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          326230016,
+          326230016
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          326230016,
+          326230016
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          351924224,
+          487710720
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          351924224,
+          351924224
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          357167104,
+          357167104
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          357167104,
+          357167104
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          363855872,
+          518647808
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          355467264,
+          363855872
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          361758720,
+          361758720
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          361758720,
+          361758720
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          367529984,
+          523239424
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          358223872,
+          367529984
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          363466752,
+          363466752
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          363466752,
+          363466752
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          371204096,
+          525996032
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          362815488,
+          371204096
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          368058368,
+          368058368
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          368058368,
+          368058368
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          372781056,
+          529539072
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          363474944,
+          372781056
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          368717824,
+          368717824
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          368717824,
+          368717824
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          376455168,
+          531247104
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          368066560,
+          376455168
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          373309440,
+          373309440
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          373309440,
+          373309440
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          378032128,
+          534790144
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          368726016,
+          378032128
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          375017472,
+          375017472
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          375017472,
+          375017472
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          380788736,
+          536498176
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          372400128,
+          380788736
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          383414272,
+          539123712
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          375025664,
+          383414272
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          103,
+          "mb._init_output_dict_source(); labels = {}",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          374497280,
+          377122816
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          383414272,
+          539123712
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          375025664,
+          383414272
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          380268544,
+          380268544
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          380268544,
+          380268544
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          386957312,
+          541749248
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          378568704,
+          386957312
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          383811584,
+          383811584
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          383811584,
+          383811584
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          389582848,
+          545292288
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          380276736,
+          389582848
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          386568192,
+          386568192
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          386568192,
+          386568192
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          392339456,
+          548048896
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          383950848,
+          392339456
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          389193728,
+          389193728
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          389193728,
+          389193728
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          396013568,
+          552640512
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          387624960,
+          396013568
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          392867840,
+          392867840
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          392867840,
+          392867840
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          397590528,
+          554348544
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          389201920,
+          397590528
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          394444800,
+          394444800
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          394444800,
+          394444800
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          401264640,
+          556974080
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          392876032,
+          401264640
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          398118912,
+          398118912
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          398118912,
+          398118912
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          403759104,
+          560517120
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          395370496,
+          403759104
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          401661952,
+          401661952
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          401661952,
+          401661952
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          405467136,
+          563142656
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          397078528,
+          405467136
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          112,
+          "mb._init_output_dict_source()",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          113,
+          "sums = merge_width_scatter_np(logs, (INDOOR_H, INDOOR_W), INDOOR_WIN, 64, 2, 'cuda', True)[0]",
+          "line",
+          399564800,
+          400093184
+        ],
+        [
+          "merge",
+          26,
+          "N, B, C, H_patch, Wp = logits_np.shape",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          27,
+          "H_full, W_full = orig_size",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          28,
+          "assert Wp == W_patch, \"W_patch mismatch\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          29,
+          "assert H_patch == H_full, \"Current implementation assumes no vertical splitting\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          32,
+          "L = (W_full - W_patch) // stride_w + 1",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          33,
+          "assert B % L == 0, f\"B={B}, L={L}, passes={passes} mismatch\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          34,
+          "assert B // L == passes, f\"passes={passes} inconsistent with input\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          37,
+          "logits = torch.from_numpy(logits_np).to(device=device, dtype=torch.float32)  # (N,B,C,H,Wp)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          40,
+          "probs = torch.softmax(logits, dim=2)  # (N,B,C,H,Wp)",
+          "line",
+          550559744,
+          550559744
+        ],
+        [
+          "merge",
+          43,
+          "probs = probs.view(N, passes, L, C, H_patch, W_patch)",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          46,
+          "if passes == 1:",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          48,
+          "elif passes == 2:",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          49,
+          "forward  = probs[:, 0]                   # (N,L,C,H,Wp)",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          50,
+          "backward = probs[:, 1].flip(1)           # Reverse to match forward order",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          51,
+          "probs = 0.5 * (forward + backward)       # (N,L,C,H,Wp)",
+          "line",
+          777052160,
+          777052160
+        ],
+        [
+          "merge",
+          57,
+          "out = torch.zeros((N, C, H_full, W_full), device=device, dtype=probs.dtype)",
+          "line",
+          852549632,
+          928047104
+        ],
+        [
+          "merge",
+          60,
+          "starts = torch.arange(0, W_full - W_patch + 1, stride_w, device=device)  # (L,)",
+          "line",
+          869326848,
+          869326848
+        ],
+        [
+          "merge",
+          62,
+          "offs = torch.arange(W_patch, device=device)  # (Wp,)",
+          "line",
+          869327360,
+          869327360
+        ],
+        [
+          "merge",
+          64,
+          "idx = starts[:, None] + offs[None, :]        # (L, Wp)",
+          "line",
+          869331456,
+          869331456
+        ],
+        [
+          "merge",
+          68,
+          "vals = probs.permute(0, 2, 3, 1, 4)          # (N,C,H,L,Wp)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          70,
+          "idx_exp = idx.view(1, 1, 1, L, W_patch).expand_as(vals)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          73,
+          "vals_r = vals.reshape(N, C, H_full, L * W_patch)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          74,
+          "idx_r  = idx_exp.reshape(N, C, H_full, L * W_patch)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          77,
+          "out.scatter_add_(3, idx_r, vals_r)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          79,
+          "if return_probs:",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          80,
+          "return out.cpu().numpy()  # (N,C,H,W)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          80,
+          "return out.cpu().numpy()  # (N,C,H,W)",
+          "return",
+          944865792,
+          944865792
+        ],
+        [
+          "legacy",
+          114,
+          "probs = sums/np.maximum(sums.sum(0, keepdims=True), 1e-8)",
+          "line",
+          399564800,
+          944865792
+        ],
+        [
+          "legacy",
+          115,
+          "label = sums.argmax(0).astype(np.uint8)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          117,
+          "probs = probs.astype(np.float16)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          118,
+          "del logs, sums",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          123,
+          "self.budget, min_separation=INDOOR_WIN//4)[0] if self.budget else []",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          122,
+          "plan = choose(semantic_risk(probs), candidates, INDOOR_WIN,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          124,
+          "extras = []",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          125,
+          "for pas, start in enumerate(plan):",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          134,
+          "mb._init_output_dict_source()",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          135,
+          "probs, result, fusion = fuse(probs, label, extras, base_coverage())",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          136,
+          "assert calls == 18+self.budget",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          137,
+          "if not self.budget: assert np.array_equal(label, result)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          138,
+          "torch.cuda.synchronize()",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          142,
+          "'memory_audit': dict(self.audit), 'attention_token_lengths': list(self.trace),",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          142,
+          "'memory_audit': dict(self.audit), 'attention_token_lengths': list(self.trace),",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          143,
+          "'elapsed_s': time.perf_counter()-started,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          144,
+          "'peak_allocated_mib': torch.cuda.max_memory_allocated()/2**20,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          145,
+          "'weights_updated': False, 'ground_truth_reads': 0,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          145,
+          "'weights_updated': False, 'ground_truth_reads': 0,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          146,
+          "'merge': 'upstream_softmax_probability_merge', 'text_logit_branch': False}",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          146,
+          "'merge': 'upstream_softmax_probability_merge', 'text_logit_branch': False}",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          147,
+          "return probs.astype(np.float16), result, report",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          147,
+          "return probs.astype(np.float16), result, report",
+          "return",
+          399564800,
+          399564800
+        ]
+      ]
+    },
+    {
+      "key": "camera_754f53ea49174e5d9a6a7133baabb43e_office_42_frame_equirectangular_domain_rgb",
+      "sha": "413dd0c7894b47eeab1ed697a0b04f874b6bb4999c96f1bc68177746ad018890",
+      "before": 315744256,
+      "peak": 944865792,
+      "records": [
+        [
+          "legacy",
+          89,
+          "from utils.tools import merge_width_scatter_np",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          90,
+          "model = self.model; mb = model.memory_bank",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          91,
+          "with Image.open(image) as pil:",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          92,
+          "assert pil.size == (INDOOR_W, INDOOR_H), pil.size",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          93,
+          "rgb = np.asarray(pil.convert('RGB')).copy()",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          91,
+          "with Image.open(image) as pil:",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          94,
+          "tensor = ((torch.from_numpy(rgb).permute(2, 0, 1).float()/255-self.mean)/self.std).cuda()",
+          "line",
+          315744256,
+          315744256
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          95,
+          "for key in self.audit: self.audit[key] = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          96,
+          "self.trace.clear()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          97,
+          "torch.cuda.synchronize(); started = time.perf_counter()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          98,
+          "torch.cuda.reset_peak_memory_stats()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          99,
+          "logs = np.empty((1, 18, 8, INDOOR_H, INDOOR_WIN), np.float32)",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          100,
+          "contexts = []; calls = 0",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          101,
+          "starts = semantic_starts()",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          103,
+          "mb._init_output_dict_source(); labels = {}",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          322035712,
+          322035712
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          326230016,
+          326230016
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          326230016,
+          326230016
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          351924224,
+          487710720
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          351924224,
+          351924224
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          354021376,
+          354021376
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          357167104,
+          357167104
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          357167104,
+          357167104
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          363855872,
+          518647808
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          355467264,
+          363855872
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          358612992,
+          358612992
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          361758720,
+          361758720
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          361758720,
+          361758720
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          367529984,
+          523239424
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          358223872,
+          367529984
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          360321024,
+          360321024
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          363466752,
+          363466752
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          363466752,
+          363466752
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          371204096,
+          525996032
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          362815488,
+          371204096
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          364912640,
+          364912640
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          368058368,
+          368058368
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          368058368,
+          368058368
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          372781056,
+          529539072
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          363474944,
+          372781056
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          365572096,
+          365572096
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          368717824,
+          368717824
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          368717824,
+          368717824
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          376455168,
+          531247104
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          368066560,
+          376455168
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          370163712,
+          370163712
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          373309440,
+          373309440
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          373309440,
+          373309440
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          378032128,
+          534790144
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          368726016,
+          378032128
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          371871744,
+          371871744
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          375017472,
+          375017472
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          375017472,
+          375017472
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          380788736,
+          536498176
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          372400128,
+          380788736
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          383414272,
+          539123712
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          375025664,
+          383414272
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          103,
+          "mb._init_output_dict_source(); labels = {}",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          374497280,
+          377122816
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          374497280,
+          374497280
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377643008,
+          377643008
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          383414272,
+          539123712
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          375025664,
+          383414272
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          377122816,
+          377122816
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          380268544,
+          380268544
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          380268544,
+          380268544
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          386957312,
+          541749248
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          378568704,
+          386957312
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          380665856,
+          380665856
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          383811584,
+          383811584
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          383811584,
+          383811584
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          389582848,
+          545292288
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          380276736,
+          389582848
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          383422464,
+          383422464
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          386568192,
+          386568192
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          386568192,
+          386568192
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          392339456,
+          548048896
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          383950848,
+          392339456
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          386048000,
+          386048000
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          389193728,
+          389193728
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          389193728,
+          389193728
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          396013568,
+          552640512
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          387624960,
+          396013568
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          389722112,
+          389722112
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          392867840,
+          392867840
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          392867840,
+          392867840
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          397590528,
+          554348544
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          389201920,
+          397590528
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          391299072,
+          391299072
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          394444800,
+          394444800
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          394444800,
+          394444800
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          401264640,
+          556974080
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          392876032,
+          401264640
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          394973184,
+          394973184
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          398118912,
+          398118912
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          398118912,
+          398118912
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          403759104,
+          560517120
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          395370496,
+          403759104
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          397467648,
+          397467648
+        ],
+        [
+          "legacy",
+          106,
+          "historical_pseudo_labels=labels or None)",
+          "line",
+          401661952,
+          401661952
+        ],
+        [
+          "legacy",
+          105,
+          "out = model(f, tensor[:, :, start:start+INDOOR_WIN].unsqueeze(0).contiguous(),",
+          "line",
+          401661952,
+          401661952
+        ],
+        [
+          "legacy",
+          107,
+          "pred = out[0] if isinstance(out, (tuple, list)) else out",
+          "line",
+          405467136,
+          563142656
+        ],
+        [
+          "legacy",
+          108,
+          "calls += 1; labels[f] = pred.argmax(1).detach()",
+          "line",
+          397078528,
+          405467136
+        ],
+        [
+          "legacy",
+          109,
+          "logs[0, pas*9+f] = pred[0].float().cpu().numpy()",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          104,
+          "for f, start in enumerate(order):",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          111,
+          "{k:v for k,v in labels.items() if k>0}))",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          110,
+          "contexts.append(({k:v for k,v in mb.output_dict_source['frame_outputs'].items() if k>0},",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          102,
+          "for pas, order in enumerate((starts, list(reversed(starts)))):",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          112,
+          "mb._init_output_dict_source()",
+          "line",
+          400093184,
+          400093184
+        ],
+        [
+          "legacy",
+          113,
+          "sums = merge_width_scatter_np(logs, (INDOOR_H, INDOOR_W), INDOOR_WIN, 64, 2, 'cuda', True)[0]",
+          "line",
+          399564800,
+          400093184
+        ],
+        [
+          "merge",
+          26,
+          "N, B, C, H_patch, Wp = logits_np.shape",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          27,
+          "H_full, W_full = orig_size",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          28,
+          "assert Wp == W_patch, \"W_patch mismatch\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          29,
+          "assert H_patch == H_full, \"Current implementation assumes no vertical splitting\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          32,
+          "L = (W_full - W_patch) // stride_w + 1",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          33,
+          "assert B % L == 0, f\"B={B}, L={L}, passes={passes} mismatch\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          34,
+          "assert B // L == passes, f\"passes={passes} inconsistent with input\"",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          37,
+          "logits = torch.from_numpy(logits_np).to(device=device, dtype=torch.float32)  # (N,B,C,H,Wp)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "merge",
+          40,
+          "probs = torch.softmax(logits, dim=2)  # (N,B,C,H,Wp)",
+          "line",
+          550559744,
+          550559744
+        ],
+        [
+          "merge",
+          43,
+          "probs = probs.view(N, passes, L, C, H_patch, W_patch)",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          46,
+          "if passes == 1:",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          48,
+          "elif passes == 2:",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          49,
+          "forward  = probs[:, 0]                   # (N,L,C,H,Wp)",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          50,
+          "backward = probs[:, 1].flip(1)           # Reverse to match forward order",
+          "line",
+          701554688,
+          701554688
+        ],
+        [
+          "merge",
+          51,
+          "probs = 0.5 * (forward + backward)       # (N,L,C,H,Wp)",
+          "line",
+          777052160,
+          777052160
+        ],
+        [
+          "merge",
+          57,
+          "out = torch.zeros((N, C, H_full, W_full), device=device, dtype=probs.dtype)",
+          "line",
+          852549632,
+          928047104
+        ],
+        [
+          "merge",
+          60,
+          "starts = torch.arange(0, W_full - W_patch + 1, stride_w, device=device)  # (L,)",
+          "line",
+          869326848,
+          869326848
+        ],
+        [
+          "merge",
+          62,
+          "offs = torch.arange(W_patch, device=device)  # (Wp,)",
+          "line",
+          869327360,
+          869327360
+        ],
+        [
+          "merge",
+          64,
+          "idx = starts[:, None] + offs[None, :]        # (L, Wp)",
+          "line",
+          869331456,
+          869331456
+        ],
+        [
+          "merge",
+          68,
+          "vals = probs.permute(0, 2, 3, 1, 4)          # (N,C,H,L,Wp)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          70,
+          "idx_exp = idx.view(1, 1, 1, L, W_patch).expand_as(vals)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          73,
+          "vals_r = vals.reshape(N, C, H_full, L * W_patch)",
+          "line",
+          869368320,
+          869368320
+        ],
+        [
+          "merge",
+          74,
+          "idx_r  = idx_exp.reshape(N, C, H_full, L * W_patch)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          77,
+          "out.scatter_add_(3, idx_r, vals_r)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          79,
+          "if return_probs:",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          80,
+          "return out.cpu().numpy()  # (N,C,H,W)",
+          "line",
+          944865792,
+          944865792
+        ],
+        [
+          "merge",
+          80,
+          "return out.cpu().numpy()  # (N,C,H,W)",
+          "return",
+          944865792,
+          944865792
+        ],
+        [
+          "legacy",
+          114,
+          "probs = sums/np.maximum(sums.sum(0, keepdims=True), 1e-8)",
+          "line",
+          399564800,
+          944865792
+        ],
+        [
+          "legacy",
+          115,
+          "label = sums.argmax(0).astype(np.uint8)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          117,
+          "probs = probs.astype(np.float16)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          118,
+          "del logs, sums",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          121,
+          "candidates = [int((INDOOR_W-INDOOR_WIN//2+k*INDOOR_WIN//8)%INDOOR_W) for k in range(-2,3)]",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          123,
+          "self.budget, min_separation=INDOOR_WIN//4)[0] if self.budget else []",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          122,
+          "plan = choose(semantic_risk(probs), candidates, INDOOR_WIN,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          124,
+          "extras = []",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          125,
+          "for pas, start in enumerate(plan):",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          134,
+          "mb._init_output_dict_source()",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          135,
+          "probs, result, fusion = fuse(probs, label, extras, base_coverage())",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          136,
+          "assert calls == 18+self.budget",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          137,
+          "if not self.budget: assert np.array_equal(label, result)",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          138,
+          "torch.cuda.synchronize()",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          140,
+          "'lora_tensors': self.lora_tensors, 'memory': self.memory, 'I3_budget': self.budget,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          141,
+          "'forward_calls': calls, 'I3_selected_windows': plan, 'I3_fusion': fusion,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          142,
+          "'memory_audit': dict(self.audit), 'attention_token_lengths': list(self.trace),",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          142,
+          "'memory_audit': dict(self.audit), 'attention_token_lengths': list(self.trace),",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          143,
+          "'elapsed_s': time.perf_counter()-started,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          144,
+          "'peak_allocated_mib': torch.cuda.max_memory_allocated()/2**20,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          145,
+          "'weights_updated': False, 'ground_truth_reads': 0,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          145,
+          "'weights_updated': False, 'ground_truth_reads': 0,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          146,
+          "'merge': 'upstream_softmax_probability_merge', 'text_logit_branch': False}",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          146,
+          "'merge': 'upstream_softmax_probability_merge', 'text_logit_branch': False}",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          139,
+          "report = {'checkpoint_sha256': self.checkpoint_sha256, 'lora_sha256': self.lora_sha256,",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          147,
+          "return probs.astype(np.float16), result, report",
+          "line",
+          399564800,
+          399564800
+        ],
+        [
+          "legacy",
+          147,
+          "return probs.astype(np.float16), result, report",
+          "return",
+          399564800,
+          399564800
+        ]
+      ]
+    }
+  ]
+}
