@@ -2,6 +2,10 @@
 
 **简体中文** · [English](README.en.md)
 
+> **研究更新 · 第十一轮**　[三项研究结论](docs/research/round11.md) · [A800 速度和精度](docs/research/round11_gpu.md) · [离线复算与单图推理](docs/research/round11_reproduce.md)
+>
+> DensePASS 100 张开发图上，给逐像素语义对照增加局部文本证据，困难边界准确率从 54.00% 升至 61.77%，全图 11 类宏 IoU 从 58.35% 升至 59.18%。负查询仍有同一组 68/231 触发报警。独立测试的 13 类语义分支采用 10 窗、半圈对称历史和真实记忆坐标，权重文件 42.82 MB，A800 单图平均 362.96 ms，较 18 窗 FP32 流式基线快 **2.69 倍**。8 位仅用于存储，推理恢复 BF16，计时不含文本生成。
+
 > **研究更新 · 第十轮**　[三项模型与验证](docs/research/round10.md) · [离线复算](docs/research/round10_reproduce.md) · [第九轮对照](docs/research/round9.md) · [前期实验](docs/research/round6.md) · [相关论文](docs/research/round9_related.md)
 >
 > 每图固定 18 次前向，对比相同窗内加权的线性扫描，环形交错扫描在两组地点互斥的 SynPASS 数据上，将接缝两侧各 128 列的 mIoU 分别提高 **2.55 和 1.85 个百分点**。主要收益来自跨缝覆盖。整图分别提高 0.33 和 0.75 个百分点，两组整图区间均含零。DensePASS 上的改善尚不确定。以下原发布版主表保持不变。

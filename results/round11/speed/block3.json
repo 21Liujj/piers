@@ -1,0 +1,124 @@
+{
+  "arm": "bf12",
+  "records": [
+    {
+      "key": "image01106",
+      "wall_ms": 395.1708290260285,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "56dbe3af1f8c63338a175483ae3a59b3301c532b7ed266388d8ee8b9ed8f34d7"
+    },
+    {
+      "key": "densepass_119",
+      "wall_ms": 406.0678859241307,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "1df1e4b90fd4366828578b2595a90d54f4ccaa9e1cc771da64c5bfde1567cf2a"
+    },
+    {
+      "key": "image01964",
+      "wall_ms": 391.74483390524983,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "d68eaaf17c5773d42c9f2d49be2fcf92ad04f33a66da4d72dc4536238eb09cee"
+    },
+    {
+      "key": "image00883",
+      "wall_ms": 402.29588001966476,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "24148ade15d9790727f58755587a6ec76d2dbd316601c44b3226b8702d83fb3c"
+    },
+    {
+      "key": "densepass_116",
+      "wall_ms": 404.1838590055704,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "6872f9e8276ec32fe22a9cda11b17a4a7b48ad9c0c27e29e50b9fb3c769c89e5"
+    },
+    {
+      "key": "image00921",
+      "wall_ms": 403.64617109298706,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "0278358c3dcca94cdcb947251fe09b2899826cf64bc28336047eba5d74edf0fc"
+    },
+    {
+      "key": "image01583",
+      "wall_ms": 404.9830709118396,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "ed4a64e35cc601f78250bd45045091d8ffe079d0e021c19bdf30441f3bcb2b73"
+    },
+    {
+      "key": "densepass_267",
+      "wall_ms": 402.7910130098462,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "ae54f522ec15637e57d4ece9df056462681023e86d80c0bcf1d5b843ea292859"
+    },
+    {
+      "key": "image00748",
+      "wall_ms": 401.74546011257917,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "8cf298c6da507331294f279d9bc77e9acdb4627c9bbd41ea8667369165652cc3"
+    },
+    {
+      "key": "image02090",
+      "wall_ms": 398.0087370146066,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "d7fccdc17ee9158f4d5d0ebaca62b5327b8540cdf1b881cbb0dab30caf18ba66"
+    },
+    {
+      "key": "densepass_21",
+      "wall_ms": 406.40068298671395,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "6f3707f9ff97df7b85111bc30b4ab41e6379b4b2ae5dc521d72ca206c7795f1c"
+    },
+    {
+      "key": "image01680",
+      "wall_ms": 406.81696694809943,
+      "peak_alloc_mib": 921.6650390625,
+      "peak_reserved_mib": 1146.0,
+      "tokens": 3840,
+      "memory_bytes": 491520,
+      "prediction": "455287565bfe999381bed761ebe4a9e51bcb8218fd7ff244d0c1a7d8712af23f"
+    }
+  ],
+  "model": {
+    "parameters": 46441871,
+    "parameter_bytes": 92883742,
+    "buffer_bytes": 3080,
+    "dtypes": {
+      "torch.bfloat16": 46441871
+    }
+  },
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8"
+}

@@ -1,0 +1,164 @@
+{
+  "rows": [
+    {
+      "key": "image01087",
+      "profile": "syn",
+      "group": "MAP_6_point223",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01087.png",
+      "rgb": "2db89c006f54edf73bc02adf332f66644f47bd4bf14de080067c9fd6bf6ed610",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "377ba86e93527851aa691467338563ca6a7dbe60fb6607454d5aa62cbb08bc78",
+      "dense": "5a274b94ca3f14dcdab671f9c757accc5061f2d72778785f4b6b27a3d73a0a3c"
+    },
+    {
+      "key": "image01945",
+      "profile": "syn",
+      "group": "MAP_6_point226",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01945.png",
+      "rgb": "114944ec12a48699c35aa232c1402cfe25170dceb064c1e14455ae11499e35cf",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "39b88c7ac5ef0e055c39f6336304498ca61c8e1a57e3a44b71f1d82d7df65f54",
+      "dense": "fcab9fdcec4a3443237ca8dc796e968540fc5479e700310c1bb10db138309835"
+    },
+    {
+      "key": "image01497",
+      "profile": "syn",
+      "group": "MAP_6_point212",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01497.png",
+      "rgb": "396c8a40962b4d64926904e5f747c3a517dd5df8c0973848017f3771bd71730c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ca4a9985ec97b3584d12cf66500233c712019d88cb68ba6a84ec4df797c62218",
+      "dense": "f7b3f419ba170a30926705c024a3800f17147ecc4ac9f96ed497384f1f5e29d1"
+    },
+    {
+      "key": "image01414",
+      "profile": "syn",
+      "group": "MAP_6_point147",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01414.png",
+      "rgb": "5b8d185a41aa2837073c133c31b1b024bbdc62e2d123cc30249b17a62e22ed14",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "dfa159cec9a169fc0284001f259da73f216d5c692849f62daa4bc039e930babd",
+      "dense": "502f1b6cff1fc41769f9ef84d8bf3b73434c9ae5a7bfdb399410e2c3e0e7fe74"
+    },
+    {
+      "key": "image01914",
+      "profile": "syn",
+      "group": "MAP_6_point206",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01914.png",
+      "rgb": "724a93d63fa91c2cb041f47445cebb294c9bcc1ed6d445e8a25418bfed170468",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "8835f98bd3f0be52a89943999769b59d778007a7554689c22dca8778554bf5de",
+      "dense": "0c75647feba78991890d321642b882bc0c6f3d9d36bd6402f6c55a07c8a5db38"
+    },
+    {
+      "key": "image01366",
+      "profile": "syn",
+      "group": "MAP_6_point112",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01366.png",
+      "rgb": "9b01a9a15a1022ca3ed45d6c2843f495115992ce4fe08e7f944141cbb85deb50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5953d191fc53c1cd44dcbc616e39c7138f5fa92776e685c592449b23ae414833",
+      "dense": "cd86cc6251f25c2a1fe721a8a05f7cf97c12e1e5c6071a99b6bf187a01c2e2a9"
+    },
+    {
+      "key": "image01850",
+      "profile": "syn",
+      "group": "MAP_6_point155",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01850.png",
+      "rgb": "2273275ab382070b3f834793a3bfe800f8ce98d06aa9620765ba7212f1289333",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "5d31b2257eb21b2fafdbf324f15551f0dc6e3812c4e06c87f74cc19998f2f6b8",
+      "dense": "e29835b3af1976c832621502245b0805f2b8751a10d37153e1d08183f0c95081"
+    },
+    {
+      "key": "image01583",
+      "profile": "syn",
+      "group": "MAP_6_point63",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01583.png",
+      "rgb": "9ba0681a7c956b6c6908272404b3b5354240f32c1bfffba9e5e6109b99e855f5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "1ddbd6743e3af47c0ae78ff963500eb6b042022c5782928e538cff7d49905e08",
+      "dense": "b2424e612e5d770f6304bb9ec26aeef1764a8822aa60f7716ee71ef66185036c"
+    },
+    {
+      "key": "image01539",
+      "profile": "syn",
+      "group": "MAP_6_point28",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01539.png",
+      "rgb": "e78e3d76542b3b8003b822ccabe221fa2ab19aa30aaa449e5271e5740f0c43ca",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "ce22e3680c539571d09dcb92ff2b50e7541f15d02c548af814768f7ea369b341",
+      "dense": "5bcd1b6d6c678ebc08b39d27ae032894e09633456622349c3f82b66b16c60d71"
+    },
+    {
+      "key": "image01431",
+      "profile": "syn",
+      "group": "MAP_6_point161",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01431.png",
+      "rgb": "1008963a8592b5ab9919caf670d525a46eb49f90a8ad3202a5d34e701c7e5985",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b1258d5928c22559a6552d049916748d2a49873bd520b01902be766f79f6f8fc",
+      "dense": "cb35126572974d28294a68899bcf18c04d6a5e5fdd651f1cb506a02cd852e8f2"
+    },
+    {
+      "key": "image01885",
+      "profile": "syn",
+      "group": "MAP_6_point183",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01885.png",
+      "rgb": "f51b5ea6ff299f6dddce9078691f139d34fd40bfc94fbd4e5f121a4a4de1851b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "b291c98d087781f77cfdc9a2c995dbb21a0f601d88d31c1572c092c234cad920",
+      "dense": "d0ab867c6b04093142952d2eada9fee6378c2afd6c50f433270c88b079a1f7db"
+    },
+    {
+      "key": "image00720",
+      "profile": "syn",
+      "group": "MAP_6_point45",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image00720.png",
+      "rgb": "0ce200f0ab5e6ece9932f8162de21897810701c2abd6a23e9c75ac3d35f98942",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "835b48e0989a86e00c0549cec96ef1f54c223e034b6492412bf4d7eeb7c6af52",
+      "dense": "bbe932d90085cecfa59e9299272bdb4e5fbd77df531308a3db31991a4088ec5a"
+    },
+    {
+      "key": "image01844",
+      "profile": "syn",
+      "group": "MAP_6_point141",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01844.png",
+      "rgb": "8c07eb2fc8cf6388b16dc71af605cd4f1f53bb2d39acd2a848da4daa1d5d5e85",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "3d677906e2a228e0733bf596a81a10a9b45fa914483c87ae6448a8259fcfc61b",
+      "dense": "2579da02a013b0d70e1e7b5947ea338e00d98da86ff7cb88701b8f8052a6d164"
+    },
+    {
+      "key": "image01744",
+      "profile": "syn",
+      "group": "MAP_8_point42",
+      "path": "/root/autodl-tmp/piers-research/runs/round8/seam/images/image01744.png",
+      "rgb": "562ba0a5b43ab51f034b572ec0c2b2140b8b25d5a5c6a8db9d77614d76696b61",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+      "sparse": "f34f621488ff34270804c66ead1c9714f49ade533f04eea2717f626c13e6b0d6",
+      "dense": "5ba0c23f38b95806d912afed3a80a063f0cedcd8b3a9ea0356aad0752e72583b"
+    }
+  ],
+  "order": [
+    "dense",
+    "reuse",
+    "indexed",
+    "flat",
+    "fresh",
+    "fresh",
+    "flat",
+    "indexed",
+    "reuse",
+    "dense"
+  ],
+  "warm": 2,
+  "images": 12,
+  "code": "3dd33f092b70cf1ebadb0d545a8f95903e7c34dbe82fd9337a0519ced57668e3",
+  "seed": 1234,
+  "bootstrap": 10000,
+  "primary": "Indexed vs reuse, paired file-to-output batch-one time. Other contrasts secondary.",
+  "detail": "Two reversed runs. Same memory hooks. No concurrent inference. Bytes count only memory and position tensors entering attention. Not HBM traffic.",
+  "counters": "A800 Nsight Compute probe returned ERR_NVGPUCTRPERM. No DRAM counter estimates."
+}

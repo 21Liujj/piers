@@ -1,0 +1,30 @@
+{
+  "code": "d9741ffd628137b08f30765d34fee969c66325d485b95fbecab131c553616386",
+  "fields": [
+    "mean_max",
+    "mean_class",
+    "mean_entropy",
+    "mean_margin",
+    "sd_class",
+    "p10_class",
+    "p50_class",
+    "p90_class",
+    "soft_iou"
+  ],
+  "profiles": [
+    "sparse",
+    "dense"
+  ],
+  "workers": 4,
+  "confidence": "06a35a11b5754aa079605ea1f64a1de069b73395c441ef2d1c40495404128220",
+  "source": "e4258080cf995afa77a6e546dfc48adc32efb4100ead26e660b01dcc93f4f628",
+  "changed_pixels": [
+    82610,
+    7360
+  ],
+  "physical_calls": [
+    1958,
+    2000
+  ],
+  "scope": "R3 frozen views and R9 projection_base support. No labels."
+}

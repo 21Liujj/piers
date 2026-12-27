@@ -1,0 +1,18 @@
+{
+  "samples": 200,
+  "profile_queries": 2200,
+  "archive": "0624e6bafef24845335b3be5b9467d2eac2ca5a27968265b1311f8dcc21782af",
+  "masks": "e4258080cf995afa77a6e546dfc48adc32efb4100ead26e660b01dcc93f4f628",
+  "gates": {
+    "sparse": "c913b3b2a85d60a9eb4a5d35c3368e95a8ad56e501c3731f2443ff2f4d204bc5",
+    "dense": "3c50dd330eaf4f718441565fdf98c626857b8d0839de63e76c26b7d22b1f49e4"
+  },
+  "choices": [
+    "projection_limited",
+    "intersection",
+    "support_projection"
+  ],
+  "relation": "intersection subset of support_projection subset of projection_limited",
+  "checked": "All original 400x2048 packed masks. Area and byte-identical file checks.",
+  "code": "158f620ed1d62c40d1c605bf734b98c39de0280b22f7a4eb2c05a929e171b0ad"
+}

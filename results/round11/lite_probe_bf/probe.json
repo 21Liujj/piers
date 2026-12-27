@@ -1,0 +1,22 @@
+{
+  "fp": {
+    "parameters": 46441871,
+    "parameter_bytes": 185767484,
+    "buffer_bytes": 3080,
+    "dtypes": {
+      "torch.float32": 46441871
+    },
+    "file_bytes": 186305479,
+    "sha": "5f4769026d26f87ffb27f85cce257764ff9794db864e81db210ae29ef3084f19"
+  },
+  "reduced": {
+    "parameters": 46441871,
+    "parameter_bytes": 92883742,
+    "buffer_bytes": 3080,
+    "dtypes": {
+      "torch.bfloat16": 46441871
+    },
+    "file_bytes": 93421575,
+    "sha": "100f4d16766ccd1cefc2ac947b5cf320a4833abe3141d80060754c4086c60c88"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "question": "Secondary, historical data only. Can the contribution of spatial text evidence transfer between Cityscapes source views and DensePASS panoramas without fitting a quality model on the evaluation domain?",
+  "design": "R11 fractional logistic quality estimator. No new hyperparameters. Native probability maps unavailable for Cityscapes. Remove confidence features for all comparators in this experiment. Compare log area, semantic class and shape, marginal text, half-view horizontal displacement of text only, and matched independent text. Fit over proposals >=16 predicted pixels. No target adaptation.",
+  "primary_transfer": "Fit 60 Cityscapes train originals (3 views per original) and evaluate on 100 DensePASS sparse predictions. Report paired RMSE difference between aligned text and semantic shape. Frozen class set and ROI based only on existing sensor geometry. Secondary dense replay.",
+  "checks": "Also evaluate the Cityscapes source model on 30 validation originals and an estimator fit on all 100 DensePASS sparse panoramas on the same source validation set. No tuning on either dataset. Calibration images excluded. Source uses fixed columns [512,1536) and displaces text by 512 within that ROI. DensePASS uses its full 2048-column panorama and 1024 displacement.",
+  "uncertainty": "10,000 bootstrap draws seed 1234 by original RGB, 30 originals for the 90 validation views. Scores fixed. Only the mask quality estimate is assessed. No claim of independent testing, higher mIoU or zero-shot segmentation."
+}

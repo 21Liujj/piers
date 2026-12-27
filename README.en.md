@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · **English**
 
+> **Research update · Round 11**　[Research findings](docs/research/round11.md) · [A800 benchmarks](docs/research/round11_gpu.md) · [Verification and inference](docs/research/round11_reproduce.md)
+>
+> On 100 DensePASS development images, adding local text evidence to a pixel-confidence control improved accuracy on ambiguous boundary candidates from 54.00% to 61.77% and whole-image 11-class macro IoU from 58.35% to 59.18%. The same 68 of 231 negative queries triggered alarms. In a separate 13-class semantic benchmark, a 10-view model with half-turn symmetry and indexed memory used a 42.82 MB checkpoint and took 362.96 ms per panorama on one A800, **2.69× faster** than the 18-view FP32 stream. The 8-bit file is restored to BF16 for inference. Timings exclude text proposal generation.
+
 > **Research update · Round 10**　[Models and controls](docs/research/round10.md) · [Offline verification](docs/research/round10_reproduce.md) · [Round 9](docs/research/round9.md) · [Earlier experiments](docs/research/round6.md) · [Related work](docs/research/round9_related.md)
 >
 > With 18 forward passes per image and matched window weights, interleaved circular sweeps improved seam mIoU by **2.55 and 1.85 points** over linear sweeps on two disjoint SynPASS location sets. The seam includes 128 columns on each side. Most of the benefit came from crossing the seam. Whole-image gains were 0.33 and 0.75 points, with both intervals including zero. DensePASS gains remain uncertain. The original release tables below are unchanged.

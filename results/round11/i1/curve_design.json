@@ -1,0 +1,6 @@
+{
+  "scope": "Secondary ranking diagnostic mirroring the previous R10 curve. Fixed before R11 scoring. Data reused. The calibrated gate experiment in design.json remains separate.",
+  "risk": "Recreate the same held-out log odds of presence plus log conditional recall from the 60 fit images. Use 20 calibration images only to verify identical gate decisions. Preserve all ties and allow randomized block retention. Use exactly the R10 curve implementation.",
+  "target": "Area-normalized integral of the attained positive query recall at FPR from 0 to 30 percent on the sparse projection_base. Report also 20 and 30 percent points and dense replication. Main diagnostic comparison is joint minus semantic including native confidence, with the exact same model and regularization.",
+  "uncertainty": "Paired image bootstrap, 10000 draws seed 1234, conditional on held-out scores. Scores pooled across folds. The evaluation labels set observed costs and cannot be used to choose a deployment threshold."
+}

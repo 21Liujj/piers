@@ -1,0 +1,18 @@
+{
+  "code": "17ba97d5d11d2ae7bc26d76f63b9f510bb6f6206e046d211c480f2c67c5bec3f",
+  "source": "e4258080cf995afa77a6e546dfc48adc32efb4100ead26e660b01dcc93f4f628",
+  "index": "834c269858a0590ad9c665de5177ba4f030983128dd87eb4843fb23b2d6ebd63",
+  "counts": "142c37b94d0fbf8ac7aa11fe80923b1780b5ddbe2654b1df93e2b5bfb2a7b51c",
+  "shape": [
+    200,
+    337027
+  ],
+  "columns": [
+    "raw",
+    "valid",
+    "challenger_correct",
+    "donor_correct"
+  ],
+  "states": 96800,
+  "tiles": 3200
+}

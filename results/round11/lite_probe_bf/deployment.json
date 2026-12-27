@@ -1,0 +1,103 @@
+{
+  "source": {
+    "round11_deploy": "aad8be8344a7ebdff93d7b1d2beba48b6f4c21c704729fd102ea3b859c952d74",
+    "round11_lite": "b36c44fc9f4dc00a3f586044514244ab20993fde8128f1516f89584fd5069449",
+    "round11_q8": "cfaca044ef52c2333891c787c532038339982c017e45e40354993690eac57b5b"
+  },
+  "compact_export": {
+    "source_sha256": "100f4d16766ccd1cefc2ac947b5cf320a4833abe3141d80060754c4086c60c88",
+    "compact": {
+      "sha256": "85c9ec0d8b66222a6994d34a0afbb28e769b0656e446eab0543ccb86acd9bdb0",
+      "file_bytes": 84474299,
+      "removed_parameters": 4394033,
+      "before": {
+        "parameters": 46441871,
+        "parameter_bytes": 92883742,
+        "buffer_bytes": 3080,
+        "dtypes": {
+          "torch.bfloat16": 46441871
+        }
+      },
+      "after": {
+        "parameters": 42047838,
+        "parameter_bytes": 84095676,
+        "buffer_bytes": 2056,
+        "dtypes": {
+          "torch.bfloat16": 42047838
+        }
+      }
+    }
+  },
+  "full": {
+    "arm": "bf10",
+    "sha256": "100f4d16766ccd1cefc2ac947b5cf320a4833abe3141d80060754c4086c60c88",
+    "compact": false,
+    "architecture": {
+      "parameters": 46441871,
+      "parameter_bytes": 92883742,
+      "buffer_bytes": 3080,
+      "dtypes": {
+        "torch.bfloat16": 46441871
+      }
+    },
+    "image_sha256": "0dbb45a198551b84fe3c3c5db802ac284ce8cba5b57135f5222685deb3f77704",
+    "tokens": 2560,
+    "label_histogram": [
+      350145,
+      21957,
+      7036,
+      31715,
+      224,
+      1150,
+      10,
+      19,
+      33766,
+      41395,
+      329182,
+      0,
+      2601
+    ],
+    "reference_sha256": "f9580388ceb84e7281382019114a165666f482325e0b5064f0065f64051b1f0a",
+    "different_pixels": 0,
+    "png_sha256": "448729a0997cb93d7a99bdb4e3ab5d2c9e5927baa41b95778349dc51bc39ef44"
+  },
+  "compact": {
+    "arm": "bf10",
+    "sha256": "85c9ec0d8b66222a6994d34a0afbb28e769b0656e446eab0543ccb86acd9bdb0",
+    "compact": true,
+    "architecture": {
+      "parameters": 42047838,
+      "parameter_bytes": 84095676,
+      "buffer_bytes": 2056,
+      "dtypes": {
+        "torch.bfloat16": 42047838
+      }
+    },
+    "image_sha256": "0dbb45a198551b84fe3c3c5db802ac284ce8cba5b57135f5222685deb3f77704",
+    "tokens": 2560,
+    "label_histogram": [
+      350145,
+      21957,
+      7036,
+      31715,
+      224,
+      1150,
+      10,
+      19,
+      33766,
+      41395,
+      329182,
+      0,
+      2601
+    ],
+    "reference_sha256": "f9580388ceb84e7281382019114a165666f482325e0b5064f0065f64051b1f0a",
+    "different_pixels": 0,
+    "png_sha256": "448729a0997cb93d7a99bdb4e3ab5d2c9e5927baa41b95778349dc51bc39ef44"
+  },
+  "q8": {
+    "sha256": "862176703aed6d0e033eb1e0d372a800c8ff4fc205c304e793a20af23c0f6c9e",
+    "png_sha256": "1c8e3fb82deb55a42c359d00115ffb3a83177a55b8b55e1182d87720ad12c8da",
+    "verified": true
+  },
+  "note": "PIERS_WEIGHTS_ROOT was an empty path. Only the supplied packed state was loaded. Single image, output checked against the corresponding frozen 10-window prediction. Q8 reference differs from BF16."
+}

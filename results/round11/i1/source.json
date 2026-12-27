@@ -1,0 +1,14 @@
+{
+  "source": "fff0c8d72760f7e70ca2e45e4f01bf9769c4c8606f117e4e726d5645694d01c2",
+  "images": "9d62f9947d1f4a9e825d859b6a1908840c0d958b0ef890337093b7a407b4c21b",
+  "labels": "8a5cb1d2d52356acb18e862f232f24a0ddd8a099b835947b049b8ea13a54f3d7",
+  "manifest": "00ebe396cdf0eac6af2e31eb88869a352c59f8aae64bdc0538db963e819df3f4",
+  "extract": "7758b5871fb2bcca4e1e7cbc9ec054b310ba53440f71f0f32f1720c5d8973b65",
+  "semantic_evidence": "class and geometry only",
+  "roi": [
+    512,
+    1536
+  ],
+  "fit": 60,
+  "validation": 30
+}

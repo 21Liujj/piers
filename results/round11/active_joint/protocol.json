@@ -1,0 +1,42 @@
+{
+  "code": "a41894ae0ca2108c8b4eeb303e3dbd53814645af0df37c40a906a5fa42c25b36",
+  "inputs": [
+    "log_entropy",
+    "log_dispersion",
+    "log_balanced_entropy",
+    "log_value",
+    "rel_entropy",
+    "rel_dispersion",
+    "rel_balanced_entropy",
+    "rel_value",
+    "vertical_offset",
+    "squared_vertical_offset"
+  ],
+  "ridge": 0.1,
+  "rules": [
+    "entropy",
+    "value",
+    "joint",
+    "pixel",
+    "window_only",
+    "image_only",
+    "center"
+  ],
+  "candidates": [
+    "center",
+    "entropy",
+    "dispersion",
+    "balanced_entropy",
+    "value"
+  ],
+  "budgets": [
+    25,
+    100
+  ],
+  "seed": 1234,
+  "draws": 10000,
+  "primary": "25% quota, SynPASS 80, full mIoU, joint minus entropy.",
+  "secondary": "DensePASS transfer, 100%, regions, image and window exchange, net pixels. Oracle net correct pixels only as a post hoc diagnostic on the five proposals.",
+  "model": "Estimate first-order pooled mIoU and net pixel gains on 86 R10 replication sites. The latter are training data here. Equal mass per site, uniform over distinct windows.",
+  "scope": "Additional supervised replay on historical predictions. No new GPU inferences. Pointwise paired bootstrap conditional on this fit. Re-rank to fill every quota."
+}

@@ -1,0 +1,1646 @@
+{
+  "protocol": "9b21db7b94e69d67ba46bb9aeea6502b20d6eed4f9c7d08529a8182477be26f7",
+  "architecture": {
+    "scope": "Projection + standard pointwise fusion MACs per window only",
+    "conditions": "eval; FP32 before folding; interpolation preserves constants; no nonlinearities before fusion; validate post-cast numerics",
+    "inner_dim": 256,
+    "input_shapes_chw": [
+      [
+        256,
+        64,
+        64
+      ],
+      [
+        64,
+        128,
+        128
+      ],
+      [
+        32,
+        256,
+        256
+      ]
+    ],
+    "decoder_params_before": 291341,
+    "decoder_params_after": 94221,
+    "model_params_before": 46441871,
+    "macs_before": 13958643712,
+    "macs_after": 1073741824,
+    "concat_elements_removed": 50331648,
+    "model_params_after": 46244751,
+    "fp": {
+      "parameters": 46244751,
+      "parameter_bytes": 184979004,
+      "buffer_bytes": 3080,
+      "dtypes": {
+        "torch.float32": 46244751
+      }
+    },
+    "bf": {
+      "parameters": 46244751,
+      "parameter_bytes": 92489502,
+      "buffer_bytes": 3080,
+      "dtypes": {
+        "torch.bfloat16": 46244751
+      }
+    }
+  },
+  "records": [
+    {
+      "key": "image00518",
+      "sha": "57958590d32e3b6dea0b43e6ed457b8fd0d6f95f52c1873187c8281a54008b61",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00611",
+      "sha": "70d845476f99c316d2c8cf1d5e382b7d06e1d0848c3b4f9e7a65c932a2d743dd",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00783",
+      "sha": "8041da2290fcd98fee306d0d6f0d2178a7e26476dc4a205401afc05acf1fe28f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00968",
+      "sha": "1da7e6b0c07e5c737bd58b80c30b0487b6d728e35191a81b06d740d304e75eb3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01153",
+      "sha": "898ff5dc2b9d5cc9303912e1c40b65003bcf6913af4b8c810b4530e7cd547d80",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01272",
+      "sha": "b7459ea8c33e302e9d5146566199df385b093594bcf81b544f9d39c672f9694c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01397",
+      "sha": "a5216664ff4e7db22643eab3b99638ee3438aadff538d5fcaad31dc6175bbccf",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01497",
+      "sha": "fc04a3f534155b60a391def9a2eb73d887054e4c499b057b1607e919076dbb3b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01644",
+      "sha": "540d9a48def4727796bab8d14309bae5ad2944e950734c07be5a6b0ad65e2db6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01850",
+      "sha": "0400489a63f9b1fe4558c9823af1311c3768e9c87342064684bf90765bedecac",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01978",
+      "sha": "8293d11cdae9b32eaef7c0906cc659d0c55088703dce02f5ef371914858b8e8c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02080",
+      "sha": "eb73d7bb5fb500a23a4ce7ffa203b48fb66627f5d6eebc582309992a1b8e6833",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_104",
+      "sha": "1889cc2cdbe187bde4f92b32bc02acc8437fc1be7b656b3d5de4f39119997fac",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_110",
+      "sha": "b6539343a55cfb9b40176bb2d548356237152e2a000a2e3fc69bd9f760748371",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_117",
+      "sha": "2521f9f3d4ae5d9027da12a8fbe2df5d07b7b8fed150913146cf94ff2a8d5d53",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_123",
+      "sha": "ff86d6c367b4c533459488d693ddcdeaa8dd16caeeb7ded314c6d9c22ad24d85",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_161",
+      "sha": "a30e93b479d69183b1f2b3b6e63a72e85956406968af32aa40f58a8980824466",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_197",
+      "sha": "8cf1384f15c117d56320999f425fac503e372be68fbaafeebaad584e8e61b2bf",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_225",
+      "sha": "c459a813b13738f930a01e0f6aed905999d91d0fc11225bdff3949b5dcceda78",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_24",
+      "sha": "7d7f1e21c482303caca894967e0e28c25bd8d82338a19e3bc6a21bafa759d1d7",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_281",
+      "sha": "91530d3bf63165546ffe69bed0171070006c4a571af6568d656b251a1dbb6a4c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_319",
+      "sha": "9f5ffcf9f7726e531705885753a6e3e5d0d4f44f7f4478cc4a3a0ca480a00bb3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_364",
+      "sha": "858c0a92e8d38fa19983736871f59ac018475b3a8abba594cc67fd0e3e23daae",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_402",
+      "sha": "97dadc45d4ea14d07d4127430ec5807603288625356e539cb855db3a8f54b6d6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_46",
+      "sha": "38d5269aeb4b7622516df713b5dc3dcfb33723bc37bd13d5d5416778ba64dc33",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_67",
+      "sha": "bccb5dba4bef03d934231572b7bbc6cda25a49c0b4e314157c858d6b10b4929b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00921",
+      "sha": "13fa79effdf678ec8df2f21c9308d343b89b8d547e01211d3c796a2457f0f7cc",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00550",
+      "sha": "e2816cbf1371dd954158a814e3139c5b13c03c24ba56e9a2d895a8169c93f75d",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01422",
+      "sha": "f91b2641e1675513fb4778b0442fbdf88120722d7eabf411d6f53db989480d6a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01901",
+      "sha": "a358f2d9584c03cc1a46bda74aec561fc48d2a5b7fb2f894ff519d9ef3bb40c0",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00661",
+      "sha": "ebe1b91c21f39b1fa7643f586f1473e0c2660ee3f1de82038e73adb8abe34a1a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00713",
+      "sha": "c8e5dae42f7acbce439e9b45ccdce015d7a7f3c68354ed6ebafe977c98d51cfa",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00748",
+      "sha": "a92a6d17bb4cc9be8bb731a4054be20c7694153dfbe3037d5c0287677eadd299",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02048",
+      "sha": "756b19d5a397d1170de6132c924bdfe6b4e5b1e125ac0bf8a186f80800081acd",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01670",
+      "sha": "2e3acbb199d0298096da0ffd6791711cb31b8402e5a4709d8e2e4600fd75e152",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01263",
+      "sha": "05cee7dcaf3177762c60f2c392a5ecd243d46b36335da1452bb29ac583a8af7c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02120",
+      "sha": "c85eae2ef4651267c750fba6fed91ba675e1fd5b0e4f9a59c30a2b17dac3c025",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02156",
+      "sha": "023dae99c458a5605540c0ac99754a5e6054b153aa1ee348efb3f8f6ea1172d9",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00529",
+      "sha": "6adb29a80517a8797fbb77c5a66bbb4acdfe62fc83736db378309ac36c5c167e",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00626",
+      "sha": "6c98c68c78015112eea4e1c769c94bfc02a6d82ee60ce04e524d46f8868ed1cd",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00796",
+      "sha": "4c946b0aea65c1a49c03a78b2014486ddcc1d62fe5b224bbf825a9280296e20e",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00982",
+      "sha": "4f62c19554fafd177f515ed3ad71d047c2fc94cef75d481dac6d955369c834a0",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01168",
+      "sha": "9af407d370b21b34d6a93459efad3dc6d7f2d68ce890f1f84f500054a0e4a349",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01300",
+      "sha": "7290f47c0fb9d30d64f1d2a22afa7bc7507df79ded73b1d2780a57849d5145da",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01414",
+      "sha": "9c391c2fbc81abbd940059f86f313cb89e8f0a72e3df4885eb64515b4bea2ad3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01503",
+      "sha": "a7e80a86ae8fe8f04bb7150e539ae869792573faed0bfc7ed0a8a06ed5d43bbe",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01726",
+      "sha": "46d7f90e0b559bcc518c17b67bb9a968483415c8829902c2bcbfdf7a5adfbfdb",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01885",
+      "sha": "7b584efc91497027569e3e388958886fa595119462c6e7a37b599e57c53905a9",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01988",
+      "sha": "7fac5320c614e08a1769cd398f8917d919bd1783dd2e2b77d1c8a2895b0ee7b6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02090",
+      "sha": "a3a576f52246d982371c1412f0b732e05fa600d9088687602746c860c3a73cb9",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_105",
+      "sha": "a751707c5f244596d29816ded0a8e6e4675097bf7deb3c8b75023d27f6d429bf",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_111",
+      "sha": "733d01747542b3cd76e3c1430cbc1626ccbf9a173a108fb1d1e16e2cb96dd3f3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_118",
+      "sha": "fb27bd62fb3963da5c082e01b0ba488ce95af197634b2cf18784d43c22ce97b0",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_124",
+      "sha": "62f33a9b635474121db874a1dd6783d3de47bd8d34867c31f19ead1b5e286180",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_162",
+      "sha": "8efd2b7138257d07719f7121f88310aac58fe67dbf0def37b23d0cd8c8dc6e6b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_1",
+      "sha": "c10df4ee60fb7f09c86287dd18dce9fc6b342d427d58b8b4be847dfa175e5ab7",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_226",
+      "sha": "52de5cec959d02b01ba8cc722a90b145ef96c4db265e65ded334f3602a488345",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_252",
+      "sha": "e8e4461a3ae5265bddfadeef15c3ce4191c300a3ee5e88a33ac155ae4975436e",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_286",
+      "sha": "14e7db4b543b3ffeca5d4f2dd36aad390cef2ed6683604faeb1feac43f92e3f1",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_342",
+      "sha": "1bd9c946e44291fd425a85d888431fe795c35038c6ab2596dc46b25430da0f3b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_366",
+      "sha": "d344a09ceec14196c97f2c336563f7ab5f939cb8717279fc473d74c0cbdfb081",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_410",
+      "sha": "db5e6d6d1bc8259eb0de8d7f952479da8f8013f0aa4c740fd984f4846c068212",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_496",
+      "sha": "c09ecc2128e77f0aa6d6bc92d088677646c467cdd2d8b0325031fabb31efa673",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_68",
+      "sha": "2a1770568f2a44d27d68c0ad041633fd9cf27685029d3f93ee7be9b792946b7d",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01795",
+      "sha": "07f30a287a89ff333d9affeae739bd9136d9b24d916fb64d1787b9d345209c46",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00970",
+      "sha": "be4c292c506af60cfca81e29281b5cede9abbd69f85f8c5b207ecedc74b3ff62",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00596",
+      "sha": "d244cacf575f06c6fe9baea887f18933f349d5b077d22c096afa6bdc6b288f27",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01069",
+      "sha": "2609fd23123b67ea81e1175cd4f112dd3257fa0217ef9133235d4291f72be3f0",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00677",
+      "sha": "46872e24e24e48cc56905beb84ecd408754818725c18da180fbab0d41b1faa30",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01558",
+      "sha": "67f63d4828710620d28755351859e17c09d029471db284c28fa505ab14d940a6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02027",
+      "sha": "b3e2631055cbd688653044fe16f8c7638c710f9c7efa4bd2ae3b3bef65ed3433",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01222",
+      "sha": "341fa5e94003e4a587a96c252cc1cef95b12d72464aef13f46df4720e7737335",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00824",
+      "sha": "9ba0b5f687a640936a1a966170f5534d16efa460e20b999e3f335577eea7d972",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01709",
+      "sha": "a594a5ef9f5245faffc7ae11d8a1ace7ff02551c1cb0b2ca71de6df2636d3427",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01287",
+      "sha": "0d476f4ee431740b61aca37cd5413739ad61d1e6481ce8a533607f6f3222f116",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02167",
+      "sha": "aa110b0def10086a405bb883735a57606bc11c58f96687ec02df475e9c952443",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00538",
+      "sha": "5f3b093d55aa6b0548c5d1e8dd5b75da28380f0193e5d9338432bc2f03706c67",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00654",
+      "sha": "3e937789036c4876eb5fc2d610a0c2bd09eed9082b9760d5c55cd96503c13247",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00807",
+      "sha": "9fbbcf9b813a4436063dc70a7bab80bceffcfadca97fe836c1742287627a1cad",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01027",
+      "sha": "398e4060c1588f755b4319fa69f1192695cda25a64832b5a793bfdca4032f248",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01184",
+      "sha": "b2134490f2c342c053f01cdfeddbbb0c22fbd5c58fccf2554343fa9da87acf83",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01312",
+      "sha": "db04e70c094382dfe1fc24055a065ea00002b6b6b0a24a11ec95caec31df5d3b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01431",
+      "sha": "ea5b7a1debdd64e0cac9695bf74ebfdb9ce766556b79af38a61deebf7e825786",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01539",
+      "sha": "8dcae04f69600f4ab81cc062a41c1562e6b468dbbd19fac102b95d70306e3c9e",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01744",
+      "sha": "d5c47156b8ffc66fcebebd814c242ea472075e7f20fde0cac786e8a88f17d032",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01893",
+      "sha": "faa0f64728732f616c8fe996efd0c8353e13574ec2f409bc425695cbebcfd081",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01995",
+      "sha": "1b522986b646b8189186438b3bbcba8cd0e19c2208b1dbf1939743a03165ea30",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02178",
+      "sha": "bf86a2cda7a8855453e70c87ffe10f530fd977c0e4ba5db3b139b00deefbaa2c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_106",
+      "sha": "1f17ccd8564f9b7fa8f5596bbfacfc10aff3774ba063c5e98148683400ea1322",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_112",
+      "sha": "1a1e0b64c151f77c3ba1a2936fa2e45738ade614b7eeb8d06967c93b8410c551",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_119",
+      "sha": "6820a18423aab13271091d0173b9c04b15b34a4b3c70b477dac1bc304da9891a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_125",
+      "sha": "fe3742bb92e04a987ac35a3bfc637d58025e5096e2029f7d5211baf42c1983e8",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_163",
+      "sha": "620603e0d3ddde9a48f5a95b2466c5e9405ab7f1e626d2bf1b9a24856a537e4f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_201",
+      "sha": "b89b9cd8d96b7b82f9faf0d79847ee71a64e6c7dd6d5ea73a3dbf2d6f0d478ad",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_228",
+      "sha": "d74c70dd688b44a27836fac5dc8e6f02123c4595b98c04c410cb5cd065c33bf4",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_258",
+      "sha": "4678a03e55d44cda0f00a35d48b103b3bf49604b35f5c50b958dbdc47e8b0974",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_289",
+      "sha": "3354ec0c8feff149ce39af682daaa1c6db024ba6cc20b4ca49743c6874159ee3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_343",
+      "sha": "d3043fdf58e6f3096c86ebbbf738488bac49e5bc5fb2b0a515bc2cff6e3e4a57",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_382",
+      "sha": "c3d24d58e119f2515d5c8e06544d37bb3638f07560dddea623266cebf9ad7bd9",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_443",
+      "sha": "b39f33bcbfdd460f5e91d520f63957bc0ba607594480ac0b3e12661053ce7c04",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_500",
+      "sha": "2a472d3350611d38f4bc9ab4cf1b444fb2c0e4b902a7cbb9468975c49dd779b4",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_81",
+      "sha": "371988944b551dc876de1fad957d65e12babc5e3187bc92bf7345d1e532a61ff",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01804",
+      "sha": "16af6b9da33182fb5f3bdd5715ac2b053c09af820fd95412277f23c03df51541",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01835",
+      "sha": "797276d2772713caae27fab4a09ffbf46a2c970ab966a6d89f52364e148882e0",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01017",
+      "sha": "10e92200cd1baae9c647c3ce335b2cc4f4742b2709bb9f5d647a7338dd395415",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00638",
+      "sha": "1a408d8ac438949bd19e9b4fd4ecb831cdc3d2d384c150000aad08dccbfb8e21",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01524",
+      "sha": "ac36f9bd136ed5d1b46fae382827f028944fa011a8f09c731a572f423cb87606",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01136",
+      "sha": "2eb98c9141a4d0b2d9c289e62986199c22b0456bf44fe8520ebeeb8d38205e77",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01177",
+      "sha": "09faa428faaa1484046018458a40c743cde76780783fde624ae2c96f44bb05ad",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01650",
+      "sha": "5b597ec69f9dc5bae1ea1e502cd0f6b5791e009703132e541d2e6e456c690101",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01680",
+      "sha": "1ab2021f8a790e1d479edf28d2bf2273d67eb5b6c4e4c6a101bdb94afe5615c1",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00844",
+      "sha": "d0bee163a713a88d5d02ce62b890b58afec4d32388d591b465cf5229591664e5",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00879",
+      "sha": "0f2711decf25957ff5a9196346aa6924791b4ff0191635576947adce4bf0e867",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01758",
+      "sha": "3bb2aeb50fd8d122e5b18cd06a89b669a47b85af033d995a153bad6678b1f64b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00541",
+      "sha": "3deaf9791aa9665134da155ece72396b2814f364291560f8949d48d54eaafa90",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00720",
+      "sha": "78071eb718a69f37de6a022d19c94a2d13c001ba5d76a3dedcae820923411f73",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00883",
+      "sha": "e183d62d5e4c79c1239779ce560756be4f43c04f8dec4ff362e3ba50ffc0d66f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01054",
+      "sha": "f5d2e52c3aa12c08915ede53a29dd55c2c0070243f7310fd23c01c171e90772b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01198",
+      "sha": "bbd1e5dd81a3a2d06312a7b99648cbf7bc23e4b987b8e578bbeb01e4b53d07d4",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01327",
+      "sha": "d5aa6325f36bd86900b0d06f754cf532e5368513efb783ec50d24de7644c1e95",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01440",
+      "sha": "f7abfe9d59578b4b60b7e9f137ce3f3d32f5604c0cee27359e4e95488ceb07d9",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01543",
+      "sha": "a7c2d81e7dc1c1bd38d76e85875c1f5049155fbabb5c9b3a79c8d95c19386948",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01762",
+      "sha": "fcc5e2100582cebffe3b4e85fbaba6b81b1be45fddad40668d973feecb6d5f36",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01914",
+      "sha": "00e9813c65ca2bd3c720b69be946ca378f248cc7038a9e71a474a99f1d55ff0f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02003",
+      "sha": "bb8ee8a4c61a8f63286cc650d973b7007179e2a6d19241056e7c7c6a7091a070",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_100",
+      "sha": "00f6529c938bf309c3211b08c8c954c9cb3e7b082ac09714badf915cf56a71d5",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_107",
+      "sha": "2c46c05e9ee2530a2da392e87e41862544609ca4da5eb2931fc3b6f6f8db383b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_113",
+      "sha": "0a18f62780f36c918a5c1be47fdbd0a2b58fdf068e1023c5c547f227bf12ef54",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_11",
+      "sha": "1ddcdcf0ee8f30dcc32ecc90e6ab0d6d7cd3633d29185336fc5d29a30021647c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_126",
+      "sha": "9f27cc973d0f64f5008e628d6f7a08d7ecd5a68aecc2bd7ad43f3bf0e83b414a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_170",
+      "sha": "43a5b380a6f7092789dc2eed1320e29c835210095c52c158553f56b1cef43a96",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_202",
+      "sha": "944ed6d9aef8dfac5d82ef9f3e32f12007cc00f6651a62be202f3b730e4a5917",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_22",
+      "sha": "c0e6b1298027b964a9e266457bce117586e30055f9654a65c7be668060712ea8",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_263",
+      "sha": "b646fd7306680532bd5b8044b8c841edac46da80e22ab87e1dea7b191ec3e44c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_294",
+      "sha": "b25cfbc8b1da7007d2bd5779296b3d4754860deb7bed7a04ef87c35846e453bc",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_344",
+      "sha": "8238a4021f429093008e7c953ddac4c14596321500403c576b5beaca8aaea43b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_383",
+      "sha": "800dbb80f42d4ab8985dbe0ac3a87329220e6d0847dda114109f07fa6e3b3be8",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_44",
+      "sha": "cea4f572210d8af4f6caa877002a7c823a493a498c0cad9e548340581823f61b",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_54",
+      "sha": "801bf1fad1df966a50482d468f2cda08ee64335583af1e55a8476cdd53601f38",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_92",
+      "sha": "cb2eb5644259f362fe7c7617841476df65fbc5b959de63083f3f34c0689546d4",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00939",
+      "sha": "a2fb6611193f9906e8586271665a2e17c8f956f31a260cfde7ef4ed5371e5550",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00562",
+      "sha": "899128892217d41744952f00bdd74eb3312b2fc1722ccfca4b4edddf749b2864",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01867",
+      "sha": "8941ddfa7c0cacc927fd1534e752575d047c7cf87e6f0375736e1ed2872bd2f8",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01074",
+      "sha": "9985b1f9a219a43c40b6dc0fde842ac64295afb4972c42b773d313ea6dd04135",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00687",
+      "sha": "b9d1fda0baff9072f49b29a790ee1f51e610b846be7cc19a693eb187abb0ae73",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01564",
+      "sha": "4de7fcf281b3fd21f84a7622c957fb6d3333a85db179b2eafe42b4665ef9c3a4",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01590",
+      "sha": "41e34e4c2d205be81e182195cf3d6fee072b85f4df69b5d5ad8f9b5ece545b2e",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02071",
+      "sha": "ffe5a0b55d55e3c98e221d706cc28e49e236ad22948147376c0cc89f996088f2",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01259",
+      "sha": "0a9d9eec276010ee4d05aeda07c2f0f4afb885899ce15447065f8fc1a3f780ca",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02118",
+      "sha": "42ab9a72d3e96a92b18b28947774b98bcf4cc7a281b4cc0751380c745cec7f57",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02136",
+      "sha": "32ddcc1171809b8c565779a4c3963ea889034c740d82e4fe8e691ab9302f02c6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01335",
+      "sha": "effd0c1f7a44c1bc4157a80138019875469c8fa948a115874277d4b96bda3248",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00573",
+      "sha": "38c0306740ead281b4fa9d230f56e2c46e3577bac7b37fb2089101452dd85869",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00755",
+      "sha": "bc81abbd25196e02c04335954f624bbed164c356d0ae4b00ed8865adfb4ab9e2",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00890",
+      "sha": "7ee8066a7529680cdec8cdf16ec1897c1014534c5f6a6cf39bd0398c408c10a6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01087",
+      "sha": "e41859dd5b766ff533941ff49e46cd19a31fdc1586a736bcecd7159e8e7f26d4",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01201",
+      "sha": "9d588ab780ac923aa5ee601609509d03051234635c0f1b9256d664cdfe2aabb0",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01346",
+      "sha": "aef6a1a78d881527cb4ffaf604b4b5222f6b676209d752fdc95a2e35def41307",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01452",
+      "sha": "e9f8317478fbc2fc325d2277535bbad1de7e4248ec8fd405b352e65b663e8337",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01583",
+      "sha": "24a4ae0d416f28d43c148441945b93a14e9b1dc31adee793b5bd7c60228bb026",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01782",
+      "sha": "622cd03efb63d8c933cfa2cf64f1178eb492f222b267747d344e6c2a0c366cd8",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01928",
+      "sha": "4b3c92281754ff0ca147ed32382d66a263b00e953aad261fc176300d9d428bf5",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02015",
+      "sha": "7348a62888a1f29de8656e84596b564ac75c32270e5f0043d68bce161024f7fd",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_101",
+      "sha": "7db7460f04d1144d213a36b677f7df00d097966ac3861f0c83ca4b598f5c85c3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_108",
+      "sha": "30b7b854d5b93d074518ccb5efa3a9cc09e48ce5f7d32f1337498246df53c8a6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_114",
+      "sha": "5eb5a45eb3cf108cb6a0cdad8d21af50d9ad45f9a53a59a805685e9fe7901d89",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_120",
+      "sha": "43ae222ce94bdca739b45629c237c97fb640cc52ed3e41023274b945839c306a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_12",
+      "sha": "d29fbb28f36972afef0166a9161b1fdb8faca2a42749627aa6172d11554b73d2",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_183",
+      "sha": "7bf711900875c14d0dd65037580caa245263938577bf891e4aead0dddc9c2169",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_204",
+      "sha": "9f0ee4891165dfde3869f9e68d23afcfcb212963edafe0e9b7100458a560c07d",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_231",
+      "sha": "4d3b4c9d33f74c9aac154c7132ed382bc7d60e0f17d7eedfc7cb3df7b0fdd209",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_265",
+      "sha": "f4cc8d8510a4e8a8fe5ac12cb492b3535b4123280757024eb936f23b9b51a358",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_305",
+      "sha": "ed6d4c2b0d9abca06d365ab7aa424dfd49f53fb6ea33700debad92b63655a879",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_346",
+      "sha": "d0245993d66ff5b388edb8a63cc5916c23dbc79b6fb4d6d6921b929510690e38",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_386",
+      "sha": "5026b135b9aac7ec37c9863bcd0ea54e290263f516890f553eb5bf9d192124a5",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_457",
+      "sha": "11a54a66b327d80980859d99645251ec3a86b35b3fa88d7e6e2f5d63235fe6d0",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_59",
+      "sha": "45972b4d204104d0c3efc0f14b4879e4227084fb0911187d21d540e82a1467a4",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_99",
+      "sha": "bed2c40e3a6964cb7b2eae4d2d99732afd9980aebb6262a694338d89faa6e25c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01814",
+      "sha": "af893a9c1239ed718f116336fb5da4a609a90165545c6807b732fcd1e8d763cd",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01405",
+      "sha": "1b53fabca92040a442a09614736e9ce22017d8512b7e6a406cfc9cb96660e9be",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01870",
+      "sha": "612431b3e8d7a739dc1bfc40591ed31e79937abe394b7682f2dae97dbf5eb290",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00647",
+      "sha": "000989d8829cc5bd0f320767af1a0ed8701251d3026347ddca6eaab438bf4b98",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01964",
+      "sha": "e2097ec8e62fb63bc1cb6d289959ad5dbf268c7a2f4b23d16c598a25a4fc6832",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00731",
+      "sha": "368895eec70a34853f0189d67d477bcea070c4c5313d56ebe2ffcc7ac66408a1",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01618",
+      "sha": "e6356e6188d402a166fa1d0c66d90436fbd848160de3b637943c74f824c8782f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01232",
+      "sha": "b17b7ab30d4d0008a775960878fc4b7625af7951a7dec8537cf868addaedc7b6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01699",
+      "sha": "a89a4236f076eb60f866cd2f732f2bfd0f7d9dba7fbb3d414aa550fb6a9dac51",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00854",
+      "sha": "2d25528853a72a0888ad8bdd27c1411f16afc32fc295d81a8990054a5954be30",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01294",
+      "sha": "2beb2eac09c90666b90184d9f9a2c8d0820dea4f089b9bf702e8ee082be5ab5c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01779",
+      "sha": "c9ec64804f32fa97ee7f8694066a2bb78aeddb21ac4a1076a75e362a9de259a2",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00586",
+      "sha": "4d82f01d3f814b17ce729473a7c5b47fe57c943f2e77c7905ae3a52cde225fb8",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00769",
+      "sha": "ea7d836309242145e63cdd0ce09bfe1762975926aeed06d0e46ebc78e0c359e3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00901",
+      "sha": "a04dfbc82c773776ef288226fb9deff6bb0618985874d6ff6f5cf205a9be750a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01098",
+      "sha": "2edceaf32b8f4d350baebabd5f227bac73ebc6ed67814f2e56dc4359de7cad32",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01210",
+      "sha": "7870be034ff2e64e092f6ec21a70af3ed379b5364484f84e235758e926d8b2c3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01366",
+      "sha": "04990e759dde20487e7c4181c8570975c230cbb64ba9e9298a66b476230f8e5f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01464",
+      "sha": "a261098cb6a1105c3b62ef324c2bf33219cd975bfa8363ac83d01d0574731d83",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01601",
+      "sha": "30314d8d898bdf8f5de63e036e8bc293856131267c69aeda599b874c87253b19",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01820",
+      "sha": "45b70c06f1e3336324b8f652646e41c3b88d775f5153c2667dcf5f6acccc5bc6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01945",
+      "sha": "582dcf0d795a250a613962a2b9262d1bcb89122a41f135cd5f07270f42c01f3f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02054",
+      "sha": "ddc180209430335d8062a4f03d91ba1ffcbe40624d66440a5ccef40b2631205e",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_102",
+      "sha": "20ebae4d308c916e1c30e7082c1a937752a3844e09b8c7a13efa4223b798dd97",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_109",
+      "sha": "5d690e580151fb8a9b8c3aad662bbc7c0063e93f99e6c5bc741e119d3a685729",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_115",
+      "sha": "1bf4ebcb91329c24f8a48021233ade6efadbd7db343d50a975911f22f48d5ad3",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_121",
+      "sha": "69e89bc426d01227309452a89296a926bdc363ce8325493c4b45c1350a3b4047",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_147",
+      "sha": "5412810f8c45c70cbf406c92d3b5671f457b9def1912a8b8f50180fe8ac7ee25",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_188",
+      "sha": "e7702e7c835373acd003a4b085589399180763cc485cf1f1dc0a60f17c635087",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_210",
+      "sha": "3f06fe65dc1e383e2a5ba9a91142cebce5fdf210473acff037f978af54bbdb23",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_246",
+      "sha": "0ca5cb2c4f871572ebad97d4248a4c69ccf1a91481f57f2df4064973a91499ca",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_267",
+      "sha": "1a3138db8201920b5eac7ad2eaee1c7624f1a64a506576c26febdce6f8338754",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_307",
+      "sha": "8e28a2fb4c6186f0c762e1c8e1635ecd06282b6f5b93810df9238cae1cf8d040",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_361",
+      "sha": "9baccac2df0c51316bebfdad797f2e65043856fe184dfc4d83c2c63ad97b6901",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_38",
+      "sha": "d9b91a8f915d3a1c01dcbea67332061563a571cac56ecf4d513f8f08edaf7929",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_463",
+      "sha": "d76725d8792c52b8274a3424de8e51e0b61d30c9f63d8b58f2d42b3a816b839f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_65",
+      "sha": "1d185a5ba652707c65d820ca2d4b87c1e33cbca95f4878b88349bc0242ef26fd",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01358",
+      "sha": "1e29b657993affd90fd2e0522a220a5cf2c91de35e3dea21a6bec1037f3aef42",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00942",
+      "sha": "77784892124a52faa73811452e203e71027abd56a50d3bcaef3e502cbcc71506",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00997",
+      "sha": "d31a62cff4382d6a2beaa5104b0faff937956595f29ede6f578547de54a2b63a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01038",
+      "sha": "4ff3a6acca2e9cf48599aef950f528a828b00a41fb4ddff7d4f9b13a741aea3a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01936",
+      "sha": "9e13fe304bee253c3c836ea53b2a03bd0f5f6924bbaa4b676effe4416b338a3f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00694",
+      "sha": "815f97ccdbaad083902694dd650c75e05c18799fed738546d76914f8814347a1",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01147",
+      "sha": "009571422520c18991bced1859e694b133f7b51211c3e3dcb4d263f901010629",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02030",
+      "sha": "159d8785d422d6a31e99e8680ae2b9545fc2d0bb7cec4b2a8fdcb5586c83e359",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01668",
+      "sha": "afa2556c42feb272dac5c2fa0ae02b1d5d5af3845d58ae695394f27212e65ba6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00837",
+      "sha": "367ce4557e3ac271b713347dbeba8b1f273702b2d4e81c01b2843c1f6b7f005d",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01714",
+      "sha": "2743ca4b6f3d688b64fa2bcd904b524d73e3f909c924b84e0e57e590fa9b6f72",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01731",
+      "sha": "b9079eedee895a458379066b6a830a40a5e4122fa0ab31a9091dafbd5e1e8269",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00915",
+      "sha": "9a92dc83112df127d0a524da146815aeaabd8e2aca9e702c4f387f5ea6e6cb39",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00600",
+      "sha": "5c8a0f17458dce9fd8762b4e9e69a6a96cd04665cdc6405472aeb475834e2b9e",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00777",
+      "sha": "8ee6366dcbbdacaa573aa5feeb612cd775d930baf1ca4720745adf73fdf79c7c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00957",
+      "sha": "6a80cd6d0c576aec2489e2f9051c5751e60537481c5bcfc88730e476ec3fc95d",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01106",
+      "sha": "c19d1fe3e25051799e522a63f170bc2c721d28044cff4b18f94295d9d5143c30",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01242",
+      "sha": "87cfdb40f640b92558870112775c61b8ee9cd795ceca10193d9aab110808dc29",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01384",
+      "sha": "7ceca2be567792c28dc8b2e7687919a2f44891fcff569cd8e2052cec10fc24ab",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01475",
+      "sha": "1b475c41e882f9c847bd7d244b5deeaec993b35c1af5eb04acf3fb740072d3c2",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01620",
+      "sha": "936b176affa73278ca8d0433f229f505226392cc374097caa1a0f79117f2f126",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01844",
+      "sha": "449639f36c3a4382756ea5159028c27631baf366daee90aa42db4733a8293739",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01952",
+      "sha": "9f9e9333ab2ac811107f16400e91263e06226191e16be6f1ce2347d61c414076",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02067",
+      "sha": "4aafc3acbaaed6b9dda3395c500642d4c2e7f1dfe9d1466ea850b378210f17c0",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_103",
+      "sha": "71e594cb9d9dabe7486fde6277eb1e2f3b68845789a629b4dc11ddac830b7e09",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_10",
+      "sha": "1e41ccaeeeb0c4bf67ad7c22fc30c9d3b3152a9daa64800930e689ed64dc5d87",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_116",
+      "sha": "e66991542a9cdb9f64a8a3ea0357619f02e843e2bdb426ab3e21322922bc59f9",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_122",
+      "sha": "e04d39b0796804459ec5d5bfc2627401fbbd9c8330792b5ea9d3dd6d56ed3bb5",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_155",
+      "sha": "45f363162a807e51beffbbfe88caa25e8f4c027de32da7e3189cb7f40d9134f6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_196",
+      "sha": "6a8ec926dccc33c760dfeffc293d235fc925b1b2ded3ba56412c01434ac45a3c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_21",
+      "sha": "240fc046852b4d1d5878fe32c21ba2d1a7d9b93678e2a6442f438d0b47efdb5f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_247",
+      "sha": "e28c6af9d106a826a79fbc68163e3688a53dd5c5aad68adbfc4c925c9ffde46a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_272",
+      "sha": "c3f4ad38c1b6de85a7e3085b2c3dd6c01146cc10d8def8dc28367dba863ec2df",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_309",
+      "sha": "3a4b590e8cb418bc8f40b811e1774146d04837c960ec1e2b1eaf3c97f3f37228",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_363",
+      "sha": "87770a65d8784b7a4f2272d60112c0b30e8a50d94e369b81e4b7d3c2d81da30f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_390",
+      "sha": "14848a56ea1652a4af1eb7bb06a77320acf1d0464f5cc75c26ee307aef2bbde8",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_468",
+      "sha": "355e2223668e73ab9098440360fbc3ec995957f05bd1c95e927a0aa5a982fc66",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "densepass_66",
+      "sha": "e2d772f62dcc5527a7d266743e458dd4f51ea9bfba7eef502e008adb471c8a78",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00502",
+      "sha": "c29f867bf6fa93b1ef018a3020e8508565867537719b31174fe8b864bfc3575c",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01370",
+      "sha": "cd97f7efa1288c68605c1b270f5f16f21bf48fe3048cbf0266e3e0971c937c3f",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01007",
+      "sha": "52a6902a3f2257cf8f8e9fc5ea8395a4e5afca8354548600eff1afc4f58086d7",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01044",
+      "sha": "d9192fbd7cba3b73c22a4f3be0f26721ee983e2651ed9a819821cf83cb4f1710",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01512",
+      "sha": "4c622543dcbf8f2c238c81ce8e9a818095366a123d83caac8fdce1ea6eeffb4d",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01119",
+      "sha": "597fc3b21ef9cadd3f7ee432142e3108b46a850aa56e112213d7e2a250fb293a",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01573",
+      "sha": "b73d37381fe9c0cd5adec0f943982e7badffac2eed4c9ee8ec5c3dda6a0a4fe6",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image01635",
+      "sha": "3f3d8f259be9826c33abfb3b5d1a5009180cd693c7e5bee52b0d29be97e40eed",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00812",
+      "sha": "6d1f752e7f5ddddb4cccbefa2ec5f1c590ea45ccfc31ab4ccc967fa49eb74054",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02109",
+      "sha": "abd3995dc1e24d1f5dee5c977c63a7e500606715388e328a32f9e870767f2ffa",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image00869",
+      "sha": "1a8aaee0e087f1a344760fa7080ba8dc57341697798d299a2ded2000c8a3f051",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02149",
+      "sha": "7841ff13fc611c43f97bdafde7a474601b2fb853defc335925a60b9ca3fb122d",
+      "calls": 46,
+      "tokens": 20992
+    },
+    {
+      "key": "image02188",
+      "sha": "70692b58d2f89a01364ee3b0c68f443c1ff1afe2cb1eccb3cca1e0662c8a0b13",
+      "calls": 46,
+      "tokens": 20992
+    }
+  ]
+}

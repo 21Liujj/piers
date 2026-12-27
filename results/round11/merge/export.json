@@ -1,0 +1,132 @@
+{
+  "dims": [
+    [
+      96,
+      288
+    ],
+    [
+      96,
+      576
+    ],
+    [
+      192,
+      576
+    ],
+    [
+      192,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      1152
+    ],
+    [
+      384,
+      2304
+    ],
+    [
+      768,
+      2304
+    ]
+  ],
+  "adapter_parameters_removed": 89088,
+  "decoder": {
+    "scope": "Projection + standard pointwise fusion MACs per window only",
+    "conditions": "eval; FP32 before folding; interpolation preserves constants; no nonlinearities before fusion; validate post-cast numerics",
+    "inner_dim": 256,
+    "input_shapes_chw": [
+      [
+        256,
+        64,
+        64
+      ],
+      [
+        64,
+        128,
+        128
+      ],
+      [
+        32,
+        256,
+        256
+      ]
+    ],
+    "decoder_params_before": 291341,
+    "decoder_params_after": 94221,
+    "model_params_before": 42047838,
+    "macs_before": 13958643712,
+    "macs_after": 1073741824,
+    "concat_elements_removed": 50331648,
+    "model_params_after": 41850718
+  },
+  "before": {
+    "parameters": 46441871,
+    "parameter_bytes": 185767484,
+    "buffer_bytes": 3080,
+    "dtypes": {
+      "torch.float32": 46441871
+    }
+  },
+  "composed_fp": {
+    "parameters": 41761630,
+    "parameter_bytes": 167046520,
+    "buffer_bytes": 2056,
+    "dtypes": {
+      "torch.float32": 41761630
+    }
+  },
+  "linear_calls_removed_per_window": 64,
+  "sha256": "26747e9b5760d6eb652db43149a5b01fef715abb6b78b51bd4e0c438ce5dc8f9",
+  "file_bytes": 83854465,
+  "sources": {
+    "merge": "72442c200bc6a48b0fd3772af212536d32b9a4659749979023d86006eb4bc1b0",
+    "fold": "c33c0ba87823448b64203a9cb380c2ac84c600d26249dad423d7a99b14fb8416",
+    "lite": "b36c44fc9f4dc00a3f586044514244ab20993fde8128f1516f89584fd5069449",
+    "deploy": "aad8be8344a7ebdff93d7b1d2beba48b6f4c21c704729fd102ea3b859c952d74"
+  },
+  "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+  "packed": {
+    "parameters": 41761630,
+    "parameter_bytes": 83523260,
+    "buffer_bytes": 2056,
+    "dtypes": {
+      "torch.bfloat16": 41761630
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "protocol": "8cbb30aea2830d3d532713618beeb46b4b5735050eeb63e27718c19092f2bfaa",
+  "model": "708346ece7aab4136ac7f4663909a95786b601b42fd8b92b80a06eb8563654f1",
+  "records": {
+    "syn": {
+      "source": "854dc7a8b7a3c4470fe929fa681069e902d1fa223f9d12eef1c204f39c55a380",
+      "plan": "beb493f8cb88f6cf984e5ce97fade0ed3074b9eefd9a316e7d501864ce378399"
+    },
+    "dense": {
+      "source": "ccfb0bbd535662415309ee9c2c4e9e10b4b2ad5673e29cda3e010cd38c00b0ea",
+      "plan": "f28882ff53e0eea4c75cfd553f444a527b6d06159f2a5eac678b4b3b9fee40d9"
+    }
+  }
+}

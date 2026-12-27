@@ -1,0 +1,12 @@
+{
+  "scope": "Historical DensePASS100 research data, 5-fold held-out image predictions. R9/R10 findings are known. Fixed before scoring the R11 controls. No new independent test set.",
+  "proposal": "R3 semantic projection before text edits (R9 projection_base). Independent text masks from study-cache/evidence/dense and i2 must agree bitwise. Outputs are never changed.",
+  "primary": "Sparse path, candidate masks >=16 predicted pixels, paired reduction in RMSE of image-class IoU prediction by adding independent class-aligned text to semantic geometry and native probability summaries. Expressed in IoU percentage points. Zero union maps to zero.",
+  "review": "Secondary. Exactly one eligible proposal per panorama for inspection, lowest predicted quality first. Larger observed error 1-IoU on reviewed items is preferable. All methods review the same number of proposals and use class ID tie-breaking. No simulated human corrections.",
+  "secondary": "Dense replay on same images, prediction MAE, within-image review accuracy, retained mean quality, effect on proposals with <=4096 pixels, aggregate mean performance within class, class presence and risk threshold diagnostics. Compare area, soft IoU proxy, calibrated geometry-only and geometry-plus-confidence heads, marginal text area, half-turn text counterfactual and aligned text.",
+  "folds": "Use R7 fixed image folds. All R11 models fit the other four folds on that profile. Additional cross-profile replay fits dense and tests sparse at held-out image IDs. No held-out image appears in either training profile.",
+  "fit": "Fractional logistic regression with intercept and L2=4 after within-training standardization. Class identity and morphology. Text interactions compare exact and spatially coarsened agreement. No hyperparameter search.",
+  "risk": "Separate R10 five-fold 60 fit/20 calibration/20 test presence-times-recall rule on projection_base, 20 and 30 percent negative-query calibration caps, including all 11 queries. Compare both realized false positives and positive query recall. No guaranteed cap at test.",
+  "bootstrap": "Seed 1234, 10000 paired image draws. Models and fold assignments fixed. Pointwise intervals, exploratory secondary comparisons.",
+  "limitations": "This tests conditional mask quality and triage. It does not create a semantic segmentation accuracy gain or a zero-shot model."
+}

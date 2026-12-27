@@ -1,0 +1,6 @@
+{
+  "status": "Exploratory, after observing the image allocation. Same historical data. No claim of measured computational savings.",
+  "units": "Each batch has 20 held-out images and 11 class masks per image. Select exactly 55 or 110 masks from these 220 nominal slots. Only activate the original pixel_joint prediction when both donor and receiver masks are selected, otherwise use pixel_geometry. A selected class must have a neighbor in the same selected subgraph.",
+  "solver": "Maximize the sum of directed edge values by complete enumeration of the 2048 subsets within each image, then dynamic programming over the 20 image cardinalities. Fixed lexicographic ties. Use identical constraints for count of raw eligible pixels, number of raw ambiguous pixels, previous nested cross-fitted context utility and a diagnostic oracle. Rank before evaluating the action outcomes.",
+  "primary_exploratory": "Sparse 30 percent gate at 55 slots, net TP gain of conditional value versus raw ambiguous count. Secondary dense and 20 percent gate. Report actual false-positive changes. Bootstrap by image 10000 draws seed 1234 with assignments fixed; conditional intervals do not include re-solving on another batch."
+}
