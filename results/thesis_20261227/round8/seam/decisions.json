@@ -1,0 +1,1337 @@
+{
+  "records": [
+    {
+      "image": "image00518",
+      "route": "MAP_6_point101",
+      "signals": {
+        "tv": 12.241233535415851,
+        "entropy": 0.3584972620010376,
+        "risk": 0.17503541707992554,
+        "unweighted": 0.16009026879328303,
+        "global_tv": 0.07588469451248632
+      },
+      "sha": "ee258a3324f68d437772dc811644615fdcba98e4c11c882f17175bf528c9ee9c",
+      "rgb": "0dbb45a198551b84fe3c3c5db802ac284ce8cba5b57135f5222685deb3f77704",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00529",
+      "route": "MAP_6_point108",
+      "signals": {
+        "tv": 18.624993649858588,
+        "entropy": 0.43594035506248474,
+        "risk": 0.2252495139837265,
+        "unweighted": 0.24252577277366072,
+        "global_tv": 0.11543432523527977
+      },
+      "sha": "730e83125d2022a4ef3976cddbf9eb9031b0e0ded3318660a624bfa393bc1902",
+      "rgb": "5b27182103648ca4fce8aff2f5ef90a1033f84084886a216443d104cc0df2124",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00538",
+      "route": "MAP_6_point115",
+      "signals": {
+        "tv": 16.0342294055021,
+        "entropy": 0.44662201404571533,
+        "risk": 0.2271338701248169,
+        "unweighted": 0.20964192238170654,
+        "global_tv": 0.09104021254362729
+      },
+      "sha": "d52b2e7d5588de012cc2544c31f26378eb15949c96cf8b7e51cd560fbf8096f3",
+      "rgb": "323168873573c520a4ddae41ba78dbd87da41deb5138b79f9d8386817d351c4d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00541",
+      "route": "MAP_6_point122",
+      "signals": {
+        "tv": 9.060172049786555,
+        "entropy": 0.24095197021961212,
+        "risk": 0.10202012211084366,
+        "unweighted": 0.11735068750567734,
+        "global_tv": 0.04399629255434926
+      },
+      "sha": "19bf1feac69a4314ba360e1933c382fec9b74d6c719d02742da5736c58bbaac4",
+      "rgb": "20ba9cf5ccac4b11f4fe03851084416c77ccb399f0b9074eb97f52d4bdb5ca31",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00573",
+      "route": "MAP_6_point143",
+      "signals": {
+        "tv": 20.728093495034788,
+        "entropy": 0.40735942125320435,
+        "risk": 0.22651153802871704,
+        "unweighted": 0.27119003725238144,
+        "global_tv": 0.10499890018528882
+      },
+      "sha": "f967ddb545300ad7a4ad1b3776243fbe35570fefbe5566b89409e3e4eb4b5233",
+      "rgb": "30fab126e8063eb13ef94b35ce184391d583b2c05cb318c022e9d1242442499e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00586",
+      "route": "MAP_6_point150",
+      "signals": {
+        "tv": 7.651611521758946,
+        "entropy": 0.206202894449234,
+        "risk": 0.09010522067546844,
+        "unweighted": 0.10030009258480277,
+        "global_tv": 0.04927177625601568
+      },
+      "sha": "5b9b0480b420cff37817bd15c90384eae7802a9229c52e0ec8d18fd8acc6f2f5",
+      "rgb": "c9ec47ba573699d056b5d837cbcec0ea285901b659654dc88e50e6fcf231a8bd",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00600",
+      "route": "MAP_6_point164",
+      "signals": {
+        "tv": 16.816128080447477,
+        "entropy": 0.31866466999053955,
+        "risk": 0.18933507800102234,
+        "unweighted": 0.21929415184422396,
+        "global_tv": 0.0918789262060121
+      },
+      "sha": "fdea56789f3f0c0d5b81d721ddeeba0d9afad05948afea06fe3c89fbca723750",
+      "rgb": "3159b81dcf6cb28f3911a49d213ceb2d8eca5cfcf1cb865a8ab4dab65c81f2e0",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00611",
+      "route": "MAP_6_point17",
+      "signals": {
+        "tv": 16.622425157392865,
+        "entropy": 0.34979498386383057,
+        "risk": 0.1759469211101532,
+        "unweighted": 0.21595677017467096,
+        "global_tv": 0.09093213385428574
+      },
+      "sha": "63d6535478cd4f668b5fbdcfbb143969517287fd68ccbecb774cb490ba378f55",
+      "rgb": "d569c3cef592f57c0ae86ac7884f64c85c192e426112f09ea081f7cd2057b61c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00626",
+      "route": "MAP_6_point171",
+      "signals": {
+        "tv": 16.657765206417707,
+        "entropy": 0.3620762228965759,
+        "risk": 0.19418559968471527,
+        "unweighted": 0.21783637948101386,
+        "global_tv": 0.08882763766416701
+      },
+      "sha": "e03c2e9782fd1e76e9560d51fe4f16d0b77ebe76fd7e885194cf66f1aac39685",
+      "rgb": "cf7ab7072f1390d387d35e341e67b5bfb05acee07edf18de0692b36412595adb",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00654",
+      "route": "MAP_6_point224",
+      "signals": {
+        "tv": 15.465890922622174,
+        "entropy": 0.507561206817627,
+        "risk": 0.1851646453142166,
+        "unweighted": 0.1990631131338887,
+        "global_tv": 0.08493748979193091
+      },
+      "sha": "89c3b9dff8f8a849aa506a7b2d5fecee0131e8f67879bceb1a1784e394ae465c",
+      "rgb": "d4cbce616176aa853cce8b1d21290658863621aab44716e989cc78799c1c5c7d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00720",
+      "route": "MAP_6_point45",
+      "signals": {
+        "tv": 14.543460461547893,
+        "entropy": 0.3389144539833069,
+        "risk": 0.1889658421278,
+        "unweighted": 0.18917412735754624,
+        "global_tv": 0.08450506902890234
+      },
+      "sha": "835b48e0989a86e00c0549cec96ef1f54c223e034b6492412bf4d7eeb7c6af52",
+      "rgb": "0ce200f0ab5e6ece9932f8162de21897810701c2abd6a23e9c75ac3d35f98942",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00755",
+      "route": "MAP_6_point66",
+      "signals": {
+        "tv": 4.4591929827287515,
+        "entropy": 0.13905298709869385,
+        "risk": 0.05642571300268173,
+        "unweighted": 0.05790682588121854,
+        "global_tv": 0.028472385003870688
+      },
+      "sha": "1433ad0b152bbecebb992816f5511bb25a2f16c2aa8668aaf43884090f3086fc",
+      "rgb": "a44d38f807b1aa46449938c9ba4b6f44c39101a4c5d3c822938b20968b89c171",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00769",
+      "route": "MAP_6_point73",
+      "signals": {
+        "tv": 5.152875952760914,
+        "entropy": 0.17569680511951447,
+        "risk": 0.06906943023204803,
+        "unweighted": 0.06626676890300587,
+        "global_tv": 0.03951567402619579
+      },
+      "sha": "bdcbba045cf1b349f1712fc723cdd02003b1565ce8a007bead77bc5669fef7d3",
+      "rgb": "44db1532cc6753a07dbf209877b9be9da32eba484f35efbfe86bef2069d94634",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00777",
+      "route": "MAP_6_point80",
+      "signals": {
+        "tv": 16.22493738989701,
+        "entropy": 0.3261909484863281,
+        "risk": 0.1876562535762787,
+        "unweighted": 0.21062284149229527,
+        "global_tv": 0.0817776775090048
+      },
+      "sha": "b0282b14768193eacf34de3cd8f59cb1c0ab5756e41f765d298e74cf4b5378c1",
+      "rgb": "768bbef188d162d429457e8cf32f98e5f72267fd3dd922fa72c523e48966f3fe",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00783",
+      "route": "MAP_6_point87",
+      "signals": {
+        "tv": 16.607779736156303,
+        "entropy": 0.37737220525741577,
+        "risk": 0.19735682010650635,
+        "unweighted": 0.2182390824018512,
+        "global_tv": 0.11681568970031248
+      },
+      "sha": "ff33a4d3dbb7e2a71e66cc18c35bb1ab4148e91e979225b7796b1985f9be5c0d",
+      "rgb": "ca95d5235ec325c15f680b2f95186260eef1dd8ccfa34ba45b567d9df77b83f2",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00796",
+      "route": "MAP_6_point94",
+      "signals": {
+        "tv": 7.676715199004649,
+        "entropy": 0.2591245174407959,
+        "risk": 0.11126238107681274,
+        "unweighted": 0.0996624567778781,
+        "global_tv": 0.06896480446069593
+      },
+      "sha": "412423a02e859f40aedd980d9983a3071f5bda5e6954151528540fda0519937d",
+      "rgb": "3bf92faffca1930a32cf5f6ef6afcaffed215d4ec1501c125cef0aed9c212b93",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00807",
+      "route": "MAP_8_point11",
+      "signals": {
+        "tv": 6.28026253055088,
+        "entropy": 0.17956958711147308,
+        "risk": 0.08045699447393417,
+        "unweighted": 0.07968798475485528,
+        "global_tv": 0.030280636805684935
+      },
+      "sha": "44b2dd0b5c9de489c42dd7b086bf084b6b6714ac78addbe1d357c1603ebc78ed",
+      "rgb": "94203c08555b06bcb40cd26b732d44858afc5076c8f14b6b389ab95985e74edd",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00883",
+      "route": "MAP_8_point39",
+      "signals": {
+        "tv": 4.55259766441586,
+        "entropy": 0.1478479504585266,
+        "risk": 0.06440816074609756,
+        "unweighted": 0.05895640986273065,
+        "global_tv": 0.03454891054775544
+      },
+      "sha": "4b5672aee5046156281ae9c06c897117c3c7bdcb5c1a6342a0601e5722d84e85",
+      "rgb": "572b125e26611101674ecd320f2f8145bd10b2666ed6c36f56f998236cfc035d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00890",
+      "route": "MAP_8_point43",
+      "signals": {
+        "tv": 3.304848194258995,
+        "entropy": 0.10791215300559998,
+        "risk": 0.045349739491939545,
+        "unweighted": 0.042826880468055606,
+        "global_tv": 0.027118828835493027
+      },
+      "sha": "b9543be9d45bf7b00ef863af02a343f3d882d1c3735834e7257f563cedc8da39",
+      "rgb": "e22a4261ae63fffc015b2a49363a35e41a506b5c7f029d2c0de647b57bd2804d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00901",
+      "route": "MAP_8_point47",
+      "signals": {
+        "tv": 4.893722384123956,
+        "entropy": 0.15292611718177795,
+        "risk": 0.06171571835875511,
+        "unweighted": 0.06384852921473794,
+        "global_tv": 0.02701152113617885
+      },
+      "sha": "ec2b2ef50ec31847296b8840ec67cf95428da08e55d82d5210470b7407c80933",
+      "rgb": "5d40966daa33f1815c234364220ba82c1986b54328b4fa6a94dece874f95a297",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00957",
+      "route": "MAP_6_point125",
+      "signals": {
+        "tv": 3.8856320322754474,
+        "entropy": 0.14299197494983673,
+        "risk": 0.05878854915499687,
+        "unweighted": 0.05054844561527716,
+        "global_tv": 0.03851946611613736
+      },
+      "sha": "624cacba3429d59965812d54a5f48dad06f254f86eb8742294f32e0e57c60ce8",
+      "rgb": "4069cf8e91d1cfdcde2cb8c311a7d50acad7d1520c6d8181ab7877696424e71f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00968",
+      "route": "MAP_6_point13",
+      "signals": {
+        "tv": 3.657773752237415,
+        "entropy": 0.12551145255565643,
+        "risk": 0.04963686317205429,
+        "unweighted": 0.04834473133814754,
+        "global_tv": 0.03647140140784207
+      },
+      "sha": "9b820060e62d7debaf26f217312f69de6ccd4f0258c20a845d85d767cf889b1f",
+      "rgb": "88c7a4b20c3a75513964f44c77e38c4fa2e4559bea0e2ea273cc665652ae0369",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image00982",
+      "route": "MAP_6_point139",
+      "signals": {
+        "tv": 2.414181925713158,
+        "entropy": 0.0795435681939125,
+        "risk": 0.03222706541419029,
+        "unweighted": 0.03203429307541228,
+        "global_tv": 0.0182264243939206
+      },
+      "sha": "301fa3a8fca848a378cb52b628a6d8061dcc6cafda48ac708f28639fcd4b7d6f",
+      "rgb": "42739156b9515f6e9b877f6afa1d7f2dee69a0d750cf353ec272edd56381c974",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01027",
+      "route": "MAP_6_point167",
+      "signals": {
+        "tv": 3.3087529600741834,
+        "entropy": 0.10087285190820694,
+        "risk": 0.041733674705028534,
+        "unweighted": 0.0433942893796484,
+        "global_tv": 0.024726715784481716
+      },
+      "sha": "9df9cff0fbb8d63f0e59432e5e3ed04745b91029fd2c327598afa5ccd73befdb",
+      "rgb": "b6a722236ede8c7c4fc85442036be6630d880f9e92ec870517a89db143bcb37d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01054",
+      "route": "MAP_6_point20",
+      "signals": {
+        "tv": 6.212136195397057,
+        "entropy": 0.20013085007667542,
+        "risk": 0.10257196426391602,
+        "unweighted": 0.08082525851204991,
+        "global_tv": 0.03280757689162783
+      },
+      "sha": "bd23326e9ac45a2ba9fd98aba04f01288f8536e7c5cd8b40e247ec936bd86de4",
+      "rgb": "d325829a41090dc1e59b6e4c94b24f96682782b3645a7aa0f4c41a4e82e2e4a6",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01087",
+      "route": "MAP_6_point223",
+      "signals": {
+        "tv": 11.588311058024559,
+        "entropy": 0.49195027351379395,
+        "risk": 0.2019745409488678,
+        "unweighted": 0.15067600057227537,
+        "global_tv": 0.10200277723076094
+      },
+      "sha": "377ba86e93527851aa691467338563ca6a7dbe60fb6607454d5aa62cbb08bc78",
+      "rgb": "2db89c006f54edf73bc02adf332f66644f47bd4bf14de080067c9fd6bf6ed610",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01098",
+      "route": "MAP_6_point233",
+      "signals": {
+        "tv": 10.410068616761706,
+        "entropy": 0.5172734260559082,
+        "risk": 0.21398910880088806,
+        "unweighted": 0.13570769477519207,
+        "global_tv": 0.06809596440886403
+      },
+      "sha": "b3f62535fe63d7d085748db030452a66883a49d7c09e6fd6d524a5bec21eef7f",
+      "rgb": "eed1782cc56de16fcb7f192d790a485e192e7ea8d80c63bcd6f2828ff03c939e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01106",
+      "route": "MAP_6_point253",
+      "signals": {
+        "tv": 12.767311375291518,
+        "entropy": 0.5206039547920227,
+        "risk": 0.22295942902565002,
+        "unweighted": 0.16467840067343786,
+        "global_tv": 0.11467929151694989
+      },
+      "sha": "d509895df555f12c6981898813e3bc9c0341a782bce07e5aca1cd060a5720c81",
+      "rgb": "158427634613be1448cb2ea6d3b44ed870451c68e70964ff9fdb32962924b8cb",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01153",
+      "route": "MAP_6_point6",
+      "signals": {
+        "tv": 6.858602769571209,
+        "entropy": 0.21053409576416016,
+        "risk": 0.10789515823125839,
+        "unweighted": 0.0892935208248673,
+        "global_tv": 0.04193100553402473
+      },
+      "sha": "67bd7016d7dd86b69d5fecf6b214f26a8c3803239ec5492e147e26ade07db0c7",
+      "rgb": "ec21422f3ff3ea5e6077f7bcef1d7f941e824771c4182d928ce43eecdadc00f4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01168",
+      "route": "MAP_6_point62",
+      "signals": {
+        "tv": 4.659946225908262,
+        "entropy": 0.1692313551902771,
+        "risk": 0.07288478314876556,
+        "unweighted": 0.062333637550182175,
+        "global_tv": 0.040299597033632985
+      },
+      "sha": "8c6f64e5be473da3a2a8ccaea70efec5213a77e6cc1df940c9a3c45f89b54d68",
+      "rgb": "12f4b25d86f61cf9fde278537342ba2d83e1dfc1e873e5d3729f737cf609debe",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01184",
+      "route": "MAP_6_point76",
+      "signals": {
+        "tv": 6.365838711254659,
+        "entropy": 0.21378986537456512,
+        "risk": 0.09791725128889084,
+        "unweighted": 0.08297234275960363,
+        "global_tv": 0.046348409323551706
+      },
+      "sha": "e56aa621319a5613392dead51ff89530acee18006e3fb2b1517479a36cedc1df",
+      "rgb": "f910b946fb1f8ee33a5c0180a9486c4d9a6e440df97ee92d1fde6049b16f3978",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01198",
+      "route": "MAP_6_point83",
+      "signals": {
+        "tv": 8.8947804587725,
+        "entropy": 0.2597835958003998,
+        "risk": 0.11645857989788055,
+        "unweighted": 0.11467968144279439,
+        "global_tv": 0.050545398961844505
+      },
+      "sha": "0a91f1d360690afe5e450116cca6135c9cb7fed99495995e5e0323e7615cc2e8",
+      "rgb": "7380c7b3d42a3045a4a8feddc2617554ecf2476cc098242bd8bb94370314203d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01201",
+      "route": "MAP_6_point90",
+      "signals": {
+        "tv": 6.661128658685253,
+        "entropy": 0.25924092531204224,
+        "risk": 0.11169381439685822,
+        "unweighted": 0.08794960108934902,
+        "global_tv": 0.03425620861577273
+      },
+      "sha": "125bf2bee64f741b076d82960d8b9d640d81d449e95171a5a8495d0534177234",
+      "rgb": "74f1643246608a9bfcb8d0ec82f7b1b644cd883deaca96c3a718873b2232873b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01210",
+      "route": "MAP_6_point97",
+      "signals": {
+        "tv": 5.975757133379051,
+        "entropy": 0.2145790159702301,
+        "risk": 0.10844717174768448,
+        "unweighted": 0.07793719106848584,
+        "global_tv": 0.0376134044219801
+      },
+      "sha": "a49bcdcb18c5d5864fecac850f295a4fe2d20b38326ae0f2a5d694ea6fab9e32",
+      "rgb": "1d59df432fd67ceb16d8c33fc6e6df93074fe12b6e65b284e04744effa305257",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01242",
+      "route": "MAP_8_point17",
+      "signals": {
+        "tv": 6.40649931708285,
+        "entropy": 0.3151136040687561,
+        "risk": 0.15281270444393158,
+        "unweighted": 0.0829753004363738,
+        "global_tv": 0.04946646608050287
+      },
+      "sha": "bf419a33c6d53a36701ccd56e679034271e1e763293a00e2c16a6e94f5dc5521",
+      "rgb": "b7c2d11816e799f2e8d15d04b4aa8856bf799be0fe9ed1855a85466bcdc5f197",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01272",
+      "route": "MAP_8_point29",
+      "signals": {
+        "tv": 3.5015790682074672,
+        "entropy": 0.13984443247318268,
+        "risk": 0.05706210434436798,
+        "unweighted": 0.04535362061142223,
+        "global_tv": 0.03504375870321989
+      },
+      "sha": "7a18807c7d53ea4b4e74ff77cc1e9ef43c0fc6c5c5032384d58962dbb857c74c",
+      "rgb": "99ef0d3c165581b06d875a2496850a0b8e87c312417db00f459399627c95eb95",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01300",
+      "route": "MAP_8_point41",
+      "signals": {
+        "tv": 13.410376889310138,
+        "entropy": 0.4397788643836975,
+        "risk": 0.2256108820438385,
+        "unweighted": 0.17226733488496393,
+        "global_tv": 0.05587856263476473
+      },
+      "sha": "255ad2d2a917a3e951476925108984a1b079d5762e32c8630e0d6760d7959cd0",
+      "rgb": "5eef26c129c92eaabf83dbb245589fc7f8c7427f41c0696762b2ba2d0c031160",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01312",
+      "route": "MAP_8_point45",
+      "signals": {
+        "tv": 10.367193259590733,
+        "entropy": 0.43065735697746277,
+        "risk": 0.19911697506904602,
+        "unweighted": 0.13542194837646093,
+        "global_tv": 0.08445814121114381
+      },
+      "sha": "c83d1bdbbc8b6f430f7c37bf63dd79cffe7c20ef20ecdd4b3d4d047446c35a7a",
+      "rgb": "1086ec7e81ad5d7215a12736f45b309325b64459c554e267a1e5e59affc45cf7",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01327",
+      "route": "MAP_8_point49",
+      "signals": {
+        "tv": 6.168868782400133,
+        "entropy": 0.22525937855243683,
+        "risk": 0.1018625795841217,
+        "unweighted": 0.07989007919968572,
+        "global_tv": 0.036682628258290606
+      },
+      "sha": "b4f091229a4659491f17c91634510bb32e9c90ad0326bc718d7f885e0173102d",
+      "rgb": "e8d6cd1663371aa332e862a70dd9400c4f1561a091cffb93fe5c2dd8c95050b5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01346",
+      "route": "MAP_8_point9",
+      "signals": {
+        "tv": 6.238461705715458,
+        "entropy": 0.23924177885055542,
+        "risk": 0.11332109570503235,
+        "unweighted": 0.07974386026035063,
+        "global_tv": 0.040597621569304465
+      },
+      "sha": "f70e858b9203f1ab3f22971db13a93c9efbae48058dfdb8e46ecaf99daa3d326",
+      "rgb": "93aeaed7c7ce766a908d8872557ebb8adc54f704f893f827ecf86e07d93e6356",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01366",
+      "route": "MAP_6_point112",
+      "signals": {
+        "tv": 10.962972989681036,
+        "entropy": 0.4950467348098755,
+        "risk": 0.24623316526412964,
+        "unweighted": 0.14348944323137403,
+        "global_tv": 0.12420281367455269
+      },
+      "sha": "5953d191fc53c1cd44dcbc616e39c7138f5fa92776e685c592449b23ae414833",
+      "rgb": "9b01a9a15a1022ca3ed45d6c2843f495115992ce4fe08e7f944141cbb85deb50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01384",
+      "route": "MAP_6_point133",
+      "signals": {
+        "tv": 14.998341266019864,
+        "entropy": 0.654884934425354,
+        "risk": 0.31418555974960327,
+        "unweighted": 0.19725394825218245,
+        "global_tv": 0.1420488164640119
+      },
+      "sha": "659df2affaf521cccd59f14d7f525000cea556a6d07140b6eefe8cec6c88d44e",
+      "rgb": "a20289c531248efa3237aca666354ee2455ee5be747836932881c93f2babbd52",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01397",
+      "route": "MAP_6_point14",
+      "signals": {
+        "tv": 17.817419068742307,
+        "entropy": 0.5420642495155334,
+        "risk": 0.29568034410476685,
+        "unweighted": 0.2322949105873704,
+        "global_tv": 0.10343625284319083
+      },
+      "sha": "85f85511fb900395bfd24130e54571ec84cbc094da3dbc2324aeb8f53bddb2b4",
+      "rgb": "1541502962ceb2897be04a9909a5eabfd6206b7ae77ffa9cb95b4ce1568dedf8",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01414",
+      "route": "MAP_6_point147",
+      "signals": {
+        "tv": 13.390434543731168,
+        "entropy": 0.4713025987148285,
+        "risk": 0.25857675075531006,
+        "unweighted": 0.17539505765307695,
+        "global_tv": 0.09962946310558134
+      },
+      "sha": "dfa159cec9a169fc0284001f259da73f216d5c692849f62daa4bc039e930babd",
+      "rgb": "5b8d185a41aa2837073c133c31b1b024bbdc62e2d123cc30249b17a62e22ed14",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01431",
+      "route": "MAP_6_point161",
+      "signals": {
+        "tv": 13.920225236878615,
+        "entropy": 0.39258328080177307,
+        "risk": 0.18386562168598175,
+        "unweighted": 0.1802356584230438,
+        "global_tv": 0.11600375783503598
+      },
+      "sha": "b1258d5928c22559a6552d049916748d2a49873bd520b01902be766f79f6f8fc",
+      "rgb": "1008963a8592b5ab9919caf670d525a46eb49f90a8ad3202a5d34e701c7e5985",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01440",
+      "route": "MAP_6_point168",
+      "signals": {
+        "tv": 10.769029808069204,
+        "entropy": 0.4282120168209076,
+        "risk": 0.2117513120174408,
+        "unweighted": 0.1396273420250509,
+        "global_tv": 0.09254889803863382
+      },
+      "sha": "a2f9ab02587e681c9f08f27b97cb368566835fc1e02efcc2dd456f8237f392be",
+      "rgb": "16e8cbcbefbfcd8d69cc016c0b5ee40cb8d68dc684152af7d10d252bfde31e0f",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01452",
+      "route": "MAP_6_point175",
+      "signals": {
+        "tv": 22.041533073925674,
+        "entropy": 0.6536843180656433,
+        "risk": 0.3281213343143463,
+        "unweighted": 0.2883092458941974,
+        "global_tv": 0.1556603367947294
+      },
+      "sha": "4fa6beb5de4edc8bc584ebe6387f8dea54bf3ed2fb55f52d8e4906c695c71e92",
+      "rgb": "564101da0857504ecca170e817f6f2cbe8d7d2f5955718c68bb5ed14d8dfead7",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01464",
+      "route": "MAP_6_point189",
+      "signals": {
+        "tv": 15.800562521924656,
+        "entropy": 0.46934083104133606,
+        "risk": 0.2631601393222809,
+        "unweighted": 0.20840513746952638,
+        "global_tv": 0.12047479571113703
+      },
+      "sha": "fdc88eec79a31e18c2a6f9483c0a7f9265ede6289a1cd3622ea49861d8d5f6a5",
+      "rgb": "3ce847bb4525f2ed5a9af25026ce763e863fcd4b252b2eecfb9b011c90977600",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01475",
+      "route": "MAP_6_point202",
+      "signals": {
+        "tv": 11.316550074236483,
+        "entropy": 0.47344970703125,
+        "risk": 0.176850363612175,
+        "unweighted": 0.1459290971979499,
+        "global_tv": 0.10303068907523993
+      },
+      "sha": "36cfeb341751fd6b0b5a6c673654d3b390c85e96a4441c2c9583dd9fd471314e",
+      "rgb": "2fd98bdfa949a888a459270507401f776a82aa67289a9988b9720bf677bbc075",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01497",
+      "route": "MAP_6_point212",
+      "signals": {
+        "tv": 10.029884968220768,
+        "entropy": 0.5252860188484192,
+        "risk": 0.21390224993228912,
+        "unweighted": 0.12911245177383535,
+        "global_tv": 0.10827782259245093
+      },
+      "sha": "ca4a9985ec97b3584d12cf66500233c712019d88cb68ba6a84ec4df797c62218",
+      "rgb": "396c8a40962b4d64926904e5f747c3a517dd5df8c0973848017f3771bd71730c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01503",
+      "route": "MAP_6_point222",
+      "signals": {
+        "tv": 13.086657450387447,
+        "entropy": 0.5774953961372375,
+        "risk": 0.23454970121383667,
+        "unweighted": 0.17109896693727933,
+        "global_tv": 0.10544115127292267
+      },
+      "sha": "a90f66150e7783c6d7ae70e9aa95bef8e5349ce9fbc31532fd6d14743affada5",
+      "rgb": "940b7ebbbffc1eaedb5b7385cd5d485c44a0177c5ccdbfceea82a499a3e1594e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01539",
+      "route": "MAP_6_point28",
+      "signals": {
+        "tv": 18.661043406323085,
+        "entropy": 0.5347349047660828,
+        "risk": 0.29983624815940857,
+        "unweighted": 0.2437424300587736,
+        "global_tv": 0.15281449558157573
+      },
+      "sha": "ce22e3680c539571d09dcb92ff2b50e7541f15d02c548af814768f7ea369b341",
+      "rgb": "e78e3d76542b3b8003b822ccabe221fa2ab19aa30aaa449e5271e5740f0c43ca",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01543",
+      "route": "MAP_6_point35",
+      "signals": {
+        "tv": 13.462776216109868,
+        "entropy": 0.5982106924057007,
+        "risk": 0.2810457944869995,
+        "unweighted": 0.17413275767466985,
+        "global_tv": 0.11504199744134289
+      },
+      "sha": "c3682a257f1cc9ed105e13db7037873636d2137c241802151e2edad33f83fa5e",
+      "rgb": "a68944235b33134a18e52b310f6cc0bead82894a8fa0ec6f3b00e1b9f76d1708",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01583",
+      "route": "MAP_6_point63",
+      "signals": {
+        "tv": 18.42880132815398,
+        "entropy": 0.6856108903884888,
+        "risk": 0.3299039602279663,
+        "unweighted": 0.24008795683039352,
+        "global_tv": 0.13486845179977536
+      },
+      "sha": "1ddbd6743e3af47c0ae78ff963500eb6b042022c5782928e538cff7d49905e08",
+      "rgb": "9ba0681a7c956b6c6908272404b3b5354240f32c1bfffba9e5e6109b99e855f5",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01601",
+      "route": "MAP_6_point70",
+      "signals": {
+        "tv": 15.719214654558947,
+        "entropy": 0.6601061820983887,
+        "risk": 0.2906303405761719,
+        "unweighted": 0.20433189877076074,
+        "global_tv": 0.13292120141826064
+      },
+      "sha": "1d292d3be76e2918d446ed5dca88244082129bbce9da94756d643861eb7956ae",
+      "rgb": "31d0c8006a872a61ca770b472fe82eab0b3a7058834a97c5a65e462c21411eaa",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01620",
+      "route": "MAP_6_point84",
+      "signals": {
+        "tv": 10.461135700657966,
+        "entropy": 0.412446528673172,
+        "risk": 0.19835512340068817,
+        "unweighted": 0.13763191082398407,
+        "global_tv": 0.08486694106568393
+      },
+      "sha": "4a5aa5720dcdb189ee61f03b556c11bbbdd70413aacc32e5c36a6dfb439f28ab",
+      "rgb": "51d9c39b43e92f4fcbab26fd0371b21dcc8263ad059f6ed9f39c2df6c511b74a",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01644",
+      "route": "MAP_6_point98",
+      "signals": {
+        "tv": 14.182120304693578,
+        "entropy": 0.4741838574409485,
+        "risk": 0.2455410361289978,
+        "unweighted": 0.18386735318927094,
+        "global_tv": 0.10535353774260633
+      },
+      "sha": "e42c0866b271d7564bcbd4409cac39e120757f70208d02b0fe635d060e6e09c3",
+      "rgb": "03d9fd072e01473e610f89e4533b19718d97eb81f0da95f6cd6debee87521f50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01726",
+      "route": "MAP_8_point34",
+      "signals": {
+        "tv": 24.08229004613786,
+        "entropy": 0.7670236825942993,
+        "risk": 0.3522791266441345,
+        "unweighted": 0.31355438742320985,
+        "global_tv": 0.161704209100814
+      },
+      "sha": "907758096faebac5e5749b8694e009b42d78fdbca6a4387393b325b3f75feffc",
+      "rgb": "5bc60cff4c311b5c292e35b53b5d29d2e511d458ac66a73f960360f4b3df106c",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01744",
+      "route": "MAP_8_point42",
+      "signals": {
+        "tv": 12.005026493697475,
+        "entropy": 0.4213962256908417,
+        "risk": 0.19199222326278687,
+        "unweighted": 0.15680440358119085,
+        "global_tv": 0.10505530616016283
+      },
+      "sha": "f34f621488ff34270804c66ead1c9714f49ade533f04eea2717f626c13e6b0d6",
+      "rgb": "562ba0a5b43ab51f034b572ec0c2b2140b8b25d5a5c6a8db9d77614d76696b61",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01762",
+      "route": "MAP_8_point50",
+      "signals": {
+        "tv": 25.454927957706868,
+        "entropy": 0.6574844121932983,
+        "risk": 0.3167940080165863,
+        "unweighted": 0.32803805032745004,
+        "global_tv": 0.1252264501619417
+      },
+      "sha": "65091eae818519fa8affb6b31187330fa9ff555d27564754846a13e7c4a20743",
+      "rgb": "4374e2d4d768d2dad707ab95d769104fcf544098612f27c5808c91eb5806b8a4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01782",
+      "route": "MAP_6_point1",
+      "signals": {
+        "tv": 1.935171267080443,
+        "entropy": 0.06871750950813293,
+        "risk": 0.026986710727214813,
+        "unweighted": 0.0253661482129246,
+        "global_tv": 0.01733798627266007
+      },
+      "sha": "1b6c2a6f064c25661af35337b007d714be3ed1619b76a9ffed66f8b4f3ccdad9",
+      "rgb": "372393e38f0596adb9a6d4814f86f86077516949bb0009c6e0b0e68369932bf4",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01820",
+      "route": "MAP_6_point120",
+      "signals": {
+        "tv": 1.8608227688952808,
+        "entropy": 0.05968264117836952,
+        "risk": 0.02514645643532276,
+        "unweighted": 0.024602534394944087,
+        "global_tv": 0.01435729364237659
+      },
+      "sha": "2b65d4da3faf0a0161bded273e950fb2faab4697f483f872ba6b06e956fa3784",
+      "rgb": "0d57931ef49f68415d97a64db150a1060b53f5d4f262c9df321fef1775890ce6",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01844",
+      "route": "MAP_6_point141",
+      "signals": {
+        "tv": 2.1690696241537832,
+        "entropy": 0.06723581999540329,
+        "risk": 0.02753296308219433,
+        "unweighted": 0.028551085793878883,
+        "global_tv": 0.023851846392858537
+      },
+      "sha": "3d677906e2a228e0733bf596a81a10a9b45fa914483c87ae6448a8259fcfc61b",
+      "rgb": "8c07eb2fc8cf6388b16dc71af605cd4f1f53bb2d39acd2a848da4daa1d5d5e85",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01850",
+      "route": "MAP_6_point155",
+      "signals": {
+        "tv": 2.0053240448853433,
+        "entropy": 0.06887777149677277,
+        "risk": 0.027741430327296257,
+        "unweighted": 0.026700831793277757,
+        "global_tv": 0.01738911935391722
+      },
+      "sha": "5d31b2257eb21b2fafdbf324f15551f0dc6e3812c4e06c87f74cc19998f2f6b8",
+      "rgb": "2273275ab382070b3f834793a3bfe800f8ce98d06aa9620765ba7212f1289333",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01885",
+      "route": "MAP_6_point183",
+      "signals": {
+        "tv": 3.3892801481280634,
+        "entropy": 0.11060129851102829,
+        "risk": 0.04583807289600372,
+        "unweighted": 0.042829948833968956,
+        "global_tv": 0.026363269550567264
+      },
+      "sha": "b291c98d087781f77cfdc9a2c995dbb21a0f601d88d31c1572c092c234cad920",
+      "rgb": "f51b5ea6ff299f6dddce9078691f139d34fd40bfc94fbd4e5f121a4a4de1851b",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01893",
+      "route": "MAP_6_point190",
+      "signals": {
+        "tv": 1.7575869447313992,
+        "entropy": 0.062358178198337555,
+        "risk": 0.02578575164079666,
+        "unweighted": 0.0235126151892473,
+        "global_tv": 0.017778725515237664
+      },
+      "sha": "fba99127d800aec0254c335119e66abb79b843961f747f2494b96ba66df0bd4a",
+      "rgb": "32947c5e0d93d9a1423bae1d38493e9f1644646e88c6f4d451b3f9cf69a2f636",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01914",
+      "route": "MAP_6_point206",
+      "signals": {
+        "tv": 10.920328984193155,
+        "entropy": 0.4598202109336853,
+        "risk": 0.17348209023475647,
+        "unweighted": 0.14112849434604868,
+        "global_tv": 0.08243228708336876
+      },
+      "sha": "8835f98bd3f0be52a89943999769b59d778007a7554689c22dca8778554bf5de",
+      "rgb": "724a93d63fa91c2cb041f47445cebb294c9bcc1ed6d445e8a25418bfed170468",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01928",
+      "route": "MAP_6_point21",
+      "signals": {
+        "tv": 2.249669069139596,
+        "entropy": 0.07950218766927719,
+        "risk": 0.034550730139017105,
+        "unweighted": 0.030174119332514238,
+        "global_tv": 0.01898184002080446
+      },
+      "sha": "e40c23b76716fdbd29d04fe587f890ff880b8b2f6f283c8debbf72af11ead479",
+      "rgb": "d36e517842d64d90f7c3b130223b635b888a6b95bcbaf1646f28b5dd7e86b9ba",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01945",
+      "route": "MAP_6_point226",
+      "signals": {
+        "tv": 17.221181609524585,
+        "entropy": 0.6369184255599976,
+        "risk": 0.25864851474761963,
+        "unweighted": 0.2230299370130524,
+        "global_tv": 0.11689117148853256
+      },
+      "sha": "39b88c7ac5ef0e055c39f6336304498ca61c8e1a57e3a44b71f1d82d7df65f54",
+      "rgb": "114944ec12a48699c35aa232c1402cfe25170dceb064c1e14455ae11499e35cf",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01952",
+      "route": "MAP_6_point236",
+      "signals": {
+        "tv": 11.8445999288857,
+        "entropy": 0.46627548336982727,
+        "risk": 0.17256224155426025,
+        "unweighted": 0.15364357159705833,
+        "global_tv": 0.10587372551496327
+      },
+      "sha": "71970aca4035879a907dddf52d80dd3f37e796a077e3d0c157cb34ff58cdb6e0",
+      "rgb": "0844bf82d7036b5a622024c4f9caba73c2bc1c9dd1d55fa030fccca465e34a0d",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01978",
+      "route": "MAP_6_point31",
+      "signals": {
+        "tv": 2.023070570131299,
+        "entropy": 0.06574729830026627,
+        "risk": 0.029233789071440697,
+        "unweighted": 0.026516248042753432,
+        "global_tv": 0.016685265081539075
+      },
+      "sha": "a67e9064d467f288dc8996d501dca9076d1f705351579be23077cdc263d36ed2",
+      "rgb": "74d16ee17cb06fe1411d78478a014c099081a6b0cca175f18bdf88714ca6fc50",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01988",
+      "route": "MAP_6_point41",
+      "signals": {
+        "tv": 3.239482893338677,
+        "entropy": 0.09874391555786133,
+        "risk": 0.04191898927092552,
+        "unweighted": 0.04288751335116103,
+        "global_tv": 0.02400321787168499
+      },
+      "sha": "04da52b272922d307e0fd6c23d6716f6f119fa9a96e00ea144db4109ba8c6f5e",
+      "rgb": "1c8664e1e2d634704456b6b5f667391e2205d5d09d48086a0eab3f6e3f18b30e",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image01995",
+      "route": "MAP_6_point51",
+      "signals": {
+        "tv": 2.090308428221155,
+        "entropy": 0.06924569606781006,
+        "risk": 0.02828497812151909,
+        "unweighted": 0.027533213502465514,
+        "global_tv": 0.015099950462323857
+      },
+      "sha": "df9a031f2768977bdbc27b2681d3917c88bc6c5262d8d0bde6031dedf1c54d12",
+      "rgb": "fcb03d774892408601e9d5e4158433bf6aa41484ea151fe01f8874b562a01aa9",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image02003",
+      "route": "MAP_6_point57",
+      "signals": {
+        "tv": 1.6458516136496648,
+        "entropy": 0.05888744816184044,
+        "risk": 0.02438855729997158,
+        "unweighted": 0.02169040043008863,
+        "global_tv": 0.013701486648974045
+      },
+      "sha": "73373e9d35a640ad9ca35f5003c66120b52c8a617413f6a07b85edd97fb2de12",
+      "rgb": "b4bf83729021456d4904fb8a4ec5f23d7f398d1cc4f3a51ed985976b84ea06c1",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image02015",
+      "route": "MAP_6_point61",
+      "signals": {
+        "tv": 3.8055254965862075,
+        "entropy": 0.11371882259845734,
+        "risk": 0.04857243597507477,
+        "unweighted": 0.04941537756531034,
+        "global_tv": 0.02839704854900068
+      },
+      "sha": "ba8ac095aa8e6ea8c6c543bc7cda9215443e4d309b4fcb42ec48e2f6325d6284",
+      "rgb": "1b3c8ba308baff3a1da476e8afed306e10457c5f9c3b41d2a1b18d20c3aa3c5a",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image02054",
+      "route": "MAP_6_point99",
+      "signals": {
+        "tv": 1.5384799202013857,
+        "entropy": 0.05503316968679428,
+        "risk": 0.02292795106768608,
+        "unweighted": 0.020429204232641496,
+        "global_tv": 0.012982950855350357
+      },
+      "sha": "c6a90070ae3b51c447230f2400ef3444a7c69e1b16abbdfdd047f98acaeaf312",
+      "rgb": "c0076260ac616c27150d21b502efaa22ed851c73e6268260ce28a4e53bdfb124",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image02067",
+      "route": "MAP_8_point0",
+      "signals": {
+        "tv": 5.279147486250148,
+        "entropy": 0.1453213393688202,
+        "risk": 0.0663580596446991,
+        "unweighted": 0.06724340911023319,
+        "global_tv": 0.02594145492558179
+      },
+      "sha": "ee4ec386d475a7acaeb4ae9d619334aa6335286f3baaf7c4d9de5c9aebd781fe",
+      "rgb": "cd5832e95a3c9062aa9830d89d400b356f257ceda6347ce832057493570ffff1",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image02080",
+      "route": "MAP_8_point16",
+      "signals": {
+        "tv": 4.64755784582529,
+        "entropy": 0.1413508653640747,
+        "risk": 0.06154373660683632,
+        "unweighted": 0.06064935257018078,
+        "global_tv": 0.03734221809634164
+      },
+      "sha": "2d2a070916bc637eaee52a7eaee9fe50904bb84bb5a009e7730f492136194a6c",
+      "rgb": "32586bbd4e2e25681ae1b8e057f3ee51d06f5b4a2d705b255e4edbe84047c725",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image02090",
+      "route": "MAP_8_point20",
+      "signals": {
+        "tv": 2.798707042972634,
+        "entropy": 0.0917588621377945,
+        "risk": 0.03710892051458359,
+        "unweighted": 0.03625098110205727,
+        "global_tv": 0.022718822333378814
+      },
+      "sha": "599d3ef7109e68118adaf810da9dfb13dc77e10efb738eb806a2d010c0d599d6",
+      "rgb": "2f127e193c0de43f7b38fce4efac55b2c16bea431b0064a9dfb436df88185970",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    },
+    {
+      "image": "image02178",
+      "route": "MAP_8_point48",
+      "signals": {
+        "tv": 4.609532236382195,
+        "entropy": 0.12245964258909225,
+        "risk": 0.05661381781101227,
+        "unweighted": 0.061774445057380944,
+        "global_tv": 0.029662070445131875
+      },
+      "sha": "f180940dcfe31b43602ed3cd92e15d18a1f43a77f219dc5c55f5a15d6a47a178",
+      "rgb": "871a8c5d2a3f9b8cdf43232bc0bb0e6761f49ee0c975b11b3e61ef726a91fa07",
+      "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85"
+    }
+  ],
+  "indices": {
+    "tv": [
+      59,
+      57,
+      46,
+      4,
+      51,
+      1,
+      53,
+      42,
+      68,
+      6,
+      8,
+      7,
+      14,
+      13,
+      2,
+      47,
+      54,
+      9,
+      41,
+      10,
+      56,
+      44,
+      52,
+      36,
+      43,
+      50,
+      27,
+      0,
+      58,
+      69,
+      25,
+      48,
+      40,
+      66,
+      45,
+      55,
+      26,
+      37,
+      49,
+      3
+    ],
+    "entropy": [
+      57,
+      53,
+      54,
+      59,
+      41,
+      46,
+      68,
+      52,
+      50,
+      42,
+      51,
+      49,
+      27,
+      26,
+      9,
+      40,
+      25,
+      56,
+      48,
+      43,
+      47,
+      69,
+      66,
+      2,
+      36,
+      1,
+      37,
+      45,
+      58,
+      55,
+      4,
+      44,
+      14,
+      8,
+      0,
+      7,
+      10,
+      13,
+      6,
+      34
+    ],
+    "risk": [
+      57,
+      53,
+      46,
+      59,
+      41,
+      51,
+      42,
+      54,
+      52,
+      47,
+      68,
+      43,
+      40,
+      56,
+      50,
+      2,
+      4,
+      36,
+      1,
+      27,
+      26,
+      49,
+      45,
+      25,
+      37,
+      55,
+      14,
+      8,
+      58,
+      6,
+      10,
+      13,
+      9,
+      44,
+      48,
+      7,
+      0,
+      66,
+      69,
+      34
+    ],
+    "unweighted": [
+      59,
+      57,
+      46,
+      4,
+      51,
+      1,
+      53,
+      42,
+      68,
+      6,
+      14,
+      8,
+      7,
+      13,
+      2,
+      47,
+      54,
+      9,
+      41,
+      10,
+      56,
+      44,
+      43,
+      52,
+      36,
+      50,
+      27,
+      0,
+      58,
+      69,
+      25,
+      48,
+      40,
+      66,
+      45,
+      55,
+      26,
+      37,
+      49,
+      3
+    ],
+    "global_tv": [
+      57,
+      46,
+      51,
+      41,
+      53,
+      54,
+      59,
+      40,
+      47,
+      68,
+      14,
+      44,
+      1,
+      52,
+      27,
+      49,
+      69,
+      50,
+      56,
+      58,
+      4,
+      42,
+      48,
+      25,
+      43,
+      45,
+      6,
+      2,
+      7,
+      8,
+      9,
+      55,
+      10,
+      37,
+      66,
+      13,
+      0,
+      15,
+      26,
+      36
+    ]
+  },
+  "protocol": "f6ae29acdc6d80e195224e61cb2a8f651d077e464d2c1024e2f3efb5d945c8db"
+}

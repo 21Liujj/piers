@@ -1,0 +1,18 @@
+{
+  "pool": "cfd8bc01b039b324c7711298081f7d32064b4f12317b3a1bbb9f5466a92ff203",
+  "inputs": "8b70c08544a8610df4480d781767a2f0b8b9463cb674b710ebaad0d459b41c98",
+  "script": "f6976afe5b0fc3d7741683ce8ff2f21e7c5641a5a9098a2bf91db11200041d7c",
+  "worker": "e5c4f6a972a2cb07ec4537dbc28bfe2f8ef25361e3fdb689bf6dff835adb6038",
+  "seed": 1234,
+  "selection": "Round-robin routes by weather, preferring two distinct weather conditions. For a single weather, SHA256(seed/route) picks a source index in the first half and the second frame is half a sequence later.",
+  "pool_images": 860,
+  "locations": 86,
+  "images": 172,
+  "weather": {
+    "cloud": 42,
+    "fog": 44,
+    "rain": 44,
+    "sun": 42
+  },
+  "cross_weather_locations": 0
+}

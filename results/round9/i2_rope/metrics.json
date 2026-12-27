@@ -1,0 +1,108 @@
+{
+  "code": "77c8043ddee9e7a7296968db5a9fbe35be6caa4decbcb94fdead06b2338c48c7",
+  "inference": "30c5b7bca2052db68c9acbb50c6172b741a7f6f1f0ea4dfce091cc79197bcf9c",
+  "audit": {
+    "implementation": {
+      "transformer": "cda19052331e775190ce8b1159efcb828a4632d931a6d8bd4d47109f121782f1",
+      "rotary": "25f5ae532d74b85749e05df6e95cbb970c251cdaea02d024f362f8cc857c8b87",
+      "cross_class": "sam2.modeling.sam.transformer.RoPEAttention",
+      "rotation": "sam2.modeling.position_encoding.apply_rotary_enc"
+    },
+    "dense_rotation_checks": 128,
+    "calls_per_image": 64,
+    "tokens": [
+      128,
+      256,
+      384,
+      512,
+      640,
+      768,
+      896,
+      1024,
+      128,
+      256,
+      384,
+      512,
+      640,
+      768,
+      896,
+      1024
+    ],
+    "reads_per_image": 72,
+    "forward_calls_per_image": 18,
+    "total_tokens_per_image": 9216
+  },
+  "primary": "Indexed key RoPE minus R8 class_aware 1024, all-image 13-class mIoU, each dataset",
+  "secondary": "Indexed key RoPE minus R8 dense 32768. Exploratory historical cohorts.",
+  "method": "128 class-protected entropy picks per source, reuse by direction, local source index for rotary phase of memory keys only. Recursion may change later features and picks.",
+  "seed": 1234,
+  "bootstrap": 10000,
+  "interval": "Paired [estimate, p2.5, p97.5], pointwise percentage points, fixed 13 classes",
+  "hist_order": [
+    "dense",
+    "1024",
+    "indexed"
+  ],
+  "syn": {
+    "groups": 80,
+    "images": 80,
+    "mIoU": {
+      "dense": 44.18466048627325,
+      "1024": 43.18591473988161,
+      "indexed": 43.594309714046474
+    },
+    "delta_pp": {
+      "indexed-1024": [
+        0.4083949741648638,
+        0.21421826828959994,
+        0.5837208968907561
+      ],
+      "indexed-dense": [
+        -0.5903507722267776,
+        -0.9242206486527851,
+        -0.23357296822580964
+      ],
+      "1024-dense": [
+        -0.9987457463916414,
+        -1.3386288306800678,
+        -0.6395934243751035
+      ]
+    },
+    "paired": "7a08e43909da26cbb74a601cc17f841c45010693eebf39914c7baddd2c1b9989",
+    "reference": "599dee8ad732a3852916e0b044b34681205dea31b7a602c86a3caf8a9e628976",
+    "changed_images": 80,
+    "changed_pixels": 961289,
+    "unit": "route"
+  },
+  "dense": {
+    "groups": 100,
+    "images": 100,
+    "mIoU": {
+      "dense": 60.29526112389914,
+      "1024": 60.19681043164519,
+      "indexed": 60.1418225599401
+    },
+    "delta_pp": {
+      "indexed-1024": [
+        -0.05498787170508734,
+        -0.31900879106179814,
+        0.15244404107523496
+      ],
+      "indexed-dense": [
+        -0.15343856395903543,
+        -0.6126820528973724,
+        0.26864598665179945
+      ],
+      "1024-dense": [
+        -0.09845069225394809,
+        -0.604662217412937,
+        0.38327121507290157
+      ]
+    },
+    "paired": "e05985d38c1f7d797126eb4a5a100ae2c558ca5ba12131bfbc813d1bc927834e",
+    "reference": "cfe16ec54c644b1eabc16a8a37a1ddd17bdb1aabd5d8b0d80e356364e115e046",
+    "changed_images": 100,
+    "changed_pixels": 614679,
+    "unit": "image"
+  }
+}

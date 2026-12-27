@@ -1,0 +1,220 @@
+{
+  "full": {
+    "routes": 80,
+    "mIoU": {
+      "dense": 44.18466048627325,
+      "1024": 43.18591473988161,
+      "flat": 43.14386791231509,
+      "fresh": 43.298172438115834
+    },
+    "delta_pp": {
+      "flat-1024": [
+        -0.04204682756652289,
+        -0.14403166736942322,
+        0.058432196450687666
+      ],
+      "flat-dense": [
+        -1.0407925739581643,
+        -1.3665578711474788,
+        -0.6788904984928285
+      ],
+      "fresh-1024": [
+        0.11225769823422382,
+        -0.0917211149203993,
+        0.3251569313655514
+      ],
+      "fresh-dense": [
+        -0.8864880481574176,
+        -1.185410574151163,
+        -0.5453692790648778
+      ],
+      "fresh-flat": [
+        0.15430452580074672,
+        -0.024499989622859174,
+        0.33614150116489183
+      ]
+    },
+    "mean_counts": {
+      "flat": {
+        "same_step_duplicate_ERP": 1537.2125,
+        "across_steps_same_index": 6082.0,
+        "unique_source_indices": 3134.0
+      },
+      "fresh": {
+        "same_step_duplicate_ERP": 26.0375,
+        "across_steps_same_index": 283.925,
+        "unique_source_indices": 8932.075
+      }
+    }
+  },
+  "high": {
+    "routes": 40,
+    "mIoU": {
+      "dense": 47.61170650802811,
+      "1024": 46.43377271722437,
+      "flat": 46.417351179731455,
+      "fresh": 46.348709473774505
+    },
+    "delta_pp": {
+      "flat-1024": [
+        -0.016421537492917082,
+        -0.1459734175479726,
+        0.12684228949115123
+      ],
+      "flat-dense": [
+        -1.194355328296652,
+        -1.603473628808909,
+        -0.7508275944901074
+      ],
+      "fresh-1024": [
+        -0.08506324344986638,
+        -0.37694514453567735,
+        0.19166544415139034
+      ],
+      "fresh-dense": [
+        -1.2629970342536012,
+        -1.7160119217409753,
+        -0.8465797654870999
+      ],
+      "fresh-flat": [
+        -0.0686417059569493,
+        -0.34744013171837357,
+        0.17143211122362462
+      ]
+    },
+    "mean_counts": {
+      "flat": {
+        "same_step_duplicate_ERP": 1513.825,
+        "across_steps_same_index": 6082.0,
+        "unique_source_indices": 3134.0
+      },
+      "fresh": {
+        "same_step_duplicate_ERP": 25.425,
+        "across_steps_same_index": 256.025,
+        "unique_source_indices": 8959.975
+      }
+    }
+  },
+  "low": {
+    "routes": 40,
+    "mIoU": {
+      "dense": 39.559000569040315,
+      "1024": 38.83386960353127,
+      "flat": 38.738471197248,
+      "fresh": 39.168518070550604
+    },
+    "delta_pp": {
+      "flat-1024": [
+        -0.09539840628326601,
+        -0.3741039617552202,
+        0.08640762672290564
+      ],
+      "flat-dense": [
+        -0.8205293717923112,
+        -1.3912113628290173,
+        -0.29075211616349916
+      ],
+      "fresh-1024": [
+        0.3346484670193348,
+        -0.0175945284251389,
+        0.6219145363419724
+      ],
+      "fresh-dense": [
+        -0.3904824984897104,
+        -0.8532273030899274,
+        0.04705516471181565
+      ],
+      "fresh-flat": [
+        0.43004687330260083,
+        0.23626151613079324,
+        0.6321381583290864
+      ]
+    },
+    "mean_counts": {
+      "flat": {
+        "same_step_duplicate_ERP": 1560.6,
+        "across_steps_same_index": 6082.0,
+        "unique_source_indices": 3134.0
+      },
+      "fresh": {
+        "same_step_duplicate_ERP": 26.65,
+        "across_steps_same_index": 311.825,
+        "unique_source_indices": 8904.175
+      }
+    }
+  },
+  "high_minus_low_delta_pp": {
+    "flat-1024": [
+      0.07897686879034893,
+      -0.15004922747220364,
+      0.389093895518077
+    ],
+    "flat-dense": [
+      -0.3738259565043407,
+      -1.0371423947668612,
+      0.3505674330416725
+    ],
+    "fresh-1024": [
+      -0.4197117104692012,
+      -0.8293085722384452,
+      0.019703207869941664
+    ],
+    "fresh-dense": [
+      -0.8725145357638908,
+      -1.4891516989405937,
+      -0.23937794283685962
+    ],
+    "fresh-flat": [
+      -0.4986885792595501,
+      -0.8394372329742856,
+      -0.18602157044941967
+    ]
+  },
+  "primary": "flat minus R8 class_aware 1024, full-cohort 13-class mIoU in percentage points",
+  "secondary": "All other contrasts incl dense. High/low horizontal RGB gradient, top 40 of 80 by mean absolute circular horizontal RGB difference, tie by image ID. Fixed groups.",
+  "data": "SynPASS13, historical 80",
+  "bootstraps": 10000,
+  "seed": 1234,
+  "unit": "route",
+  "interval": "Paired [estimate, p2.5, p97.5] in pp. Fixed strata, pointwise, no multiplicity correction.",
+  "score": "Pooled native confusion, fixed 13 classes, IoU=0 when union=0",
+  "count_columns": [
+    "same_step_duplicate_ERP",
+    "across_steps_same_index",
+    "unique_source_indices"
+  ],
+  "baseline": "R8 matched dense and class_aware 1024. Every image confusion reproduced.",
+  "tokens": 9216,
+  "peak": 576,
+  "physical_forwards": 2880,
+  "code": "62f5e055cb902c749a9ef3c3ae7688b9c865fdd9b965023d7e6693d972293d46",
+  "inference": "cebd4b23429b83c226c0250c18ee454aa9fbff294de0dfbb43dd325017439941",
+  "index": "e1ec8e087ce6c3b0f72575e6417fa5561cf7d519d6fa3b5bb79e8e07f7cd1e6c",
+  "mapping": [
+    255,
+    2,
+    4,
+    255,
+    11,
+    5,
+    0,
+    0,
+    1,
+    8,
+    12,
+    3,
+    7,
+    10,
+    255,
+    255,
+    255,
+    255,
+    6,
+    255,
+    255,
+    255,
+    9
+  ],
+  "paired": "5fe3932b5037b6cd99bff8d8861c1dd0adb0760e254f7d901a9d34f53e50b55a",
+  "reference": "599dee8ad732a3852916e0b044b34681205dea31b7a602c86a3caf8a9e628976"
+}

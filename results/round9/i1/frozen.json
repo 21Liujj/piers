@@ -1,0 +1,2209 @@
+{
+  "protocol": "bc98dbad1f88d33b75d60bfef03d7edae04db918ff8cd07ae440ba2e0f43befd",
+  "records": {
+    "sparse": [
+      {
+        "key": "densepass_100",
+        "source": "947a169dce9a0e9973c0f051caf9ba4d86ee07767dc7588dc44541faa1a3e966",
+        "sha": "41e27ac8dacdc49afeb370b0700613c16a758561a09837ee2b7d2aceab16ca51",
+        "all_arms_seconds": 0.29422301100566983,
+        "coverage": [
+          68695,
+          601365,
+          149140
+        ]
+      },
+      {
+        "key": "densepass_101",
+        "source": "da5c2ef15480c16a5cde773b58966581ee18d7d248279097c99253334dfe62d5",
+        "sha": "f28f00fcfca3dec676d05e3aedf6517cdea51350a17d499727a482b4c072e509",
+        "all_arms_seconds": 0.3115929689956829,
+        "coverage": [
+          99015,
+          509236,
+          210949
+        ]
+      },
+      {
+        "key": "densepass_102",
+        "source": "af8247171fe5e3e224aec95c9a27c5f21079fdf66434ffcba83085855e795b5e",
+        "sha": "30d123230fe1634d1980392e2bc141f2a9acc4ffe71321102bdeff80eb833ad1",
+        "all_arms_seconds": 0.3089839960448444,
+        "coverage": [
+          109827,
+          627639,
+          81734
+        ]
+      },
+      {
+        "key": "densepass_103",
+        "source": "509e15200d473eecf923927aecb9e442ac4fdcf45376c867be03ca586ff94965",
+        "sha": "1f162dd711473768d4a5832edd5f3dd97cbfe458212e85722f0ecdb341830f8d",
+        "all_arms_seconds": 0.29608080605976284,
+        "coverage": [
+          68594,
+          615432,
+          135174
+        ]
+      },
+      {
+        "key": "densepass_104",
+        "source": "e580256e8273103974d39ad1071bac7702273077845482c3f96852113673bce3",
+        "sha": "f8888a8b885b4e6cfab4668cb7c834e43df277de64a94db75c7ca52515e553c7",
+        "all_arms_seconds": 0.2986378809437156,
+        "coverage": [
+          221993,
+          275643,
+          321564
+        ]
+      },
+      {
+        "key": "densepass_105",
+        "source": "7bd1edd1254147466c26177b9a1493b82ed39a18a7e519f98f6619e357c11aa3",
+        "sha": "5b557280f2bf4f29fcf39867efe14f86f9fcbdeb11edb834c1c7b4702f191d4b",
+        "all_arms_seconds": 0.3489923990564421,
+        "coverage": [
+          75312,
+          471848,
+          272040
+        ]
+      },
+      {
+        "key": "densepass_106",
+        "source": "3e4c17a670d7db175cd8efcbd1ad7548208b90bcdfbe1043ed01d43855b49228",
+        "sha": "9775e5cdaf0866a53c683c2cfd6339a7a6f8f9ebbeb123106a9e81467aaddc50",
+        "all_arms_seconds": 0.330820968025364,
+        "coverage": [
+          36988,
+          603927,
+          178285
+        ]
+      },
+      {
+        "key": "densepass_107",
+        "source": "50ee9662efecc21c68a6d9fb8276ee5caf7c71171d2e8fe6a6119da61b0039c3",
+        "sha": "921af57ec73ef96d38fe9dea820eb93e30c7aa88c8d43d2cc10008873beef277",
+        "all_arms_seconds": 0.2871431220555678,
+        "coverage": [
+          110805,
+          555747,
+          152648
+        ]
+      },
+      {
+        "key": "densepass_108",
+        "source": "45d8063effe5815475cdf6cfa3a141fcd74a780ea3989c9a29069d4d8fa28d0d",
+        "sha": "0345ade7d7d0f209634cfc2bde285556e679f967388a02c6c225bdc3e80e1ca8",
+        "all_arms_seconds": 0.25805792096070945,
+        "coverage": [
+          195026,
+          594049,
+          30125
+        ]
+      },
+      {
+        "key": "densepass_109",
+        "source": "b6378a1d43659f9c106baff90471246f69e794a86dc461b029ac81a4fcd18d3f",
+        "sha": "792bb1d1f9caf4536d315efd9f3fa71b5e0fc43cad4c1e49b0cbf5a3b5c73b02",
+        "all_arms_seconds": 0.3125199159840122,
+        "coverage": [
+          176457,
+          507235,
+          135508
+        ]
+      },
+      {
+        "key": "densepass_10",
+        "source": "beefba015efef4efff3fac8d0d7f4c55d7851e9a9db580b35be70ee0c7f7dda8",
+        "sha": "da91086704fd35383df735244b5ca6e214098c1b49673e9d1462812f9d1efc3c",
+        "all_arms_seconds": 0.31218150502536446,
+        "coverage": [
+          145002,
+          669340,
+          4858
+        ]
+      },
+      {
+        "key": "densepass_110",
+        "source": "70659568ab63a2a8ff669f729661152ba7eb6aa73ea415a18b27cbe4032cabfb",
+        "sha": "3dd7b39af6c55f8f28f3feb48e0ceb59a570126ad78f2ec5b4bcdadc456ea185",
+        "all_arms_seconds": 0.3133023709524423,
+        "coverage": [
+          18753,
+          589228,
+          211219
+        ]
+      },
+      {
+        "key": "densepass_111",
+        "source": "443f62b11ab10ed2559728f107cebec83f5cdb2c2a115e2a28da42b3aa981ccd",
+        "sha": "d84aad1e83759f52fed3c90ae3346158de26e02854d4bb65eadffed54633e971",
+        "all_arms_seconds": 0.29831013607326895,
+        "coverage": [
+          108138,
+          536179,
+          174883
+        ]
+      },
+      {
+        "key": "densepass_112",
+        "source": "a75deb6e69b827eb508067a7fdd6f09173ca2ce5e3fd4fdf882cdc2760c76854",
+        "sha": "3bb9cca1e57bc7c2e59c2642596a2f406e20d18a8cc32ed7ee166a979007a9ec",
+        "all_arms_seconds": 0.3049870360409841,
+        "coverage": [
+          95087,
+          553460,
+          170653
+        ]
+      },
+      {
+        "key": "densepass_113",
+        "source": "280ee4a78c4a7d9be2f038eeb06356aba656f98967e4bb0ec7ca69197b0ef09e",
+        "sha": "f0f0eec1b9122381d68523440093d07e6cdfa03bba403c132f3e2afe9d69e6ae",
+        "all_arms_seconds": 0.2837380770361051,
+        "coverage": [
+          240251,
+          412405,
+          166544
+        ]
+      },
+      {
+        "key": "densepass_114",
+        "source": "4e1e3ad670f5d0a7f1d069342c9350b082f44361d58ab4423685fb7019cba64a",
+        "sha": "aba6a399a5f99d44576add40358bcbd9cfd2bd5342d1bae11347b8f1499c60ac",
+        "all_arms_seconds": 0.3225378029746935,
+        "coverage": [
+          378190,
+          240305,
+          200705
+        ]
+      },
+      {
+        "key": "densepass_115",
+        "source": "6f21270700fa7977c8963b9fafded55ad370b4c1825d12ff55f4f858c556134e",
+        "sha": "c7853eb65d382571bfc75085de338c625df66a72e7e2fdd61f38bc0254b4613a",
+        "all_arms_seconds": 0.27445987693499774,
+        "coverage": [
+          152049,
+          469975,
+          197176
+        ]
+      },
+      {
+        "key": "densepass_116",
+        "source": "a36a49c9eecb023e74168c10f4b59fb38f225fe2bd5bebac72711b175059eac2",
+        "sha": "3976b32d7722e429c8af52d6d5b358ae8771cd69f9d53d45196da984b3f9283b",
+        "all_arms_seconds": 0.2927150019677356,
+        "coverage": [
+          141267,
+          481357,
+          196576
+        ]
+      },
+      {
+        "key": "densepass_117",
+        "source": "fadb0a121553057809cda47ae206b1922b479cab0550d5965ef36178bdf47787",
+        "sha": "440a4851fe83283908c0fcd0aa7a4e337ad2d9f92b87f580ce1adb552340c419",
+        "all_arms_seconds": 0.3408048909623176,
+        "coverage": [
+          229063,
+          395004,
+          195133
+        ]
+      },
+      {
+        "key": "densepass_118",
+        "source": "e6c450f6db8c2acc9fd6fff17c889ea2a4f23b408782b5bd61e3873ae0535a18",
+        "sha": "6aa6a21dcb92ae3d1287d332bd31f4f8182fff1c9cc94b645a8ecc24771cd867",
+        "all_arms_seconds": 0.25690889602992684,
+        "coverage": [
+          162818,
+          562058,
+          94324
+        ]
+      },
+      {
+        "key": "densepass_119",
+        "source": "5c8141aa85996cea7c397b93c339ba7f26d77b0e92a75dfb887749bf800b0bd1",
+        "sha": "e4c7999bb6c6f1a8bfc86ccd247fb0a673fd953a57a55bb25b98bf4643d352f3",
+        "all_arms_seconds": 0.3040620479732752,
+        "coverage": [
+          138179,
+          427080,
+          253941
+        ]
+      },
+      {
+        "key": "densepass_11",
+        "source": "0d4da370aaaf293abefe02020993869095740f517b2e9fa4690fa793e8467adc",
+        "sha": "6d524f6089e4a025d6a65c2712f5e0788b142fb574589ce66a87631fec29b82d",
+        "all_arms_seconds": 0.2768060810631141,
+        "coverage": [
+          59473,
+          735054,
+          24673
+        ]
+      },
+      {
+        "key": "densepass_120",
+        "source": "0b9cf5891f94df14aa84207d5d681bef6075189833a637b95bbff29f70134d64",
+        "sha": "219d13adcacc267a1f0629b6165e78728f94d6cda591cbba9226be4d6c97ab0a",
+        "all_arms_seconds": 0.2922308809356764,
+        "coverage": [
+          109766,
+          568224,
+          141210
+        ]
+      },
+      {
+        "key": "densepass_121",
+        "source": "da132c6b6839150a0b66ee7d4c4bf4814d9853e84953728d327e10c27057cc43",
+        "sha": "759f1f0d87f498b8f95bf52263b8434da6e3bf58c76a64473a561f46ae60c02b",
+        "all_arms_seconds": 0.3254797230474651,
+        "coverage": [
+          35742,
+          530214,
+          253244
+        ]
+      },
+      {
+        "key": "densepass_122",
+        "source": "e4eacdc55902400ce2be5e79475454d0576889e2f8c0921ada170dffd294a016",
+        "sha": "6a3a9fe94958c0028590fc0b3d10c29a98bf8a54c14eb397d85e88309201e1dc",
+        "all_arms_seconds": 0.2965880270348862,
+        "coverage": [
+          134091,
+          593468,
+          91641
+        ]
+      },
+      {
+        "key": "densepass_123",
+        "source": "3117999435c884ea621c395a4956cd5d7869bf7f82c805f5fa2232fb454bef05",
+        "sha": "24e92605b7b4b5e4291143834a27cca682e626e2fefec67997110b4a9a28a388",
+        "all_arms_seconds": 0.28879233496263623,
+        "coverage": [
+          173755,
+          460149,
+          185296
+        ]
+      },
+      {
+        "key": "densepass_124",
+        "source": "9a22414e234b639f7299bfd1fb423e40fc2d4344d650f07297174850cbd3cf27",
+        "sha": "2e3f4439f583fcfb9f77d445f1a4e4164850c819888a79535c1c7db137ad103f",
+        "all_arms_seconds": 0.3375572880031541,
+        "coverage": [
+          74900,
+          697210,
+          47090
+        ]
+      },
+      {
+        "key": "densepass_125",
+        "source": "1a0ff818aa73ad293d230b8fb0cf5572324d775990b20d6c794ff3dea3b027ae",
+        "sha": "cef2c5c85bbd154b777b2bd568824a2edf9e2ed0a9d6e7903fbd038db31c0688",
+        "all_arms_seconds": 0.27430007490329444,
+        "coverage": [
+          66462,
+          383014,
+          369724
+        ]
+      },
+      {
+        "key": "densepass_126",
+        "source": "66b0beea059e6f14a84b1961957629c0af93dad66054160ab34bea667cedad24",
+        "sha": "7664e361ffdf9c080b45f76140df3290a5e615b8518ff1437e3b6bc20244c8d8",
+        "all_arms_seconds": 0.2836428680457175,
+        "coverage": [
+          93909,
+          513280,
+          212011
+        ]
+      },
+      {
+        "key": "densepass_12",
+        "source": "ffbd89bf167e74d5b9dd147811bd8d4291bab42d6490296c7eabea1bc9d0e1f0",
+        "sha": "c3542c605fe98060a26d054d77a1cdffa05aa919439845501b58734d96a7c1a7",
+        "all_arms_seconds": 0.26268922607414424,
+        "coverage": [
+          38182,
+          749185,
+          31833
+        ]
+      },
+      {
+        "key": "densepass_147",
+        "source": "70beebb11530cc3ed13212769a58a8a12370adf5c44bdb866ff4568c3727a948",
+        "sha": "1a36186bed8ae3f21c827578001c4b58327ea0cc5b77e94fea86d9bc59555264",
+        "all_arms_seconds": 0.28990803996566683,
+        "coverage": [
+          18115,
+          652448,
+          148637
+        ]
+      },
+      {
+        "key": "densepass_155",
+        "source": "7335bc9732e72dc40c2f0e987d916fd52162149b3af71824106d5a427b2c6a54",
+        "sha": "b7a34a03087e177180e49e5369f0a28d9050676748a6b6add10bfb105f84116f",
+        "all_arms_seconds": 0.3137437120312825,
+        "coverage": [
+          88373,
+          707139,
+          23688
+        ]
+      },
+      {
+        "key": "densepass_161",
+        "source": "0ca89b6b573f321eb2b677326b5262c0cb644b6758db73eb096ef03257c9a1c2",
+        "sha": "9fc8c8e8609d4739580f2bc88535b538ae135a79dcd12df19cf5f735d27b432a",
+        "all_arms_seconds": 0.2877766309538856,
+        "coverage": [
+          42881,
+          733700,
+          42619
+        ]
+      },
+      {
+        "key": "densepass_162",
+        "source": "08b0aa9e29bf5839de33b8e6110ad77f7b07ed1ce5deda4f928dad49b3b4419a",
+        "sha": "dd3f95139f4bf4768930fa8d03f9be62e36b5439e91ac16d3aaa2e62c7edd152",
+        "all_arms_seconds": 0.25531588995363563,
+        "coverage": [
+          171093,
+          477039,
+          171068
+        ]
+      },
+      {
+        "key": "densepass_163",
+        "source": "331305c66f3a674ef5ae0c9186c4093700441baf09b9702824ca3a1cecf135fa",
+        "sha": "bd48d1e0c36dbcc836eb03e45436ae1cb346ed19cf37a811f87160beaa015508",
+        "all_arms_seconds": 0.2578978519886732,
+        "coverage": [
+          109436,
+          672412,
+          37352
+        ]
+      },
+      {
+        "key": "densepass_170",
+        "source": "17c285319a8b6f8faba19fb72704a220e94deb7127912d259de7f21f896012f1",
+        "sha": "095f8121f0415d560fd0f110331eb783c0e89c65aa768c7b2415677376eae1e7",
+        "all_arms_seconds": 0.3065091170137748,
+        "coverage": [
+          110587,
+          661114,
+          47499
+        ]
+      },
+      {
+        "key": "densepass_183",
+        "source": "2a030ee5b409903aaa25d9d5927f4959e0557db4320045af3dcf2ed3125376ad",
+        "sha": "f00d4f5d4b4c8fdef3c7708e104b0e518d426743cb44f2ee000b948452344c7e",
+        "all_arms_seconds": 0.26667573291342705,
+        "coverage": [
+          38504,
+          642627,
+          138069
+        ]
+      },
+      {
+        "key": "densepass_188",
+        "source": "f458cc7ea06c51d4e5b31917a8a991d7018980240baf9385f30d06a336e8a5d2",
+        "sha": "7c39347f9b945e842ac1faa962766062fed38b4c430948994b6d8bd03cbf5704",
+        "all_arms_seconds": 0.27456010901369154,
+        "coverage": [
+          97052,
+          694142,
+          28006
+        ]
+      },
+      {
+        "key": "densepass_196",
+        "source": "1e15ca0bac07c7985a927fd58a094c7c2166ba1c3110081aa81410b3e4b69621",
+        "sha": "1a134ee1a12ff5270afb809768956327a5a283224573d981ff8c2c029ec8ebfa",
+        "all_arms_seconds": 0.22908639803063124,
+        "coverage": [
+          185183,
+          556023,
+          77994
+        ]
+      },
+      {
+        "key": "densepass_197",
+        "source": "b8040ae2a4e55de5481d49659c60b24447e4a455b3d146e591827bf7ff2f7992",
+        "sha": "506f0ef677fc500062d6e603630c3857cf80cdc11c803bb5bae4aa7e659fa5fe",
+        "all_arms_seconds": 0.2983396550407633,
+        "coverage": [
+          96130,
+          656783,
+          66287
+        ]
+      },
+      {
+        "key": "densepass_1",
+        "source": "16629fe7496cbc418042f21716fc8549090f0ddfbb38d38a065e5946fd416fc1",
+        "sha": "7f5e58b6727c478faa35bb2bd3e6b4be40cf4d013849711654383dbcd2d730a4",
+        "all_arms_seconds": 0.3082899849396199,
+        "coverage": [
+          73239,
+          635313,
+          110648
+        ]
+      },
+      {
+        "key": "densepass_201",
+        "source": "488d6e8e903d265928071677a720c6afe0cfc8f682da98b4cfb7b8e3a89d561a",
+        "sha": "3946ac656462ef99244787d880e98e04a2d01531fb693b26f269e693e7b22fe2",
+        "all_arms_seconds": 0.2737187899183482,
+        "coverage": [
+          255650,
+          381551,
+          181999
+        ]
+      },
+      {
+        "key": "densepass_202",
+        "source": "099580437f5805439c81d0501ccc5a30360ee7cf81bfdcf4cfe33126933bd209",
+        "sha": "9b7e6ce6139c7f3f086be3d7e7835efd9e1b18b39c8a907746ba2cf8a8f082d2",
+        "all_arms_seconds": 0.28349071298725903,
+        "coverage": [
+          84684,
+          462282,
+          272234
+        ]
+      },
+      {
+        "key": "densepass_204",
+        "source": "d4a93dcc1c0383dc4c736cd1935ea6991b194f7be420cf66ceecfc377dadac76",
+        "sha": "529332c0c3d2ab31ddf45432c94d346afc61941777cc6a29e2b1cc50bfa079ef",
+        "all_arms_seconds": 0.31273312703706324,
+        "coverage": [
+          23373,
+          501514,
+          294313
+        ]
+      },
+      {
+        "key": "densepass_210",
+        "source": "f19fc368c3756cd2ef2aff958bd1973ca3174b206befc942269fd27f090b3e3c",
+        "sha": "ce8e3781f4a8430681bd62411ad7d5c13d35e6f442028a9140ddacd13358e534",
+        "all_arms_seconds": 0.241383105982095,
+        "coverage": [
+          46823,
+          630160,
+          142217
+        ]
+      },
+      {
+        "key": "densepass_21",
+        "source": "e2bbd19366f1e59d53378fc946497aed8b18c585e5fb80f9ef8d5cbb1b40ce48",
+        "sha": "55225aee4590af23f272a4f9459da4472cc9e4a4ab2512d42fdddf29ba9c96a0",
+        "all_arms_seconds": 0.24025737796910107,
+        "coverage": [
+          122856,
+          377087,
+          319257
+        ]
+      },
+      {
+        "key": "densepass_225",
+        "source": "2da352699adf5b22e524e8c3f9a7885c6155933ff33efaccb2f9f678d39b8681",
+        "sha": "4f24cf9283e617a7f06904598843132fa925c04ed21bfc82041d67e32ceaf098",
+        "all_arms_seconds": 0.30368847004137933,
+        "coverage": [
+          241255,
+          518088,
+          59857
+        ]
+      },
+      {
+        "key": "densepass_226",
+        "source": "bc41de879231cf31977df083430985fce60825f885cfd65deb29b4a5a8a4cb63",
+        "sha": "0c7ef7df413bcde293a80fd085ca3fc592c3c7f9abf684668bff4c8c6d0f5649",
+        "all_arms_seconds": 0.3165276519721374,
+        "coverage": [
+          91539,
+          679616,
+          48045
+        ]
+      },
+      {
+        "key": "densepass_228",
+        "source": "4096f45bfdcca863980c94784890c3cd2f3c06b9cbfcf2d4624c2e37023289f4",
+        "sha": "c76167586b3f595d3ae37775289870bdd52920e1121cdc9524d6b5e5f8df3519",
+        "all_arms_seconds": 0.23040226101875305,
+        "coverage": [
+          104226,
+          698903,
+          16071
+        ]
+      },
+      {
+        "key": "densepass_22",
+        "source": "db5cfa529c7df948ee2bd13c58fa05af400c853ecad7d285bff48838f313348d",
+        "sha": "6b5f6a6f4d0ca3484ed22030a1bc46da9a941f135899b4a4575a55c4830a8076",
+        "all_arms_seconds": 0.23906676494516432,
+        "coverage": [
+          238993,
+          478470,
+          101737
+        ]
+      },
+      {
+        "key": "densepass_231",
+        "source": "3a9087c290be9e634264aa3ac51c9ca2b6632df0fa14af6c7dbeb4ad2e6ae24a",
+        "sha": "c5b03918657806e57f9cd424d93823369f616bd61de985ac41c37a709c92c04b",
+        "all_arms_seconds": 0.28590086998883635,
+        "coverage": [
+          75625,
+          521546,
+          222029
+        ]
+      },
+      {
+        "key": "densepass_246",
+        "source": "05bddd411bedafa541ccbbf9991e30fb0e38cdc8242911bcf1b9244e354c3610",
+        "sha": "a680dee33ef3f586a733d6129f83fb44e5794398bf8284e1aeb3f91243b9a56e",
+        "all_arms_seconds": 0.265570221003145,
+        "coverage": [
+          14463,
+          343192,
+          461545
+        ]
+      },
+      {
+        "key": "densepass_247",
+        "source": "a8a5e59a74478f68ffe5db378c728102efb51025c61b9f8dd2dcf2a9d587c3b2",
+        "sha": "effcb29fa56cd271f2f1169a80069ace67285a591f38cf9374c9190edf78255a",
+        "all_arms_seconds": 0.29588041501119733,
+        "coverage": [
+          43895,
+          750856,
+          24449
+        ]
+      },
+      {
+        "key": "densepass_24",
+        "source": "faba76b043b5d7106dfc944672f95100c75d3547d46ce2ec2c6d28fbb9291102",
+        "sha": "d07ff8bc4593ab1fd8eff71acd3d24aec9a0e4c528eb4e57ef5fff649e6c8452",
+        "all_arms_seconds": 0.25564449501689523,
+        "coverage": [
+          16230,
+          773791,
+          29179
+        ]
+      },
+      {
+        "key": "densepass_252",
+        "source": "4343f3edfee0e76b3acdd22d3b6a40f7ae5c01c54c8a858318bf1bfa41417918",
+        "sha": "251557aee4966c30920b3241a5f54a3f954c52f81d7d97f90fec1e9c2b8a364e",
+        "all_arms_seconds": 0.2433448830852285,
+        "coverage": [
+          140994,
+          619527,
+          58679
+        ]
+      },
+      {
+        "key": "densepass_258",
+        "source": "bce4b53d8d6bf60c1c69544c78500a884b9f510552bfdf19dc22d92bf36dc232",
+        "sha": "5d2ba4404a99b7948c39d11f671f9b3f3ecb2a2ee808e1ecd6a7b2f477405f77",
+        "all_arms_seconds": 0.26056802296079695,
+        "coverage": [
+          47961,
+          387591,
+          383648
+        ]
+      },
+      {
+        "key": "densepass_263",
+        "source": "6096c98cca3eebb9965b5c726bb8067a64e8db02940c7fb8fc9ed3f21bb07de1",
+        "sha": "2a0a39407eeac517da04f8470c61689b2a6117b4ec3b98909f483bbbdc36585c",
+        "all_arms_seconds": 0.303876104997471,
+        "coverage": [
+          45162,
+          488124,
+          285914
+        ]
+      },
+      {
+        "key": "densepass_265",
+        "source": "a2ffd5171b615e108cc9912239295cad94d569c56ec4204324704a050ca987af",
+        "sha": "d06a3ea45e8693a4e37b8bf8620e7f60dbb58641f4aa307e71e2ae114e3396de",
+        "all_arms_seconds": 0.3044554489897564,
+        "coverage": [
+          80234,
+          632084,
+          106882
+        ]
+      },
+      {
+        "key": "densepass_267",
+        "source": "ec2fc10d464c643d074cdc95842318c6acf3adbc69e06b15f9d5a9aaedcd5033",
+        "sha": "5a8eb15ab7ca1dca9b8c2434537ef9d819ff8c39f381e257b59589750f23513b",
+        "all_arms_seconds": 0.29951622197404504,
+        "coverage": [
+          13052,
+          509795,
+          296353
+        ]
+      },
+      {
+        "key": "densepass_272",
+        "source": "98b3713a8e9499d1866134140320a3651c3ccd9d1de7e3f386a37e1c3b3b383f",
+        "sha": "458189eeb372e3fa4053c028af9674e0f68a84e249c6cb2b421f5253ac16a498",
+        "all_arms_seconds": 0.22872305708006024,
+        "coverage": [
+          179582,
+          603717,
+          35901
+        ]
+      },
+      {
+        "key": "densepass_281",
+        "source": "13562875fb1d47f7fa3e111ea1ee73fb023d9c2a44a0b7f4c89283988d973c16",
+        "sha": "113baafcfbfe289aa1c5a2eeeecc7b6ec5f5a17b82de174136a3a815bfb33bb5",
+        "all_arms_seconds": 0.2645801519975066,
+        "coverage": [
+          129440,
+          491215,
+          198545
+        ]
+      },
+      {
+        "key": "densepass_286",
+        "source": "6aafcbcec39ba398ebdf5987329d4afaf7eeafa63aff074bce1e90fcbb7da5b6",
+        "sha": "44d3fbfe10e1f6fcda152f6ceef44b80ae557f301220f3f84ac739197c5784a6",
+        "all_arms_seconds": 0.2861472601071,
+        "coverage": [
+          107607,
+          597518,
+          114075
+        ]
+      },
+      {
+        "key": "densepass_289",
+        "source": "acd5258165b3ba759634361580b1d86f6ebe6e7cd2e60a08c39426b1719ddc25",
+        "sha": "da27dac200cce3967772f983e828e03e28b54833cdace08709e9a9290250c14c",
+        "all_arms_seconds": 0.278809727053158,
+        "coverage": [
+          123317,
+          671061,
+          24822
+        ]
+      },
+      {
+        "key": "densepass_294",
+        "source": "0860ebc09f8f31ff64acd2654a7f68c8e0dfc19f717222ed5a0a69f7f5cd151e",
+        "sha": "ea08ce684020f4dd81a64569630a141f2d60c159ec98102f8e369223a4e6a763",
+        "all_arms_seconds": 0.23031413299031556,
+        "coverage": [
+          20177,
+          470435,
+          328588
+        ]
+      },
+      {
+        "key": "densepass_305",
+        "source": "e093a7aaca78a5bca939f3fcb64fbb2d2a0caf687590b2fa3669607d34e69463",
+        "sha": "4b39d8606fabb07e296d250ae4227b7ed28fcd5fbe140b34e91a027bdf49f1d9",
+        "all_arms_seconds": 0.2960915350122377,
+        "coverage": [
+          82509,
+          678230,
+          58461
+        ]
+      },
+      {
+        "key": "densepass_307",
+        "source": "8448778666bdedde927745ef5f2d97fafc0df81aafe76f36b7904009a5b79687",
+        "sha": "33cb6a3aad351308bbe9099db46fc4ac2e93012cdc3b26b448fda1db17af01e6",
+        "all_arms_seconds": 0.23706836788915098,
+        "coverage": [
+          75701,
+          664295,
+          79204
+        ]
+      },
+      {
+        "key": "densepass_309",
+        "source": "5ec874a4c5c7a3b7621181556e81ce6677056c44b82ba0243c1a2f40e2a55e50",
+        "sha": "1b17fc92f668085033eecd80d75510566cd8c179e8b131a9dc9ad428fe6469cf",
+        "all_arms_seconds": 0.24665150104556233,
+        "coverage": [
+          30417,
+          428033,
+          360750
+        ]
+      },
+      {
+        "key": "densepass_319",
+        "source": "3414618fee2ad3804e60c8ff43143f6d005881da516886fbb32153fade762615",
+        "sha": "a2388543c9b67eeee32e8da75eae486d74e11b0adf366a7036f06b5594f7f626",
+        "all_arms_seconds": 0.2650429910281673,
+        "coverage": [
+          31508,
+          460369,
+          327323
+        ]
+      },
+      {
+        "key": "densepass_342",
+        "source": "599ce0a33f0e44bdd33b77ac733515707cdbfdd7bacebf60567a76a619d35139",
+        "sha": "f7a25292c9ddd198169ed762cfd7e08fb8aaf122df3170b2b2a679819236af5e",
+        "all_arms_seconds": 0.25021080696024,
+        "coverage": [
+          147035,
+          651453,
+          20712
+        ]
+      },
+      {
+        "key": "densepass_343",
+        "source": "3fe59419b5f22a6172a24a388f068272ca7bce0f5e10ef3556580364d984eb97",
+        "sha": "f6ad8c88f483da646327f397a7fd195acfa6751df3954dcb2f62d943c7bd4063",
+        "all_arms_seconds": 0.25281764997635037,
+        "coverage": [
+          56243,
+          659295,
+          103662
+        ]
+      },
+      {
+        "key": "densepass_344",
+        "source": "cc7055dca36d9d3964058f0e5f7781a0e5a6e8c7f285d9f20c9bf8d902d6bcf5",
+        "sha": "cd04af1ef3407195c965ed4234ef30fd042125e006df2b41993703cda5aeb23c",
+        "all_arms_seconds": 0.2554917630041018,
+        "coverage": [
+          127367,
+          622900,
+          68933
+        ]
+      },
+      {
+        "key": "densepass_346",
+        "source": "1bd57b5dd73303b447eb55a2efd43313d50aaddc7d07b4efe114c358afc4fd53",
+        "sha": "4487675f70feaf15e88c52767f428ae67af70897c869c0807ebbda5f9ec72109",
+        "all_arms_seconds": 0.23397774493787438,
+        "coverage": [
+          159048,
+          530138,
+          130014
+        ]
+      },
+      {
+        "key": "densepass_361",
+        "source": "84afc4fb73c11fcfbafebd15a90236b5df5c6e4cd7c48b2104ace0d0001d8fce",
+        "sha": "deca497015d20fa17437c6a18b2ab52002138f74ad731dfe281529d26d498bc4",
+        "all_arms_seconds": 0.26608339603990316,
+        "coverage": [
+          4703,
+          611672,
+          202825
+        ]
+      },
+      {
+        "key": "densepass_363",
+        "source": "cae360ad9853cdbd7f5c2962cb4ee0edf3108f2ec5f7da0d4b1f3a82fffd1527",
+        "sha": "49c7401b73cdd848d8397c21f1f09ef4fefa98af041858115a88d639b202dcb0",
+        "all_arms_seconds": 0.22474721900653094,
+        "coverage": [
+          94199,
+          614931,
+          110070
+        ]
+      },
+      {
+        "key": "densepass_364",
+        "source": "43e0c2199873070a02ff7f9e506eb63b5640a14b897eeef6ddd9f48c6c1845d8",
+        "sha": "5d1e3b65c62524fa8d3e1e6da66cb6a1ae834bc47e0cb4a81cb7903594ceba89",
+        "all_arms_seconds": 0.2535815890878439,
+        "coverage": [
+          106118,
+          610801,
+          102281
+        ]
+      },
+      {
+        "key": "densepass_366",
+        "source": "56557206260ea7d24db0f39caebdf64c9e1653d083713e235179d0f17d78b0d7",
+        "sha": "8dc5cbd7b492549d2c612d53155a1d5a87390d4f4fee8f63a519ed7cf20e63e8",
+        "all_arms_seconds": 0.2616878330009058,
+        "coverage": [
+          145034,
+          602134,
+          72032
+        ]
+      },
+      {
+        "key": "densepass_382",
+        "source": "b171fa74dad8d436a4f062a53e78504c8c51b3f793e2f03d13be95c06f4ed284",
+        "sha": "a77c55717eaf09ad4702d85ed92f134ebc0231a172f0f580bd9351a66f655816",
+        "all_arms_seconds": 0.281369921984151,
+        "coverage": [
+          31657,
+          687964,
+          99579
+        ]
+      },
+      {
+        "key": "densepass_383",
+        "source": "6a47ba7d01e003c23a2d2bd0952576e5c2738bb926794924699eb52bcd7f5df0",
+        "sha": "89dd0e7f85f9998678cd9ef85210adca1dc6c4ad11bc77e009ed5a66684cb4bf",
+        "all_arms_seconds": 0.23621225298848003,
+        "coverage": [
+          121597,
+          558169,
+          139434
+        ]
+      },
+      {
+        "key": "densepass_386",
+        "source": "611ca45a0bab03abcf27fb3cc704138729c2ab551f01acb84de0255edc11175b",
+        "sha": "bfd6517734fefb8fcaefc7a975f75a93b455a05e3d84bdf9b05db1d981ea437b",
+        "all_arms_seconds": 0.2870818810770288,
+        "coverage": [
+          57136,
+          720823,
+          41241
+        ]
+      },
+      {
+        "key": "densepass_38",
+        "source": "17b0b941c939dbda05cfa228b791ef2dbf02a922e678f26ed379808c22b26405",
+        "sha": "982b88b725b4f9406accb4786cefa60fe8e9e924fae8f345b9d722da017ce39c",
+        "all_arms_seconds": 0.2648852779529989,
+        "coverage": [
+          24884,
+          565742,
+          228574
+        ]
+      },
+      {
+        "key": "densepass_390",
+        "source": "873964166a5e3d10e16da5488ec4b26f2d6a81139f46f28d785a9ba4b7f9e40b",
+        "sha": "c626b23b51ad21cdee454449f40ff6e7c38b14013dace425660ba332351c75a3",
+        "all_arms_seconds": 0.29612999700475484,
+        "coverage": [
+          65494,
+          698299,
+          55407
+        ]
+      },
+      {
+        "key": "densepass_402",
+        "source": "1e0d35036f6b486f12200af50f9198dc334e90cb3b546e1056b957b8b5c1c033",
+        "sha": "f88675aac80f1f98409818c2f2ac5eda99ebe410a85c7fe06992452e20550232",
+        "all_arms_seconds": 0.26247059600427747,
+        "coverage": [
+          80931,
+          589150,
+          149119
+        ]
+      },
+      {
+        "key": "densepass_410",
+        "source": "472f28d91538ef495d6d2235ee01cf7a2d4bf67d91b7a7770f7264eac7b34a0a",
+        "sha": "9274090090bac6e0e1d78f03079906bd5978e4dfff50b296449111e12d733f01",
+        "all_arms_seconds": 0.2770748140756041,
+        "coverage": [
+          20944,
+          601291,
+          196965
+        ]
+      },
+      {
+        "key": "densepass_443",
+        "source": "c8eb33f7a36cba8e2294b3f09381f303cf6007bb29392fa7ad5360e60d709402",
+        "sha": "5c065acfb0c5af4b45cb0aee615e903776a05e96cd01dd21b8e9bf4987756cbb",
+        "all_arms_seconds": 0.23979587794747204,
+        "coverage": [
+          51974,
+          742409,
+          24817
+        ]
+      },
+      {
+        "key": "densepass_44",
+        "source": "0ccf64e462a0726aea769081ac7c076c35688215b9462705c6e3634cfb55d187",
+        "sha": "90b2aca390e0c9b8741ed903db785cd19632d38eef3d88a853734f986ab74879",
+        "all_arms_seconds": 0.2285401449771598,
+        "coverage": [
+          163886,
+          652997,
+          2317
+        ]
+      },
+      {
+        "key": "densepass_457",
+        "source": "aa1563d5105a43aeb4444af23c8938a4dbaefca878b1a886aee0bb655c21566d",
+        "sha": "e376f2ca94e278b87ed9db0f42a805d005824df0eb37405d5febb76fea3c6e5c",
+        "all_arms_seconds": 0.26607494300697,
+        "coverage": [
+          51215,
+          729824,
+          38161
+        ]
+      },
+      {
+        "key": "densepass_463",
+        "source": "08bab2e81f9824cd4dc0a07972fa2a8b351aac33bdda243eed09d693a1e8cf5d",
+        "sha": "7e17b7336cba6ba08b791d32ebfd86eff1d1c3d8082c0b5b211d1297189d0f77",
+        "all_arms_seconds": 0.27069087093696,
+        "coverage": [
+          98286,
+          700970,
+          19944
+        ]
+      },
+      {
+        "key": "densepass_468",
+        "source": "71977b87efe81b2de0064e73cc2669f993d58555086001bf19c9f6da817a0041",
+        "sha": "fd47bb5fb9e5ae40b1c5142a0ef40a557a03b19cb8308cb9e3d8c5c5cc15391a",
+        "all_arms_seconds": 0.21186115790624171,
+        "coverage": [
+          96671,
+          718385,
+          4144
+        ]
+      },
+      {
+        "key": "densepass_46",
+        "source": "a32127214fcc1e8b13c516f43a288f587f8f43635076bc49d0f2be84e2fc65a6",
+        "sha": "d2b5c420f9b966713c8112fd6b98def91619b6e78cb4918265c216b829fb1104",
+        "all_arms_seconds": 0.26455749198794365,
+        "coverage": [
+          108131,
+          459999,
+          251070
+        ]
+      },
+      {
+        "key": "densepass_496",
+        "source": "5a3b6e74897f6527a73967fe8ecd87e299e39a670f91f35514d3665a15c087cc",
+        "sha": "10df136dc0217a02dedfd57d36f7c48fd874459e99d1371424d133298b93af1e",
+        "all_arms_seconds": 0.2383868640754372,
+        "coverage": [
+          42283,
+          597418,
+          179499
+        ]
+      },
+      {
+        "key": "densepass_500",
+        "source": "f291fc8776773871fdfb6552428976bfec155dadfb23ede228bea5254268d008",
+        "sha": "720e8cdbf07e3865830a9fdb6b7e8086db4479ed8a64e5a26bde6864df098eb6",
+        "all_arms_seconds": 0.27237805095501244,
+        "coverage": [
+          24246,
+          628540,
+          166414
+        ]
+      },
+      {
+        "key": "densepass_54",
+        "source": "7692d0a7f3437c02fb9fc301a55d6f2a6d40a362882adacea01269aa5c2a9d6e",
+        "sha": "f87727082b2f4e3febe4d14a492eaa42897ae786dd25df9737401e714c2495be",
+        "all_arms_seconds": 0.2584569560131058,
+        "coverage": [
+          130299,
+          640085,
+          48816
+        ]
+      },
+      {
+        "key": "densepass_59",
+        "source": "e979b73948cb34738472866c745e11a91d8f1f467e61fea7d7f6a2d99a132100",
+        "sha": "d153e55c83c6f3ca6ec979e97942f7608533c7e0195af9c94377812271db5b47",
+        "all_arms_seconds": 0.29254425200633705,
+        "coverage": [
+          57340,
+          638623,
+          123237
+        ]
+      },
+      {
+        "key": "densepass_65",
+        "source": "b0f0356c186352970e4b03b7ffa2159b44f33644add1c49740224a3a990e2c4b",
+        "sha": "df8af21fd7ffe3fb4bd5528436908924fc08bf9d330e581747ad678d90110dfb",
+        "all_arms_seconds": 0.26494875899516046,
+        "coverage": [
+          76975,
+          615792,
+          126433
+        ]
+      },
+      {
+        "key": "densepass_66",
+        "source": "55a07e5ae58ac6f79254cc89093ff3f7853ce0bbc921ed284241c492f27ede33",
+        "sha": "d897da5fb8d6751936842af2dcaf090e7c857a92c83c408686d9a169a0398fd5",
+        "all_arms_seconds": 0.2657681460259482,
+        "coverage": [
+          69554,
+          677678,
+          71968
+        ]
+      },
+      {
+        "key": "densepass_67",
+        "source": "7b1ec679bdadaeb7488864ce36f0492ba7e47f2c52315c2d17bcfa6e41e41b2c",
+        "sha": "c92e57fe8bf9bf8266a048fc8e56216ccc6e5b99a06c980b86b51a7f598fe71d",
+        "all_arms_seconds": 0.2675099150510505,
+        "coverage": [
+          70194,
+          731304,
+          17702
+        ]
+      },
+      {
+        "key": "densepass_68",
+        "source": "86292c3cd5fd92c89bff808e6326e0249ad2853822b4b37e4aa120f1016a69d4",
+        "sha": "22af6dd474662dd47c91f32b0cb5e4bc7384e872321af9919ff546bc6fb6da78",
+        "all_arms_seconds": 0.2698133969679475,
+        "coverage": [
+          51242,
+          531916,
+          236042
+        ]
+      },
+      {
+        "key": "densepass_81",
+        "source": "9ab9dbab2b66729128f4fbd84fdda667f579bd8964881a05f619bcd3505a7101",
+        "sha": "a914129820671aa967ed016f7ec56cee6d27ec800fce08eae4619cecabd0aa4b",
+        "all_arms_seconds": 0.26178905996493995,
+        "coverage": [
+          134862,
+          627591,
+          56747
+        ]
+      },
+      {
+        "key": "densepass_92",
+        "source": "fd863871aaaca5d1cd84a90541e0196483e0e350016a7aa774134e72c405f8dd",
+        "sha": "a13985ed26ab3fc933c6047b33260e41d0c8899531d11f489c7581a3f8154c24",
+        "all_arms_seconds": 0.2547075650654733,
+        "coverage": [
+          58105,
+          642260,
+          118835
+        ]
+      },
+      {
+        "key": "densepass_99",
+        "source": "0078182c810508a07af3713bf97404c1e101406ba10e1c8349e1eae1c24eb3eb",
+        "sha": "e8beabba40a1b77b71d05a485b0a41b8a0fba66586c74d452836a261f428d236",
+        "all_arms_seconds": 0.24899012001696974,
+        "coverage": [
+          21870,
+          520112,
+          277218
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "key": "densepass_100",
+        "source": "6923d32580376a0e113dd01a9c9b0f0c41dba8ae33ead769196945608c17424e",
+        "sha": "0276fa7df811469f4847880e39eafb4c1766c14f8600884725b23a96c470f5b4",
+        "all_arms_seconds": 0.23916656302753836,
+        "coverage": [
+          67331,
+          615654,
+          136215
+        ]
+      },
+      {
+        "key": "densepass_101",
+        "source": "0430e8fc7485fd9c6c4bb669a09957029b9634620fdefa0d4a9490331929e467",
+        "sha": "7c1d400b9845c1a40ff8d87528aa5b00521f0c42e35c31a70e5822faa7db7478",
+        "all_arms_seconds": 0.2754857540130615,
+        "coverage": [
+          100860,
+          544046,
+          174294
+        ]
+      },
+      {
+        "key": "densepass_102",
+        "source": "e5382945185c86f7536dbe8d4389f0e3bc0aac026fd8b565b2d6163fa1c47a7a",
+        "sha": "901adaede7d878364b653573d7dcf6d749c93c00070f27232291cffd6ec13111",
+        "all_arms_seconds": 0.2567367210285738,
+        "coverage": [
+          110952,
+          644416,
+          63832
+        ]
+      },
+      {
+        "key": "densepass_103",
+        "source": "6723573357ad412f704d126302b3192e94360a2df741c487728b3a0b20dbd449",
+        "sha": "b47e459d4385574791086e079a2fdbb335fb21983fd64a5163f9930b53c527a1",
+        "all_arms_seconds": 0.2246014819247648,
+        "coverage": [
+          68002,
+          621194,
+          130004
+        ]
+      },
+      {
+        "key": "densepass_104",
+        "source": "5043bdb0f63fb17695d1f80dae4566fa6fb7262f32dd2bea3b73cbfe38810b89",
+        "sha": "2882f377b7f10798302d979c8e58678efd03f8d6ddcb0e54a854d5e15502d4d2",
+        "all_arms_seconds": 0.27156809298321605,
+        "coverage": [
+          221986,
+          382754,
+          214460
+        ]
+      },
+      {
+        "key": "densepass_105",
+        "source": "9f95013a8f3da11b5e6cb64f5b3070faae271107607b57f4e1ede36eb3a8ebf2",
+        "sha": "d767ea91a6ae3ed336aecd5fd90d93c04dd0aa79ae4087ecaacdfd6466d93c67",
+        "all_arms_seconds": 0.29273463401477784,
+        "coverage": [
+          76270,
+          474261,
+          268669
+        ]
+      },
+      {
+        "key": "densepass_106",
+        "source": "ab9612b2966395f7916be17b70c28064fd65f758e598f7aba527063d97ef2ba0",
+        "sha": "6c8c122752b3d224ad3643d868e741f97452eaf34195f9db9d7c48010ff4a593",
+        "all_arms_seconds": 0.2755077360197902,
+        "coverage": [
+          37732,
+          651218,
+          130250
+        ]
+      },
+      {
+        "key": "densepass_107",
+        "source": "751d7713b49df40bfefd860cc66adbee5a75cd1aed1d605f0eb1c35bb621cb4c",
+        "sha": "05b0c7c710d63c674d3308d43324cc7233975141954de5591ec1d32efb8a2cb0",
+        "all_arms_seconds": 0.23745247803162783,
+        "coverage": [
+          118767,
+          560627,
+          139806
+        ]
+      },
+      {
+        "key": "densepass_108",
+        "source": "3fd677039e635ab94b0262b9b889cf6de588cfae5dee8964d2c88c2bb72b0c96",
+        "sha": "daca350e5394e17f22738c8ccf10015cadf85231510eb3d4793fef25041388f2",
+        "all_arms_seconds": 0.22879836102947593,
+        "coverage": [
+          195980,
+          593678,
+          29542
+        ]
+      },
+      {
+        "key": "densepass_109",
+        "source": "65b8edc62ceb28a21528eaf39939601830a7d1d0196d59b3a668c18dbccb1f6a",
+        "sha": "843060a0ea1819a9f5b9d5aeae87a927e6e6a67f95377228d9c0e0fb9baa9880",
+        "all_arms_seconds": 0.26147305907215923,
+        "coverage": [
+          175810,
+          529352,
+          114038
+        ]
+      },
+      {
+        "key": "densepass_10",
+        "source": "8308760b80b4b922b7cfb8ad50ce4d0f2f825d5b3f7b69aac56582a3c5cc4af0",
+        "sha": "fb2a47a8ae48b1ffa5958f1ee75f5e678a839336dbf724484bc9c445eaa03479",
+        "all_arms_seconds": 0.2625569299561903,
+        "coverage": [
+          143788,
+          670323,
+          5089
+        ]
+      },
+      {
+        "key": "densepass_110",
+        "source": "f4446e3b6084fe7cb8bdf9de60063376e0707e15e2b5b8a565ada23d360bae64",
+        "sha": "bd0fbb024829a0a9a3d4f1eb7da59d18b3931b1904b2d69e91bae3dde253f21e",
+        "all_arms_seconds": 0.295666714082472,
+        "coverage": [
+          18238,
+          635686,
+          165276
+        ]
+      },
+      {
+        "key": "densepass_111",
+        "source": "80e41b78a0ef11b51eed6a2d7b82fae89e1e1d657e4832dc7cbc86e7c1185a02",
+        "sha": "a059f5e06529a5395152a5d8f7eeee6b454d2b0575d460bc95a1ce0039832e5b",
+        "all_arms_seconds": 0.2649353638989851,
+        "coverage": [
+          106275,
+          532304,
+          180621
+        ]
+      },
+      {
+        "key": "densepass_112",
+        "source": "bacbcbcfa1925a14651d507f60588608ea7b965cb7317cdc394490f22390c3bf",
+        "sha": "6dc4b7ed8edbcbc1c7a89c1feffcfd085c4017a7b2f3e1f470eab76e8a37df89",
+        "all_arms_seconds": 0.2686757140327245,
+        "coverage": [
+          96284,
+          560495,
+          162421
+        ]
+      },
+      {
+        "key": "densepass_113",
+        "source": "b0dc71e3b9253538253e9bc2b8913299c2a1574691bb6f25e0210f524f7329f3",
+        "sha": "19601ff1d442d8a3f4dfe17a6c5673f84acf5ea7b9a4103176831e0b9462314f",
+        "all_arms_seconds": 0.26811132696457207,
+        "coverage": [
+          243648,
+          406903,
+          168649
+        ]
+      },
+      {
+        "key": "densepass_114",
+        "source": "d24c60712dee7002e20439a0c04b80a121b4b3e65ba5fdd575469120de87c1c1",
+        "sha": "d44b301fffa89c99e6ba45c89f95b290ac5afd913f00d0bd7ec58fd71ebff567",
+        "all_arms_seconds": 0.28432402294129133,
+        "coverage": [
+          377695,
+          320987,
+          120518
+        ]
+      },
+      {
+        "key": "densepass_115",
+        "source": "48e5742ccec91eb6b69e5fd26f923defbeda973a176d1fec4c1a8acdb847182c",
+        "sha": "81e928f291d2059608f423bd33fe2b76bc674863b2019b611cb6736bd693c62b",
+        "all_arms_seconds": 0.24824258196167648,
+        "coverage": [
+          152308,
+          523637,
+          143255
+        ]
+      },
+      {
+        "key": "densepass_116",
+        "source": "5634ed970c38bac4224148df9883ec7cd82899ac5d9a2153bdd5d03627acf0c0",
+        "sha": "9ccfa236d957446e0a83af8c2ccffce487cf30d39c3fe85693b60139c54f9d31",
+        "all_arms_seconds": 0.28469808702357113,
+        "coverage": [
+          142374,
+          522252,
+          154574
+        ]
+      },
+      {
+        "key": "densepass_117",
+        "source": "818af4bd0d01bdd11a5c3bdf0a1ff50a77fa6b47024fe7d7a6f516ff3e1d2b2c",
+        "sha": "46c08ad08ea6685f7113d96b90cb43706692f270eacc6f1b974dc64e6be29796",
+        "all_arms_seconds": 0.3067378900013864,
+        "coverage": [
+          231282,
+          384180,
+          203738
+        ]
+      },
+      {
+        "key": "densepass_118",
+        "source": "0e7ecff1c4f406d5fcad2365503d6bb889ac901f56cdc1a2513c6e345536f122",
+        "sha": "770c7c10b5704e502d44b6b5b41a58afc38d34b4309b4459aa6a1d345acf0ea6",
+        "all_arms_seconds": 0.2217581090517342,
+        "coverage": [
+          162741,
+          595727,
+          60732
+        ]
+      },
+      {
+        "key": "densepass_119",
+        "source": "97feaf7b34e9fae7b6300560746d7323521aa9ee8e340730c19d0554c25f316a",
+        "sha": "5ac5606b78518a40f52769febb4a0ab673d65164f23c2af145a78f2ff8f06a2b",
+        "all_arms_seconds": 0.2593844709917903,
+        "coverage": [
+          136590,
+          459400,
+          223210
+        ]
+      },
+      {
+        "key": "densepass_11",
+        "source": "f4bc5ef8547cc2c2ac169e9c05152c411e625a579468710c5f594c628a288e1f",
+        "sha": "880b41726d4d3d589df5a2088761a3434f67d8b006dbfb457d2a3ec5f2549e4b",
+        "all_arms_seconds": 0.27316693507600576,
+        "coverage": [
+          58926,
+          748346,
+          11928
+        ]
+      },
+      {
+        "key": "densepass_120",
+        "source": "fab9a7ab8fefe865b1986799fdcf7210df1878fe1de0646244ef770ec8dde700",
+        "sha": "4eb83c2ac85d4b0e0d798ef75e19f28c7b534965858fb82c221e519e904fffa7",
+        "all_arms_seconds": 0.25816322199534625,
+        "coverage": [
+          107695,
+          598376,
+          113129
+        ]
+      },
+      {
+        "key": "densepass_121",
+        "source": "62e14af382480e0e638c38187ee1675dc4c8fa9f7403f1730b31dd48e5b52082",
+        "sha": "6e8611a36eed49745aab0417dee96cd4eec160b17bee539b79aa4200da2c2830",
+        "all_arms_seconds": 0.28550147800706327,
+        "coverage": [
+          36060,
+          559322,
+          223818
+        ]
+      },
+      {
+        "key": "densepass_122",
+        "source": "726f99afe0ec63b381af25efb967d499bdffaf51df2df0b2427649ca0f30ceac",
+        "sha": "15d24f0b4d29d023bce9048d2de32420234222785aba0dfd0748e9389576c04b",
+        "all_arms_seconds": 0.2712808579672128,
+        "coverage": [
+          135535,
+          596939,
+          86726
+        ]
+      },
+      {
+        "key": "densepass_123",
+        "source": "296195dcf1c126e619939ed38977fc9fa8110841bb98f69fb44476fb44319885",
+        "sha": "63aed50259b0b624f16dd44dd99b61e27fad022e183dd65387bac5c2c2e1ae8a",
+        "all_arms_seconds": 0.2659861360443756,
+        "coverage": [
+          176228,
+          508662,
+          134310
+        ]
+      },
+      {
+        "key": "densepass_124",
+        "source": "41fbdbef27e684bc1f88188fc040e898937a1fb8ca1716e55d40c322f6fdf664",
+        "sha": "a72d97abec602ec57ab38049af033f3dcefd4cf0486022aa8d3c4ab22b1d1737",
+        "all_arms_seconds": 0.30609620502218604,
+        "coverage": [
+          70160,
+          702855,
+          46185
+        ]
+      },
+      {
+        "key": "densepass_125",
+        "source": "60336784f41b6fe90456f35029bc323d48e966f7c246cbaa54814a7f44505f38",
+        "sha": "b8123fe82c1f4ae61161bf03232788dbe4ce89824fa8e44e89a4339a4a35469f",
+        "all_arms_seconds": 0.2643541279248893,
+        "coverage": [
+          65858,
+          378529,
+          374813
+        ]
+      },
+      {
+        "key": "densepass_126",
+        "source": "ca60ef73f237ffb218d40a978c0b99df0ccdd140c7de25c73134a8519f6afeb1",
+        "sha": "5525f24bf103c84cebb8514ff0060e983343219e274c3fb99f35df638815649b",
+        "all_arms_seconds": 0.266252986039035,
+        "coverage": [
+          93823,
+          519037,
+          206340
+        ]
+      },
+      {
+        "key": "densepass_12",
+        "source": "e7b06f4879dc92c9de6662a6ce2fc3d623048102a2ab43c51ea5f1ec78ad6782",
+        "sha": "f6df126a8472ca31bb56c63ac3bbaaedf4130bc088584ad69b5129187b68500e",
+        "all_arms_seconds": 0.25721351499669254,
+        "coverage": [
+          38724,
+          752458,
+          28018
+        ]
+      },
+      {
+        "key": "densepass_147",
+        "source": "2e68074f5ad6f7e3c668af91e1214c098f8627f7368ea1f9c3a5759e0cd19461",
+        "sha": "417dcd2933e1086213e58a6cc77afc6dd2e666cbb152fb50e6126f12d2bde06c",
+        "all_arms_seconds": 0.27292733802460134,
+        "coverage": [
+          18775,
+          697562,
+          102863
+        ]
+      },
+      {
+        "key": "densepass_155",
+        "source": "a4f906b1b9e3bbac75b34c2ad0419ca556ad1833a3cff51c6c23a3c2f1408959",
+        "sha": "c2d2d638f7340626955a839a7bcb663b3d4463d06ba48260e74ca77874b9d449",
+        "all_arms_seconds": 0.28363366704434156,
+        "coverage": [
+          85535,
+          708660,
+          25005
+        ]
+      },
+      {
+        "key": "densepass_161",
+        "source": "12b7751ca22509966e89a0c34d56ebf37ff0b5e045e0b26be38fc4d4ca9145bd",
+        "sha": "be61c7a2a840aebebacfd249dd3bcf298d912efaaa82d047f10134b9a8359528",
+        "all_arms_seconds": 0.26303716900292784,
+        "coverage": [
+          43025,
+          738790,
+          37385
+        ]
+      },
+      {
+        "key": "densepass_162",
+        "source": "ce57281a9b1c8821fbfcd23661285dc012aad742e309eb621bbf2d117c467878",
+        "sha": "3ff964c56731f1e84a5bb0301c2debbf202ae82d219d691f0a154f7caf59a25b",
+        "all_arms_seconds": 0.2565543530508876,
+        "coverage": [
+          169921,
+          514961,
+          134318
+        ]
+      },
+      {
+        "key": "densepass_163",
+        "source": "ac3986d486c4444439f8951db893821e7f2e2f13c74f8b0b5e3b1efe2b00e228",
+        "sha": "562d1d3ef97a608a6b61be98aeb762983d0c0543a7969ef04784c07893614789",
+        "all_arms_seconds": 0.23602452594786882,
+        "coverage": [
+          106413,
+          675813,
+          36974
+        ]
+      },
+      {
+        "key": "densepass_170",
+        "source": "997f0644ba97c562a3acfcaea42f5664a491879e7650a6e230ec5106d1c516a3",
+        "sha": "1f3a7766e2d5a9bcf324b366122a739e8d7fbdb537f4182e8caeaffb149629c4",
+        "all_arms_seconds": 0.2629443659679964,
+        "coverage": [
+          109409,
+          659443,
+          50348
+        ]
+      },
+      {
+        "key": "densepass_183",
+        "source": "fc01f5f8f5b476e94cd5ab8a17b0bd76fb7df676f765c49bdb3c32ffc25ae1d3",
+        "sha": "d50a605807ff0349341db069129c59a9514182c73d943741f48f53afa73191e8",
+        "all_arms_seconds": 0.24679853091947734,
+        "coverage": [
+          38303,
+          650728,
+          130169
+        ]
+      },
+      {
+        "key": "densepass_188",
+        "source": "1676854e700a58589bc44e31f8fbf20072bb43a44bc7379ddbc0d700331a3f4d",
+        "sha": "9a6252e217700ccabb9db5447adff842101b1cf90c692ba502e23e947c24be43",
+        "all_arms_seconds": 0.2649885370628908,
+        "coverage": [
+          95359,
+          701210,
+          22631
+        ]
+      },
+      {
+        "key": "densepass_196",
+        "source": "d2787f8bce2742702925b6ebec70ac9093dcd8ea9b4726b9fcc655d772d89ffd",
+        "sha": "67c13a084542c37a7c68e945e8bdd91369a811fdb9e35033d6fb253244545524",
+        "all_arms_seconds": 0.2072116299532354,
+        "coverage": [
+          185955,
+          566001,
+          67244
+        ]
+      },
+      {
+        "key": "densepass_197",
+        "source": "4a8103c61f1ac918f4afae12709adb1c648dfa4cfe8bb23614f0d02e1431456f",
+        "sha": "4d1e063a8ffabd0659b8ef3e3945e9d296cafe2f992c1cf718f17d6678608c34",
+        "all_arms_seconds": 0.26459062506910414,
+        "coverage": [
+          95089,
+          656307,
+          67804
+        ]
+      },
+      {
+        "key": "densepass_1",
+        "source": "212cf999a712f3bae179b41b32bcc1ab996091b7809eef3c7f2724c0c1ed967a",
+        "sha": "2e83794a32e633d2358acbd5e010ad5c6013c3d248a28ca464a7345d295d1343",
+        "all_arms_seconds": 0.280092614935711,
+        "coverage": [
+          71340,
+          640879,
+          106981
+        ]
+      },
+      {
+        "key": "densepass_201",
+        "source": "d4af5bf1de9cc3852db033d9b30b73abcebcb6666a7e6f740232d3386c453b47",
+        "sha": "30516eceece3a2f3b4a71d41042769af2b7da7cfeb0380d6a810f8cf8774722a",
+        "all_arms_seconds": 0.26565513596870005,
+        "coverage": [
+          254783,
+          355027,
+          209390
+        ]
+      },
+      {
+        "key": "densepass_202",
+        "source": "35c1ec5fbde4dea29d1a27c7c12c474eb84b2fee5e7aecce09f4219242b17442",
+        "sha": "02a4077d974ba23c8dc9670fa7b5fa97e03799303939a3c6e789c87a9cad0b1c",
+        "all_arms_seconds": 0.27560798497870564,
+        "coverage": [
+          83098,
+          660186,
+          75916
+        ]
+      },
+      {
+        "key": "densepass_204",
+        "source": "a9f72a67647fba6ed38d3e93045e44049cd373139b759d00587bf72122d87eda",
+        "sha": "e0d0ac3d50ec5e5652c68b1f3b186131b1fa26025ee3cfd2eb446effd9b66353",
+        "all_arms_seconds": 0.2846934769768268,
+        "coverage": [
+          23873,
+          506266,
+          289061
+        ]
+      },
+      {
+        "key": "densepass_210",
+        "source": "2aba26a9f4c4d34fe5ca4ecede09befda45a6f7e50041ddc979967f7d72280a3",
+        "sha": "a65277ac521d2cc3fb6bf10a66420ed116cd4f19766033dc119184caab109e18",
+        "all_arms_seconds": 0.2347886849893257,
+        "coverage": [
+          47212,
+          629943,
+          142045
+        ]
+      },
+      {
+        "key": "densepass_21",
+        "source": "122d1801811598edc81210080d16039c2e82a466c56be964c65e149bc9da56b1",
+        "sha": "2dad4ca173e0c57f40beed64a895db5b79ee0964ab071f9b7a12274540b1c862",
+        "all_arms_seconds": 0.23470446397550404,
+        "coverage": [
+          122765,
+          407922,
+          288513
+        ]
+      },
+      {
+        "key": "densepass_225",
+        "source": "30df9291582e8298eee07c7fb4223a528e1072f182483b1970face7c1e3d0246",
+        "sha": "c0a21d07bc6e5a0be99f23982a74b894c1d9ab53fe59a6e94dc70fc245cff5f7",
+        "all_arms_seconds": 0.29700098000466824,
+        "coverage": [
+          242594,
+          502338,
+          74268
+        ]
+      },
+      {
+        "key": "densepass_226",
+        "source": "cf6972d8256f72762e9f37e26dd68d92416f7420001420b28a36d4284497bac9",
+        "sha": "3ed3e832228d7a8219f302abee76f73e78e720df370c75e3e28d21943e6d8a86",
+        "all_arms_seconds": 0.2803560310276225,
+        "coverage": [
+          91353,
+          677045,
+          50802
+        ]
+      },
+      {
+        "key": "densepass_228",
+        "source": "59fa44516253f074c9cc5433899bba3e3a4947d1ce8b41862a0fff69f0966246",
+        "sha": "9c1a084842191bb12e23d6821b142e176ff2c140e9f739aaf871a9cb02e6b24d",
+        "all_arms_seconds": 0.22041698696557432,
+        "coverage": [
+          103725,
+          697926,
+          17549
+        ]
+      },
+      {
+        "key": "densepass_22",
+        "source": "afb1e2aa6d7d232253ae2a5a7bb894197374c611798522d85a9036e5783c039a",
+        "sha": "91315635b8120d0fc3a7fc6dc6cf7d2bb6e4f06ea5cbb2bf052fc5a4b41e0f13",
+        "all_arms_seconds": 0.22617192298639566,
+        "coverage": [
+          250181,
+          483537,
+          85482
+        ]
+      },
+      {
+        "key": "densepass_231",
+        "source": "e04a520714ab0adea7316198cb60bf2e94c796963c513c562808445658949109",
+        "sha": "39c994046c03ce3c6ad4f7afc93b86f046e66de2e229d9e669c913ff538e1be2",
+        "all_arms_seconds": 0.26593766501173377,
+        "coverage": [
+          73460,
+          549842,
+          195898
+        ]
+      },
+      {
+        "key": "densepass_246",
+        "source": "ee6234ecab93ebe6914d8df48ebed13371428bf6532936c21038d5e98765c999",
+        "sha": "b3ad154ae466e8cd8b1ff1dd571dbdca1de0644f588e88b7384e54954e796a59",
+        "all_arms_seconds": 0.26141458901111037,
+        "coverage": [
+          13003,
+          407108,
+          399089
+        ]
+      },
+      {
+        "key": "densepass_247",
+        "source": "beef5a22a28268728607738e6bb679cfbf054559273dd87dbc4b4e4672164529",
+        "sha": "e13dbc75a571555fbab5b0c291fee97a1d45fbf8593bacfe17d975684e709d4a",
+        "all_arms_seconds": 0.27409603202249855,
+        "coverage": [
+          43605,
+          754584,
+          21011
+        ]
+      },
+      {
+        "key": "densepass_24",
+        "source": "395de1ca1c2624d2c6434a455339c45041d9dd5b8c80d11769ab6346222d6c08",
+        "sha": "9fdb485204f3ca3b1bbeae4d10eb395a7860bf88ad82ab89686d03964b15e177",
+        "all_arms_seconds": 0.2514362200163305,
+        "coverage": [
+          25594,
+          765355,
+          28251
+        ]
+      },
+      {
+        "key": "densepass_252",
+        "source": "b89c27599d5821902de9a54ddf8973dececabb61954496ef29f1b5f5d769a260",
+        "sha": "88ea39969354e68ff3c58b8657a4add88005ef893d099cf0794f7c7d2dd0901a",
+        "all_arms_seconds": 0.2292178199859336,
+        "coverage": [
+          155029,
+          617166,
+          47005
+        ]
+      },
+      {
+        "key": "densepass_258",
+        "source": "8dfd415298b7af132ed30113effd1c320e11807805279ce9cb36fb8d587c124e",
+        "sha": "61a0dd521797bd2d70d9db03d619eeee3e023ea9de656a759d9c2c4e21995962",
+        "all_arms_seconds": 0.26725777005776763,
+        "coverage": [
+          38611,
+          377359,
+          403230
+        ]
+      },
+      {
+        "key": "densepass_263",
+        "source": "7cc67ac74e869e7ba9ec24d2d76f1b9e111d573e6f3811047094cb67b3580f29",
+        "sha": "0c0cc86622ec85202e1f3e312d47e50b1ba983b6a035f924a3b42ae01af23f85",
+        "all_arms_seconds": 0.2756399610079825,
+        "coverage": [
+          45446,
+          505436,
+          268318
+        ]
+      },
+      {
+        "key": "densepass_265",
+        "source": "378af1e225053681f9a36b9c0b052657111249e8ced5671a2092a91cd3988dd0",
+        "sha": "9e661bab5a2bace5246803c797e4005e15d866971f1c3c984914fe12f0184ead",
+        "all_arms_seconds": 0.2584928279975429,
+        "coverage": [
+          79438,
+          673073,
+          66689
+        ]
+      },
+      {
+        "key": "densepass_267",
+        "source": "b3c432372c717f58a8a4479a7caabfbf2de49a174de2b6d8693e849bac26fb1a",
+        "sha": "90f935c70a8160ca32c45e934eeb0cf9db3e2c844d95b75233b3349ee0bf6877",
+        "all_arms_seconds": 0.28436219808645546,
+        "coverage": [
+          12739,
+          512909,
+          293552
+        ]
+      },
+      {
+        "key": "densepass_272",
+        "source": "ce537f0c573ecad332f51c7b9a1cc887d000c8f8a132dc252d7cb188d9f153ce",
+        "sha": "0c2065b3f653210ff70dd80b2ed5e2325f58b36634cfe58a69de3eb1566bd7ad",
+        "all_arms_seconds": 0.21456563100218773,
+        "coverage": [
+          171685,
+          643085,
+          4430
+        ]
+      },
+      {
+        "key": "densepass_281",
+        "source": "772760b2b181d9b573271780a1d70117244e19be392315db049d5b42b4997ded",
+        "sha": "2c303287d4498392de79d7fc8570d26af6fd777a07331a6ceaaa34576c8ba983",
+        "all_arms_seconds": 0.24220816895831376,
+        "coverage": [
+          129611,
+          538510,
+          151079
+        ]
+      },
+      {
+        "key": "densepass_286",
+        "source": "92800dc1c4090ac434097b60b7acef3ca55ce5c14eaa7bdb4100b6841355db10",
+        "sha": "e332e65332884e09e60fc858b16317588adc5ff76faa8963565aa05b6ef8bc47",
+        "all_arms_seconds": 0.2702976979780942,
+        "coverage": [
+          107447,
+          598991,
+          112762
+        ]
+      },
+      {
+        "key": "densepass_289",
+        "source": "b2f252c0e655cdd814ce8821fb058cd084208963fa538583d5ee7b7b3fcebc1a",
+        "sha": "f7f4db37d9c2acf0d79087c338297ce2e3084bb1da502d2dd6dbe4bbd0bebeb8",
+        "all_arms_seconds": 0.2678113030269742,
+        "coverage": [
+          121622,
+          671172,
+          26406
+        ]
+      },
+      {
+        "key": "densepass_294",
+        "source": "d9987cfd29790e95af1927244217c1e43506bebac5ac05fa2bd704500a8085a5",
+        "sha": "da9e1fb1bc1e5117bdff125d7857b35f826ca8370f35870035a795162495f269",
+        "all_arms_seconds": 0.21810522908344865,
+        "coverage": [
+          20609,
+          504727,
+          293864
+        ]
+      },
+      {
+        "key": "densepass_305",
+        "source": "f9f821ac97332becb78f699d5315c6d32f28fcca78615fdb24418488c6cfd8a7",
+        "sha": "f618136d961e09f49836557ab9d3c922e1bc8765a4c84d35fdd541fa8ea70f24",
+        "all_arms_seconds": 0.27609749895054847,
+        "coverage": [
+          80369,
+          681232,
+          57599
+        ]
+      },
+      {
+        "key": "densepass_307",
+        "source": "d880ec1497bde57d71438b6e07e15787ba1e5bc664f4b081b2b159fc130ed518",
+        "sha": "471827db359083c8636287aeacd0ce5f20728fc12b26d76ca00bfd8f38c9c605",
+        "all_arms_seconds": 0.21205575007479638,
+        "coverage": [
+          73568,
+          695478,
+          50154
+        ]
+      },
+      {
+        "key": "densepass_309",
+        "source": "2da4a6979e175f06dd119da511dd1114e74e2f86ab2230584a41998be58fc688",
+        "sha": "4f350d73690d8ee1bafc6c12acbef79a41b215c3ce3e4f3b4b55d6d737adf687",
+        "all_arms_seconds": 0.23633654601871967,
+        "coverage": [
+          30455,
+          442423,
+          346322
+        ]
+      },
+      {
+        "key": "densepass_319",
+        "source": "354931a21a2ae3bc4aaf637c1ffebf07ad6b8c260073079c10b415a4046103cf",
+        "sha": "167881a411528681f576a2cfc7f100065b2a76e4a094b8850de7f320e4ceca47",
+        "all_arms_seconds": 0.25451529398560524,
+        "coverage": [
+          30432,
+          477955,
+          310813
+        ]
+      },
+      {
+        "key": "densepass_342",
+        "source": "1ad6d6dfc6edd3c4b8236b40c77e181237fc5ee2a483be0bb30ce65dc5b932ae",
+        "sha": "66fd533e5de5da7f155073a7e8627a70b35a14d5b5d2ab6d98b0f4a5680f747a",
+        "all_arms_seconds": 0.24324358091689646,
+        "coverage": [
+          146380,
+          655172,
+          17648
+        ]
+      },
+      {
+        "key": "densepass_343",
+        "source": "2f6cd12564df0ed8b001fd5c3e673cf7bd1cf044f642413bce8e338a293bac68",
+        "sha": "3c1439ae54b319a65555891b38c7d1d6522cdae464aaabd36dd68fa63bf47df7",
+        "all_arms_seconds": 0.23349706293083727,
+        "coverage": [
+          54031,
+          663220,
+          101949
+        ]
+      },
+      {
+        "key": "densepass_344",
+        "source": "24e4f0c0276d5242563c8daa45bb5911e27184710dc88d9f9e53b8c2d04b20f5",
+        "sha": "71ce852cbcd59850d07d19414df4b3b49c307e2ff081634c0d156d0ca2359624",
+        "all_arms_seconds": 0.24555968097411096,
+        "coverage": [
+          127645,
+          623248,
+          68307
+        ]
+      },
+      {
+        "key": "densepass_346",
+        "source": "189899f137d765bbd17ebb0ea9d9bf2cb1a5182909f0c4f20f9904c186ed15ba",
+        "sha": "54a38016fdaeb44276fb4834c96daef3051beb5b65d4c296cda7d85283949ed6",
+        "all_arms_seconds": 0.21732773806434125,
+        "coverage": [
+          158199,
+          531403,
+          129598
+        ]
+      },
+      {
+        "key": "densepass_361",
+        "source": "fc94fa60547621d20ba2419c9f79f2377210a8796e46c0ccce6d6851934a241d",
+        "sha": "ecc03a09208df374c09466c05d9b9c896da7e6b0a239a916db115712b1c7223f",
+        "all_arms_seconds": 0.24293970107100904,
+        "coverage": [
+          4929,
+          648256,
+          166015
+        ]
+      },
+      {
+        "key": "densepass_363",
+        "source": "260fec93c6ace39d82a2f1b341977c6628d8cca1243c55ffd52b2662c40ed5de",
+        "sha": "15a6739965d92709d960a6c49877796e6a638d18d9ba833f24df55bb78286437",
+        "all_arms_seconds": 0.2156361450906843,
+        "coverage": [
+          93429,
+          624036,
+          101735
+        ]
+      },
+      {
+        "key": "densepass_364",
+        "source": "fda96cfb7754968f7923f6a35f25375fe2019720ad4bb53b1afd323388c87544",
+        "sha": "dcd3a1ebbfd6518cd8e4987d7e50cf3d3dc249ea8da93d372e6fbd79bf975334",
+        "all_arms_seconds": 0.26493609708268195,
+        "coverage": [
+          104232,
+          617543,
+          97425
+        ]
+      },
+      {
+        "key": "densepass_366",
+        "source": "8aede2d08f27f88847ead4d6ae9f13db930740ebe223bd6c5364ad0ec37ae337",
+        "sha": "615a5db0051fcd6085fae27f5b4407ba720993887023a8124408ab9ec320e0ea",
+        "all_arms_seconds": 0.266072464059107,
+        "coverage": [
+          147980,
+          600386,
+          70834
+        ]
+      },
+      {
+        "key": "densepass_382",
+        "source": "df7bd7e8ee40cc7625c4ef2d9a91b27cf090c7d186a9f5bdc921092cd5f2c95d",
+        "sha": "a40855f02e8f97a7ceb270a99f9063ca1694104a07d6c36d68851cd5767ca773",
+        "all_arms_seconds": 0.2799615040421486,
+        "coverage": [
+          31037,
+          688698,
+          99465
+        ]
+      },
+      {
+        "key": "densepass_383",
+        "source": "b8b40649e131aaa21313d8c3fd492c145768364e6d077f4d5fcbfa34b0de43f5",
+        "sha": "7b30bdfed05805e1e4530455ca60afa21ef200fac988dad4cacc6b1839383d4e",
+        "all_arms_seconds": 0.21777328092139214,
+        "coverage": [
+          121053,
+          641775,
+          56372
+        ]
+      },
+      {
+        "key": "densepass_386",
+        "source": "374b93349f6c677b01fad293f899588c3c2c32f397052292c24f05aa1f440a4e",
+        "sha": "0fcbf88a959f453e6d64ab2fcec0eac1e137067e744134d92b13cbcfd73feb21",
+        "all_arms_seconds": 0.2780624079750851,
+        "coverage": [
+          57684,
+          717215,
+          44301
+        ]
+      },
+      {
+        "key": "densepass_38",
+        "source": "d6e585c0413a8ae657059f4e65e4846cc571b49b2e8f6710579a16f79c3d347d",
+        "sha": "d401df063e08f3698c18d59206af6b4cbd25b09a4a57466f810080ba1ac9b7c0",
+        "all_arms_seconds": 0.2658973049838096,
+        "coverage": [
+          18730,
+          575690,
+          224780
+        ]
+      },
+      {
+        "key": "densepass_390",
+        "source": "e4002bf7a3509c693edcd41a2028f108a9672c6da5afaf3adfbcfc3ccd19049f",
+        "sha": "d5121faf7efec553d31d0fd3f410aedcf9bdbe4987911bc469c5ef34ce69dbf1",
+        "all_arms_seconds": 0.2810854340204969,
+        "coverage": [
+          65588,
+          700300,
+          53312
+        ]
+      },
+      {
+        "key": "densepass_402",
+        "source": "f5c8df588461509f274bfdc03a68984c98bb0f5a582ab36ab697e4e02e6c89bb",
+        "sha": "c1e881bebdda35af6149ab999a70946a27761d51471c81b9cc8f00d6cfffc33b",
+        "all_arms_seconds": 0.2613409280311316,
+        "coverage": [
+          80261,
+          590744,
+          148195
+        ]
+      },
+      {
+        "key": "densepass_410",
+        "source": "3e26284a7f22a9a3db57c36991141b40ed2a7b1af2211a6480558e6a86f847c6",
+        "sha": "d341315649b434a65c5c28ab5b4c4cb7d301ad9071219a763de62bd675cdb36d",
+        "all_arms_seconds": 0.27119115798268467,
+        "coverage": [
+          21018,
+          622076,
+          176106
+        ]
+      },
+      {
+        "key": "densepass_443",
+        "source": "8b814072938706c558bfc786754a59f8d4f436caae4aa42cc7bc455b1524e10e",
+        "sha": "c4181ce3c6ff32bf38664dfb3d3a1c9fca0707257f9dbf2dfbfd0f935346748c",
+        "all_arms_seconds": 0.23732198996003717,
+        "coverage": [
+          53892,
+          742305,
+          23003
+        ]
+      },
+      {
+        "key": "densepass_44",
+        "source": "63e2c6886269b8f4b3eb6395c8d9b516bb0080077c950afe30ebc3a4fac968d0",
+        "sha": "1bfe2fe92ddf159cefd9dea7f4b97c4710321c1829d0b180db5acd30775b5f23",
+        "all_arms_seconds": 0.2260496070375666,
+        "coverage": [
+          157956,
+          657595,
+          3649
+        ]
+      },
+      {
+        "key": "densepass_457",
+        "source": "873ad486c70bd327e0d483106e978588900d718e24c08ed56e2469a6ff7b4cc5",
+        "sha": "07916514f15f2f46570864ff42f0e35bd4acaf671d742142187da70c3ace22d3",
+        "all_arms_seconds": 0.26127285801339895,
+        "coverage": [
+          53496,
+          726821,
+          38883
+        ]
+      },
+      {
+        "key": "densepass_463",
+        "source": "99fa4c6486d8b0f95807b2248dcb56f00e56046eeb5cdbfbf9bd527ffb654842",
+        "sha": "9cd52b2be65b877fdc6e48acef32b95c25af9f709d5ed4a47bee1e0a39d8d0c1",
+        "all_arms_seconds": 0.2648500989889726,
+        "coverage": [
+          95689,
+          714715,
+          8796
+        ]
+      },
+      {
+        "key": "densepass_468",
+        "source": "d118e0266e5828974ae312358e31efe020c3dbcafdb53082fcdc0bb308839ece",
+        "sha": "a5cdffe206f163f42e358913dc57be71bbcaa59f1e0635e8094c7a1ddd2a3e98",
+        "all_arms_seconds": 0.20360827399417758,
+        "coverage": [
+          95691,
+          721660,
+          1849
+        ]
+      },
+      {
+        "key": "densepass_46",
+        "source": "704516c69c2b1829601a7eca6514635373e8c8de2fa9db35afd77b5ab943581a",
+        "sha": "8ec596fe30339b7f0125888ccc39a62e54a2425799d37f7bea5e386570d8ab17",
+        "all_arms_seconds": 0.24694850004743785,
+        "coverage": [
+          108081,
+          494911,
+          216208
+        ]
+      },
+      {
+        "key": "densepass_496",
+        "source": "eba5ff1091354fe4b46aaa748030a595c28b36214d29036beaebac011bdda1af",
+        "sha": "19816115d501ba5c48029465c1274ef54968ee74a583330532e89a01cd27d56a",
+        "all_arms_seconds": 0.22924940602388233,
+        "coverage": [
+          45580,
+          600051,
+          173569
+        ]
+      },
+      {
+        "key": "densepass_500",
+        "source": "6998b3d9d270b572f0c23463f6315b92757aa43b28db5a3b7c8ed197ea8a64df",
+        "sha": "33e9ed0180190cfc922660fa6c5bb252fd5cf21a1a5524111a5767ba2806c31b",
+        "all_arms_seconds": 0.2622331470483914,
+        "coverage": [
+          23879,
+          701372,
+          93949
+        ]
+      },
+      {
+        "key": "densepass_54",
+        "source": "6c994bc5187727c4d06c484b4a9c3630e6df6e34d06dabd8d1964e3e20dde60b",
+        "sha": "14502dcea58a6b20850861a1cb3657d7311b3da46f94206960a6545c964e2623",
+        "all_arms_seconds": 0.25473801500629634,
+        "coverage": [
+          131557,
+          643076,
+          44567
+        ]
+      },
+      {
+        "key": "densepass_59",
+        "source": "6d4792786760575770449dc5a0eeccfe3efb226f8c9e08e29a8dce8ccfe02014",
+        "sha": "324cc202b5215d9735dfba39392984468f823078e77d944aecc1a2270d27a6ab",
+        "all_arms_seconds": 0.27612616890110075,
+        "coverage": [
+          56679,
+          642947,
+          119574
+        ]
+      },
+      {
+        "key": "densepass_65",
+        "source": "621c07e25d8d81adeeefdddd03de65dc48f5b364cf899a1f2ec203fe10713154",
+        "sha": "78ab98bcf414354bed394245531c7f20ac6859af13025b6d616240bd15e926c0",
+        "all_arms_seconds": 0.27205382101237774,
+        "coverage": [
+          75761,
+          619818,
+          123621
+        ]
+      },
+      {
+        "key": "densepass_66",
+        "source": "b7e1056971bd2e59d9515663f592c71cb2e4c36a66b6d115becc1d4bfa55fa3c",
+        "sha": "776eefd822b81198f337e0918a98d2107fb041ae7cf41c0a5a26963416cb7f82",
+        "all_arms_seconds": 0.25766671798191965,
+        "coverage": [
+          68905,
+          679531,
+          70764
+        ]
+      },
+      {
+        "key": "densepass_67",
+        "source": "daa515a0e36e557602f6a13396360b1a987f7931784bda507547dee65b463af5",
+        "sha": "1b04ce32cbf5a90dd744470a792eeef561985ba4f9dc61db20cdb0cfbf746c60",
+        "all_arms_seconds": 0.26464816101361066,
+        "coverage": [
+          69224,
+          733371,
+          16605
+        ]
+      },
+      {
+        "key": "densepass_68",
+        "source": "c23bda77ed3bdebe01860a74e3584682a032aa69ea3de4b58f225462a163e575",
+        "sha": "2dd7fe4196198e199502eb6c2618d72d40810e53f3458f519d44a1eb6c55e1a3",
+        "all_arms_seconds": 0.2613232049625367,
+        "coverage": [
+          50631,
+          540478,
+          228091
+        ]
+      },
+      {
+        "key": "densepass_81",
+        "source": "beaefcd00fc270f04df420249260107d01da5250a60905e04ca057d826a6b450",
+        "sha": "144c9265fc5e0d22ae8b9a7a0a5f6b4a84691989c5e7b0b32fcb232d7ed3dfd4",
+        "all_arms_seconds": 0.2589909969829023,
+        "coverage": [
+          134444,
+          653395,
+          31361
+        ]
+      },
+      {
+        "key": "densepass_92",
+        "source": "00557fdb20c3e9c81fc71c01eef4b9f598d2d8b3f931d5669efe6110fb87094d",
+        "sha": "75198a3ad757628c18590bd1bbfab7863e77bccdd13480ac2d027e6efe533801",
+        "all_arms_seconds": 0.25205335102509707,
+        "coverage": [
+          57803,
+          645314,
+          116083
+        ]
+      },
+      {
+        "key": "densepass_99",
+        "source": "57d998ed7c0951d5516e406383944affc873ef767667664fbd846b320210a695",
+        "sha": "5f025eeb1217e31dd7312757b3c1eb08b4e7dceac664a3e0fcdb4e847a88e616",
+        "all_arms_seconds": 0.24849168199580163,
+        "coverage": [
+          21751,
+          576729,
+          220720
+        ]
+      }
+    ]
+  }
+}

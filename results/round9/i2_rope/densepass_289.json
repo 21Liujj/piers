@@ -1,0 +1,159 @@
+{
+  "memory": "i2",
+  "I3_budget": 0,
+  "forward_calls": 18,
+  "I3_strategy": "adaptive",
+  "I3_selected_windows": [],
+  "memory_audit": {
+    "calls": 16,
+    "fallbacks": 0,
+    "max_tokens": 1024,
+    "configuration": {
+      "mode": "class_aware",
+      "score": "uncertainty",
+      "keep_ratio": 0.03125,
+      "budget": 1024,
+      "rare_reserve_ratio": 0.15
+    }
+  },
+  "I3_fusion": {
+    "B": 0,
+    "identity": true
+  },
+  "checkpoint_sha256": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+  "weights_updated": false,
+  "ground_truth_reads": 0,
+  "elapsed_s": 7.578815357061103,
+  "key": "densepass_289",
+  "rgb": "2d2dbd68fc5c08f1ea7378fad9f8c0da84472e6860762a6bef7890242a016782",
+  "trace": {
+    "tokens": [
+      128,
+      256,
+      384,
+      512,
+      640,
+      768,
+      896,
+      1024,
+      128,
+      256,
+      384,
+      512,
+      640,
+      768,
+      896,
+      1024
+    ],
+    "duplicate_cells": 2063,
+    "layers": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "dense_checks": 0,
+    "reads": 72,
+    "forwards": 18,
+    "gathered_features_positions_verified": true,
+    "implementation": {
+      "transformer": "cda19052331e775190ce8b1159efcb828a4632d931a6d8bd4d47109f121782f1",
+      "rotary": "25f5ae532d74b85749e05df6e95cbb970c251cdaea02d024f362f8cc857c8b87",
+      "cross_class": "sam2.modeling.sam.transformer.RoPEAttention",
+      "rotation": "sam2.modeling.position_encoding.apply_rotary_enc"
+    }
+  },
+  "prediction": "706400613c65d57184a2951e1b2d5a99a3cca08788775d7eb2b485d8c5b4921f"
+}

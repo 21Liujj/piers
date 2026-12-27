@@ -1,0 +1,808 @@
+{
+  "rows": [
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point1/000005.jpg",
+      "pixels": "6bcf7ed425adeac95e154f61ab79b83d39bcaea73c97d8347e62db93f77fcdf9",
+      "route": "MAP_6_point1",
+      "weather": "sun",
+      "image_id": "image01785",
+      "source_sha256": "f1e821c5010cc8fb5eaed2415d89262ad8e3d36d6bef3e240ab9576f0b98b6a9",
+      "input_sha256": "49b9f0eaa279a0415e051957f33b447d8a8c7eeaabd2536c4fd7c95d60d400cf",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point101/000006.jpg",
+      "pixels": "f16b99eb393a660daff84aa3a09d558d1dd26e563d2b6969a6c829d9b0f5c913",
+      "route": "MAP_6_point101",
+      "weather": "cloud",
+      "image_id": "image00516",
+      "source_sha256": "acc9d6061e30346a825925fb594d8294412925c3b716ad33c06abb27031a8b20",
+      "input_sha256": "6da9ceb75296160daf00ee6b7b55484bc8d1ef809db8f6d224ca97580135999f",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point108/000006.jpg",
+      "pixels": "2127f77f1be44510389fceb8056cfc9f5721fcd7b9e28887cf8426401cb7ad0d",
+      "route": "MAP_6_point108",
+      "weather": "cloud",
+      "image_id": "image00526",
+      "source_sha256": "fea5ebe41aa8f8a183afcf49a37e0471749b51ad48c7c0f03b2f8a83110fdff6",
+      "input_sha256": "fad534f9e37130dae03e99912ff8a447987ba83a0b5c296710ada86a0f69f419",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point112/000002.jpg",
+      "pixels": "7e4cdec1e02d39d25639d3f5b93495a8e8eed24d9285ceca14acb5cc8c909b15",
+      "route": "MAP_6_point112",
+      "weather": "rain",
+      "image_id": "image01362",
+      "source_sha256": "7602aeef8a07f6d0c4e26cb3757eb6f29c69fc91c25af831d42d87ec7b2bcf05",
+      "input_sha256": "d1b7c87da75636b5fa72da6da199fe7405746f22c2f21a9482af1d838447b47a",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point115/000001.jpg",
+      "pixels": "3981c1fc6ac15044729fecfd25c99d651eb3150d3c843a95ee3dd110948db688",
+      "route": "MAP_6_point115",
+      "weather": "cloud",
+      "image_id": "image00531",
+      "source_sha256": "9b892a55f4b7709ae63db378494cf14c9b97b1942853ad0c4792d70d93dc6259",
+      "input_sha256": "746669a66d137fb52aa1985e05dca2e8402d697b3dc42318a3524e2edb62ecd4",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point120/000005.jpg",
+      "pixels": "70dfa443943c0928c66cdee751fa004828c70b2903cf480678a5d2081a453287",
+      "route": "MAP_6_point120",
+      "weather": "sun",
+      "image_id": "image01825",
+      "source_sha256": "587f5295e61042641c7582f03860dfc1dbd364d40f7bde74e64427e86ceb8672",
+      "input_sha256": "66b40afb26e3d95bcdf600f14c56670755f3c6f73d71db7d327bb3a4661cf952",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point122/000007.jpg",
+      "pixels": "6d824b7439d1722db03e46aa45b5fe149a38f50c943a655fac059eacc5020c12",
+      "route": "MAP_6_point122",
+      "weather": "cloud",
+      "image_id": "image00547",
+      "source_sha256": "1414538716643ffaf0f238f22a78cea811aed86a2ecdf033913e6d64184d95dc",
+      "input_sha256": "ae4b65b890a823493df984cbbe3b688d21546d3674bd1e5097be785ed6db236f",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point125/000001.jpg",
+      "pixels": "7a688f3b4cfd7c8a58b5c0b65a060232ef0b5f57f25571896ea1330849d4f242",
+      "route": "MAP_6_point125",
+      "weather": "fog",
+      "image_id": "image00951",
+      "source_sha256": "0b50c0c1364d243f74ae6fb535e38d7d8908b5c948b056418cc0b2aa6e64c581",
+      "input_sha256": "63b92014cb118afbc7affa605fb1c0ecd543a2dca6607e4072c1286361e39587",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point13/000009.jpg",
+      "pixels": "02e6a0df36d61f9a402f524b16ff6408693c047383f1486edc720fc2a8aef193",
+      "route": "MAP_6_point13",
+      "weather": "fog",
+      "image_id": "image00969",
+      "source_sha256": "0642389a7132e04be53ae8fcd9112e537fdd75af881d4891a3668cc575887818",
+      "input_sha256": "6d0294860f4c1e4ac0c7c56fe526d1a8d285d7147f908059c1418de5cdb41ab6",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point133/000000.jpg",
+      "pixels": "a3674448f8956ab5a3ac7fe9b5d6cc0b0fd4e20ed3907b4356d99236a1a24e18",
+      "route": "MAP_6_point133",
+      "weather": "rain",
+      "image_id": "image01380",
+      "source_sha256": "e94d974f9c82085a81aa1644b3e72768724a26db6be2f5f03c32c7848356581b",
+      "input_sha256": "7a67dcf068cdef7c31591775536b9a291bbac209e720a2db325c0cd1e8cb1fd8",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point139/000005.jpg",
+      "pixels": "5a9d9b899cfd721e62194382b252047ee0fc6564a89cb6fa99d8d1f7234d1441",
+      "route": "MAP_6_point139",
+      "weather": "fog",
+      "image_id": "image00985",
+      "source_sha256": "37f44b5927d0103423c9b9293d2b80b57b2dd798f2fe88c43febb2705e1c0021",
+      "input_sha256": "f0c28825193bd454e910aa683e1291d8b1c7a52d16c7bcdd6fe3563c6d1e53c9",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point14/000001.jpg",
+      "pixels": "574a50536aed2e2ed27d85a3ff7851a7d70e46c00656b9734ab856d6a023eb1b",
+      "route": "MAP_6_point14",
+      "weather": "rain",
+      "image_id": "image01391",
+      "source_sha256": "bd1ebfcd36dd2d667bb3d956d6fe67fedf5fd1ff9b1c51032cd1c63dfd5b0526",
+      "input_sha256": "9bf8b4134d5fb4ecabc2f9579c9b69716d56ba6b948f7f0b7ccfdc0bf33d1c48",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point141/000000.jpg",
+      "pixels": "9c90cb728134de7ee4b1cfab6ddc51f45a08330112f5e2dd71c90b25f8406212",
+      "route": "MAP_6_point141",
+      "weather": "sun",
+      "image_id": "image01840",
+      "source_sha256": "4500b9b26bce23392bbdd419c52bcfe37ab804a62a1d2f0d7bbadc6c5643be4a",
+      "input_sha256": "ff79bc54a966202b8669dbcf4ad6b242e4ed3a8be7475c71e14e0d75fda63809",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point143/000002.jpg",
+      "pixels": "2c837bed05f48e7d314f227a07f96327293fd40cdeaeb914f0de72eccb794697",
+      "route": "MAP_6_point143",
+      "weather": "cloud",
+      "image_id": "image00572",
+      "source_sha256": "086fda6ea33290c01df41e2b77c33c86c9078410db325113aafb185eca43dc3a",
+      "input_sha256": "e95b6edf369cac4913bf826227777cf6502c700d8e592c862bd1ff37e301dd5b",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point147/000000.jpg",
+      "pixels": "77da840f7af18c63c8a99f5173fcb694b5352c65dd9e94bd1e7d694dda95b9d2",
+      "route": "MAP_6_point147",
+      "weather": "rain",
+      "image_id": "image01410",
+      "source_sha256": "992056e3bb13a4d5c162c047258fa928a4fdf33fa6493fb03df6f1d1187cc9f8",
+      "input_sha256": "5a2effb45c66b7ac27543e2fc0da877d3c7ec04acfddbc76d5a69120ea870675",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point150/000008.jpg",
+      "pixels": "5aa683b8007c8e88d3d1db297c7b3d24253e0bdf90ad98b0071cd90597742dd9",
+      "route": "MAP_6_point150",
+      "weather": "cloud",
+      "image_id": "image00588",
+      "source_sha256": "8016ed12d28f0b5c287192e733c648fdef27909b04dc344849910a93378b42dc",
+      "input_sha256": "aee1456817adef0a64c0cda13959e87313147928edb5acfb45fb6de7a24ac5e3",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point155/000005.jpg",
+      "pixels": "6ddd3537fcf004f555af09a48b9613e0376b85a3a49499a7ce5fb026ec658a45",
+      "route": "MAP_6_point155",
+      "weather": "sun",
+      "image_id": "image01855",
+      "source_sha256": "2b68575819d6631c2a30e729a0bf99456c44a2c00fbd23841d2b624093f12ee7",
+      "input_sha256": "512259e8305062c6717b3e4ac04d54f679d9e5b77a62e38a8a6092562d3472ec",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point161/000004.jpg",
+      "pixels": "a96815575068ba024ea8cffd2e55e37e212b35b7a29f9a7718dbecdcef01bbfb",
+      "route": "MAP_6_point161",
+      "weather": "rain",
+      "image_id": "image01434",
+      "source_sha256": "78bde836b628d14069fe5c0cd7dda74fd037769b5744fbce79e33f52181ab0db",
+      "input_sha256": "ba62516b8589ac305505bf277df50a8342cc6fdfc02d78791dca9878ea70c40b",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point164/000009.jpg",
+      "pixels": "a103656b254c28b888c54dbedfe40a813d559db5deabc6bafe0a917133db0401",
+      "route": "MAP_6_point164",
+      "weather": "cloud",
+      "image_id": "image00609",
+      "source_sha256": "be403bc248640a362bc92dc3342bb8d538609ac83b4beb197029616e9ebbbd89",
+      "input_sha256": "0d20dc686907a683001fb1299d6b8c9b7e736d81183b690ea5fa3b005d51965c",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point167/000001.jpg",
+      "pixels": "2414d0896ef502450f8cd7178d65a30244fb1d75ad3c2f639b327f052c9b1351",
+      "route": "MAP_6_point167",
+      "weather": "fog",
+      "image_id": "image01021",
+      "source_sha256": "b6947020d63c41a3a480068f38f364643c927c650842a528d8c9ab987ea8c684",
+      "input_sha256": "c7ef7e45e4fcdb07a40e3cdf92f5d2a3b1fe92491dc7472f151d6d6a2ec2b22f",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point168/000007.jpg",
+      "pixels": "bb5cf4aacc168e3a13605af1a13a0a81d816ce91a58b4db0fed0f69c2a89ae63",
+      "route": "MAP_6_point168",
+      "weather": "rain",
+      "image_id": "image01447",
+      "source_sha256": "d29106f40bbe7061287c54b96a9e75606a28fb9490d53024ed443861ea4bf15b",
+      "input_sha256": "8dd30c6ea03b364b65ed554a69644ed4aefbaa43fe76f2c36d994ad7fd885e86",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point17/000005.jpg",
+      "pixels": "0bb09bd3f2066ffbe1b4739289ca921551c4a6509c3477d461c9f2cc0a86f484",
+      "route": "MAP_6_point17",
+      "weather": "cloud",
+      "image_id": "image00615",
+      "source_sha256": "f2097fd440f6cf6f38d0d9739f997b521c817b73a8aaf0899e720b53df65b703",
+      "input_sha256": "2992b14707a5f2b6d0a3c4e74132ebe632efcb585be0bc613c846f65141a4dd2",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point171/000000.jpg",
+      "pixels": "03923a131203a4a252816e23a16a8059d0d35ddebe059747367b8eba1e90a3c1",
+      "route": "MAP_6_point171",
+      "weather": "cloud",
+      "image_id": "image00620",
+      "source_sha256": "6d35a3c67fc213a54e12b0982943b5dca47b4f0335e0daddba78ecd2fdee0929",
+      "input_sha256": "53aad9b835e2790ae756f46c5a90ab04a0455554c88ebab49487cc75b9d1bb07",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point175/000008.jpg",
+      "pixels": "2a8aa20847d7b352ab9df9a5b06e1302ceb0bcc9678880cd7cf72912436eebdd",
+      "route": "MAP_6_point175",
+      "weather": "rain",
+      "image_id": "image01458",
+      "source_sha256": "ff34982b5e49839c4d46899c785579dd7afd62fb65abb3cef987c092c64bc1a9",
+      "input_sha256": "2d15bb7628af96d6ef77baa79f610fb34cbd61a68780dbb9ac0ebf849e4ceae4",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point183/000000.jpg",
+      "pixels": "e6404e9501f60dd87c8912bc530b640b30e0ddaf7f58de3fd9a74aba3fd385ae",
+      "route": "MAP_6_point183",
+      "weather": "sun",
+      "image_id": "image01880",
+      "source_sha256": "667aedc94afcc9fccd53d1ba7db2ed238debe52f8ef37e631323cdd461eea2ad",
+      "input_sha256": "2dc6b5cfe5b85525ad1eb018341fb67a0b1e56fdb850b9cd178e209fdf255b3b",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point189/000009.jpg",
+      "pixels": "d6164d0f5d039e37a82aab4f5f81454a76e7032b3508a1cf25eacd0428031eb3",
+      "route": "MAP_6_point189",
+      "weather": "rain",
+      "image_id": "image01469",
+      "source_sha256": "8a7b0514fddc3844443c8ff1a193009879dddf342004b0fbb678a40cfc0e25ba",
+      "input_sha256": "cc7368921eec6b38edd3776645b27e58f09df33bfb5f34e14eba6b4cb4f5f1a7",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point190/000001.jpg",
+      "pixels": "6d21e94c0bbf65900d8919d2daea40df0566857e78c951bf3501137ba33febe1",
+      "route": "MAP_6_point190",
+      "weather": "sun",
+      "image_id": "image01891",
+      "source_sha256": "c854655f425be802bf2f05e61b563b4bf9ff52c1329268731150592dca4a7e18",
+      "input_sha256": "1e2d82552596351eeb2aa684cade138cea615a766679a98ac29e814db819e69c",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point20/000001.jpg",
+      "pixels": "49f738eadb78ab72dd49235be861dd314749bb409c243d1bf8eec409ed8f6f53",
+      "route": "MAP_6_point20",
+      "weather": "fog",
+      "image_id": "image01051",
+      "source_sha256": "682529b8763d6d9d3ee86267807dc67e579a24da8b9ef78846bce1f7cc3e37da",
+      "input_sha256": "33d31ad1f0465560b74ac5da98592377ee325127a1b9fc8bb6b977d2de57d09c",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point202/000009.jpg",
+      "pixels": "2c09fca435b0f416268d58713aafc357bb216acca29ce7df6c9a70bff5938bd6",
+      "route": "MAP_6_point202",
+      "weather": "rain",
+      "image_id": "image01479",
+      "source_sha256": "9fb3bcfc0ac56325e21e7b7d217cf6768e8c14b90d8ae4a310bf3733f4d517a9",
+      "input_sha256": "89f9f4a713a9e300a97e58bdbc79516dd1683037fa6481a70b83739d5a755403",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point206/000005.jpg",
+      "pixels": "b5dae12b7cf2e0a967842c9576cdc83813e02e1a184f5a2962166cc6c11e0deb",
+      "route": "MAP_6_point206",
+      "weather": "sun",
+      "image_id": "image01915",
+      "source_sha256": "1f23abfb7b89a54a1a6ab078e6a3aea35d25504a484c460380619e6ab401d8e3",
+      "input_sha256": "8f551306c4692eec9a6994843d71df2c00dc920d898f2abccc49b1296ca30cbf",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point21/000004.jpg",
+      "pixels": "0df23454a7bd65470ced91939e81f2b40386f4703e75c9e1e9cfbc28f3e4b525",
+      "route": "MAP_6_point21",
+      "weather": "sun",
+      "image_id": "image01924",
+      "source_sha256": "0fcc8722e75eed1794beb2d24cab2d4d6900b282cec1a1f1582c26567b0f4f96",
+      "input_sha256": "220a1c4dd40e799ec79f6b5834ca83f6125506460230fb1ddeb39b24e4241793",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point212/000004.jpg",
+      "pixels": "3b6b49248a725e9f7ff25022cff7cd0c6c0a45e3d95e76cdb7a2ad5a5e7664f4",
+      "route": "MAP_6_point212",
+      "weather": "rain",
+      "image_id": "image01494",
+      "source_sha256": "faba94e977e3bf6b6702df51e411c1ca07579dd179f3035d12b1657ca5b815d8",
+      "input_sha256": "19cc74e42520f139b324aa05074ad6a58f43d7600c7835c3b78a22cf89ec702c",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point222/000009.jpg",
+      "pixels": "d4d3d6bf52a8d2700b23e220c22a51b2566eb0603109deae18a92e8f75dcc729",
+      "route": "MAP_6_point222",
+      "weather": "rain",
+      "image_id": "image01509",
+      "source_sha256": "c68a3abad182233e92239603fa9fa190957d34ab1987e2e2ecb9fa2fc70a6e09",
+      "input_sha256": "005c790aa1aa6a32f4d7f1f46fc688e48be71f064c14631aabc7cb9af75db4f4",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point223/000006.jpg",
+      "pixels": "9772afea926abe997f56a0f39fc64b10529fcbfc6975c22693ae84ca453251fe",
+      "route": "MAP_6_point223",
+      "weather": "fog",
+      "image_id": "image01086",
+      "source_sha256": "6d58cb2f0c4388301b8a052c63491e064b49a1aee051dc9f5245a1a9723d70ad",
+      "input_sha256": "b1d84604b4398b3a19e82e4cd766f2e7fc5e0850ae42cb6d21822fbf2b4464a3",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point224/000007.jpg",
+      "pixels": "22fd80f0cd31206d5e2987f8b777bd3538a48c56d7e62bcaff069c5c97c16171",
+      "route": "MAP_6_point224",
+      "weather": "cloud",
+      "image_id": "image00657",
+      "source_sha256": "66dbaf49b473a38ec3af2753e2d2fe4b5a74ea1e65d30fb9b434707adfedd783",
+      "input_sha256": "81dbbd0380432936737c5a925655a53617f01857ac7904e41186f37fc264244a",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point226/000004.jpg",
+      "pixels": "9a6620d63fd4b676abdb81f0f41913afca5a8122ea16328dd2d254564751fd9b",
+      "route": "MAP_6_point226",
+      "weather": "sun",
+      "image_id": "image01944",
+      "source_sha256": "a74fdb09ee3bae06e6424c7b2e6bac168d2b25ff41d1037645cddc81edc50379",
+      "input_sha256": "609782d3906e386c3253c89ef661403b015e4d852face2429782610c28db8a20",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point233/000005.jpg",
+      "pixels": "e48d0c564d5d14151a4dcd38aab647bbc0129b23d4e3d74ad41af56a8abbdba3",
+      "route": "MAP_6_point233",
+      "weather": "fog",
+      "image_id": "image01095",
+      "source_sha256": "e501b2da2eaa423ffd973da09cad6e1c0408ddb7b916fc155ffa48e719b3fa24",
+      "input_sha256": "42b3b1c91f8ee941b17c8503a57ad171c53e06076d1a7e6d1652703da1432f5c",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point236/000006.jpg",
+      "pixels": "7b41e5a4b13acbcf23121e1917d2549ebb82535e51438fa6791cd3d082475c3b",
+      "route": "MAP_6_point236",
+      "weather": "sun",
+      "image_id": "image01956",
+      "source_sha256": "b48b4d7bf084af0b794df3a833613d6027bcf0694537d62f61207ffebe11427d",
+      "input_sha256": "42a0963dac80e560ec99f13d470844c95f112e5e481ebfd1c45908c3c334a5f0",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point253/000002.jpg",
+      "pixels": "0250d199c6321192b908d610c7fe29da9088e323078469220b2c09db170b7807",
+      "route": "MAP_6_point253",
+      "weather": "fog",
+      "image_id": "image01102",
+      "source_sha256": "b398790311c496e00fd11c9d822176d070d4bd81c3143c82f8ca2482e153a71b",
+      "input_sha256": "d14afa53af1c4a0b681e303582ae855417f2c73ed1616a644a1f28ca86c16058",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point28/000001.jpg",
+      "pixels": "63558d4e1dc8023b3b201f8cf8265a712e65a9ef08c3dab08612b55a77018ce0",
+      "route": "MAP_6_point28",
+      "weather": "rain",
+      "image_id": "image01531",
+      "source_sha256": "9ecdef607305b1d004a24b82f2bca7046a5d493e284db302b09ad0af239b056d",
+      "input_sha256": "caaa77701439a474190656c54ffc1d9cc4fedbc36c21fcaf54d07b71355d52f5",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point31/000002.jpg",
+      "pixels": "85666443b935ae11c0d695c8ad6fc8b043ba669ec6c67a5507d8e3efbef6abf6",
+      "route": "MAP_6_point31",
+      "weather": "sun",
+      "image_id": "image01972",
+      "source_sha256": "3a41160a9d1a28affa82fd88de973dd8b9f77a48175038680e3c7f73dc682c20",
+      "input_sha256": "e28438b7aff426e78cb2f65550e0f1c255dc20178f67ae655506c4a0c082f433",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point35/000002.jpg",
+      "pixels": "768bc1cad57aebe2804693e21a97232e327a9b8a0fa1820b98f285696026a191",
+      "route": "MAP_6_point35",
+      "weather": "rain",
+      "image_id": "image01542",
+      "source_sha256": "5dba4ed9ede7d87f679461fa961781d6a3608aa2632269fb2f5d6b95339d4a2b",
+      "input_sha256": "8a16b292e6a892d1ad819dd18d2900dc017e5be204ce1ef8b3c86fdef0a67889",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point41/000005.jpg",
+      "pixels": "90ab57cfb4969b5fa92016cc5a3fa424500eaef118bac216463610f57734f372",
+      "route": "MAP_6_point41",
+      "weather": "sun",
+      "image_id": "image01985",
+      "source_sha256": "6d07ed0161a19edc916a4d1c3dab9e062a5e7a076f929f288b0165f898613d5f",
+      "input_sha256": "76093b8311b769bc172a8a05d2c5947869fbf8dac617356c2849406972b40139",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point45/000005.jpg",
+      "pixels": "33a73d0d8276d6abcf6f684cc491fe0d85d436a185aca0b5ed1e890666fd75df",
+      "route": "MAP_6_point45",
+      "weather": "cloud",
+      "image_id": "image00725",
+      "source_sha256": "8442ccf1ce0ae2aefc3230349ce4949b980383289290299030e3764c47fd0621",
+      "input_sha256": "ccb1252397a1b20b6f5254bd6a9682f038605e20344b430cb33b680680c1ec3d",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point51/000007.jpg",
+      "pixels": "40a1d0e16c70596ae00e30805ca7c3465152ddd5703bb372b87637817e60dd70",
+      "route": "MAP_6_point51",
+      "weather": "sun",
+      "image_id": "image01997",
+      "source_sha256": "cb7baf6668f522d6e2963bf049ab0c516bf2436e0736ad6bbbc8636cd0cba742",
+      "input_sha256": "85011ff5445ecdbd3c713c4424877dae37afcc6d381ec84388adc61ddd3a07c7",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point57/000000.jpg",
+      "pixels": "bbc88e938fef8f057e4aadde8cdec4d6a1238a2dd9299e944f66cbfcc5b5ca06",
+      "route": "MAP_6_point57",
+      "weather": "sun",
+      "image_id": "image02000",
+      "source_sha256": "1edee7b9188c5a7b34d0ebf929d767ce386a5dd4c5ecbe2f7e45a781f72b4f44",
+      "input_sha256": "5dd708428a2fff7f3a7450fba02ba3f30de59d99a963221cbf36571f735f50e1",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point6/000009.jpg",
+      "pixels": "bbc9c4faa48f81ebf846d669eb320990eed3ba8074e18ef615c64cb588db6228",
+      "route": "MAP_6_point6",
+      "weather": "fog",
+      "image_id": "image01159",
+      "source_sha256": "cafd9320fd3408c847d01479b97923ff0cb523521c1ffefdf0178dba76ebffd1",
+      "input_sha256": "00737b0f1dc4ce83e585a62ebefa10fca4d18ce8da061c8a5be6a492ed8b7f6c",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point61/000008.jpg",
+      "pixels": "ae9c4ee82b193990921e95424debaea806e5397288305b2a21b7f3f33fc915c8",
+      "route": "MAP_6_point61",
+      "weather": "sun",
+      "image_id": "image02018",
+      "source_sha256": "3ba7a710ba7e7a03c74fa6b4d6acd224d7c59aff30a129b643de0cfd6ce7d698",
+      "input_sha256": "7095791e0bc238324135bee727228a7b598c14f93acd3276d457ec1dacd53053",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point62/000004.jpg",
+      "pixels": "b01d4ac18f0b0cdc283ab60db57cbf19ac76e783aa03e9ae3f7186958f94dd5e",
+      "route": "MAP_6_point62",
+      "weather": "fog",
+      "image_id": "image01164",
+      "source_sha256": "415e42f5b2171ea3958aefb7ec70a2c61faeea39bf8cdc7d31b019abcafbda8a",
+      "input_sha256": "edeb703db92ca87a1997fb1a22c6da71580195c53f46061c07db3895618b7fbf",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point63/000006.jpg",
+      "pixels": "19f8eace6143036089898f5f1273c321446a618828b66438a570cd076a3fc0c1",
+      "route": "MAP_6_point63",
+      "weather": "rain",
+      "image_id": "image01586",
+      "source_sha256": "89577ad762112831d710fcd91b9d9a3d88b24c572dd0a18dfaffabb3fca02a22",
+      "input_sha256": "4fc9fa5b8d9e3442726368899cfd972ac8f4417dd89d2621b750c0915bf73ec5",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point66/000004.jpg",
+      "pixels": "24c1ffa66cf74d6f5c26b9b255bbe13ed1a48f8ec3be07667df35c233dc43821",
+      "route": "MAP_6_point66",
+      "weather": "cloud",
+      "image_id": "image00754",
+      "source_sha256": "17159fd90eb0cd69247c921891174c89899c23d05b1079aad97e3c95d2170782",
+      "input_sha256": "308413ff3fd820182a41d57dcdcfbca57a3d29f59604365d3cf8b48abe77402f",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point70/000007.jpg",
+      "pixels": "4e49d1c4369f958635cccd142eb97f0ed81604da21a063164feb1375e03e20ac",
+      "route": "MAP_6_point70",
+      "weather": "rain",
+      "image_id": "image01607",
+      "source_sha256": "b7884685bdb6b46628be53dc610962085ef9704af29e0e627b6cbfbdc42019b9",
+      "input_sha256": "02dc4e2a6927d07690d9b9e0ae7db86c6c7a5e644d0b4fece2d044c1074249de",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point73/000000.jpg",
+      "pixels": "5e5fa9dc97c0b67da391616c3d45697c06cbec32d12fb99935cc1b2cdb640f23",
+      "route": "MAP_6_point73",
+      "weather": "cloud",
+      "image_id": "image00760",
+      "source_sha256": "2cf671fac98762b9faf079c4af9edc7f1d5e905953fba376cc898b02b9c7cf52",
+      "input_sha256": "5441c843a1bdf9ea98a837d2fb5c28755ceafac29e457c0c83a8fc50872663e8",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point76/000001.jpg",
+      "pixels": "1171840c35895e8c0d2ebe260b00e824921c77462714ad9fc6ea676961cfa658",
+      "route": "MAP_6_point76",
+      "weather": "fog",
+      "image_id": "image01181",
+      "source_sha256": "b36641d8438df417e176d983447db9edfa299fcda1e6caa63682a2fa71c7240a",
+      "input_sha256": "48cd6d94a35f1278d57dc3cd69f296b65d06633d5c6143b8e5eba4b396941e81",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point80/000000.jpg",
+      "pixels": "dc75ee13b4dce8eedb90539507e01d9b04947a4cba87ab04a3adcffa0d0a5f86",
+      "route": "MAP_6_point80",
+      "weather": "cloud",
+      "image_id": "image00770",
+      "source_sha256": "b194c7b13ad5e94ae040978d141a3266ca0313be9f9f6614af541d26ebcfe590",
+      "input_sha256": "0a515f7df3d64a8970502642b23b1d20e529761ceed80872f37244ffe37378a0",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point83/000009.jpg",
+      "pixels": "d2da0e15c361a4ad64d9ea11b03bce914137975f9aacced12d464976127b70b7",
+      "route": "MAP_6_point83",
+      "weather": "fog",
+      "image_id": "image01199",
+      "source_sha256": "f231d759120b5ebcc491dfebe11ef048b1e675153ecddad15b41e72d93ffbea8",
+      "input_sha256": "118810c890c2976cb02d7f3b01feb97f1029a4cb1fef4ef16270e3a39349ec53",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point84/000007.jpg",
+      "pixels": "6501d0a1efc9a4d9f7920101eb66dfc8d0cc380c15f4841a77215751572570fe",
+      "route": "MAP_6_point84",
+      "weather": "rain",
+      "image_id": "image01627",
+      "source_sha256": "bbe0229f920ea28b9139ce9baa140e8a1897ae8071535a2e6c5a5ad07fcd031d",
+      "input_sha256": "1a0e70d6c4fc978d8cd9dc4afc686eeac5dee5b6e11623f0e3d98abb16b822cd",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point87/000006.jpg",
+      "pixels": "f41a4a716b904c731e10578f6f3487055fa2631e60117f8267166e1b112959bf",
+      "route": "MAP_6_point87",
+      "weather": "cloud",
+      "image_id": "image00786",
+      "source_sha256": "4cabcca2af5d784b85a47b866a0bb510ca0e143095ae872806e72fe62493c93b",
+      "input_sha256": "56a9edae207f7663d02095e6413f12a5006199305015339da9c570b5963c605a",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point90/000008.jpg",
+      "pixels": "c72fbf080f22a34c873d7c784268c837697d40210118be011a9763de4a388672",
+      "route": "MAP_6_point90",
+      "weather": "fog",
+      "image_id": "image01208",
+      "source_sha256": "2e83925c293e9fccbf123a8fcf7378db4fcff94848593761c1bd82f9c7b4aa10",
+      "input_sha256": "fbc5b0a2eef974ec56539db1260460c67925e02e1af8db30a0482bf651025150",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point94/000000.jpg",
+      "pixels": "54a4b44a641e1c8ba302942eece68ba189cb959693841b3a72e9dcc59dc62c40",
+      "route": "MAP_6_point94",
+      "weather": "cloud",
+      "image_id": "image00790",
+      "source_sha256": "7611a04df0f144bee0d580ecc52441391d3d73c9c18505c7e3cb053b98e121b2",
+      "input_sha256": "dbecbd0645cfb5ae71adcb06b9ba23ea413d36c13e6a8dc0263ea43c0843fd46",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point97/000002.jpg",
+      "pixels": "ee351236505cf6d762275dc1985ca4e31bb97cfc627ff9afcba59da93ab8257b",
+      "route": "MAP_6_point97",
+      "weather": "fog",
+      "image_id": "image01212",
+      "source_sha256": "87da78f4fc00d0d55e96174d0f78421c89ae73689b914d127eceff010c339ce6",
+      "input_sha256": "a04bd62c72b7def481eb9683400b12118561a712bf627ae10e523dc897d37a87",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point98/000008.jpg",
+      "pixels": "bf3dc01fe12262dde38b07634357290c5411b0419ed07a93c5cf0f5be67c222c",
+      "route": "MAP_6_point98",
+      "weather": "rain",
+      "image_id": "image01648",
+      "source_sha256": "98b65f3ded611af32f2d25c512ba14fe6071317b03f471e3ef5f0b4844cacb11",
+      "input_sha256": "afb8fc05eb7adc51d33d50843ce53de5dc33b6bd1d6b5dc28345c4fbdf09dd5b",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point99/000007.jpg",
+      "pixels": "0511da92fcef1242f5ec9fcb6428c46f3f4bc301b24ec928d4c042ef72a197d8",
+      "route": "MAP_6_point99",
+      "weather": "sun",
+      "image_id": "image02057",
+      "source_sha256": "90bd1cd7bb801af15d02fef04a24ca7d1e088d0b3026c6119a8a8515bd12e3b8",
+      "input_sha256": "2b2ff4aff327b38c639fea1d9d1cf275c6879ce3f35484e6a667d717db8ffcb7",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point0/000005.jpg",
+      "pixels": "db3162ce0fe19b2c7b92c090785e06c5f6a9d462a3841ab486f69d6e2ec5005b",
+      "route": "MAP_8_point0",
+      "weather": "sun",
+      "image_id": "image02065",
+      "source_sha256": "0f8a412ed881ccedad91fcbe1b0f6584c42a279efd801ce889211e66d67927b0",
+      "input_sha256": "8b911d2a0424c3ee76bc0347b35488dac629a081a0382e2b9936fe14a725c69b",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point11/000000.jpg",
+      "pixels": "a2c688bb92e9a037bf440eb934d7835cf4b9f0c2404d0b69998407f8993d3884",
+      "route": "MAP_8_point11",
+      "weather": "cloud",
+      "image_id": "image00800",
+      "source_sha256": "4df812780cc96f2c2f088d61445fef5708efb195e9831e33665d45e9e3df92f3",
+      "input_sha256": "8425cf54e93abd181283471e92642812eff53dfbd3832da3477476f674c2041c",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point16/000006.jpg",
+      "pixels": "b4b998a8ea3b44ea65119e15af5e0a643eeea65c89a637d693d2ffe634e06ed7",
+      "route": "MAP_8_point16",
+      "weather": "sun",
+      "image_id": "image02086",
+      "source_sha256": "a6b78ffceb1e61df5c400d1a899c2ab2ff2d754a995dbc62b4458f14f878fe91",
+      "input_sha256": "3968f54ed2ec02319052606edefb28ffc3ef357283139cacb400bd87b9a3937f",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point17/000001.jpg",
+      "pixels": "7123c6c59cbbfcc6ac105dfb5fca3432f2cc21372fd490ef1958fdafde5e5bdd",
+      "route": "MAP_8_point17",
+      "weather": "fog",
+      "image_id": "image01241",
+      "source_sha256": "72d3252798065c803250f56a0a770b71d7392dc17a3c7eb5fb26e136245d9da5",
+      "input_sha256": "251e48a8dfe1289c643810e4b7b5477bee6be604afb5a1ad2b96ab34bf2d4338",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point20/000002.jpg",
+      "pixels": "b59a8de6df7d7e62d1e99dcfac212ac06575d7b48f25bada20e0e233d049c4fb",
+      "route": "MAP_8_point20",
+      "weather": "sun",
+      "image_id": "image02092",
+      "source_sha256": "fa2ff40ddfa8a77766cac080eca299022c64c62a8746d2b13fb5176017a606f1",
+      "input_sha256": "9e87e351c31ed309756b9d3105b53743e2ef17973a070d3f058ee2fedd533363",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point29/000008.jpg",
+      "pixels": "1a803d167185809cffe0cce3283898b8e76ef67387ea802195261ff39d6486c2",
+      "route": "MAP_8_point29",
+      "weather": "fog",
+      "image_id": "image01278",
+      "source_sha256": "45b65d3ceed43fffd82d2476709d458a6f89caf4ed370d07b12f022114497a98",
+      "input_sha256": "548871de3ddd5edb566893c83481531afd59fbbbf3a28f58066936d3a541abe5",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point34/000005.jpg",
+      "pixels": "0e0ebea6dc70d0a08e7578c93f8a68b7423efc2ecb045354ec4b8965170bbe08",
+      "route": "MAP_8_point34",
+      "weather": "rain",
+      "image_id": "image01725",
+      "source_sha256": "cfd2bb5cec7b29de19864cc34eae4e4c961b8cca7fc83c86d766f03b0f154628",
+      "input_sha256": "8d8f8eafd0a89e8327f1d3126823a8c32c1bec96cdde549e89a5159e63d72614",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point39/000004.jpg",
+      "pixels": "a846afa10f4fbff65f40e1c49f19a939a42311ac792656d122267147edb5e53e",
+      "route": "MAP_8_point39",
+      "weather": "cloud",
+      "image_id": "image00884",
+      "source_sha256": "f5cbab0b0f9cafaff3656228a29edddd6bb21600b2ccb664b945307993b38090",
+      "input_sha256": "c8b3a4036d7594014b651ca22514800fe211e9765127b7d12c967e35f348d914",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point41/000001.jpg",
+      "pixels": "31e586c9ca8099abaa3e472124c431dfc895f87dbebc6ec3e0781d0cf94935a8",
+      "route": "MAP_8_point41",
+      "weather": "fog",
+      "image_id": "image01301",
+      "source_sha256": "2646aaa955ffdf86442e6fd648bd57e0c5890841913b9d3f81bc5316b730c4ca",
+      "input_sha256": "c8240adba031ef2cac4fb7168a0c498c53fa7faf21af55d3be572427484bc3ba",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point42/000009.jpg",
+      "pixels": "f8e79dac17594bd91196ad8c33b9dcd8d4da55da7afd37383fe0ea9341d4be7a",
+      "route": "MAP_8_point42",
+      "weather": "rain",
+      "image_id": "image01749",
+      "source_sha256": "c0638e6f0659b9aecd8f330f7080349b1fc08072bd1bae001406aa93ccf28076",
+      "input_sha256": "6de6308a7bd48682aed1a667261157e09a77b23b03e9756883cee7cc50d3d309",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point43/000009.jpg",
+      "pixels": "1791c2c514834bd1873bab157f937ae50f576aebec8a3f4cac180c66d1c94d62",
+      "route": "MAP_8_point43",
+      "weather": "cloud",
+      "image_id": "image00899",
+      "source_sha256": "a41c44a75a68b1951714b125f80f2b4df4e769c1339f43797e4f3a54c8a0787f",
+      "input_sha256": "c16b7cadda940333feb5ebb1acb9e9ac8683947721a55dcae483e7efc6fb2261",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point45/000001.jpg",
+      "pixels": "846693d293fa0d538822f8c30daafb3236edfa9ff6ae3273bd61915606df035b",
+      "route": "MAP_8_point45",
+      "weather": "fog",
+      "image_id": "image01311",
+      "source_sha256": "f83635684e6197836281d9726de2481e7978dcf492ea4f91a4062ac9dd0f0ef0",
+      "input_sha256": "4e47848c38e62d437aed4b26c925de28f5c25e5966c864eb87200f37a5bc61ef",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point47/000002.jpg",
+      "pixels": "073aa4c26162cbe1c71f75027d5f451e033b983e93a9ea3ac563ed57abf4595b",
+      "route": "MAP_8_point47",
+      "weather": "cloud",
+      "image_id": "image00902",
+      "source_sha256": "b966deff680ba5bd56c81531d5ebce60b4f963b3f201a465079a8c841f49848e",
+      "input_sha256": "43f40d9723b0585bb19eb218037ff7816cd5d20de29b41607677b8d7b17535b0",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point48/000005.jpg",
+      "pixels": "cedefbc8cc8b438020d1ed5cd2e8dc3709259ff2a342cf0f4b3e805e99e7b9d0",
+      "route": "MAP_8_point48",
+      "weather": "sun",
+      "image_id": "image02175",
+      "source_sha256": "253ca156eff4ed51aec5c17bb438af1b68a8114d0138a1c8b00fdd556ce31d13",
+      "input_sha256": "bb12f939e495eb9439d7b1ee51e14583b912de6c2f8d94eff8631b5d58afe88c",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point49/000009.jpg",
+      "pixels": "ae13bca7ad02a15242e3a903bad5454de925c4a892d48417ffbe5b28ee17e836",
+      "route": "MAP_8_point49",
+      "weather": "fog",
+      "image_id": "image01329",
+      "source_sha256": "587d12221459d0e74af84ef76668c13f26a53313dacb4bd7c83a8fde6694ffdd",
+      "input_sha256": "b094326b5495762562c3eb982a336b70022de31879eb9b0a4571c8f2f40c434a",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point50/000007.jpg",
+      "pixels": "f6e110ebb9d7fce779e5d433d1d17e686f028b549fe45140c55d39f65c434518",
+      "route": "MAP_8_point50",
+      "weather": "rain",
+      "image_id": "image01767",
+      "source_sha256": "1c00d43e802bb909684bd62aefeb7c2395704c40a544fc08e63b7ace66b06447",
+      "input_sha256": "53410819caf351908c8ffc167103b2bc334a127323ff40bb022e5a50308fe3d4",
+      "part": "repeat"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point9/000005.jpg",
+      "pixels": "d6e8645cf706d4e607bbb0552482925a10c59a718054f37d57294b3ba1197922",
+      "route": "MAP_8_point9",
+      "weather": "fog",
+      "image_id": "image01345",
+      "source_sha256": "7e52b720d0adddfda8a42a1688e6cb82a37cd47a027c60109a8971a3601466b7",
+      "input_sha256": "235949046734793dd96c26b6624ff72c8eecf8d0dd0dbcf1082f26554dc0395a",
+      "part": "repeat"
+    }
+  ],
+  "code": "c6491f8a2deb64f35c4ea84208c594737bf4a89f6c37bdf4b6ed8e81f9594533",
+  "worker": "2acc35ca0e7c0a53d751e1cc74f2a12dee8d063ae60bcfc3be22eee4b08a2410",
+  "model": "3453f8fc77ea011069f910cbda8be21cbe2a1a6fb0e4493009f4ed5e71e77801",
+  "design": "One extra frame on each test route. Frozen switch and learned convex gate vs old, cosine, center and no extra view. High TV defined within frame set, upper 40 by base direction disagreement over +/-128 columns. Further supervised study: matched base, center, equal, pair input heads, trained on 86 fit routes only. Primary paired-vs-equal in full 128 band. No claim of new sites."
+}

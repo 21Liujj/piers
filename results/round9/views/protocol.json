@@ -1,0 +1,4575 @@
+{
+  "rows": [
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point0/000008.jpg",
+      "pixels": "a2ced6cd5a057c205adba432309222696b8aa356576618ec6912c95593642357",
+      "route": "MAP_6_point0",
+      "weather": "rain",
+      "image_id": "image01358",
+      "source_sha256": "b87a59c80f7c67a643d97dc4059828b47f362d159c1ceeed44a08e127b2511cc",
+      "input_sha256": "9af44888879d6752fe74454cc2ddbba867e96c64fc9b94206aa1703faf2a62b6",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point10/000002.jpg",
+      "pixels": "730a65bfee41371c73a62d7bd95ed90e5bd15dbf333c7e8370ae7f90eec4b28c",
+      "route": "MAP_6_point10",
+      "weather": "cloud",
+      "image_id": "image00502",
+      "source_sha256": "938f873c59715b89e481879a211f9f3d9744371f427cbf59fbc059a8f1191c41",
+      "input_sha256": "a6097ef527ce7c655ad9ef26d3c8dedf882ecbebf764c8658dc387568f7f5fad",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point104/000001.jpg",
+      "pixels": "b159d68b86caca017e781ca72771e1c5c554a1d7db9ee5e0aa8d7889a68e657b",
+      "route": "MAP_6_point104",
+      "weather": "fog",
+      "image_id": "image00921",
+      "source_sha256": "45d20ff7fc8d39dc7a0f5b050312f2d723db0db75f2af304d6ace029e2fbb50d",
+      "input_sha256": "711ba87f637e6a611e83562101124d240ec8a52f61d71c5048e671937d55c96e",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point106/000005.jpg",
+      "pixels": "caf44213fcd6189f396a37405e81824889bdebd8a4d793971428c7169957b527",
+      "route": "MAP_6_point106",
+      "weather": "sun",
+      "image_id": "image01795",
+      "source_sha256": "c876501bd0a989da0f515599655e9daf2e6677bad178b775261218623216dc64",
+      "input_sha256": "3042339cdb899ffe101ac11a3f378539552e8974447599d98d958fdae92b4bdb",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point11/000004.jpg",
+      "pixels": "3c988ad01e0380b89a29a1992da93bfefac1b8f68866cb32c1dc3ff55bb5a142",
+      "route": "MAP_6_point11",
+      "weather": "sun",
+      "image_id": "image01804",
+      "source_sha256": "ceb1266eb74ce0cc1a985084eb094d26609b0e581581c036ae85fc486284306a",
+      "input_sha256": "1e5001b4af91121453fa75cb39f94a116ecc4eb9f06c1df5948b0488d8cb5528",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point111/000009.jpg",
+      "pixels": "2f9c0783c438f65a9c664753285892141136fbd85eeef0e4bce722fdd2e3b957",
+      "route": "MAP_6_point111",
+      "weather": "fog",
+      "image_id": "image00939",
+      "source_sha256": "3804f8ab24adb681c53ba75e6ac9a48799838b55ba80af07078bac5d3d14bff8",
+      "input_sha256": "0b7b1b4fe9f841e9a8ec78e833b0cb45a51b777592cec3daa18697e851fc8bbc",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point113/000004.jpg",
+      "pixels": "edf2e5f783962ea62da89b49a42098e86f80f2b9266471381d9c46815f53fe05",
+      "route": "MAP_6_point113",
+      "weather": "sun",
+      "image_id": "image01814",
+      "source_sha256": "95db4e26eff5b4126dde41a038ea7c5eb50aec6799743ceea8e64994a6f9b5e6",
+      "input_sha256": "0b3c5a0a1415dc350c99080f927454fd34b793e825ecea9e70abe01f57ee0551",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point118/000002.jpg",
+      "pixels": "4a90d4456cafd2d25854ee73c632be76a8c5dc69ad6b2890a86103183c95ee5f",
+      "route": "MAP_6_point118",
+      "weather": "fog",
+      "image_id": "image00942",
+      "source_sha256": "ec5e4b5e7e3837832b4b924400968a7ce08cdd53f3fdfe28071be345da2a0487",
+      "input_sha256": "38b52b91cbaa029567167edebf221b683bd80f8d02d4edbb66ac2efb607cbe49",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point126/000000.jpg",
+      "pixels": "2219363d9816496c38c1d223b83e7e7f9cb2eaece30d889eee5df9c5f4e2fa5d",
+      "route": "MAP_6_point126",
+      "weather": "rain",
+      "image_id": "image01370",
+      "source_sha256": "5a009e0f19b30270ea26b30713fb43ab1edbe1f4c3cf0d737e491221a59bf84a",
+      "input_sha256": "2ba2a4c4cfbe5c78c9e916925206ad3b28feefbf39e1c14c6b852bedede7b97a",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point129/000000.jpg",
+      "pixels": "2d5e41e99cd49ac5e71a9c515d55f3d52202439851d9cf5a844b626bc8f8b41d",
+      "route": "MAP_6_point129",
+      "weather": "cloud",
+      "image_id": "image00550",
+      "source_sha256": "d44ee8731f4e15c9b948e2d90e1ef208cac7b836fc9bcd0809abe9d3804a99df",
+      "input_sha256": "4be05af48f6d6062ee6a7d5a1167f39609d54258f27769e3b6a0ca8fff7a7fbb",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point132/000000.jpg",
+      "pixels": "d55fb35f5ca1a1e17ef1373a350dd73fd793f51156e06c643425a657a50bf0f5",
+      "route": "MAP_6_point132",
+      "weather": "fog",
+      "image_id": "image00970",
+      "source_sha256": "8eb969e78350efc399422b5945add6d1996fa54eca244dc590953d924b73ed4d",
+      "input_sha256": "d29906244567ba52d169c9f67463de116d26a574c46ce4096dbf46a43dd5c5d7",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point134/000005.jpg",
+      "pixels": "30a20d8d0b8c06ab1c5317a401a80221f3e25745da5d131106965958314b601c",
+      "route": "MAP_6_point134",
+      "weather": "sun",
+      "image_id": "image01835",
+      "source_sha256": "84e76e453eb7e0024b7349712afe0560017f1557649e491bc8ac381539cc60b7",
+      "input_sha256": "9be7f6ed8d69deed311150ab2c8cfa3401092ee76d5ad92b3122f56d0035b6a6",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point136/000002.jpg",
+      "pixels": "65249c686c36ca021ade980008ebf5caae9935b6adef02afaf87a12524ce3481",
+      "route": "MAP_6_point136",
+      "weather": "cloud",
+      "image_id": "image00562",
+      "source_sha256": "3416468bf9300531be418a8bb9bd3f5f18c651eda761bad552f7880a7f379604",
+      "input_sha256": "662996bee1544b0e6f563f82f80f2d79c6fd7bda49723c69e4293defe133752d",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point140/000005.jpg",
+      "pixels": "a52108e99f625a36726924e86c3020fbf34837191fefd5c6f08957c054d85354",
+      "route": "MAP_6_point140",
+      "weather": "rain",
+      "image_id": "image01405",
+      "source_sha256": "d34e2f469a097d66332954b9286690bb09f1bfca3598068cbe32f56133cd494d",
+      "input_sha256": "cbde9dcf81ddfcb87856e99c814d8bfcc9aab7b92ad7d820d9b98667eeb28e1e",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point146/000007.jpg",
+      "pixels": "90a1f71c21294f305c86828e5abcff04623a90481b858d420d9a74098fc0ff44",
+      "route": "MAP_6_point146",
+      "weather": "fog",
+      "image_id": "image00997",
+      "source_sha256": "ff050c4fca0401bf5c1245070d2918521a63c7fa371d254a243099565ff2c9e5",
+      "input_sha256": "88eaa359831e8eba6909880d4d211dc45a46a5bcd8746db7a50621ca52e85190",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point153/000007.jpg",
+      "pixels": "9c9e92eb19c17e5f88568dd22ed7eb449add47cfb8ad6ad1c40cce60d6197016",
+      "route": "MAP_6_point153",
+      "weather": "fog",
+      "image_id": "image01007",
+      "source_sha256": "371bdca889f9effb4afa9d15ae9967d2237f0b1d5d454c58632397ea9db3ce05",
+      "input_sha256": "d91ba7f4e78cc806e55d7439c3f3b354f854cd915374a8c833adb0137389d78e",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point154/000002.jpg",
+      "pixels": "b1c5bc2c93a7e1e84a1abd57dca1e0f2ee58a61a3caf76f6deb1e73cb30fb92b",
+      "route": "MAP_6_point154",
+      "weather": "rain",
+      "image_id": "image01422",
+      "source_sha256": "caa99c7eecdd6652fe556d4ff85ea13ad3ad0c22cdc49959b6d6905d245ab248",
+      "input_sha256": "4a92d28eacc36a2be1eacb6c5d64d0ca003a4d4a45704b5460c42b2d2e32d174",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point157/000006.jpg",
+      "pixels": "bc441d35c2baa4dfcf18a06fe5c59a292f65d92880a60539d4926fc8f82ff9d7",
+      "route": "MAP_6_point157",
+      "weather": "cloud",
+      "image_id": "image00596",
+      "source_sha256": "3320b31d33c88c415bebf0f012a3553b6ac7bee4e447d1b2e9a824276bf3ba56",
+      "input_sha256": "604c58238df31ade4799a819a466bf803f904a4a1f0a1b31806cf169ccb1d273",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point160/000007.jpg",
+      "pixels": "924761b533fb0fdf85fc5833095038d9d13908979dc59fe983ac86acc12c68cb",
+      "route": "MAP_6_point160",
+      "weather": "fog",
+      "image_id": "image01017",
+      "source_sha256": "f9eb769613f6d88ae51402a368a08e5c3edaab54b7a272616147f057fc358db0",
+      "input_sha256": "de5ace9c0f6729cafe0c383f6f695e24f21dbd2486bf37326ad242f8327fab60",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point162/000007.jpg",
+      "pixels": "e29609170c51a8cbd2b60ccc96e22ce5931bc5b8f3abafc7b3f8c7e53287c5bf",
+      "route": "MAP_6_point162",
+      "weather": "sun",
+      "image_id": "image01867",
+      "source_sha256": "db278f96d52ccbfd4024debf9a69075e06a09438381e02fd3aa40a6e125cb40b",
+      "input_sha256": "b30ddf38e089475e42c0870738dd15414c283cd54c060f4b84cfd3595b014d5a",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point169/000000.jpg",
+      "pixels": "11e3d697fc0bdecc710f9d7eabc27f359b59d51eb8efcda8015afe9326a7ace6",
+      "route": "MAP_6_point169",
+      "weather": "sun",
+      "image_id": "image01870",
+      "source_sha256": "d1b17f4da708bfb74e96105b3d2fca2b5cd2252733025a72017afdd063e346b9",
+      "input_sha256": "5cc03158ca7f47d094f79016483683fae4189f1e006fec102d326d80084645b9",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point174/000008.jpg",
+      "pixels": "376a3858b5cf4284020c886291781ddcc95932da05b5b879e032060883561c2b",
+      "route": "MAP_6_point174",
+      "weather": "fog",
+      "image_id": "image01038",
+      "source_sha256": "d20893b57fae79f2710c58a83c8759098c13e2aefb57b94015bb46745e1ade11",
+      "input_sha256": "52f0f9f824ac89df2df15dcbb7bb88fffa688f23f43a1938856d5683166d7783",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point181/000004.jpg",
+      "pixels": "4fd2ff844bf89975dec3c4adc4634e10838334c69d8b601f12aed55cfb850a85",
+      "route": "MAP_6_point181",
+      "weather": "fog",
+      "image_id": "image01044",
+      "source_sha256": "547753ea147e59a2c15867f4bf731dac486fd297054bfb725f547f9828370d51",
+      "input_sha256": "41d65563244fdbab3b7ba7a9b252a6f20ef8e4ba99c778934abff28b3c38d4a4",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point197/000001.jpg",
+      "pixels": "1a8a69a70c7717c9b32185bc81067a43700a0f46e2200c7c862b7dac31dc8e24",
+      "route": "MAP_6_point197",
+      "weather": "sun",
+      "image_id": "image01901",
+      "source_sha256": "ecf131d6fd6abc210ba3e22d9ea297328ceb6218c05374223740652abbe695e7",
+      "input_sha256": "cfca3fddd395c2f819b02530982d5c8890357f156a198bda443dce0e9b60e9c1",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point203/000009.jpg",
+      "pixels": "0906bd594b8838bd01875a53cc28a860ee961e4dfdd79bb88c2a5cd630fe2ab6",
+      "route": "MAP_6_point203",
+      "weather": "fog",
+      "image_id": "image01069",
+      "source_sha256": "3d07d5f1c265d0a034811a1af47772df342cf1c007289e50b7e9dba9f35cae8c",
+      "input_sha256": "389f84e6bdaa401ca3e2a5b3e920dc497ffba64c2794a71e3c95a7455a255db6",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point204/000008.jpg",
+      "pixels": "56def0f0519bad37ade8a7ff751c8a0a5e9a6c4dcb0826c4cb99fbe8a167ee7d",
+      "route": "MAP_6_point204",
+      "weather": "cloud",
+      "image_id": "image00638",
+      "source_sha256": "7043cae73927f1c440aa5dd9a6fd2c25da6dd72e441d70056acf9652a2fc5583",
+      "input_sha256": "ce442e1be0555037ec87b43b5de0a6a9b4dd8d3eb7f15bc037b82e10e2d01610",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point213/000004.jpg",
+      "pixels": "45cc950e077a93aca6d588cf2fc3b62639a766090f9ea4885fde67aaa22a53a2",
+      "route": "MAP_6_point213",
+      "weather": "fog",
+      "image_id": "image01074",
+      "source_sha256": "50517aa97f17e6ff6f24dac7c9a7da5e01bb28973cbe789c3213845fe29502b0",
+      "input_sha256": "744f17023c64404298930d4c75515b1e79447c858ccac34ef9f2026bf60fe6d2",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point214/000007.jpg",
+      "pixels": "b23aa0495695a2686e85504b2916f2296ca70bbdd5ef313867d7512b458dfb64",
+      "route": "MAP_6_point214",
+      "weather": "cloud",
+      "image_id": "image00647",
+      "source_sha256": "79e4b2dd0e2423347a3fc1ed82ccdaa4a8f5f2270eb24923a1a91d37a41572c1",
+      "input_sha256": "b6e3c2228074342c10350e4f85dc0507a468a6bec4b350359beb3ef0b30ccc27",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point216/000006.jpg",
+      "pixels": "8cafa87bc74ee244538f638ff485fb25acb7e6ce1e18003b8a57ffa6e06f0fa3",
+      "route": "MAP_6_point216",
+      "weather": "sun",
+      "image_id": "image01936",
+      "source_sha256": "459bf0a253ac9f310af1c9aa8c0182f934df12ee7154fd1a07fd929f4b7733b0",
+      "input_sha256": "a32713943dc71dd4080e702ef5586bd16f20296e028113b7acb88b02bcfbe03f",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point232/000002.jpg",
+      "pixels": "c0d6391fb092ddcd58061c417e9492d4f62d55a2f43a223a28d9f3bd779db231",
+      "route": "MAP_6_point232",
+      "weather": "rain",
+      "image_id": "image01512",
+      "source_sha256": "30c7eb047b0b7acd11e8029c3726974750758767ecb2dbb36df2484604f37fb5",
+      "input_sha256": "5b394dac49723d19ce3d9e0002880e2e6827711329237e8fa22542dcb24caaaa",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point234/000001.jpg",
+      "pixels": "21e0348ba3f2d0eb96b715d5dc3478a7cd3b40071dea823267fe9f626efed06c",
+      "route": "MAP_6_point234",
+      "weather": "cloud",
+      "image_id": "image00661",
+      "source_sha256": "bb261cdc1e4deb2071a8b5117ed72613fff8a3b1ffe4b2fe70a008966abd7c67",
+      "input_sha256": "c4310fdd4be8450c50e4ada9cde8131d43c899810831ef571405090ce21ac5fa",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point24/000007.jpg",
+      "pixels": "de258e6991cc9f432548e52506d703e715f79db47c92acaa838560d783eaa462",
+      "route": "MAP_6_point24",
+      "weather": "cloud",
+      "image_id": "image00677",
+      "source_sha256": "1ba8717dc5342a6f774d25e7859c3a76e67472646c4f703d51dad5d3894d1026",
+      "input_sha256": "b46605eb55fa0bf2e782a244c427f75d976cea5a4766d0e95fcc2a58c396190d",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point242/000004.jpg",
+      "pixels": "6294178211013d6b6106e000fcc62a338bafdfaa5752bb2e1dd847255b02ad0b",
+      "route": "MAP_6_point242",
+      "weather": "rain",
+      "image_id": "image01524",
+      "source_sha256": "fb7a1c6de3a642df81903c5b2545c3211e5737d7f50b4360fd019f8498b76c52",
+      "input_sha256": "94e4b59b7cab019f6c50c769d2ba847c2bb4bcadd4eb2ecbf06653a96d932953",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point244/000007.jpg",
+      "pixels": "e5eb7d64a060039d123dce4d8e419c82a9b75797beab110b8f8a6e51ecb1e5ff",
+      "route": "MAP_6_point244",
+      "weather": "cloud",
+      "image_id": "image00687",
+      "source_sha256": "cb746d90cbc8f4f8c4c733bfa85cf85d50061adc9cd82c1e1313ceb3ab123bb1",
+      "input_sha256": "582c5694ce65dbd99b56d89afb7b589053fe7491a1091f8ffc6fbadb04845db1",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point246/000004.jpg",
+      "pixels": "078231a36e0d81bcdf07c549f507388f171cd790227b4c94952dcce854d63dc0",
+      "route": "MAP_6_point246",
+      "weather": "sun",
+      "image_id": "image01964",
+      "source_sha256": "77e9a8239daa9f8ed4f2424d9762b6a6c0beb098f9bb02156d53391218cade1f",
+      "input_sha256": "c191797ee5e11b258c3c7bc43f714e3d59192770a643576bd1a3c44b4cda509f",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point3/000004.jpg",
+      "pixels": "83fe1b6afaaef6d0a03ce89d2724169a9f281d700eb464350db7ed85b16d9980",
+      "route": "MAP_6_point3",
+      "weather": "cloud",
+      "image_id": "image00694",
+      "source_sha256": "91813af9f288253b367a933fdfe9a83d969af98a6102eb447427a31682cbce6f",
+      "input_sha256": "be9ddc0b27efd1e771d6f372b287945334d4566d4462bdf7350eb28b85e7b5d0",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point34/000009.jpg",
+      "pixels": "ea53bf24ecffe5cb8126e4692932d6366530e9f106cd9c7f4e64d9cd498d67de",
+      "route": "MAP_6_point34",
+      "weather": "fog",
+      "image_id": "image01119",
+      "source_sha256": "21dd729a1f9160f5653283d2933489961066d2af466bade0249677c8fad266fa",
+      "input_sha256": "93973f2c166366f6022e2830cbcd7108870622d869a48de78b2f3d1e95e5c701",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point38/000003.jpg",
+      "pixels": "8b3af6ff59f38e662119259d9ccef16baca6617018f01d92e151f5abc5b98d93",
+      "route": "MAP_6_point38",
+      "weather": "cloud",
+      "image_id": "image00713",
+      "source_sha256": "40cb82c07de8c6007a2b3f49f1d78aa542fc4b15d9b6f159af6838700a3b4747",
+      "input_sha256": "0e98d43ecb654dfe4eca6af08cd79444edfb6f43054c651e1cfb7ff9d79babca",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point42/000008.jpg",
+      "pixels": "16cb30b0f6077001f0927f0b72a74d176aa013bc100ba082f8419ee1b5accfe3",
+      "route": "MAP_6_point42",
+      "weather": "rain",
+      "image_id": "image01558",
+      "source_sha256": "b54713805f5b28cc5e7b31b1ca9613a63b59c914acea67783468a7ef5c180d66",
+      "input_sha256": "252a663ab177e983d6a23142cdb7296defa08a63d8e1f7c5dc834a8874cfd550",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point48/000006.jpg",
+      "pixels": "1da0633895f0a1a7fccc05bfd8feb6b54a47fafbfead1727110130cc4d131739",
+      "route": "MAP_6_point48",
+      "weather": "fog",
+      "image_id": "image01136",
+      "source_sha256": "21d86b5675d2d546c2a09c5b5bbde41af337c210cd3ba8ccf9059a20687f3c71",
+      "input_sha256": "bbdb46314098a429563c05c7e7ca6311ec11974bd827fc7aebf6748a7b0a8193",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point49/000004.jpg",
+      "pixels": "f29094d0ee053ad93b15b24e1b285d103ec2c50182d38b5caf4a2c44292e6fe0",
+      "route": "MAP_6_point49",
+      "weather": "rain",
+      "image_id": "image01564",
+      "source_sha256": "76b022a7ea27dbf940413d6eeb808b70517f3f98ece6c08d83e48883201e0a8f",
+      "input_sha256": "0740ac2b550d66567b1c5ff4421e857544146ee5e99844268f3118430975e5ea",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point52/000001.jpg",
+      "pixels": "e7806e6e66be3c15918a8c2d8225f30f6d20ee70330266b6776124372ac89e7f",
+      "route": "MAP_6_point52",
+      "weather": "cloud",
+      "image_id": "image00731",
+      "source_sha256": "546ecf938b8488d160c61bb462715011885ac8ac04a76c610d40fbe3ddb8690f",
+      "input_sha256": "1138924c63ee7b17d434ab57740ec647d6bd8e2560353fe8195bc53996a0b5c4",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point55/000007.jpg",
+      "pixels": "eb04d0ff944d31b1f3fc4762919ac48d60f1af135f431cadeabb4c84ab9e4d05",
+      "route": "MAP_6_point55",
+      "weather": "fog",
+      "image_id": "image01147",
+      "source_sha256": "252c175e2471067e5f3dc69365ad7cd81da4544ceb210ecbafeef9b974b7b4e1",
+      "input_sha256": "84ac36395ec851a019e5493ace42d84b1a16dc6d2738d0ccd1c4903df576192a",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point56/000003.jpg",
+      "pixels": "852b8692b29c064731f852c3467faa59cb272e31439e90b787a83ff1350a118f",
+      "route": "MAP_6_point56",
+      "weather": "rain",
+      "image_id": "image01573",
+      "source_sha256": "76abc1c69e04282cc066e67d400c2fae77b372951b93cb0f68c3eaa1d878defe",
+      "input_sha256": "a6e55dbd0917bcb728c3111e87501f3949eca0fe706e37094213a7dc7c5c4d4b",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point59/000008.jpg",
+      "pixels": "8b7ca79a245cb3238b9a13917ceda4cf894009039411c18849a9f5584058c56e",
+      "route": "MAP_6_point59",
+      "weather": "cloud",
+      "image_id": "image00748",
+      "source_sha256": "3a662c13f60c88d1ece7c2c7feb36778640e93668d31f9d769c47c138c2da24f",
+      "input_sha256": "82028372b74f4c36308c6ce6f5dbf22511daba2d33af0259d7130c1e1e8d87d0",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point64/000007.jpg",
+      "pixels": "a91c1b095045a9673013468c66f0951581ca6abf375b9de47a20a3a778e53174",
+      "route": "MAP_6_point64",
+      "weather": "sun",
+      "image_id": "image02027",
+      "source_sha256": "c6662339c2bb2b0bf3a663beab65ffbe87971d6054de388042c6e0d0af8d51fd",
+      "input_sha256": "933bbef8c3d2a3026932aee112f12ffc020d0757a44792a07e0e2c3f90bf918e",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point69/000007.jpg",
+      "pixels": "35b2508769646247ba9308e7cdbe570e23a74d773214c345168a2592810c1e55",
+      "route": "MAP_6_point69",
+      "weather": "fog",
+      "image_id": "image01177",
+      "source_sha256": "278e04b5002390fc64f3aa61a0370d56f8a0307912c8e5087885f1a85c2a1a98",
+      "input_sha256": "b15b49a47fd0eeeca0837194f85539da9d9b10f319cf51cded8e414b80ea0373",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point7/000000.jpg",
+      "pixels": "19f7581161bbd916f848037c5d9ded712708cb9d1da9ec2bff5b7c33232cbc20",
+      "route": "MAP_6_point7",
+      "weather": "rain",
+      "image_id": "image01590",
+      "source_sha256": "677b645652265e38113d49ef2b4431e126581e8b1ab673f64e5ca6bda1f65676",
+      "input_sha256": "080aae935dc9ff1b1313608366bf15a808463cd8c52c9929a65175a215cfb08d",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point77/000008.jpg",
+      "pixels": "6c6defc46a8fb4e468638179c5da00c630500ea8db6e0b651bb85a7b96ec8d72",
+      "route": "MAP_6_point77",
+      "weather": "rain",
+      "image_id": "image01618",
+      "source_sha256": "d3ae6ba3ea7132261ce46b712c449d83fa449daac07515d2134c0548cf077edc",
+      "input_sha256": "01b0ecd0b2637b4a9eb44bdf27ace6bb31367c36fdbdc71cc16ce037b3d5e0b0",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point78/000000.jpg",
+      "pixels": "1d911beb69d14c6f8724575c67798867fb3aaeb2402beb97e293c82a94d41906",
+      "route": "MAP_6_point78",
+      "weather": "sun",
+      "image_id": "image02030",
+      "source_sha256": "d953aac64b2968bc294250f6059e32f906cb7fea1d40dea122fae7eb481b7772",
+      "input_sha256": "63afc30e4117402233fe26758fbe6e8ac0cd41a910acc38e62238481df393ffb",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point91/000005.jpg",
+      "pixels": "dcaa5ce6970bedf1985abc0d676ec1b89faed77b335dc6a393e4efe4ebf50776",
+      "route": "MAP_6_point91",
+      "weather": "rain",
+      "image_id": "image01635",
+      "source_sha256": "cf709cf721ff65e81410b2b6ab257918ca46d7253106669a22ab28dde7a12a00",
+      "input_sha256": "72127690611b7c797bfc4e5460e1cda47b709c6717cca0db7d8abbc5e4e44731",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point92/000008.jpg",
+      "pixels": "79a65af5953bc11f61f4c294294c807dd654b892e9b9eed8af9b22e077b101ef",
+      "route": "MAP_6_point92",
+      "weather": "sun",
+      "image_id": "image02048",
+      "source_sha256": "6be3d35efc7773a8ae463c9bfa318a3b1393f890cdc0ea35491fbb22c789c4ed",
+      "input_sha256": "c99d7ffa64a6569455b5f0d7adc272d55d0822bbf505e6ab4f33047de6d5e85e",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point1/000002.jpg",
+      "pixels": "50e0ce0cab6d0c66ff219252b5dc01c9cf53b52be6930e193eadac97625f41f4",
+      "route": "MAP_8_point1",
+      "weather": "fog",
+      "image_id": "image01222",
+      "source_sha256": "d00fe33afc7d369cb957be3c74b967e97f106295330d8a4b8753f502b9085f47",
+      "input_sha256": "75ed7a8d53060e362187d43e1d9bf0456456398d6fbc6eb469bbcbe441b674a0",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point10/000000.jpg",
+      "pixels": "b7e21a7f6c6997bf5475170f2bce4d13b913e60690a99af3dff51c21bffd409e",
+      "route": "MAP_8_point10",
+      "weather": "rain",
+      "image_id": "image01650",
+      "source_sha256": "70afc5111615d0d4d312929d12ad6c27da527d352a5990fde05c45af26c52f47",
+      "input_sha256": "9918b591ef466ccf6c61698fc0f5d25a1d7af0ac396cbc97227cea5188af6743",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point12/000001.jpg",
+      "pixels": "2fcd0e0b7e105b7aefa17270e0f9688d36acf994e8268f954e57e5b350ee306a",
+      "route": "MAP_8_point12",
+      "weather": "sun",
+      "image_id": "image02071",
+      "source_sha256": "96a102a7ff7cefb8df5f6e6b5a43ea66d2f3900d90c35ca4761638472427152e",
+      "input_sha256": "a701e4970b0448768688aca3a481fcb4755f2d375256b2194de7df287b2d7dc7",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point13/000002.jpg",
+      "pixels": "3a30481cf32d87b02003dd7587383ea31d29f1a28afe4d543a95efc8df35f2d0",
+      "route": "MAP_8_point13",
+      "weather": "fog",
+      "image_id": "image01232",
+      "source_sha256": "921906fd7b41f7c2c7c3999b34ce098fde88dfbad6a2e9ae9df0640d48eb92ac",
+      "input_sha256": "a62bead22de99475267121d90d8a8c43374a278ce1de0326f88c55bef57fbd94",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point14/000008.jpg",
+      "pixels": "1bda708340b569c17feccc4f47e3be05de5c9044aa95c94c9a8d26368dcd0cab",
+      "route": "MAP_8_point14",
+      "weather": "rain",
+      "image_id": "image01668",
+      "source_sha256": "43fec2cd86fde726c39ac9e75d8cbd83ddd327484b4d01b46db8549b1b11440e",
+      "input_sha256": "023585ab1892dd45f224b63b3cf3959703b3a40b7e186cfb704be9aa9f3a7440",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point15/000002.jpg",
+      "pixels": "ec44fe61bc7c29a0d7a3fb2cd0113aceb81787074a17caf9b4e938cbfada6a9b",
+      "route": "MAP_8_point15",
+      "weather": "cloud",
+      "image_id": "image00812",
+      "source_sha256": "58c4e6c9f53fb28f54f11cc1df94e83b804a9451f043c09a452333e9c45093a8",
+      "input_sha256": "6362acdfec22f6b4555ff46df8646952673d955e447b172863b107073d11c2f3",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point18/000000.jpg",
+      "pixels": "5c0ff4b7d82be8b8ce2f6c7d8c0a226dc2f2994a846d4c31e48446128d13b7cd",
+      "route": "MAP_8_point18",
+      "weather": "rain",
+      "image_id": "image01670",
+      "source_sha256": "a32d914ec959d563e365893af402caa39e4da2ea26b4e3066a29684ff5bfa23f",
+      "input_sha256": "19f9acfcb1f1d1fe5359412590205663f28fb6a7877e1b23bdbc6b93b5cc5de9",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point19/000004.jpg",
+      "pixels": "1210fdfd2413e7d593a4b38dcbbd11e63dbc5d85b445837d1725dc5f8843bd36",
+      "route": "MAP_8_point19",
+      "weather": "cloud",
+      "image_id": "image00824",
+      "source_sha256": "b57ac2aaac1681b19cf17c0d120a8c5354fe1d33eb1aec3316881e8374d53f1c",
+      "input_sha256": "4a87e04ff15286f759c39bd721fa2f5d3a1c82b7f4867230d339c42ee1eb3951",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point2/000000.jpg",
+      "pixels": "010fa7f2524ba2102352226f0bf659bc8303a157aec58c40f0656c9315ddf52e",
+      "route": "MAP_8_point2",
+      "weather": "rain",
+      "image_id": "image01680",
+      "source_sha256": "a0ce4103e7430fb35a6580d9130e95991f3198a91ffbedca1da62d8a3290d473",
+      "input_sha256": "3f65364d2e66f73ca045b3dd951342f0f29c3573facc4565b49ef0ddf26a0a45",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point21/000009.jpg",
+      "pixels": "24ba55679d02fab4a8260f71625a395f087cea756c107ee1dcf72d311338b25f",
+      "route": "MAP_8_point21",
+      "weather": "fog",
+      "image_id": "image01259",
+      "source_sha256": "6528b398fa0f59b6286d45de198c6b0bd55475981a626d69ebf39dc2b6f834e6",
+      "input_sha256": "0dbdbc5337d9d6d63df4a761c0c1858eb003837f28aec79202d7fc90d95457a2",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point22/000009.jpg",
+      "pixels": "db145475b29bbc870a0599eca90ac0b17d57b7ad1683d9aa49115aaa2461c406",
+      "route": "MAP_8_point22",
+      "weather": "rain",
+      "image_id": "image01699",
+      "source_sha256": "783c316ba95b3d28df0614570bce4279031b659fc009c52a24e2650ace4d289a",
+      "input_sha256": "458c19ec34e1e94728d9f574584bf5e33e874348ff6c679302351a04864f79c4",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point23/000007.jpg",
+      "pixels": "38f93d081d3bd7ef2c0fe7b614d74dc26562c7ea83fc165bf6c44fbfe4d51f58",
+      "route": "MAP_8_point23",
+      "weather": "cloud",
+      "image_id": "image00837",
+      "source_sha256": "321468dfe004f33e0fb64b72c3e7dc3b54c97a9d058932fe5b211add769c21db",
+      "input_sha256": "f96c1b62ef52ba7ad7712e87b1316c1273db5f38afd0e81726527c7b574c2c19",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point24/000009.jpg",
+      "pixels": "c49e3fe4996e04ecf3748534c8878d8971dd24fd678510ff0e1d77ab9c611e8b",
+      "route": "MAP_8_point24",
+      "weather": "sun",
+      "image_id": "image02109",
+      "source_sha256": "6a806ae2490127d87a1504db2592b6ccf4d0d01e1c410a30f40efbf179207ce2",
+      "input_sha256": "6c6013824493b68f827f8b11721aa91ba1e1bc3bafa8f412ca1fe5f2b590466a",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point25/000003.jpg",
+      "pixels": "8d465697d53082da0d1837e191a403221f315754463484ec9047862a8a144ebb",
+      "route": "MAP_8_point25",
+      "weather": "fog",
+      "image_id": "image01263",
+      "source_sha256": "7538bd03ba7894fe1c88937a0f7d583ef7439d3d480435517afc46dcba920915",
+      "input_sha256": "252e81eeb64bfb21551ca3cf25ca410be97b916f326e0020ca4fda113e171df0",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point26/000009.jpg",
+      "pixels": "4606b7652470549e1fe4c1b11a5f045a577681a733cb7e3620db5fa0632e1877",
+      "route": "MAP_8_point26",
+      "weather": "rain",
+      "image_id": "image01709",
+      "source_sha256": "7379bcd0318acaa4ec763108a0e3f577cf1bc721b2e053d7389a2e66526513d1",
+      "input_sha256": "c44edc09e6910ccd10d99fb1bc4b2e11969c7c028e14d352abcb307149f803ea",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point27/000004.jpg",
+      "pixels": "ff79f3e08db2af75d6dc49a82fc043b1854932d3ed8140f7de71b648ad0e8721",
+      "route": "MAP_8_point27",
+      "weather": "cloud",
+      "image_id": "image00844",
+      "source_sha256": "3c5be9b8a95d151dce5aef11230ce5ca49fb2353f5a46726b78aebec9a2eac83",
+      "input_sha256": "c3b4a6e210a0198f4a22a134a2fe51454787d2fcde602389159e821dbcf40fd1",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point28/000008.jpg",
+      "pixels": "a4e835c60920cd9fb781c911376afd82695b432f0a6d34a7384fb1bb4f0571e9",
+      "route": "MAP_8_point28",
+      "weather": "sun",
+      "image_id": "image02118",
+      "source_sha256": "c8e9f4e482e6e2e0b233a13928be200b73ebffb9451003cda02e58e2e1c07467",
+      "input_sha256": "f1e861e841e5c9771e84c886362f19ac68f091b1473526c3d2f65e4dd040749c",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point3/000004.jpg",
+      "pixels": "b66e9bacb130f7acf8dce0b3e7797ad97f87f3a732ddc85ce6715c8368a789a5",
+      "route": "MAP_8_point3",
+      "weather": "cloud",
+      "image_id": "image00854",
+      "source_sha256": "56340d4b591549678f466260571f0c2df37b103a44569844b025b4ec5ddedd9e",
+      "input_sha256": "1c93295a938e62c12f11277df147c21af55f5698a0dc8cbe14db2a42a0ab980d",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point30/000004.jpg",
+      "pixels": "ba0655451272b6fa8bcd1db9d28af96527a5de5f88d0280a240ad24acbe0dc55",
+      "route": "MAP_8_point30",
+      "weather": "rain",
+      "image_id": "image01714",
+      "source_sha256": "776dbabfb2f0b82a253738cdabd06870ea01f6580a88e69d2d24cea9fc0b9bbd",
+      "input_sha256": "0e33a009b818822c9a912d233a2a16bf20e194d6f85c828fbb1847257e6bed04",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point31/000009.jpg",
+      "pixels": "d4adca81dd2f50790179eb1ca9830e04acea247f96910a34b4d9924e2bdbbc2b",
+      "route": "MAP_8_point31",
+      "weather": "cloud",
+      "image_id": "image00869",
+      "source_sha256": "e90ca47ad3162ef9973f161fbfb616806652666c2787edbf5b8a4031fbb1d570",
+      "input_sha256": "34ced34b14d0032114df1930332789540026abedf8a79d076bb3afa63d1dceee",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point32/000000.jpg",
+      "pixels": "746298edc60e248763c0741969c280f6c147b6bfc7dd5f9bcd7f4bf8542c56cf",
+      "route": "MAP_8_point32",
+      "weather": "sun",
+      "image_id": "image02120",
+      "source_sha256": "9702d54901baef475b0c6c5a91ffe2d9276f5099810a284b0cf112d7fc1f589f",
+      "input_sha256": "2513a327558ca257d8c2f735dfb11a758334445ca866b8c0a7437990c642923a",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point33/000007.jpg",
+      "pixels": "cc95b99e083865dce12fb6364cc7f35c3f7891fc6f84b099fd7ba86e688b4c00",
+      "route": "MAP_8_point33",
+      "weather": "fog",
+      "image_id": "image01287",
+      "source_sha256": "74f005769cb1662c3b37e2e915c368412091da2eeaac2a0efecc8b8e6a750daa",
+      "input_sha256": "747c52401ee04a4a984784abe14671b47191417e56005801b8d251e50f0951de",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point35/000009.jpg",
+      "pixels": "8dabf9c2d7ee733aacf4c1a328539269ee773352e27765e797bc8d72d67ad543",
+      "route": "MAP_8_point35",
+      "weather": "cloud",
+      "image_id": "image00879",
+      "source_sha256": "f2b7e1582e9c455f5cdbae121c0c44c5a1f9b93b64873a488a84c34d7c23fd4b",
+      "input_sha256": "78a5f6a2e8541c703a5679039e5293610b835171f3f2dc9ef8c41ca72085dfd8",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point36/000006.jpg",
+      "pixels": "b3c656513f42b2d4aaab2e6687a68c2b99df627fadbaea26d3fa02694fed7751",
+      "route": "MAP_8_point36",
+      "weather": "sun",
+      "image_id": "image02136",
+      "source_sha256": "95de6b5d9a2443745236e75889b6eb06bfb3accfa281b0ac51a7f24c724af38c",
+      "input_sha256": "2275b83e69a90893e56549fd9bfa3c58a7238b43d5536c0142d8810ad50e4a16",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point37/000004.jpg",
+      "pixels": "7b02ab57eb423023c1b25c9ae545fb165c93706aa1f808cec36d8ac5d1ce4602",
+      "route": "MAP_8_point37",
+      "weather": "fog",
+      "image_id": "image01294",
+      "source_sha256": "8c438837d1a11c83cc54ac170e80052f217510924f6ca561c7775da9b27ad25f",
+      "input_sha256": "779aa7d4f95fc7b6a790f1e6a4ba5c99559144de5a279a4830daaa43b6ce6a17",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point38/000001.jpg",
+      "pixels": "9222477f167fb5a2d1dd0c822c3d3bb2f250b3b02213e6edde29d6de416ae220",
+      "route": "MAP_8_point38",
+      "weather": "rain",
+      "image_id": "image01731",
+      "source_sha256": "231824563a51dc6a94897d4939cdb3c3647aaa850ff681bc08a7c497e91fc8cb",
+      "input_sha256": "98fb46add0bb40d529bc558028571ad8d959c45aa3c06582703c658ec5605ec4",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point4/000009.jpg",
+      "pixels": "0eeb1ac0f96a4929744e353c858853c98a06776731c33658726d75b257c49ecd",
+      "route": "MAP_8_point4",
+      "weather": "sun",
+      "image_id": "image02149",
+      "source_sha256": "37ade06d4b634d02cecb1404549ed670ba07b80a56604ecb76842943be138c18",
+      "input_sha256": "b4ff49f60251010fa14ae376a1e5aad201373c6099227aee275a511e7c3be180",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point40/000006.jpg",
+      "pixels": "6762461a7bd7f0362461f711a3ac399342ef9bc80a061f2e026b0f93171dbe2a",
+      "route": "MAP_8_point40",
+      "weather": "sun",
+      "image_id": "image02156",
+      "source_sha256": "4a14b48e967ca7b03e38625902d2c0f596bc5870da54bb1c13075658103a9325",
+      "input_sha256": "a5d2a08bb9cb02688fef722e9e108a9c6505d3545769d34319d59f8a346b8fab",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point44/000007.jpg",
+      "pixels": "d06d96b4889f9cd5686444bfb3c02e83a99fe58fe5b77917e77c28d11ff194d7",
+      "route": "MAP_8_point44",
+      "weather": "sun",
+      "image_id": "image02167",
+      "source_sha256": "b8c68866b3ae64245104a0da05d6cf2cca9bcbde982d34044351ed86f92b7dfe",
+      "input_sha256": "b4dfdaad98836a42c0cd21ff52961c4f25d2437fa837bc3920c6c562e6ba0d36",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point46/000008.jpg",
+      "pixels": "3170c0ec26129fcdc8b02b6eb8a50db1e180ebe66636d9698ed627f7f5cb47d8",
+      "route": "MAP_8_point46",
+      "weather": "rain",
+      "image_id": "image01758",
+      "source_sha256": "0f3027c31ec1db0c88ecee1c57aabd7e50574d5b6eac53f0f09222e008fa19f3",
+      "input_sha256": "b4fc07935f8d7afa0b625195f00908596d23cb46daafdf1349751657e85d3b4a",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point5/000005.jpg",
+      "pixels": "56532860acd9a04eaddc74991cff0eab2a71343f40955fb5450062230def82d6",
+      "route": "MAP_8_point5",
+      "weather": "fog",
+      "image_id": "image01335",
+      "source_sha256": "64ca7380775db0d15d9aeb7d2c30f2bf9d193556117651062b1b18aeddb0fc09",
+      "input_sha256": "6654cb1ec61637979f27be09b98b01bcbc35fb23d7447885ddc4b9bf4c1d8fb4",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point6/000009.jpg",
+      "pixels": "1df3f206531536e95b6ccc6bdf3322284e3cefef0b830213c26f3c6d4b5ddd29",
+      "route": "MAP_8_point6",
+      "weather": "rain",
+      "image_id": "image01779",
+      "source_sha256": "c7e6f6e44b025fdd3a7cfd587a7526ae277b931082a10cfb72a848ec2476653c",
+      "input_sha256": "adea3d587c5e337f906209a5a8fe63c4a5738d706e69b9f9b7ffb97d87740782",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point7/000005.jpg",
+      "pixels": "f702b914aa417056123fcf933a941dc54c1768fab4b1ada676c2e9e5de795209",
+      "route": "MAP_8_point7",
+      "weather": "cloud",
+      "image_id": "image00915",
+      "source_sha256": "aa327e4e24f6cedc98460a9f340cce284af1f69c2301c31ee4d0d55af046718a",
+      "input_sha256": "9f1f18056acc9c967d88b38be161b495c7b3dc4a78a18a7ddf994961173e08e4",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point8/000008.jpg",
+      "pixels": "b556dc360fb2a2d35b92b433b6130de03822d80f363bd00c92d3860f7194fea9",
+      "route": "MAP_8_point8",
+      "weather": "sun",
+      "image_id": "image02188",
+      "source_sha256": "9199960eb38165df82471447b6a371e9ef6097fb474024ace69c1260dc5953eb",
+      "input_sha256": "75df73e1a9e665ee6d177af9d3cb99eb659cad8169a8bff8df93984b7c6fb795",
+      "part": "fit"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point1/000006.jpg",
+      "pixels": "fdb9673372ee31e1277a67e6b06263e98a5209e15fd56a14e45ba2cf8f6146a9",
+      "route": "MAP_6_point1",
+      "weather": "sun",
+      "image_id": "image01786",
+      "source_sha256": "eb797c0ed8f86982058c76c21275b97c6ce5a7a10609433326f1bd8d3058fa11",
+      "input_sha256": "2089d23ba674b09f1b134069536a85fa9e0e36c12940979696d1d38d7048f225",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point101/000001.jpg",
+      "pixels": "c70df8398c77ae8e0c0c071e56257d9fee3af30a02efd74e80921ec29e2c2298",
+      "route": "MAP_6_point101",
+      "weather": "cloud",
+      "image_id": "image00511",
+      "source_sha256": "c61695528e6dbd36c4f69e163c3d964e1b4d1b28b5540ef95a40c4f6d9100209",
+      "input_sha256": "b13799058814c6dbe6e482e93525a6c135b547645cd44b5811ac6df7e0060fe3",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point108/000002.jpg",
+      "pixels": "62e17d936bb994b93a9f3e724c0432f07839d6ff0ce58ac776888d75c40fa0b7",
+      "route": "MAP_6_point108",
+      "weather": "cloud",
+      "image_id": "image00522",
+      "source_sha256": "dc9fde53f93b3d640f37ee50a3fdffd1b48bb0b039179415c213f02e5de3793e",
+      "input_sha256": "ffd745c633f07da3e90836070a0a7b8bbb27b8e8a3cea67f75d293b38eb69f4a",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point112/000003.jpg",
+      "pixels": "d895e549e09fc61f2f9b538ee23da0aa0b8f51e9c446513ae09eef5c0e6b85e4",
+      "route": "MAP_6_point112",
+      "weather": "rain",
+      "image_id": "image01363",
+      "source_sha256": "53854bacb85f86e2eb86d5df29dceb0008ce893505ebdd0e4730d12fd006725e",
+      "input_sha256": "293eff08df06846a46e93174058e40366185ad45076845e9ed2d93db5f8b749c",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point115/000007.jpg",
+      "pixels": "464f57d7700628ac7176534bad1cb779393ba7e347474819d33a4c542a52ae76",
+      "route": "MAP_6_point115",
+      "weather": "cloud",
+      "image_id": "image00537",
+      "source_sha256": "5094fae12cdb6769f262d155f94c17f3cc9a28a7c5db4d769727cedcb32e6bd6",
+      "input_sha256": "02cc2756280f323b36a2d46488a3b8fdcafa23470efd940c6b4ef74a1ce89d93",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point120/000002.jpg",
+      "pixels": "6eab5a3165ae104d4dccc38f1d2c4e11563d81d2accb7a2c09fce78738453717",
+      "route": "MAP_6_point120",
+      "weather": "sun",
+      "image_id": "image01822",
+      "source_sha256": "66d40b9e7433b9e196b7d3db02833d821fec9f809c07c5b05b82806e5ae23155",
+      "input_sha256": "3373ac210ee2761f0538f8f5f354e91d692c7f848302b58e85d0e0c99e8a39f6",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point122/000002.jpg",
+      "pixels": "25f92652f8b2e21ee76884c67b685e2f895c48e9d5107b0da54efe3f1d0ccb99",
+      "route": "MAP_6_point122",
+      "weather": "cloud",
+      "image_id": "image00542",
+      "source_sha256": "1b2c94b2d5d48c9ed62b88fc61809525e6e91fc95e79fa2fad69f10c65276e41",
+      "input_sha256": "0e298458433e65f7d42b02d93adc15bcd6439f35ed0eccd631568b6554755e7f",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point125/000009.jpg",
+      "pixels": "8a4ac20732c75a19d05fd8a6fa698dcda810044566e77f9b12a3588babda47f5",
+      "route": "MAP_6_point125",
+      "weather": "fog",
+      "image_id": "image00959",
+      "source_sha256": "d30dcb517b8dcd570dc4323915a8c7c8999adca705bbc3bdf053545ee7c8877b",
+      "input_sha256": "465902f31bba3dbd6e3174898dfa8d9dbb87d2ffd9248f83814f2c1978b22d7d",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point13/000004.jpg",
+      "pixels": "72bec529b98c36a819cc666fefc2a473530c4bd0ca8894ae21feca4cbaafd9f4",
+      "route": "MAP_6_point13",
+      "weather": "fog",
+      "image_id": "image00964",
+      "source_sha256": "e425953f26983208d748bc28e8369209c25f2eb7b8e8cf77bca0c239446b6b7f",
+      "input_sha256": "d47ca17cd983da1d715d97085e76bea87eeb8f81ee0a2e6afdfb4eb1b8f08f2e",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point133/000006.jpg",
+      "pixels": "3cd16ff1ea5146b3fef00858ae9624103cbc6c6bb567541244fb2438df9ba7b7",
+      "route": "MAP_6_point133",
+      "weather": "rain",
+      "image_id": "image01386",
+      "source_sha256": "5de531404b3c299f89f6949ba056b944d020cbf1398a3df6f6d9de00bfb41c06",
+      "input_sha256": "3eb7a8e2d6f8263ea8235754320cdc1bef9806293614b5d180d224d6d8de2e8c",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point139/000001.jpg",
+      "pixels": "12b706728638c629b205a206c4c798dfd6cf6b2d3f348adbacde1fb8a2cfb8fe",
+      "route": "MAP_6_point139",
+      "weather": "fog",
+      "image_id": "image00981",
+      "source_sha256": "d4f9c252f48102443e5e10436bc2f8d3e54d190fdada04112a686f1ce31f4921",
+      "input_sha256": "fe0349e2451056e23d98b5f68f5272a1f370db30ad30773a4b41cd092761f68c",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point14/000004.jpg",
+      "pixels": "6ebc057213842addc12945246eb2cbeb79d7a2bd4005f8877af0cba50aed2b9f",
+      "route": "MAP_6_point14",
+      "weather": "rain",
+      "image_id": "image01394",
+      "source_sha256": "a0beb7d4f7c4a4efe52d63dd0e614beefc297d08240a257394ddf4d68403dc11",
+      "input_sha256": "1afff3f2fe9e729a73006dc2b9d7eabb4851be9c2ac9453f7fa95ad7acbb064c",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point141/000007.jpg",
+      "pixels": "49f68dae7a8411db0f11410023084eda91391097c761563e2fe4893562ee65b8",
+      "route": "MAP_6_point141",
+      "weather": "sun",
+      "image_id": "image01847",
+      "source_sha256": "26b4a802e0e1f14df15c15bd5732bdfc89b02256341a37cd001addf5efcec3af",
+      "input_sha256": "520a5b56394953df5474dc5400f8e83aa5495d90ab5ee79ab10e76594c2cf6c7",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point143/000006.jpg",
+      "pixels": "c54905f3ebfd16aceb0bb2f4ee771c45499be5d80ad6aceb48d5fed10981f746",
+      "route": "MAP_6_point143",
+      "weather": "cloud",
+      "image_id": "image00576",
+      "source_sha256": "4a7118ec5e5cafa8874ae16e8eaea99bc8f3a8deed7b5eccec4fefc215f9b562",
+      "input_sha256": "ece8196c4b34268229d1f82cf16e8e03b2622ca7848b799aacf9f63cd57e7912",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point147/000009.jpg",
+      "pixels": "d370925d6548ee2bef3f26c7ad71eee05e841b4e0b3a4224aa1a0a7642095cb0",
+      "route": "MAP_6_point147",
+      "weather": "rain",
+      "image_id": "image01419",
+      "source_sha256": "410c2db3d827c50e626a112e6770fc7e105e8941fb0bcbff4ee0d16ce9382978",
+      "input_sha256": "1a07165be7632232fe514575265e53fc55e0f7fc85c2d3ff9722f7993360c1f7",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point150/000001.jpg",
+      "pixels": "6309b90b4698934e030bd77eac1631d3bab7e50e251402b324f050d60cb21798",
+      "route": "MAP_6_point150",
+      "weather": "cloud",
+      "image_id": "image00581",
+      "source_sha256": "58e5d2ad871663d6796e263f90ecd72e405c7f07b78eb9069042e7fff3521bb6",
+      "input_sha256": "2ebf437f97b3232dff7f24f95f13b50731f9720abb5a62e652316902f3656bbc",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point155/000003.jpg",
+      "pixels": "aa4e0a917a1a51e00edd70fb5fd84f605042fea512087ba6ccc13f5f28e9927c",
+      "route": "MAP_6_point155",
+      "weather": "sun",
+      "image_id": "image01853",
+      "source_sha256": "3133dcbd1365ef7ad91409c0fa116cfb514e4431aaa56d0cfe90e7cd0ef5ac16",
+      "input_sha256": "cdbb4037c3c06063d74b1788eb89d5d66654374c7c3f5c8e4219ed1e7b4e0955",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point161/000009.jpg",
+      "pixels": "34d70a32e570cb7b66842d2eebccaf283b272cc2642099b7f1a48f89fd40b96f",
+      "route": "MAP_6_point161",
+      "weather": "rain",
+      "image_id": "image01439",
+      "source_sha256": "77ba3ad9ebc2456c70593f975b70504b86a5db490e0375a3ea377cbaeeb9653f",
+      "input_sha256": "b9be79f28da288e0534f6f8f4c28f9a1eb6252688ed751953e224331c69eab3e",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point164/000007.jpg",
+      "pixels": "6cebb4a298f62a3281c44dc38cc23bac538aa6a46d0c9b17e60e84bfbccb26d0",
+      "route": "MAP_6_point164",
+      "weather": "cloud",
+      "image_id": "image00607",
+      "source_sha256": "e1766dc698afc7c37aca122fbc3d5dd0bc0c2a76d5bf06b088ed8a30371ae42d",
+      "input_sha256": "f4995ebbb2ce73e6f50e3dea2e5078469ee0577de746fe8ac4ab62b4271c32e1",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point167/000005.jpg",
+      "pixels": "5853f0aeb19084cf2ea98aa703986fc9215a6a3141e61271c9a98282a1748aeb",
+      "route": "MAP_6_point167",
+      "weather": "fog",
+      "image_id": "image01025",
+      "source_sha256": "b02753e064874fe92e2e93364bb375fe47db2dcd4a21fe1d8771b4421561f6b2",
+      "input_sha256": "c971293ff5e7884fce253821d494dc50c5b5172104be226d5779318bb683ed31",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point168/000001.jpg",
+      "pixels": "af5d494465fb7c0ea8af73040aace6242f430065ee6646983825dae9cc11a7ec",
+      "route": "MAP_6_point168",
+      "weather": "rain",
+      "image_id": "image01441",
+      "source_sha256": "b9e23f1d8c8d3897222b3344b9654a730359071a2ef1b865f8bee9dc9f4bd3d2",
+      "input_sha256": "d776bc84efdfd2354feef348f64c0ba251a7516041573223f96e57b9227714f5",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point17/000008.jpg",
+      "pixels": "aad4ccab02172dc2035c6ed027846123d98cde2028250353587add9d8bee0343",
+      "route": "MAP_6_point17",
+      "weather": "cloud",
+      "image_id": "image00618",
+      "source_sha256": "f86243f71b728c4fcee9a5412091b257aaa60b67ef3a1b4b03f37e85e8f24507",
+      "input_sha256": "b141075b5188de850f5b848d91bf7888735970347f7cd5c11095d5d15e3f2eee",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point171/000005.jpg",
+      "pixels": "98815f98532653bdc130e3ee4beded1a4552c6b52a744d02db594302b6894532",
+      "route": "MAP_6_point171",
+      "weather": "cloud",
+      "image_id": "image00625",
+      "source_sha256": "0c0a5c08013fb5606400d345d1f8497b9eb5d587492c7f1ebf590ebffca41223",
+      "input_sha256": "9812c696ce26452a04a6640b3cd3cf00da2ac26a4d19c9e6cdc8281db52ae128",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point175/000004.jpg",
+      "pixels": "bf90e67080c87b5b2331b1ee44227a46cd920a8d30ea89a7c1812ff602217b39",
+      "route": "MAP_6_point175",
+      "weather": "rain",
+      "image_id": "image01454",
+      "source_sha256": "9416ca868fad961f0a37e14f0c1cc2a819affe07b2e42e324e3b599135e97b89",
+      "input_sha256": "a1c149badbf809a4af13ecbdf56c759d973e1ccf533b8056f347861f46259e94",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point183/000007.jpg",
+      "pixels": "d0d37a882efada50516cf5944df2b08fc82867dcb936eb92b6337fc96e5837e7",
+      "route": "MAP_6_point183",
+      "weather": "sun",
+      "image_id": "image01887",
+      "source_sha256": "8df0fc60161d7bf129afb6ae1903b8dadaf3eeffc8dcdb54630c292c33f0296c",
+      "input_sha256": "d24bde12f63b59f8829c08f8bae3da1bc51a2d3345b423778956f7d2a449d388",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point189/000008.jpg",
+      "pixels": "c0275bbc1b3457315a7295d2f86ef60cd6a76a2541e3c7a0a6d358b9342d3a23",
+      "route": "MAP_6_point189",
+      "weather": "rain",
+      "image_id": "image01468",
+      "source_sha256": "0c2fc70f4a6b75807721afa21444ab799142abb6dc0802c887b66b55b26881e8",
+      "input_sha256": "e751f970ac189d1b9c020fae5e1fb7c8fb9adcbae54c244e1743da443edc6e1c",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point190/000009.jpg",
+      "pixels": "08c597d07bd1c4a34c4c879a76e6e6562c5cca83f9dca7a044bd18b41f8d62f3",
+      "route": "MAP_6_point190",
+      "weather": "sun",
+      "image_id": "image01899",
+      "source_sha256": "dd1d7a320bb70862be279f482be1b0eb54b0975f2146ddd2e03d8588ab3f2477",
+      "input_sha256": "2c41c088c728ae966c0026165489d5ed97ff40f14b2c361b24d475f7d18a8be7",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point20/000000.jpg",
+      "pixels": "a64ffa4d56e9fefbae4b0139111b8b929236ff1f351a1c081c013ac67f6e1fc3",
+      "route": "MAP_6_point20",
+      "weather": "fog",
+      "image_id": "image01050",
+      "source_sha256": "4d152c842eaaa023b675a64a9cdd456be38d2b48c7761631c71206af6edc6789",
+      "input_sha256": "08a98231d82d2f8e0cde71fa1d60a8e7b2175e6d752951c945cb796d61c87b57",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point202/000004.jpg",
+      "pixels": "a88fd417f3408134f4c5b54aed3bab3fa811ce4bcc2d0777cf943318c0a0406e",
+      "route": "MAP_6_point202",
+      "weather": "rain",
+      "image_id": "image01474",
+      "source_sha256": "4e18dc2614590bb363db11db14f5192e728d93ceb908ec07212fd84768b60c77",
+      "input_sha256": "1bc936a6fdc9468b8e2ab89576f71209456f0c04ebaf1a4a4317dcbddfc591a2",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point206/000001.jpg",
+      "pixels": "ce9d32e50b3da21dd54569d12ad2a8f5f5cba1215ecfc0dd9b4ab3f0a7f39495",
+      "route": "MAP_6_point206",
+      "weather": "sun",
+      "image_id": "image01911",
+      "source_sha256": "f16b17a97b462d6bbfb127f2a1fceb5fadb528e39d8ea9b852818a34a7aa58be",
+      "input_sha256": "b3847f212a4d7ff286c8b705b5cb323c54fbca983fff099bab2fbf965f6318c6",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point21/000001.jpg",
+      "pixels": "c3673afbdc3de0446c2553d4dd50fb99c3e54848e29f743a2b36799d0d127097",
+      "route": "MAP_6_point21",
+      "weather": "sun",
+      "image_id": "image01921",
+      "source_sha256": "b6af8faf35a6f626a29df26360c74be9a7e62059681cdcce850de64b14efb691",
+      "input_sha256": "5b6821bb666c4f977cd2347c3fafb56d899e3c28c6d067adeab192aab1025a92",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point212/000006.jpg",
+      "pixels": "cec8672b2b2655dbf504d286d7e2f4ec775d82f6596183b41aec66e9f604d618",
+      "route": "MAP_6_point212",
+      "weather": "rain",
+      "image_id": "image01496",
+      "source_sha256": "74b1a377435b555401ddf5aefc5e230161be2fde1ed8d8eb1437c123af789303",
+      "input_sha256": "7a78b9a2b8e7c702bd237e6ed2ad7370bb2b90eda13c8820e3507be26ac2cfca",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point222/000006.jpg",
+      "pixels": "82c5e54a5f02e23bb279ec28f626dddce7d9314ec7d1f28c8ceaec727fddf70c",
+      "route": "MAP_6_point222",
+      "weather": "rain",
+      "image_id": "image01506",
+      "source_sha256": "234edb4b55989d5446f094f93e06ce8c729e1eed8dcfcd55f337a77adbf186d7",
+      "input_sha256": "21072872e5e3ad7708e08b427b344672c23f2f9f2dd2890cd373e5526b3e1407",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point223/000002.jpg",
+      "pixels": "41260973c72245671e2c5df20368a132419bc64ac41764e4a4562da730d5feec",
+      "route": "MAP_6_point223",
+      "weather": "fog",
+      "image_id": "image01082",
+      "source_sha256": "3d350ade132cb4efc5f739dec8a020fa463942985063606950064890e55edc7d",
+      "input_sha256": "d3fffe046e71ba890b1c18244283785619d92c00566cb42c156461a58fca61c4",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point224/000009.jpg",
+      "pixels": "1e004009a27cf5c053104c00187fda018a278ecfa1ad3b08552540de4af3019b",
+      "route": "MAP_6_point224",
+      "weather": "cloud",
+      "image_id": "image00659",
+      "source_sha256": "5efc3f6fae43101906c8c6ed8c7683de270a4e9caa81d7bedc9f9a0e0b25668f",
+      "input_sha256": "6ed4657e7e6c4034597f1f577e12707a784a8d5852f421cce25d4c47a7986087",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point226/000001.jpg",
+      "pixels": "843df3db69b75a26d830570f2684668cba0bfa7fe530cde8a4a99e1ebd3e47b8",
+      "route": "MAP_6_point226",
+      "weather": "sun",
+      "image_id": "image01941",
+      "source_sha256": "09d137511bb2fad64a7668573f3861d509ed981fb3eab7bbc9230839473048d2",
+      "input_sha256": "707e8b73ee67a085a1c74f74bd949a50fdea616999342ae1ce4e39e69e625f05",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point233/000004.jpg",
+      "pixels": "c82dd93d63ea278779ffc690f44c27bc289563312bd2be44b85bbd7d8f68f87f",
+      "route": "MAP_6_point233",
+      "weather": "fog",
+      "image_id": "image01094",
+      "source_sha256": "8ee8fddf13ba7057cff691dbf90009172eea2f90b694a1a037d3ae8deb7b571a",
+      "input_sha256": "e90a6acdb5fc08c6e7344c54a78157ebb18f2572f272b6eec4bbed8d875ff9b7",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point236/000004.jpg",
+      "pixels": "442011dbd08493e5fbeade84524b635a299f0bfa68942466502929aaf6492db1",
+      "route": "MAP_6_point236",
+      "weather": "sun",
+      "image_id": "image01954",
+      "source_sha256": "1e3e58a6837127a72eb18bf67e8ac8b34ed47cb04b9a0161bd6e29176c7fa4bf",
+      "input_sha256": "c846245de1000d9944a4ca4277d45ca1566a616f6649565adb815a8f10ce6367",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point253/000001.jpg",
+      "pixels": "b1bd7ea25f07fcd271c50fe9aa91e10888079b0085e37f588e9c7184dae21183",
+      "route": "MAP_6_point253",
+      "weather": "fog",
+      "image_id": "image01101",
+      "source_sha256": "6023c597b41006886fae671d9604f2ab22f3256f636fd0204f9933d779eb802a",
+      "input_sha256": "8cf653751052eef3d599b8b9a722ef67b8a9cfc15dbdfd41a6859f8c6504a5de",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point28/000000.jpg",
+      "pixels": "111bf999898805afaf3478aa79a17d4d1be2bc3143bb7bc6fb1a708e6c6669fe",
+      "route": "MAP_6_point28",
+      "weather": "rain",
+      "image_id": "image01530",
+      "source_sha256": "529ccf3a5d4ac7217f77e16381cd7c0a7a41033f424002b78c907ead40249407",
+      "input_sha256": "e5bcaddf6fad8b93e71611feb229e0865c5e2ebc40ad8ceb563e7e20cdfb6dc8",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point31/000001.jpg",
+      "pixels": "670e99915f2154ccfb8ea49d9d3e799962bf1475252819a337b93fa71b04b1af",
+      "route": "MAP_6_point31",
+      "weather": "cloud",
+      "image_id": "image00701",
+      "source_sha256": "5ad7d3cbb8f55532398c69a0cb3de6bf3f97ede03643675bd09441ae9cc9f385",
+      "input_sha256": "697b7cb55a670062aaabd9e3988a452c47e5df68df329356f3d80b4ded4189fc",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point35/000007.jpg",
+      "pixels": "86dbd2423f5e2b3a47e39bd207567f69def33ccdd65ced4c39f9d5f4c364e851",
+      "route": "MAP_6_point35",
+      "weather": "rain",
+      "image_id": "image01547",
+      "source_sha256": "645b971ac4e730b4f76984068f5d82b739cdd358136d4152216b961fe49d5af5",
+      "input_sha256": "bf7f93a492cf3de1cf3bc426383f75360422d3d9f04108bdf0568f144a631627",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point41/000009.jpg",
+      "pixels": "afe2165cef779fe2df8edab50bc77c0517153ad91c9d8b629279e7c12055428f",
+      "route": "MAP_6_point41",
+      "weather": "fog",
+      "image_id": "image01129",
+      "source_sha256": "2673537a6d6e5a9de5bcd8f4b91efefcd3a1ab8aaccfe590a312a9cda4e8cd04",
+      "input_sha256": "3c47baaf0bf6b20a73ddfd88b6b9e2200c302134f7f95e87c5e3039ea08fcaa7",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point45/000006.jpg",
+      "pixels": "40a7d7ab03748006c8a0ea3c3f05e71a6b267988bc11af3edaea5f2a0d48055b",
+      "route": "MAP_6_point45",
+      "weather": "cloud",
+      "image_id": "image00726",
+      "source_sha256": "b457c099565b8c8bf112e9a4209357c5a807d290167439e53a82f3490bc55d8d",
+      "input_sha256": "599307de3177ff86c9edda3b03244c7b60110212f64378ef46e52b1ca9b2b08d",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point51/000001.jpg",
+      "pixels": "9169a07dd8c6f6937af5c630a0ebbbe17a926d50be09f2756bc9d3bd3f96016f",
+      "route": "MAP_6_point51",
+      "weather": "sun",
+      "image_id": "image01991",
+      "source_sha256": "49f9cbffb587aaf84f1f51b4c2790b87e2cbb8f0e3602fc48b134e08cca430ab",
+      "input_sha256": "96126c2abc359a6dc85add6e719e23fc9517d668428394a0b77a044754d98b67",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point57/000004.jpg",
+      "pixels": "5c592f75a43dbc7f8a07365ec7fb6212af1d721093dc2ef10cc73951dc411bdd",
+      "route": "MAP_6_point57",
+      "weather": "sun",
+      "image_id": "image02004",
+      "source_sha256": "2954c980aa3920a307c2a40fd24214dc8c17fad9f13319b810e430ff287dfd63",
+      "input_sha256": "8625bc2a53755d8e3118eea5214fba1c06b55f7d0b53d2330e8f6c1a12e17c4e",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point6/000000.jpg",
+      "pixels": "b87716b7bdc44438dc75f7d617d0fce8c480c8c0af7e72e42eda14edbfdabfa4",
+      "route": "MAP_6_point6",
+      "weather": "fog",
+      "image_id": "image01150",
+      "source_sha256": "9f7ff29bf1491dd5739f73fab3018e1328ac2a2776d1d196ce1dfb7327eb7fec",
+      "input_sha256": "8ab207c8ace700b229559c0dc4e9012dc0a94c3016919afe7fd7e11cbb1da304",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point61/000006.jpg",
+      "pixels": "2caf0a9c2d4a397c3042eaf3c713c45b9c6f4a76914eae09aa1f983c226a2071",
+      "route": "MAP_6_point61",
+      "weather": "sun",
+      "image_id": "image02016",
+      "source_sha256": "c3b94a0f3d05a8c3a64f82642bdb8a423034a5fd2fbba027db59f59abbacd3b9",
+      "input_sha256": "166cb2185fc39ede8b9ebf57512756b8892ae56fa3168fa8867258663a55d191",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point62/000007.jpg",
+      "pixels": "326ea4d9fc490000ee705794eda57be54aa0e3bab1f6c960e910f9d3d50c52fe",
+      "route": "MAP_6_point62",
+      "weather": "fog",
+      "image_id": "image01167",
+      "source_sha256": "32ace5f8df6e8651f25b5e66a9c2404353578be53510af62657acaac10b299f6",
+      "input_sha256": "7d0663b0d85de1f6f2c4026e3353400557cce7b86097a0f5f83c4c967066584b",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point63/000007.jpg",
+      "pixels": "5a249029945a840e9a7bde0e4f7a049ce45f27c76cbc7bb8bf490c008476e1ce",
+      "route": "MAP_6_point63",
+      "weather": "rain",
+      "image_id": "image01587",
+      "source_sha256": "a010ed5c5cfe8b5eab4c812550dccde52702ad68e8a9f1b4b72e04d2319e1c24",
+      "input_sha256": "de9d436ced4179619c5727f73651ef76fdf86e2a185f3a2a7521e41a16e7c089",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point66/000008.jpg",
+      "pixels": "d7fbe7f3bb201b5666606ae1cc82b2a974da72f2e52af83533e2f87b0734b71d",
+      "route": "MAP_6_point66",
+      "weather": "cloud",
+      "image_id": "image00758",
+      "source_sha256": "0d859442ccd49ab283f8f474536df31b3a846b3b3c883629a79a167b49a72ac9",
+      "input_sha256": "92b5947c749e889d87b1ccaff3dcaec682ef7f411cea816acd6dcbc6f50b323d",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point70/000000.jpg",
+      "pixels": "bcb72db96e821931acd7b20cb965abc93fa9ae090b6b05f2ace3701e1872081a",
+      "route": "MAP_6_point70",
+      "weather": "rain",
+      "image_id": "image01600",
+      "source_sha256": "ee3609d3f57447ed374dc16a4b92e4bf217c3c41078a41d66de1acf4d3fedb44",
+      "input_sha256": "07e36b683c3465728c11bfa86d0b304802381f01261fd7d2cc3ccfa3940b6253",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point73/000001.jpg",
+      "pixels": "9842dc545868aa69cb7910d2f56627fba4c64e523d1634f1e86ca25b2679aab1",
+      "route": "MAP_6_point73",
+      "weather": "cloud",
+      "image_id": "image00761",
+      "source_sha256": "2e7179b5cbbacf0e6bd37c916094d394ae6574830fa6cfdfbdb8bdc7ac950378",
+      "input_sha256": "e3672c8622a7a94a3a165fe41b51a84ec8e81535d207c4636ca7272ecaca16c9",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point76/000002.jpg",
+      "pixels": "e010df1ab708e5240c9dbcff9497f972f3e99861b5883e0f18aa36d5cd25e790",
+      "route": "MAP_6_point76",
+      "weather": "fog",
+      "image_id": "image01182",
+      "source_sha256": "9e1f10b20227370843d76b6a0fc9139461b181a55f6a401a905582fe69c1b9c2",
+      "input_sha256": "88759a91a0f6bb6296aa8cb4b514ef82c8b298a06af714373a0d1f09ef98ce51",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point80/000005.jpg",
+      "pixels": "2dc9f4857e7fbc7ed34dd098ffde6ba8b5091b121bce9d07e076d8aeaf8f5756",
+      "route": "MAP_6_point80",
+      "weather": "cloud",
+      "image_id": "image00775",
+      "source_sha256": "52ef35b40e8ad5c6e8f30e053771cbf7ef010d5ab05c81826058a6040b1afca7",
+      "input_sha256": "d5bc4975662680633f92798ce15c665077a96754f960a1e617841d88307af985",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point83/000003.jpg",
+      "pixels": "bc6b25a788fe1720ff6d05416f55a5424c9cf50c2d37d205f03cc7371b1345e4",
+      "route": "MAP_6_point83",
+      "weather": "fog",
+      "image_id": "image01193",
+      "source_sha256": "0d3c25313a9f529b70147b4907d9d324ec4f92afa76c2193e2b6e95f0d926131",
+      "input_sha256": "776debc3dc71034789abbea0a485aaa6853c057593a5e5298b01a18c811b5f89",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point84/000003.jpg",
+      "pixels": "12b0795eb431773cd500ed52901f81fdb52a170881aff2adefbeecbfe37908a2",
+      "route": "MAP_6_point84",
+      "weather": "rain",
+      "image_id": "image01623",
+      "source_sha256": "b1cd6e448a009184bffc95cc7050114bdfab0131315e7a8e87361a9be11cdfa6",
+      "input_sha256": "d0b1b070ad7d487f13f0a326f62772614b7988f1f06ee56ce0bd703ef43c673a",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point87/000002.jpg",
+      "pixels": "339dd47c53c6fd507da75dc25ad3c9afe62374afc12d9967543d87292eb4a789",
+      "route": "MAP_6_point87",
+      "weather": "cloud",
+      "image_id": "image00782",
+      "source_sha256": "5b4eff45d16668d8e6c48e0a661d1cdf1353e8ef7f724b8433dffb83eaa9f825",
+      "input_sha256": "4175355b13b05c6d842476f9adeedbde546a6f5c4f314f49361dbd99dc1a7885",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point90/000009.jpg",
+      "pixels": "03e45c45ea3568b217632af5ea4b02463597ee3244ca5ceee405d265c19ef28f",
+      "route": "MAP_6_point90",
+      "weather": "fog",
+      "image_id": "image01209",
+      "source_sha256": "ef1ad2751e0329167029c091e0eb08bbed109dbdf9c08a606fee7531d7f61ba2",
+      "input_sha256": "4d9aceab913f0b81629801e10df2b9d98c60a0efc62343ddf0b0aabbac207202",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_6_point94/000001.jpg",
+      "pixels": "ec23cfbbf9910047431ad9aecd70690c049f36e9ec0f25dbc3920cc8cbb8ccd2",
+      "route": "MAP_6_point94",
+      "weather": "cloud",
+      "image_id": "image00791",
+      "source_sha256": "b5a2c8a490cbeefeb6031386a69c2dba6c9e6fa23732b9001165138a335d3065",
+      "input_sha256": "4a2e4bd192d05ec80015fc024f67698d097328ea5eb3c4e2f6454d0aca0d35ce",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_6_point97/000004.jpg",
+      "pixels": "cc2b76f6e5128c905103956c3958d6ed59a51975e0c8b9b0a70b595ad7a298dc",
+      "route": "MAP_6_point97",
+      "weather": "fog",
+      "image_id": "image01214",
+      "source_sha256": "9d9b8ec59e53da34ebe1db6f1943e253045c2e87b783ca90e228cace0f9c03bd",
+      "input_sha256": "88000ef6299c5f29d6632ac1465f8ff793faafcd34d7bc376a853186317ad42e",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_6_point98/000007.jpg",
+      "pixels": "1d9c36d03f2f09b2d22d30a0545b7ab959b94ef2b5da22b64c0d94935422f455",
+      "route": "MAP_6_point98",
+      "weather": "rain",
+      "image_id": "image01647",
+      "source_sha256": "cfef7b841dd0efa43c9d83ac6f0da297d8675b66307faafb52887b6763d37d39",
+      "input_sha256": "943ff8531c618c31d1b84357b69912b82c3e34e47a1008a4e1465af0c1d60d37",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_6_point99/000005.jpg",
+      "pixels": "e3000d2592e1368fe989dc081d75838da2dba188c922927e86a62100ec8b2d70",
+      "route": "MAP_6_point99",
+      "weather": "sun",
+      "image_id": "image02055",
+      "source_sha256": "f99f66766fd29e15b841a4c9f9211359a9829c277763d17e39829f9d1e17e42b",
+      "input_sha256": "23694901aff2910a50be56c24ec9189607edf681af407627a527b570ca82f4ca",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point0/000000.jpg",
+      "pixels": "8bd1c3455f6386de371ac3d9cc00b208253b15a1685c02505e25cc41f11e43fa",
+      "route": "MAP_8_point0",
+      "weather": "sun",
+      "image_id": "image02060",
+      "source_sha256": "8a9cec7a29a5001c38dcaff0edb973b7702275904fee616176f6ba0e113a3dee",
+      "input_sha256": "c7b80e336b540641789103f347fc8a95b143bc2202b6ac466b820de1a9bbc4fe",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point11/000004.jpg",
+      "pixels": "71c56942bc85c90a01ebd1909712e4e5e1627db8017877f58bb1790afbac86a5",
+      "route": "MAP_8_point11",
+      "weather": "cloud",
+      "image_id": "image00804",
+      "source_sha256": "ef81dc9fd2169f6033a70b24e77a58ab860ce6f0f3cbd702fd76e05d4b782f7b",
+      "input_sha256": "11597f5e6ac974c6f7c7d428b3b211fafed754ff8d393faba213aeff87d345b4",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point16/000001.jpg",
+      "pixels": "467c716b5b27f2b4b4bfedd969aff07598e3711f9dde295ccc06b66aaba22182",
+      "route": "MAP_8_point16",
+      "weather": "sun",
+      "image_id": "image02081",
+      "source_sha256": "301c07e2fbcaf84e98557d1660d9a245a88e56308eb5d30be7649df013dbc3e1",
+      "input_sha256": "0846d3ed05487bf7e38bdd667730c57f8e71e0c2cab302f67e6ca9abc0ef8843",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point17/000008.jpg",
+      "pixels": "0fa4030c7c05a19df65a8debe049e73cae19bf98804dbc24d9eb5f2a043a5b06",
+      "route": "MAP_8_point17",
+      "weather": "fog",
+      "image_id": "image01248",
+      "source_sha256": "7e21f94b08bef0a419530b0d7a4d325ee0987d694034f9c5d5d62f0a36dd11c6",
+      "input_sha256": "f0149bc56f093c1412a00727e05b9b39e80350d522c543cfadbc049caac496c6",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point20/000003.jpg",
+      "pixels": "923101f6fcb69e2127c0298b34751bc475d29526181c4dcbe1d3612ccf49bf5e",
+      "route": "MAP_8_point20",
+      "weather": "sun",
+      "image_id": "image02093",
+      "source_sha256": "f27b06ba8d0559535c33d46aa611ff477afc479158fbc7320f7fb45e11c7c086",
+      "input_sha256": "59a36606b79557c3dbac69c881cda1ffe1bdac9462a5d73f1d2c083416c2742f",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point29/000007.jpg",
+      "pixels": "768030d1f69c3d90829db37136cb1b15ba3814b1079455d6ed203615115ad2aa",
+      "route": "MAP_8_point29",
+      "weather": "fog",
+      "image_id": "image01277",
+      "source_sha256": "4a7d24cfad6fc5157b8e9826ca1e7067538109ea45a50e4b0f74e8c0d812ac97",
+      "input_sha256": "6b1bd6df93cf3980e589185058ce23299d2785e456b54e2b5d1f80a7d0e62724",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point34/000009.jpg",
+      "pixels": "94d7e7ca164250edbffc472d55618dc04ba162dc24ba32686103495315f1697c",
+      "route": "MAP_8_point34",
+      "weather": "rain",
+      "image_id": "image01729",
+      "source_sha256": "f37f3c66d78e5abfcaf2a54d8a7c32801a0effc1629f17b919086c42d7dad543",
+      "input_sha256": "526e75a259c2b2a6165dc598fbb9593a57859013fa3e6aaed74db8c535200c3e",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point39/000001.jpg",
+      "pixels": "ac08a1895f9bdadbc40668569850519b5b1acc93995b1337056a98adb4be263d",
+      "route": "MAP_8_point39",
+      "weather": "cloud",
+      "image_id": "image00881",
+      "source_sha256": "8289b57d8667ec139027004d246de6a35f161fd7872322f7efbcd670e090870b",
+      "input_sha256": "f8601e03907ef894cf773d4dcdce8ee33943704875b6c90fe247feabed0d84d2",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point41/000008.jpg",
+      "pixels": "dcd997be460893d9434f30f2f83bea149ac77378a3441a97d21c79fa34697b5b",
+      "route": "MAP_8_point41",
+      "weather": "fog",
+      "image_id": "image01308",
+      "source_sha256": "c870be44eff98f44ab4a26d2d7ddf1c5b6d6b68c286f396d71e3ed71fdc51791",
+      "input_sha256": "9556989ddc3987419cd7bd2cec9a2c5c04c346a0d60b9115b9553c9e41cd9f9c",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point42/000008.jpg",
+      "pixels": "46527e111f5d906242481f91dbb96ba00f765b594ad07e281034d913e05b7c88",
+      "route": "MAP_8_point42",
+      "weather": "rain",
+      "image_id": "image01748",
+      "source_sha256": "ac698df3bf7fb3605baf6b5ea9ffc03ff24b6aa541727cbf73961ec718205593",
+      "input_sha256": "b8395d9775fc0f41249484b205a5184bda49c85319a425b1682d187403f96b44",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point43/000001.jpg",
+      "pixels": "dd041cca24957439f1dabd2a899cd4d0717a80a42877c53bc90a042ad9ec79ec",
+      "route": "MAP_8_point43",
+      "weather": "cloud",
+      "image_id": "image00891",
+      "source_sha256": "790a1cdb53af46cd1c9ad0c928679e6836ddc46966f806523a8c94a114966b92",
+      "input_sha256": "949a9dd0e4dfaa98497063f51e963ccb554c4755f14696a5a1bdd31cb6d82f51",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point45/000004.jpg",
+      "pixels": "703c0b714d07b546f4e94998ab189ffbe651ecdbcc17d94283110bd995eb7261",
+      "route": "MAP_8_point45",
+      "weather": "fog",
+      "image_id": "image01314",
+      "source_sha256": "3d072d20686200b96974436265b7b5fcce4e845913b9792974367add285306c8",
+      "input_sha256": "8e94b26e994e2ec615d53ddac30e38070b897a11a45bec7a0a0a8baddf11e90e",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/cloud/val/MAP_8_point47/000008.jpg",
+      "pixels": "4ef6db4a9ef7f0282f823dc25fb013b2fa4ab65e287e4dd531533bc25b924773",
+      "route": "MAP_8_point47",
+      "weather": "cloud",
+      "image_id": "image00908",
+      "source_sha256": "4e785533990971fdac5f147f6fb50ac41c24faf3ca8737372d434a73394208ba",
+      "input_sha256": "b5008e43468957773162720c8a3804362259507c28c030fc740bf7d513f3ad12",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/sun/val/MAP_8_point48/000000.jpg",
+      "pixels": "29e6baa52b6a85d37d15b7177475f6a661e4b2685feb1c3d764a04ac8df96bbd",
+      "route": "MAP_8_point48",
+      "weather": "sun",
+      "image_id": "image02170",
+      "source_sha256": "0ff63bc68ac27b114a0980f832008da513472314b1992c9a5f4d6ee669ff8c28",
+      "input_sha256": "4981e1314e59117eca258808d8528fe3c6c830b5de58ebbf1ab2ef298c38bb95",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point49/000008.jpg",
+      "pixels": "4543cb1a336c7a4b889ef158ccdfcd153181bd782cadea14cac074810c94878e",
+      "route": "MAP_8_point49",
+      "weather": "fog",
+      "image_id": "image01328",
+      "source_sha256": "d4a05f4cba3a1884800e31f58b3fdfbaefabbbefd2747cd9b625f3b0637dc110",
+      "input_sha256": "531bb097640b5e6b042adbaae607ece4aa9b1f386a3acb424f281ace2d3e315e",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/rain/val/MAP_8_point50/000008.jpg",
+      "pixels": "49133f0ae8af5b36132203b406b863faa16ba75ada757a98810a83d9af297aa7",
+      "route": "MAP_8_point50",
+      "weather": "rain",
+      "image_id": "image01768",
+      "source_sha256": "ee3ddb4393a7f829ba29356a8439f38dc4fc3c3415832a3ef4cea1e6ffb57379",
+      "input_sha256": "2b1d6cd74cc4b1332de949c34489d92b1e2aee10948df552dea8416cef9efa68",
+      "part": "syn"
+    },
+    {
+      "source": "SynPASS/img/fog/val/MAP_8_point9/000004.jpg",
+      "pixels": "386c0d37847b7402467cfd27a87c7bcfc4fe05adbb160435f2b5261a081a1a3d",
+      "route": "MAP_8_point9",
+      "weather": "fog",
+      "image_id": "image01344",
+      "source_sha256": "71178b7a8b2245efd7c502ebfdede020fbb200bf8391342633c0e29220ae1667",
+      "input_sha256": "4c0abde6c2a0c87fbb87bd8117b6de232958e4d3366dc11a5fb63560a93a1c68",
+      "part": "syn"
+    },
+    {
+      "image_id": "densepass_100",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/100_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "4360ed7c6f42119f9c3817f65d46865afce5461ef3762861eb59b9c2acc9715d",
+      "source_sha256": "4360ed7c6f42119f9c3817f65d46865afce5461ef3762861eb59b9c2acc9715d",
+      "part": "dense",
+      "route": "densepass_100"
+    },
+    {
+      "image_id": "densepass_101",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/101_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "638bef799aa4222f9f9a6bbaee39c39b39414ca62c17c366313064870683532b",
+      "source_sha256": "638bef799aa4222f9f9a6bbaee39c39b39414ca62c17c366313064870683532b",
+      "part": "dense",
+      "route": "densepass_101"
+    },
+    {
+      "image_id": "densepass_102",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/102_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "b876777bfc4f92a744598d8805db8bd51799b65eafe8ad69cbe8f143d384df6c",
+      "source_sha256": "b876777bfc4f92a744598d8805db8bd51799b65eafe8ad69cbe8f143d384df6c",
+      "part": "dense",
+      "route": "densepass_102"
+    },
+    {
+      "image_id": "densepass_103",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/103_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "ccb8786830d082ba4d52bc51ce85c6ef1527440fb945d9c2c4d236a9b2353271",
+      "source_sha256": "ccb8786830d082ba4d52bc51ce85c6ef1527440fb945d9c2c4d236a9b2353271",
+      "part": "dense",
+      "route": "densepass_103"
+    },
+    {
+      "image_id": "densepass_104",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/104_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "e962951242bd2870e4bf910fd9936e703954e96a24360de9b26d4bbdf75a22fc",
+      "source_sha256": "e962951242bd2870e4bf910fd9936e703954e96a24360de9b26d4bbdf75a22fc",
+      "part": "dense",
+      "route": "densepass_104"
+    },
+    {
+      "image_id": "densepass_105",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/105_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "a6d52300dccad292679c51196cb43a29f47660c1e7af090640233b4d6d12b5ba",
+      "source_sha256": "a6d52300dccad292679c51196cb43a29f47660c1e7af090640233b4d6d12b5ba",
+      "part": "dense",
+      "route": "densepass_105"
+    },
+    {
+      "image_id": "densepass_106",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/106_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "d15eb8e50505f6b7495e82f5ae6f1b22e36b18bce1abe7a9c211f33905bd159a",
+      "source_sha256": "d15eb8e50505f6b7495e82f5ae6f1b22e36b18bce1abe7a9c211f33905bd159a",
+      "part": "dense",
+      "route": "densepass_106"
+    },
+    {
+      "image_id": "densepass_107",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/107_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "2b182b9635bfccdeffd7243228ff6d9d00465f27240d08c91ca6f5a2298c6a69",
+      "source_sha256": "2b182b9635bfccdeffd7243228ff6d9d00465f27240d08c91ca6f5a2298c6a69",
+      "part": "dense",
+      "route": "densepass_107"
+    },
+    {
+      "image_id": "densepass_108",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/108_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "2c44e331bdaf24fcd801eda78bb0b5b3626fa7913a06678b9ad684ce00fc3708",
+      "source_sha256": "2c44e331bdaf24fcd801eda78bb0b5b3626fa7913a06678b9ad684ce00fc3708",
+      "part": "dense",
+      "route": "densepass_108"
+    },
+    {
+      "image_id": "densepass_109",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/109_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "8cadb8391c039433bbca842a96f4db5d062fc43beded0c3a1ee78f18df2ac933",
+      "source_sha256": "8cadb8391c039433bbca842a96f4db5d062fc43beded0c3a1ee78f18df2ac933",
+      "part": "dense",
+      "route": "densepass_109"
+    },
+    {
+      "image_id": "densepass_10",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/10_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "bb3338a1262ffa63cd2d765553d7211d95c9c9937cbf099ecaf604996802eb02",
+      "source_sha256": "bb3338a1262ffa63cd2d765553d7211d95c9c9937cbf099ecaf604996802eb02",
+      "part": "dense",
+      "route": "densepass_10"
+    },
+    {
+      "image_id": "densepass_110",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/110_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "81010e96483f63cdadee20359863a06825caf6c299e61882a5882ea7cba8d341",
+      "source_sha256": "81010e96483f63cdadee20359863a06825caf6c299e61882a5882ea7cba8d341",
+      "part": "dense",
+      "route": "densepass_110"
+    },
+    {
+      "image_id": "densepass_111",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/111_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "7b79c76a5f0ddaaa407acb79f742a96bb6f8309a77faa585f93c9f674161e732",
+      "source_sha256": "7b79c76a5f0ddaaa407acb79f742a96bb6f8309a77faa585f93c9f674161e732",
+      "part": "dense",
+      "route": "densepass_111"
+    },
+    {
+      "image_id": "densepass_112",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/112_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "0dfff7167beb73d7ee4d9b2dde9850ffb4e90b90575186270bb761915c9cb738",
+      "source_sha256": "0dfff7167beb73d7ee4d9b2dde9850ffb4e90b90575186270bb761915c9cb738",
+      "part": "dense",
+      "route": "densepass_112"
+    },
+    {
+      "image_id": "densepass_113",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/113_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "57af7fa7b24757b04c2929105a6ef0295401ebecd8c839914bb84c7d6a325585",
+      "source_sha256": "57af7fa7b24757b04c2929105a6ef0295401ebecd8c839914bb84c7d6a325585",
+      "part": "dense",
+      "route": "densepass_113"
+    },
+    {
+      "image_id": "densepass_114",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/114_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "336e8851cac13f7fdd44115579d2aa9d31f097be039d7f4d81e83ab5fbdab1e9",
+      "source_sha256": "336e8851cac13f7fdd44115579d2aa9d31f097be039d7f4d81e83ab5fbdab1e9",
+      "part": "dense",
+      "route": "densepass_114"
+    },
+    {
+      "image_id": "densepass_115",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/115_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "a087b491255fc218c08691d448ccc87b95e4486c95ba98f792daf9420ad4f3b5",
+      "source_sha256": "a087b491255fc218c08691d448ccc87b95e4486c95ba98f792daf9420ad4f3b5",
+      "part": "dense",
+      "route": "densepass_115"
+    },
+    {
+      "image_id": "densepass_116",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/116_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "5b58c5b3f84ad3cc332fc4382f7ee96b9eeb5477178d5f764ba258ae080e3117",
+      "source_sha256": "5b58c5b3f84ad3cc332fc4382f7ee96b9eeb5477178d5f764ba258ae080e3117",
+      "part": "dense",
+      "route": "densepass_116"
+    },
+    {
+      "image_id": "densepass_117",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/117_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "32f76036534b350b7f4efd91be02ac6f4ca3310f0a29f427c84b882b273571f9",
+      "source_sha256": "32f76036534b350b7f4efd91be02ac6f4ca3310f0a29f427c84b882b273571f9",
+      "part": "dense",
+      "route": "densepass_117"
+    },
+    {
+      "image_id": "densepass_118",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/118_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "f754723534441e2770645cc14c1b68e80af5080eda48d8811e9df2a3f107174e",
+      "source_sha256": "f754723534441e2770645cc14c1b68e80af5080eda48d8811e9df2a3f107174e",
+      "part": "dense",
+      "route": "densepass_118"
+    },
+    {
+      "image_id": "densepass_119",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/119_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "28972616599e97c3939220ce59c4c78760a572cc62b3e9f73fdd3f60c6f9e10b",
+      "source_sha256": "28972616599e97c3939220ce59c4c78760a572cc62b3e9f73fdd3f60c6f9e10b",
+      "part": "dense",
+      "route": "densepass_119"
+    },
+    {
+      "image_id": "densepass_11",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/11_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "a8e034ba2165034ffce0a8eeb0d126e23ec7e7978b5a30c5e8f78b9214c5048c",
+      "source_sha256": "a8e034ba2165034ffce0a8eeb0d126e23ec7e7978b5a30c5e8f78b9214c5048c",
+      "part": "dense",
+      "route": "densepass_11"
+    },
+    {
+      "image_id": "densepass_120",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/120_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "154c2d775b6c48b819950e7c66e9fe56a32bbfd297012a6513d8c5cfbd19ea64",
+      "source_sha256": "154c2d775b6c48b819950e7c66e9fe56a32bbfd297012a6513d8c5cfbd19ea64",
+      "part": "dense",
+      "route": "densepass_120"
+    },
+    {
+      "image_id": "densepass_121",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/121_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "568b5e5106a6778b98ed3ba1edb669b3170e000a3620db9a4c0035012cff731e",
+      "source_sha256": "568b5e5106a6778b98ed3ba1edb669b3170e000a3620db9a4c0035012cff731e",
+      "part": "dense",
+      "route": "densepass_121"
+    },
+    {
+      "image_id": "densepass_122",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/122_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "d2b5399cb2da2ff68c3d063540e7126be5c9f38f5a2957f852c74e5e9d44cc4c",
+      "source_sha256": "d2b5399cb2da2ff68c3d063540e7126be5c9f38f5a2957f852c74e5e9d44cc4c",
+      "part": "dense",
+      "route": "densepass_122"
+    },
+    {
+      "image_id": "densepass_123",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/123_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "5bfc62d0482828111b30e32cef43a92e13e1087d9786ef2032e14d85e9bf39e5",
+      "source_sha256": "5bfc62d0482828111b30e32cef43a92e13e1087d9786ef2032e14d85e9bf39e5",
+      "part": "dense",
+      "route": "densepass_123"
+    },
+    {
+      "image_id": "densepass_124",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/124_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "456e1141fe4a7e62db5d6300b269c8e4959c50eb2476a6b02d17156473eef470",
+      "source_sha256": "456e1141fe4a7e62db5d6300b269c8e4959c50eb2476a6b02d17156473eef470",
+      "part": "dense",
+      "route": "densepass_124"
+    },
+    {
+      "image_id": "densepass_125",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/125_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "d4893eff5c63fdbfe26822f88bea4b0ef9919eaa787ea8e7d31e0f7fa13535c6",
+      "source_sha256": "d4893eff5c63fdbfe26822f88bea4b0ef9919eaa787ea8e7d31e0f7fa13535c6",
+      "part": "dense",
+      "route": "densepass_125"
+    },
+    {
+      "image_id": "densepass_126",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/126_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "c1c63812214c1b771702c529c2df12c5675e9725456a522c25158c4db939d29c",
+      "source_sha256": "c1c63812214c1b771702c529c2df12c5675e9725456a522c25158c4db939d29c",
+      "part": "dense",
+      "route": "densepass_126"
+    },
+    {
+      "image_id": "densepass_12",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/12_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "c19a3a511e617164a58183096e0c81cd796d49c3b7f1d0b8f604fcee9f2b06e0",
+      "source_sha256": "c19a3a511e617164a58183096e0c81cd796d49c3b7f1d0b8f604fcee9f2b06e0",
+      "part": "dense",
+      "route": "densepass_12"
+    },
+    {
+      "image_id": "densepass_147",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/147_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "1ad9443be190ba83318d0247571ceb7d5de9155972765479e6525593e1ef2673",
+      "source_sha256": "1ad9443be190ba83318d0247571ceb7d5de9155972765479e6525593e1ef2673",
+      "part": "dense",
+      "route": "densepass_147"
+    },
+    {
+      "image_id": "densepass_155",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/155_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "8bb2c58a86a6e8d2c28ad7f3555530fa2118aa28d1de7b564ac040818fc05c36",
+      "source_sha256": "8bb2c58a86a6e8d2c28ad7f3555530fa2118aa28d1de7b564ac040818fc05c36",
+      "part": "dense",
+      "route": "densepass_155"
+    },
+    {
+      "image_id": "densepass_161",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/161_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "c55c5a28267f54401353f7c310453baa7228e0765c045caeab575b357e4029d6",
+      "source_sha256": "c55c5a28267f54401353f7c310453baa7228e0765c045caeab575b357e4029d6",
+      "part": "dense",
+      "route": "densepass_161"
+    },
+    {
+      "image_id": "densepass_162",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/162_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "c8a4b0333c0723ebe7943e097051add121bc4d3cd8066cfd3105d4b4917414ed",
+      "source_sha256": "c8a4b0333c0723ebe7943e097051add121bc4d3cd8066cfd3105d4b4917414ed",
+      "part": "dense",
+      "route": "densepass_162"
+    },
+    {
+      "image_id": "densepass_163",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/163_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "4bc4bea21f6699d22bc0f608c809c62290e1f85f49024d1be7cf909cc05a7104",
+      "source_sha256": "4bc4bea21f6699d22bc0f608c809c62290e1f85f49024d1be7cf909cc05a7104",
+      "part": "dense",
+      "route": "densepass_163"
+    },
+    {
+      "image_id": "densepass_170",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/170_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "551ab4660a7331b772c10a338c984cec5ee14eede374c4aa896c0bc714386d02",
+      "source_sha256": "551ab4660a7331b772c10a338c984cec5ee14eede374c4aa896c0bc714386d02",
+      "part": "dense",
+      "route": "densepass_170"
+    },
+    {
+      "image_id": "densepass_183",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/183_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "4a5cebb3708e2a8fc56baa470f27e945e6bb6f10972d44a24ba4bd90f0e62892",
+      "source_sha256": "4a5cebb3708e2a8fc56baa470f27e945e6bb6f10972d44a24ba4bd90f0e62892",
+      "part": "dense",
+      "route": "densepass_183"
+    },
+    {
+      "image_id": "densepass_188",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/188_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "254c590fb2698b8b3ceebe7c9d06b629d4002cbf33b4523c170dd977e94582d5",
+      "source_sha256": "254c590fb2698b8b3ceebe7c9d06b629d4002cbf33b4523c170dd977e94582d5",
+      "part": "dense",
+      "route": "densepass_188"
+    },
+    {
+      "image_id": "densepass_196",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/196_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "f80ef3d1700f7003d91c3850ff22f262b221ee0c138e156de54360d61e58afe8",
+      "source_sha256": "f80ef3d1700f7003d91c3850ff22f262b221ee0c138e156de54360d61e58afe8",
+      "part": "dense",
+      "route": "densepass_196"
+    },
+    {
+      "image_id": "densepass_197",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/197_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "d6f0bf0fea587f9e737205c7efd90c2da1a0e82a18ebaa86625203342f0be6a5",
+      "source_sha256": "d6f0bf0fea587f9e737205c7efd90c2da1a0e82a18ebaa86625203342f0be6a5",
+      "part": "dense",
+      "route": "densepass_197"
+    },
+    {
+      "image_id": "densepass_1",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/1_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "d90e5674a5cba45bcbfeea31cc06de910d6eab69decf0ba43dbbbaa043a44754",
+      "source_sha256": "d90e5674a5cba45bcbfeea31cc06de910d6eab69decf0ba43dbbbaa043a44754",
+      "part": "dense",
+      "route": "densepass_1"
+    },
+    {
+      "image_id": "densepass_201",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/201_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "190cfd45ca8ac9c54f7cae175a9682893cd3193ea8fde49a9ba14b8bdc90e490",
+      "source_sha256": "190cfd45ca8ac9c54f7cae175a9682893cd3193ea8fde49a9ba14b8bdc90e490",
+      "part": "dense",
+      "route": "densepass_201"
+    },
+    {
+      "image_id": "densepass_202",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/202_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "e8053c23a8d94b8c2f484339dbd12cb8a3325cf69739c895cd5d81f80dc1a16f",
+      "source_sha256": "e8053c23a8d94b8c2f484339dbd12cb8a3325cf69739c895cd5d81f80dc1a16f",
+      "part": "dense",
+      "route": "densepass_202"
+    },
+    {
+      "image_id": "densepass_204",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/204_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "cbf2fe839422037426d895cc6edfb4c8bedd57ff11e1c5310ae6f23e7b55c616",
+      "source_sha256": "cbf2fe839422037426d895cc6edfb4c8bedd57ff11e1c5310ae6f23e7b55c616",
+      "part": "dense",
+      "route": "densepass_204"
+    },
+    {
+      "image_id": "densepass_210",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/210_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "2cf8db58f2eac3fd42ae47537f861c96cfcb5b57be4c05e676e0f396308123cb",
+      "source_sha256": "2cf8db58f2eac3fd42ae47537f861c96cfcb5b57be4c05e676e0f396308123cb",
+      "part": "dense",
+      "route": "densepass_210"
+    },
+    {
+      "image_id": "densepass_21",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/21_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "4a103fecb14f91af7ce22c3c745eeade94bb4f850fd12f105b029dd6a2af69af",
+      "source_sha256": "4a103fecb14f91af7ce22c3c745eeade94bb4f850fd12f105b029dd6a2af69af",
+      "part": "dense",
+      "route": "densepass_21"
+    },
+    {
+      "image_id": "densepass_225",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/225_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "12e2b7c55a67d3d6d8e74648ccfb45876ba9276e233e9e4d817b3acbae04702f",
+      "source_sha256": "12e2b7c55a67d3d6d8e74648ccfb45876ba9276e233e9e4d817b3acbae04702f",
+      "part": "dense",
+      "route": "densepass_225"
+    },
+    {
+      "image_id": "densepass_226",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/226_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "0718cad9516e41f63225b2d335176f5deff94f9efb0cdbc641908d17d906b694",
+      "source_sha256": "0718cad9516e41f63225b2d335176f5deff94f9efb0cdbc641908d17d906b694",
+      "part": "dense",
+      "route": "densepass_226"
+    },
+    {
+      "image_id": "densepass_228",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/228_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "9b6b738d7b6154328c2f506e6051654b1ecfe7cdc8915691929ea0ec4f97d79d",
+      "source_sha256": "9b6b738d7b6154328c2f506e6051654b1ecfe7cdc8915691929ea0ec4f97d79d",
+      "part": "dense",
+      "route": "densepass_228"
+    },
+    {
+      "image_id": "densepass_22",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/22_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "9859e1422f3602fba7edea74b83e4f9de4d1ce097bb25979b683674e0e13d92d",
+      "source_sha256": "9859e1422f3602fba7edea74b83e4f9de4d1ce097bb25979b683674e0e13d92d",
+      "part": "dense",
+      "route": "densepass_22"
+    },
+    {
+      "image_id": "densepass_231",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/231_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "3fcebc4a6ff9c1f3fada8eb849a647e1b33882b8c8b774551479b94154af8385",
+      "source_sha256": "3fcebc4a6ff9c1f3fada8eb849a647e1b33882b8c8b774551479b94154af8385",
+      "part": "dense",
+      "route": "densepass_231"
+    },
+    {
+      "image_id": "densepass_246",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/246_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "a6339bf7412d6bb6bef9ac3dac85876d62ff73ddc91abdf184ab9f8c505ecbb0",
+      "source_sha256": "a6339bf7412d6bb6bef9ac3dac85876d62ff73ddc91abdf184ab9f8c505ecbb0",
+      "part": "dense",
+      "route": "densepass_246"
+    },
+    {
+      "image_id": "densepass_247",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/247_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "629ab1f11317eba910ea3abb86bb715f0cdd44dea2dd492900f18197bdc34bef",
+      "source_sha256": "629ab1f11317eba910ea3abb86bb715f0cdd44dea2dd492900f18197bdc34bef",
+      "part": "dense",
+      "route": "densepass_247"
+    },
+    {
+      "image_id": "densepass_24",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/24_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "9bbc6ba57ec3669d7d1aa9baf5911a40e0230a97cccf9e029bdcb019890f5949",
+      "source_sha256": "9bbc6ba57ec3669d7d1aa9baf5911a40e0230a97cccf9e029bdcb019890f5949",
+      "part": "dense",
+      "route": "densepass_24"
+    },
+    {
+      "image_id": "densepass_252",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/252_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "9ba7f218bd2bb981411bc01cc2dc721850fef8be57dae8957e5c746c2b8a9330",
+      "source_sha256": "9ba7f218bd2bb981411bc01cc2dc721850fef8be57dae8957e5c746c2b8a9330",
+      "part": "dense",
+      "route": "densepass_252"
+    },
+    {
+      "image_id": "densepass_258",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/258_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "b9e3b8c66f5051eb65b9ecbbbee3c5c2e3e8e4021c51d8c99f936af9b27ee256",
+      "source_sha256": "b9e3b8c66f5051eb65b9ecbbbee3c5c2e3e8e4021c51d8c99f936af9b27ee256",
+      "part": "dense",
+      "route": "densepass_258"
+    },
+    {
+      "image_id": "densepass_263",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/263_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "ddd4bc5d37955b6e34f8fd147b8723e2e819eb01683a22638b322e1e53a4a064",
+      "source_sha256": "ddd4bc5d37955b6e34f8fd147b8723e2e819eb01683a22638b322e1e53a4a064",
+      "part": "dense",
+      "route": "densepass_263"
+    },
+    {
+      "image_id": "densepass_265",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/265_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "863c1e865b49a3835a6ea816974bb8e8114f95c37e5ff9e6fd36204b601aec4d",
+      "source_sha256": "863c1e865b49a3835a6ea816974bb8e8114f95c37e5ff9e6fd36204b601aec4d",
+      "part": "dense",
+      "route": "densepass_265"
+    },
+    {
+      "image_id": "densepass_267",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/267_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "bd37c5990118c282d44b43b78f3795904bd2f8914fcafaa920da62aef08ceba0",
+      "source_sha256": "bd37c5990118c282d44b43b78f3795904bd2f8914fcafaa920da62aef08ceba0",
+      "part": "dense",
+      "route": "densepass_267"
+    },
+    {
+      "image_id": "densepass_272",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/272_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "709f147b245b96c8a8362ec3cdcb8ae3b3cb4a4dc96eadb7a277bc74f34d37b5",
+      "source_sha256": "709f147b245b96c8a8362ec3cdcb8ae3b3cb4a4dc96eadb7a277bc74f34d37b5",
+      "part": "dense",
+      "route": "densepass_272"
+    },
+    {
+      "image_id": "densepass_281",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/281_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "c851547be5e9090b2636fcfb26b8f8f7220127e76e8c88a147b5d31b8bbe205e",
+      "source_sha256": "c851547be5e9090b2636fcfb26b8f8f7220127e76e8c88a147b5d31b8bbe205e",
+      "part": "dense",
+      "route": "densepass_281"
+    },
+    {
+      "image_id": "densepass_286",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/286_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "b5b739513b1253e71afa9ad0a5dcca64b7bbf20d6e637de6a48d12451605d2ab",
+      "source_sha256": "b5b739513b1253e71afa9ad0a5dcca64b7bbf20d6e637de6a48d12451605d2ab",
+      "part": "dense",
+      "route": "densepass_286"
+    },
+    {
+      "image_id": "densepass_289",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/289_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "2d2dbd68fc5c08f1ea7378fad9f8c0da84472e6860762a6bef7890242a016782",
+      "source_sha256": "2d2dbd68fc5c08f1ea7378fad9f8c0da84472e6860762a6bef7890242a016782",
+      "part": "dense",
+      "route": "densepass_289"
+    },
+    {
+      "image_id": "densepass_294",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/294_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "62288072f66793e5d7c131c896d33958cd021cc22aa4d910e9ce26614da0efd7",
+      "source_sha256": "62288072f66793e5d7c131c896d33958cd021cc22aa4d910e9ce26614da0efd7",
+      "part": "dense",
+      "route": "densepass_294"
+    },
+    {
+      "image_id": "densepass_305",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/305_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "cd703a3dfb478d3e03bf36f6bd4b2f1405e93355df30e0cab1daf3ed3e5c35fe",
+      "source_sha256": "cd703a3dfb478d3e03bf36f6bd4b2f1405e93355df30e0cab1daf3ed3e5c35fe",
+      "part": "dense",
+      "route": "densepass_305"
+    },
+    {
+      "image_id": "densepass_307",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/307_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "e9f59b9abdc4b7ce39643f8d63e96c204a5c2c892c93a02ceb1198eb282a921c",
+      "source_sha256": "e9f59b9abdc4b7ce39643f8d63e96c204a5c2c892c93a02ceb1198eb282a921c",
+      "part": "dense",
+      "route": "densepass_307"
+    },
+    {
+      "image_id": "densepass_309",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/309_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "93dcbf74c8658a6bd5b0d29115c5d2a036bac06af8f2736f54219879986dd171",
+      "source_sha256": "93dcbf74c8658a6bd5b0d29115c5d2a036bac06af8f2736f54219879986dd171",
+      "part": "dense",
+      "route": "densepass_309"
+    },
+    {
+      "image_id": "densepass_319",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/319_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "c5b4288de475dacf5c924f9a54b0df24116e52b7d45bc91c8247228220dc89da",
+      "source_sha256": "c5b4288de475dacf5c924f9a54b0df24116e52b7d45bc91c8247228220dc89da",
+      "part": "dense",
+      "route": "densepass_319"
+    },
+    {
+      "image_id": "densepass_342",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/342_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "3fca1b8bfad4f374af5dff53c7e18f85548b89e67620afe7b8b48e123228f3ef",
+      "source_sha256": "3fca1b8bfad4f374af5dff53c7e18f85548b89e67620afe7b8b48e123228f3ef",
+      "part": "dense",
+      "route": "densepass_342"
+    },
+    {
+      "image_id": "densepass_343",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/343_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "ef0df1a527566800731a451418df30a94cebba11c9a9af577c330bd49d742f51",
+      "source_sha256": "ef0df1a527566800731a451418df30a94cebba11c9a9af577c330bd49d742f51",
+      "part": "dense",
+      "route": "densepass_343"
+    },
+    {
+      "image_id": "densepass_344",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/344_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "362f63c9aad3cb96f29e43a3d858e625ec3b6855aa68d05c1be892aa123fa577",
+      "source_sha256": "362f63c9aad3cb96f29e43a3d858e625ec3b6855aa68d05c1be892aa123fa577",
+      "part": "dense",
+      "route": "densepass_344"
+    },
+    {
+      "image_id": "densepass_346",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/346_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "d616f328aa94a5be8f882bab6d9ed950e56b11668e7dfa8a3d979df775187b11",
+      "source_sha256": "d616f328aa94a5be8f882bab6d9ed950e56b11668e7dfa8a3d979df775187b11",
+      "part": "dense",
+      "route": "densepass_346"
+    },
+    {
+      "image_id": "densepass_361",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/361_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "4c46a8f8b4afa960a1ff7c6886a31c4db483100bc9e6d5a2d2c7e30be4b88e28",
+      "source_sha256": "4c46a8f8b4afa960a1ff7c6886a31c4db483100bc9e6d5a2d2c7e30be4b88e28",
+      "part": "dense",
+      "route": "densepass_361"
+    },
+    {
+      "image_id": "densepass_363",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/363_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "031d319ae491ce301fceade41e383b77425428c5697a2ffd0073fce67eeca01e",
+      "source_sha256": "031d319ae491ce301fceade41e383b77425428c5697a2ffd0073fce67eeca01e",
+      "part": "dense",
+      "route": "densepass_363"
+    },
+    {
+      "image_id": "densepass_364",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/364_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "3d1f2243abf644076b4bcf896cd08e14e3b978c4ba50b8febdd7604712159372",
+      "source_sha256": "3d1f2243abf644076b4bcf896cd08e14e3b978c4ba50b8febdd7604712159372",
+      "part": "dense",
+      "route": "densepass_364"
+    },
+    {
+      "image_id": "densepass_366",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/366_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "7aa20c8283875949909a9aeb4889c2d0c5daf1b6f0aaa5e68e9ec51e0dc89bf8",
+      "source_sha256": "7aa20c8283875949909a9aeb4889c2d0c5daf1b6f0aaa5e68e9ec51e0dc89bf8",
+      "part": "dense",
+      "route": "densepass_366"
+    },
+    {
+      "image_id": "densepass_382",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/382_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "c0cadf05a7c1725cf714885381446fd0126894e757cc719e3bc0f4e4e7eb4f72",
+      "source_sha256": "c0cadf05a7c1725cf714885381446fd0126894e757cc719e3bc0f4e4e7eb4f72",
+      "part": "dense",
+      "route": "densepass_382"
+    },
+    {
+      "image_id": "densepass_383",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/383_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "b0d0644b3c90032b5c020903a3b3099206fe53935591cdf2b53a5d1346f926ac",
+      "source_sha256": "b0d0644b3c90032b5c020903a3b3099206fe53935591cdf2b53a5d1346f926ac",
+      "part": "dense",
+      "route": "densepass_383"
+    },
+    {
+      "image_id": "densepass_386",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/386_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "e819f69f1ef74bb5e0ca599dbd7d88b591992bbccadfb505b11a5155136170de",
+      "source_sha256": "e819f69f1ef74bb5e0ca599dbd7d88b591992bbccadfb505b11a5155136170de",
+      "part": "dense",
+      "route": "densepass_386"
+    },
+    {
+      "image_id": "densepass_38",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/38_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "d97a78fe4627c6f61bacca8d47c696f88925dffc5656c9eb4f08fcfdc16ef9cb",
+      "source_sha256": "d97a78fe4627c6f61bacca8d47c696f88925dffc5656c9eb4f08fcfdc16ef9cb",
+      "part": "dense",
+      "route": "densepass_38"
+    },
+    {
+      "image_id": "densepass_390",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/390_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "6716a6d8e5ca2b79c62df79befffd1427fba6f51a933074816637fede14728d2",
+      "source_sha256": "6716a6d8e5ca2b79c62df79befffd1427fba6f51a933074816637fede14728d2",
+      "part": "dense",
+      "route": "densepass_390"
+    },
+    {
+      "image_id": "densepass_402",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/402_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "eac53e6c6f51b150f47d255249162d6fffc01ee47225909dd9899fd712f9389c",
+      "source_sha256": "eac53e6c6f51b150f47d255249162d6fffc01ee47225909dd9899fd712f9389c",
+      "part": "dense",
+      "route": "densepass_402"
+    },
+    {
+      "image_id": "densepass_410",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/410_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "56050c35615853e4fced74ea4e5926b9793de333203869af6a8ac2b9d3ff48ae",
+      "source_sha256": "56050c35615853e4fced74ea4e5926b9793de333203869af6a8ac2b9d3ff48ae",
+      "part": "dense",
+      "route": "densepass_410"
+    },
+    {
+      "image_id": "densepass_443",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/443_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "e03b4318eb9c3fb01ef2ffa545801bc3bc4c18bd1e10da3d4a7957530fa61812",
+      "source_sha256": "e03b4318eb9c3fb01ef2ffa545801bc3bc4c18bd1e10da3d4a7957530fa61812",
+      "part": "dense",
+      "route": "densepass_443"
+    },
+    {
+      "image_id": "densepass_44",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/44_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "ee7bc8fe9210e75e7e498c65f90b5a95f66856256bb3e83af1a8ba5d405c96f5",
+      "source_sha256": "ee7bc8fe9210e75e7e498c65f90b5a95f66856256bb3e83af1a8ba5d405c96f5",
+      "part": "dense",
+      "route": "densepass_44"
+    },
+    {
+      "image_id": "densepass_457",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/457_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "6e0f2467b7d70225d0cce9365eb147d44042d947b3d5948a10c15a45d7553865",
+      "source_sha256": "6e0f2467b7d70225d0cce9365eb147d44042d947b3d5948a10c15a45d7553865",
+      "part": "dense",
+      "route": "densepass_457"
+    },
+    {
+      "image_id": "densepass_463",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/463_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "47b937bcc124cdeac5237175b3eaf12dd122fe4afb03e8373539389ec8be9b44",
+      "source_sha256": "47b937bcc124cdeac5237175b3eaf12dd122fe4afb03e8373539389ec8be9b44",
+      "part": "dense",
+      "route": "densepass_463"
+    },
+    {
+      "image_id": "densepass_468",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/468_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "7577836d5240c505fc0cb547c324d904aa2456a1e03d9a595978005767aa2764",
+      "source_sha256": "7577836d5240c505fc0cb547c324d904aa2456a1e03d9a595978005767aa2764",
+      "part": "dense",
+      "route": "densepass_468"
+    },
+    {
+      "image_id": "densepass_46",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/46_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "2c68e71e419c1f19b1bbfeda14dc03e96626410b7625529da0d27a2719d3080d",
+      "source_sha256": "2c68e71e419c1f19b1bbfeda14dc03e96626410b7625529da0d27a2719d3080d",
+      "part": "dense",
+      "route": "densepass_46"
+    },
+    {
+      "image_id": "densepass_496",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/496_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "3464fb997d95a864f318673b6b060aa3a7e9e24f1758e2f87a7e50eb3c3fe373",
+      "source_sha256": "3464fb997d95a864f318673b6b060aa3a7e9e24f1758e2f87a7e50eb3c3fe373",
+      "part": "dense",
+      "route": "densepass_496"
+    },
+    {
+      "image_id": "densepass_500",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/500_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "d0a2ecd61d412a42542979f521f20857d877a6f822ecd3ec2bd3345c68517a05",
+      "source_sha256": "d0a2ecd61d412a42542979f521f20857d877a6f822ecd3ec2bd3345c68517a05",
+      "part": "dense",
+      "route": "densepass_500"
+    },
+    {
+      "image_id": "densepass_54",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/54_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "859d4512788d75334d2c7d837fffa543178a7abdaad8de8650dbedd408be3993",
+      "source_sha256": "859d4512788d75334d2c7d837fffa543178a7abdaad8de8650dbedd408be3993",
+      "part": "dense",
+      "route": "densepass_54"
+    },
+    {
+      "image_id": "densepass_59",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/59_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "624b0437fec4dcd8e1d26ec1e64deb538fe788879301b72f636ed7e0df7df100",
+      "source_sha256": "624b0437fec4dcd8e1d26ec1e64deb538fe788879301b72f636ed7e0df7df100",
+      "part": "dense",
+      "route": "densepass_59"
+    },
+    {
+      "image_id": "densepass_65",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/65_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "7be96e1766ad9d6b1c72e9364c3700dc9efde142341437e3786fa80a18745942",
+      "source_sha256": "7be96e1766ad9d6b1c72e9364c3700dc9efde142341437e3786fa80a18745942",
+      "part": "dense",
+      "route": "densepass_65"
+    },
+    {
+      "image_id": "densepass_66",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/66_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "aced2052f44d53853bc1d5389389042091d233c85db9bc769efb25cd49e68a9f",
+      "source_sha256": "aced2052f44d53853bc1d5389389042091d233c85db9bc769efb25cd49e68a9f",
+      "part": "dense",
+      "route": "densepass_66"
+    },
+    {
+      "image_id": "densepass_67",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/67_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "7b53bb074fcfde2461704d1583086d61146b2574d8f5b9bb86079a096bc836be",
+      "source_sha256": "7b53bb074fcfde2461704d1583086d61146b2574d8f5b9bb86079a096bc836be",
+      "part": "dense",
+      "route": "densepass_67"
+    },
+    {
+      "image_id": "densepass_68",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/68_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "78fcc885687e81baa3470527c4ccbc3e6249efe2555c39ca45c60b50684bad78",
+      "source_sha256": "78fcc885687e81baa3470527c4ccbc3e6249efe2555c39ca45c60b50684bad78",
+      "part": "dense",
+      "route": "densepass_68"
+    },
+    {
+      "image_id": "densepass_81",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/81_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "5f4a1b6eb597ddc692cfd252d1c87b5551905641e11f9afa3a1988777ff9c98b",
+      "source_sha256": "5f4a1b6eb597ddc692cfd252d1c87b5551905641e11f9afa3a1988777ff9c98b",
+      "part": "dense",
+      "route": "densepass_81"
+    },
+    {
+      "image_id": "densepass_92",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/92_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "991f5dbb36cf582cc379d28eb49cd8cc60d671f5a6b796ed31e4e01aa4ea3b54",
+      "source_sha256": "991f5dbb36cf582cc379d28eb49cd8cc60d671f5a6b796ed31e4e01aa4ea3b54",
+      "part": "dense",
+      "route": "densepass_92"
+    },
+    {
+      "image_id": "densepass_99",
+      "path": "/root/autodl-tmp/data/DensePASS/leftImg8bit/val/99_.png",
+      "width": 2048,
+      "height": 400,
+      "original_size": [
+        2048,
+        400
+      ],
+      "classes": [
+        "road",
+        "sidewalk",
+        "building",
+        "wall",
+        "fence",
+        "pole",
+        "traffic light",
+        "traffic sign",
+        "vegetation",
+        "terrain",
+        "sky",
+        "person",
+        "car"
+      ],
+      "input_sha256": "3910b9c2e2730859090a21faa31945833e6d3390d6d23646a2f94d774ae44a9a",
+      "source_sha256": "3910b9c2e2730859090a21faa31945833e6d3390d6d23646a2f94d774ae44a9a",
+      "part": "dense",
+      "route": "densepass_99"
+    }
+  ],
+  "code": "2acc35ca0e7c0a53d751e1cc74f2a12dee8d063ae60bcfc3be22eee4b08a2410",
+  "workers": 8,
+  "center": 1792,
+  "columns_each_side": [
+    32,
+    128
+  ],
+  "primary_band": 128,
+  "physical_calls": 19,
+  "planned": "Frozen fusion per pixel. Compare legacy, average, centered crop only, cosine geometry, source-fitted convex blend. Full, seam, 32-column core and high pre-view TV half.",
+  "split": "One SHA-ranked frame per location unseen in R7 and R8. The R4 pool has been used before."
+}

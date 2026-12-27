@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · **English**
 
+> **Research update · Rounds 6–9**　[Results and controls](docs/research/round9.md) · [Earlier experiments](docs/research/round6.md) · [Related work](docs/research/round9_related.md) · [Offline verification](docs/research/round9_reproduce.md)
+>
+> On DensePASS100, spatial repair gained 2.85 points in 11-class mask macro IoU over direct intersection and 0.23 points over semantic projection on the same support. Peak tokens per memory step fell from 1,024 to 576 at a fixed total budget. On high-disagreement seams, the learned selector performed similarly to using the centered crop directly. These separate experiments leave the original release tables intact.
+
 A research and demonstration system built on OmniSAM, organized around **I1 bidirectional text–semantic cooperation, I2 on-demand sparse memory retrieval, and I3 budget-constrained seam re-observation**. Experiments cover outdoor cross-dataset transfer and indoor cross-scene adaptation.
 
 **Main results:** WildPASS native8 mIoU **37.56% → 57.57% (+20.01 percentage points)**; indoor SPAN8 with the same checkpoint and LoRA **37.64% → 46.56% (+8.92 percentage points)**. The repository provides inference code, recomputable result ledgers, adaptation weights, figures, and a local web workbench.

@@ -1,0 +1,13 @@
+{
+  "manifests": {
+    "original": "1415b2477b70c6487a874440f82a78c3df319c1509dd0ee7f4178e33f568ec6e"
+  },
+  "limit": 0,
+  "workers": 8,
+  "jobs": 8,
+  "script": "67157a307ede173d866f358ec64fd6122cfa8c3d2b49d716d42159bb52cdfeeb",
+  "engine": "53a78713544a1ac6b5be2c30501aad13ff8e602af5ab6c94aabb5b5053736904",
+  "matrix": "e6088ae99bd86746f4ec4e0dbcdc6bd0e5dfbe6bc1c918279aa1109ff8969171",
+  "controls": "d31a3097fb70f82947fb56218c03d5189343f6c720ea1ab11c6afc77662b91ed",
+  "parallel_accuracy_only": true
+}

@@ -1,0 +1,809 @@
+{
+  "models": "56343372979f650005bc4b55562c9a55b8a4fc40723a43ab04378fbcd9469e9c",
+  "records": {
+    "sparse": {
+      "densepass_100": {
+        "sha": "04750ed35f5d725e44d3759fade00121077c57c0b2572386481be9e5175258b2",
+        "fold": 0
+      },
+      "densepass_101": {
+        "sha": "41135b96825c5fe4478968f6eab822ed9aefd3d492dbb1030b38f285bc715c3b",
+        "fold": 1
+      },
+      "densepass_102": {
+        "sha": "007352fecf9df993510733183762e57b806f6c3342155a4c0499b2aae877e035",
+        "fold": 4
+      },
+      "densepass_103": {
+        "sha": "2bcec74d4adde6aac9bb4a0b79892d30703f216ec99860d7098822ec5e11f0b8",
+        "fold": 2
+      },
+      "densepass_104": {
+        "sha": "8df39d64421589361ad33d197f21027979b68a33267842b7dda4410c61ae365b",
+        "fold": 3
+      },
+      "densepass_105": {
+        "sha": "9a9c080c1e46eb1d5110bc81f6db6580635b76d8b4ed4748eee7ab2f4d324e18",
+        "fold": 0
+      },
+      "densepass_106": {
+        "sha": "02ec297648a372dde4c4b32c87fadeecc25192d6883b3e856be9ca91639aa927",
+        "fold": 0
+      },
+      "densepass_107": {
+        "sha": "73935078c6c97f22c9c0054c37501048357e34aa30237c807752bb60bf09598d",
+        "fold": 2
+      },
+      "densepass_108": {
+        "sha": "a032df9f87d032485603d72f0c275e5fa82e0bf30716e70e767c6611c94dfe31",
+        "fold": 0
+      },
+      "densepass_109": {
+        "sha": "b006efc3a9379ae14d82e2b40ae1106de88564a70f956675ff94ceb3ca5163ae",
+        "fold": 1
+      },
+      "densepass_10": {
+        "sha": "28aa2afbde9b5bf1553b11845038377166461ed9675f9fd9ca5a7a0cd05f79a5",
+        "fold": 1
+      },
+      "densepass_110": {
+        "sha": "bbe51084cd3d00518994993996dfd9221b6ab6d7e6c8025103dd46651d61e174",
+        "fold": 4
+      },
+      "densepass_111": {
+        "sha": "51a7afcbc0d366e95d7b3eb41642104add4a1002dcdadbcaa080dd32a86dde57",
+        "fold": 0
+      },
+      "densepass_112": {
+        "sha": "b2c1f0d3417a9fd16cb14ef9b5e183bd148116c2a692aacab2ace64fffb202bb",
+        "fold": 0
+      },
+      "densepass_113": {
+        "sha": "f780370eac23a4a3eb3ad7d2f0385454acf4d8ebb890fd879c3dcbe8c514a3a4",
+        "fold": 4
+      },
+      "densepass_114": {
+        "sha": "ed6d1954d96c84c682beac2ba6695d371c902961eff2a286a2184e29b3c2116c",
+        "fold": 0
+      },
+      "densepass_115": {
+        "sha": "ea3418b4345938c50a795e39a0a833e371c512a540b829b1302e3fc1bda3cb96",
+        "fold": 4
+      },
+      "densepass_116": {
+        "sha": "43c27e26c6db9e2ddfc87ffc81a5fe5d1ac7b1c003b4647687175dc05e8ba0bd",
+        "fold": 0
+      },
+      "densepass_117": {
+        "sha": "e50cee2d593810ade3cb2edabbcec3410b92c70a1157c9dc6ebbf6c99d7603ce",
+        "fold": 0
+      },
+      "densepass_118": {
+        "sha": "2f7cf0a362b3a4736a7cb612f36813c74deae4f191b4582b35df0abe3609b020",
+        "fold": 3
+      },
+      "densepass_119": {
+        "sha": "9294f05c252a55ff2c224315e4eb6b66024b3d6e5c34509e2c7fc004a94d1f89",
+        "fold": 1
+      },
+      "densepass_11": {
+        "sha": "12f0ff70631a657130460ec640ff379d3bada59e6ab8c8c0e91dfd1b1e54b72c",
+        "fold": 4
+      },
+      "densepass_120": {
+        "sha": "be42776d749494f882d251ca03e00c483d18b8eb2b3e5681082c6f17c4d32f7f",
+        "fold": 1
+      },
+      "densepass_121": {
+        "sha": "f7256e7672ff771e94724654b80c9e2937dd9ef886f6d8d2e44d880e9142d6b5",
+        "fold": 1
+      },
+      "densepass_122": {
+        "sha": "02c80979b530fa6d5eb0139b187b164326803187522a84f5d72b81274c87c0e4",
+        "fold": 2
+      },
+      "densepass_123": {
+        "sha": "8f960b26ec2f4b0566c2c6638da4092b5cd18da354e5794a7ad73c74dc818e8e",
+        "fold": 0
+      },
+      "densepass_124": {
+        "sha": "93bc14897c7f16dce14bddb56a8f346b420244ab32549a526d20e6e449a97cb6",
+        "fold": 1
+      },
+      "densepass_125": {
+        "sha": "ccca85db3e27b22b4575979d2a4e0011e520e8ba4bc9fd7986c83da47f07d1cc",
+        "fold": 3
+      },
+      "densepass_126": {
+        "sha": "06514c98830ac43e708015ef4b355d06fcdcdba0c3438a03621de44e83678322",
+        "fold": 1
+      },
+      "densepass_12": {
+        "sha": "3449d489c46787bae0299f3f9ed0ba78cf4a4bfaa98fc1ab3f0b6b420ed22ebd",
+        "fold": 2
+      },
+      "densepass_147": {
+        "sha": "66b58dab41d8d3d68ea3934561c84556a3d258b4609aeb2acb25c14f2446a558",
+        "fold": 4
+      },
+      "densepass_155": {
+        "sha": "85039190d7f3af29df812ffc36355dae4526460ca1374b218ae7b37c75308971",
+        "fold": 0
+      },
+      "densepass_161": {
+        "sha": "6af4e460895bd8372369f3d59840298fa85d783c10c9df2c602b9db873a6eccd",
+        "fold": 0
+      },
+      "densepass_162": {
+        "sha": "9390e300a6fc15dee0e3eeb3ffbadaff1eab7f0822b17d736754b9cf60d6bfac",
+        "fold": 0
+      },
+      "densepass_163": {
+        "sha": "c3710805b6866dcc11039b298fc5aa46d2eed50d0a78ce766199a433fc607581",
+        "fold": 2
+      },
+      "densepass_170": {
+        "sha": "49c2fd89135c7ce2e79b12f709b0527f2d3ba931d8edf7b85278616324a6e8ab",
+        "fold": 2
+      },
+      "densepass_183": {
+        "sha": "334c76964e61c8c921798f4edad431fdb1d9668a78e29aba2d11950f2de873d2",
+        "fold": 2
+      },
+      "densepass_188": {
+        "sha": "678d0433972ae53b468dbe156d157e08e6b747672aded55d15e3671ec18d0974",
+        "fold": 2
+      },
+      "densepass_196": {
+        "sha": "9cb5453c578398f921b45a2aa107fb392fb6b0a3097530cffbbd60517483c541",
+        "fold": 3
+      },
+      "densepass_197": {
+        "sha": "54e5120fa0f652c5021efa512923422ff5c1d0a3747ec6ce95e84630f368b4f0",
+        "fold": 1
+      },
+      "densepass_1": {
+        "sha": "bfe137d87fa7dd28dfdb5238dccb4a26b6f3ace7ae3b2abc0ac8d1a385172553",
+        "fold": 1
+      },
+      "densepass_201": {
+        "sha": "482b6e147d475126c14e2ce638649dbb49f2b80297de829b9664ff21aba280e6",
+        "fold": 2
+      },
+      "densepass_202": {
+        "sha": "3dfe84c52af3270b45a05efa75dcbebbf604dd4de8049bbf8a423a40adf637f6",
+        "fold": 1
+      },
+      "densepass_204": {
+        "sha": "70595680beb0308ee7a5a17cdb911ddbfd67037fcb976ecab50d9cb9ae6f085d",
+        "fold": 3
+      },
+      "densepass_210": {
+        "sha": "5ca30c74679e5cf130c4c72536da86708238a74f162652efc68e7adb83141273",
+        "fold": 0
+      },
+      "densepass_21": {
+        "sha": "b0ed99ee16709a6896b473a2cba30d3e5b54f734da740e1948e42794aecc68a3",
+        "fold": 1
+      },
+      "densepass_225": {
+        "sha": "f40f99af2656904a1e2317fc77b129d66f9994a9149aeb0fb49287a606192253",
+        "fold": 2
+      },
+      "densepass_226": {
+        "sha": "7c59ca638ca8d7ff9a24780a1aae9afc8319c888a214962597f16b60d3e6c54f",
+        "fold": 1
+      },
+      "densepass_228": {
+        "sha": "58ba7939b3ffe9004ac3a09cf3aea32db7b8506e3baa177d096e6005f3043848",
+        "fold": 1
+      },
+      "densepass_22": {
+        "sha": "194123900aa86e6b17013b40dc1fa8e7cc0eb614fc5ae231343e647f92e0f7af",
+        "fold": 4
+      },
+      "densepass_231": {
+        "sha": "7fc10a27c315ec6f9310be22506756cc2698a38831b6bf70e0a017bd7770a87c",
+        "fold": 3
+      },
+      "densepass_246": {
+        "sha": "0e572f9edb5bda67cf587e6b795267bc3b7de23c3258cbbc1424eca3fa4e07f2",
+        "fold": 3
+      },
+      "densepass_247": {
+        "sha": "bda7e525e5064647ba8d0d587aece9a33db178470a4c4a0bd2cf22a2610a5cf0",
+        "fold": 1
+      },
+      "densepass_24": {
+        "sha": "46e19e19b93f4b314d7f684d1e018be56be891fe47aa00957335fb47acc552ef",
+        "fold": 4
+      },
+      "densepass_252": {
+        "sha": "33a15a6bc51b839bb5d1a4ea4c5024687b36d554906407dfbf617a70cbadb670",
+        "fold": 2
+      },
+      "densepass_258": {
+        "sha": "67a62e2ca64c9010796bcb1813496a69e30a22009e4cb045b69a513d05dba0ff",
+        "fold": 1
+      },
+      "densepass_263": {
+        "sha": "6171f4c52a3e06ea95f86bebbf669a5c69105e408a346d6ce921b511da9363aa",
+        "fold": 3
+      },
+      "densepass_265": {
+        "sha": "0ac2f3fb1529089e0cfcbf58db24afe27859dc253b3427b1e072467a8d11ef60",
+        "fold": 1
+      },
+      "densepass_267": {
+        "sha": "046feb6f374c937d1a7136fe7cd33aef1232a1d873836d56b1e1b8491693ace2",
+        "fold": 1
+      },
+      "densepass_272": {
+        "sha": "4b7af32be678cfa09b4764a0de2f6a87c762101201c072b0ff9b24450df4b8cb",
+        "fold": 2
+      },
+      "densepass_281": {
+        "sha": "6a9c75b22e64bbdf9cb6ccacec80dda34699042a4487148bd6ae3112bd78f0bd",
+        "fold": 4
+      },
+      "densepass_286": {
+        "sha": "3d4016a606caf61ffbcae3fd730d79833725f9c8ec996cb5c738e749bce11875",
+        "fold": 2
+      },
+      "densepass_289": {
+        "sha": "39721418fa2c53bdee71485a59878b378ade7e87eb03c8e15d01e0eaef1bb62a",
+        "fold": 3
+      },
+      "densepass_294": {
+        "sha": "41ca95179c2c595e1d7849810a6407a75d736af80953b3a750739b2c44bdf257",
+        "fold": 4
+      },
+      "densepass_305": {
+        "sha": "3132ade569a994b6c92dfa40cc4394cfbb2b9dca6894735e765983bd7c9395e1",
+        "fold": 2
+      },
+      "densepass_307": {
+        "sha": "c1cec62beb01913ec648c4ba9e260f7f668a0dc2a264217bd42436dd6e8a3cf4",
+        "fold": 4
+      },
+      "densepass_309": {
+        "sha": "05cc508b30df410d1517a0c7480d00a3a0a8b4071588beefa03b9f5c293333c0",
+        "fold": 2
+      },
+      "densepass_319": {
+        "sha": "d0488e0c63b04441f23b7b8b5048d339553af5c8ab656eff921353e69af8d2c3",
+        "fold": 3
+      },
+      "densepass_342": {
+        "sha": "6c0a35a6dfadd75030c0df7d161ad53c291bc597d75070ebdc8d719cc373580c",
+        "fold": 1
+      },
+      "densepass_343": {
+        "sha": "bfd9013b64fb1f47661ecbce0a6c1685404ce9fa210ab1067e77ef25b17ca9ba",
+        "fold": 2
+      },
+      "densepass_344": {
+        "sha": "bde5b629383675ee4d96153a2866ad8f6aa870a34191796db5fcc1556baeeccb",
+        "fold": 4
+      },
+      "densepass_346": {
+        "sha": "d8d35bdb795a6e487574f93e1f2ba36ccf5fbf5bb807b57fad32723a92ff9dd6",
+        "fold": 2
+      },
+      "densepass_361": {
+        "sha": "64da63e8d3f2f4cbd82b67f45f0d23ea3b315312e676c56ab750bdcc77062ee0",
+        "fold": 3
+      },
+      "densepass_363": {
+        "sha": "8e2e4eb59e1c7b8a3a49a21c85f369be91ebc160a425a33fb62a1cf2273d73b9",
+        "fold": 3
+      },
+      "densepass_364": {
+        "sha": "e58ed17dfcefd70b1ad1672c2b3b565a8d8a6f68bd6555d52294cb62f5635ca2",
+        "fold": 4
+      },
+      "densepass_366": {
+        "sha": "292d8b9396f3426e05a9006977a60af1818e9f1c3780683f8eb95d5e1f6d5079",
+        "fold": 0
+      },
+      "densepass_382": {
+        "sha": "97d29a399781f79c6aabc491a38b87cd565f5c3decbf40619910d1c5715dde80",
+        "fold": 4
+      },
+      "densepass_383": {
+        "sha": "38d4a28bb2c3ff55e59da53a3f20ae77010051092fa8ba1c23b3cfc6196c477e",
+        "fold": 0
+      },
+      "densepass_386": {
+        "sha": "e04a8b5df88d0f81d28f9ee9d74e41466790622174ba1dc77515b61d08d71519",
+        "fold": 0
+      },
+      "densepass_38": {
+        "sha": "35aead9300d8cf9baf544d66d6cc8837059c7e755ca0131892ea4eacfe1571ea",
+        "fold": 4
+      },
+      "densepass_390": {
+        "sha": "4d9c2f783b1c299b6caaf6bc1447b74a6c64d92801222333146d1e216f06a145",
+        "fold": 0
+      },
+      "densepass_402": {
+        "sha": "b59988abf7373d693e2ceb63d0cebeeef99f50f56c3ea94b0a3000a456a83b18",
+        "fold": 3
+      },
+      "densepass_410": {
+        "sha": "df9f1d50f491800879ecaeb78e38d2ec5abffb272cf525a281b46a28455ea8c0",
+        "fold": 3
+      },
+      "densepass_443": {
+        "sha": "c85df3b8c611de4aa1d645078e390ccf40336cf51690a7ceadaf3445e61017aa",
+        "fold": 0
+      },
+      "densepass_44": {
+        "sha": "3b7e982da4a3db53489507878d59982109f5d3f969b945a73a409234f9c785d1",
+        "fold": 3
+      },
+      "densepass_457": {
+        "sha": "e9352d5539d3cca03673534961f279938e30be39c2bf1bad668bc4a9d017e6bc",
+        "fold": 3
+      },
+      "densepass_463": {
+        "sha": "13562ecf4873cc2b80debb931901b78fa430127fbb24d62c5f341568eb3e5d1c",
+        "fold": 3
+      },
+      "densepass_468": {
+        "sha": "d9168ff37589220c2bf6ce7acc0abd88d858d764aede0bcc90c073a73ab998d0",
+        "fold": 3
+      },
+      "densepass_46": {
+        "sha": "80faf1c75bb69009166bc1743b35db488afdd853cd3c695be4a7f5b484a9afd5",
+        "fold": 2
+      },
+      "densepass_496": {
+        "sha": "a985a79cbf38244d0438b05acd698400b7c76f279219303185876521b356168f",
+        "fold": 1
+      },
+      "densepass_500": {
+        "sha": "302393f6d1ce1ce152c69fbc72bde034ce969c1a074cefb7e0fadefa77c08fa7",
+        "fold": 4
+      },
+      "densepass_54": {
+        "sha": "a50dc8196334bbdc11ee4570a00aa27bbcf4fd38f0985a66c7e972d009da5780",
+        "fold": 4
+      },
+      "densepass_59": {
+        "sha": "e972bd8876511c87077bbbed49e2783f07f48b68cc8388ad183c076078b5accb",
+        "fold": 4
+      },
+      "densepass_65": {
+        "sha": "6835e0cccdd5a963229a93518739449a2074b887f882e46bb6afe26adca04c28",
+        "fold": 2
+      },
+      "densepass_66": {
+        "sha": "8d127584054f12e476e4bb6c0dd52a35a40cf6f3a82af888c2d8dbdef188226e",
+        "fold": 4
+      },
+      "densepass_67": {
+        "sha": "b358bfd65de37687eb3ac052cab994327338d7dc10af4dd798dccfc94e8f38ff",
+        "fold": 2
+      },
+      "densepass_68": {
+        "sha": "ffc862eab0c92df7d8f08e8daf2ce075824c95aa1e33cebd8554ba02fc2919b3",
+        "fold": 3
+      },
+      "densepass_81": {
+        "sha": "aa3cd58c6ffce454145e5281c00c20669eedb747957172c988bfa3a1fcaf47d2",
+        "fold": 0
+      },
+      "densepass_92": {
+        "sha": "20ab0c90df2377b3ecd9323ae5477a1b5b4756b0ecdcaa91b39f9a6b24d58ebe",
+        "fold": 3
+      },
+      "densepass_99": {
+        "sha": "2001098e04b60e7f45e5ee957e6b1b22812af76e738a96dbabfaf0b31f66efe3",
+        "fold": 4
+      }
+    },
+    "dense": {
+      "densepass_100": {
+        "sha": "7e82481cdf170ced3c3d574923b7c9488c1257f34e1b688a1c83dc5621fcf862",
+        "fold": 0
+      },
+      "densepass_101": {
+        "sha": "06634160bb7c7ca69b6e2f40e811ed7386c9b9df87c32e00e48890d308a7c3e0",
+        "fold": 1
+      },
+      "densepass_102": {
+        "sha": "5c204c5412d0ca33aeb9b0d5969d07e64150e6a3b7bfa03acc7b4415be9529c0",
+        "fold": 4
+      },
+      "densepass_103": {
+        "sha": "0a45e9f4c0c9e0c0e3f81843fd9e64d250d4cee880ca7a71a190120182dc1664",
+        "fold": 2
+      },
+      "densepass_104": {
+        "sha": "08d82c2285a463a5a5c32b332dca13b8620f6367db2048dca92ba15c6f77257d",
+        "fold": 3
+      },
+      "densepass_105": {
+        "sha": "9cd3f1080f58f39149f85fd8ca5b36914cf85054b8761df7627008659be5b6f8",
+        "fold": 0
+      },
+      "densepass_106": {
+        "sha": "153698a78b8bb8e2d1167b43f82dc8e85ed1998f504f5cb886785e46611abf08",
+        "fold": 0
+      },
+      "densepass_107": {
+        "sha": "d5f20cbb68f46c2bfcf66c5406bdb2d6e224921355f11bb426f7554037042e59",
+        "fold": 2
+      },
+      "densepass_108": {
+        "sha": "74ab27a20909e076b7be2e478b406ad2ed89b8e2735bcb2e6dedb02f78b5eddb",
+        "fold": 0
+      },
+      "densepass_109": {
+        "sha": "adbc60f02a28eb870d02e351fef258a3a5cb5b3d3b8cde75675be1da4f8b3746",
+        "fold": 1
+      },
+      "densepass_10": {
+        "sha": "2762b0a3379e5049d4b009b44ed2cefda0eeb2507871095e81c7f35b97441b99",
+        "fold": 1
+      },
+      "densepass_110": {
+        "sha": "3a55ec8c8507ccee6a3a9704c95a97ab982ae0455650400e53c7a9d5a992ba6f",
+        "fold": 4
+      },
+      "densepass_111": {
+        "sha": "23caeb0cec8ebd9ddd5f9f9e992a9e50b4123d6e29cbb25ca51df4698c9d852f",
+        "fold": 0
+      },
+      "densepass_112": {
+        "sha": "4e43461f02608765d25f4b1705536f96d8d35073828c463920073e4387d6430d",
+        "fold": 0
+      },
+      "densepass_113": {
+        "sha": "40fab4f8ae32e0ee62b38afe1be33143dbaa72b669df161f8739afe17fc8f182",
+        "fold": 4
+      },
+      "densepass_114": {
+        "sha": "337418eddd164df5e5f1ea308801a027cc8524bca943d87aeaed3ab051e883ae",
+        "fold": 0
+      },
+      "densepass_115": {
+        "sha": "96c12f16113423bcc656c8c0f6860a5bdbce77ac97c2668fc0593d99dc9a3f09",
+        "fold": 4
+      },
+      "densepass_116": {
+        "sha": "b7061e322c1b3289b8603f97425a6a854d56cb1304aadd851d8e3ddf93cefd86",
+        "fold": 0
+      },
+      "densepass_117": {
+        "sha": "e1e33063e73e1f0c99f909d3864fb97c214b1f6d5c8ed4b6760910bda27c09f2",
+        "fold": 0
+      },
+      "densepass_118": {
+        "sha": "4e598dc7f161c530523081784717ce0d2bd724872d73eb105e2ca355684549a9",
+        "fold": 3
+      },
+      "densepass_119": {
+        "sha": "5f5cff031bf7faba9c2bb7794e577da28a367646de1a6adfddf70f368c228fc3",
+        "fold": 1
+      },
+      "densepass_11": {
+        "sha": "0c6e73fadd7a59dc34172edb7fa645bd1961c05728776a9e53410bd3b2227039",
+        "fold": 4
+      },
+      "densepass_120": {
+        "sha": "6389223067c08d58b2c66d26ae518c0334c4ebc7614c3e9bb6f2964e07e4f367",
+        "fold": 1
+      },
+      "densepass_121": {
+        "sha": "b838ed81e37880fbff894a7d9b8df3ceabc180a39dc7762cd60255e1717c8680",
+        "fold": 1
+      },
+      "densepass_122": {
+        "sha": "3490fd774748ba3c7268d513b75b563d89cd422686f4eddc95c3b64e874716d1",
+        "fold": 2
+      },
+      "densepass_123": {
+        "sha": "cc6f65366777868ef9043a1017692b491df4fc377064aa98591de86cbd666822",
+        "fold": 0
+      },
+      "densepass_124": {
+        "sha": "936b9e1f0b554d050db040f60d5cb46afe5bc878fb682b09dc6bffbd5a49f8df",
+        "fold": 1
+      },
+      "densepass_125": {
+        "sha": "ad1b4b2e6aa3185a74aeaf1c007d071111cebf6b8b74b4f585fe0f5335ff2ad9",
+        "fold": 3
+      },
+      "densepass_126": {
+        "sha": "13964b3d0caf4a14a422240165a5c7b0dff31b0f6d78c35b21350d0f25cfff65",
+        "fold": 1
+      },
+      "densepass_12": {
+        "sha": "8890b31c814a79e5d0b40ce6b4cdcbf03d74d79a53991cae0250adecd4254b66",
+        "fold": 2
+      },
+      "densepass_147": {
+        "sha": "97b138954158668af08d7c82e32c6e7ddec56ec784f01a5a3531438f2faffe4e",
+        "fold": 4
+      },
+      "densepass_155": {
+        "sha": "d6b8964361ca0a3cf38dbdfebd3809d9879b9932a4273105aef270f86cfe55ad",
+        "fold": 0
+      },
+      "densepass_161": {
+        "sha": "3a884c2ea44b4a2479b47c0faeaf810063ec9267c583a405152f71d42df6a7ed",
+        "fold": 0
+      },
+      "densepass_162": {
+        "sha": "944afe41eca445d5b4041ce432893b46ecb4affd03f0cb67d94fceab315458dc",
+        "fold": 0
+      },
+      "densepass_163": {
+        "sha": "7e331b8117341874407cf4342629e2560f08b4bb4632351dd27940e901a981c2",
+        "fold": 2
+      },
+      "densepass_170": {
+        "sha": "b0664d03b7ff1b9b4a3bb9872014cbda62f29e12357fe7bc65ef52ea0b380244",
+        "fold": 2
+      },
+      "densepass_183": {
+        "sha": "7a7f3d090126fa3bb54e12fdd92154a8610be0c125ae14e16263fdbfdc9e3850",
+        "fold": 2
+      },
+      "densepass_188": {
+        "sha": "dbae712ad3469dceb684ca0ce681f28e189242eb709780a379550d83ed5317b7",
+        "fold": 2
+      },
+      "densepass_196": {
+        "sha": "9c9f0ac62785ede48baf8709834d16c2c4ea307c3c8c77a7d48e116ee6464803",
+        "fold": 3
+      },
+      "densepass_197": {
+        "sha": "8fd4fb2aefa99866e24a1a14155ba5104401cf5c4628b5ffc0f60e01bc10c12a",
+        "fold": 1
+      },
+      "densepass_1": {
+        "sha": "3c08483df3e647ee3731cd82b426605bc4c45a07a0964fad2ed54c4e3ba2f1e0",
+        "fold": 1
+      },
+      "densepass_201": {
+        "sha": "47cf5c9b97ac9a86e46f2aaea758d783b3ada666d4dbebeb34e0a05035a6121f",
+        "fold": 2
+      },
+      "densepass_202": {
+        "sha": "584135c161e25e6c2292bfd938cf10901245955014ac10191070c7a839c72d27",
+        "fold": 1
+      },
+      "densepass_204": {
+        "sha": "c4d9dceed62b35ad238e7f488db7b828b52b4601087b5e55d133f2da22f3b341",
+        "fold": 3
+      },
+      "densepass_210": {
+        "sha": "091507d2e66a7f24e775141f940f1be3bc49ef50334d356b46655ac75e355e63",
+        "fold": 0
+      },
+      "densepass_21": {
+        "sha": "29b6b89c762f52edc330761a49578f31dc46c6c19c6bfa58764cb56652c3935f",
+        "fold": 1
+      },
+      "densepass_225": {
+        "sha": "2cb49d9ea79ad6c1c9524f62dbe04b829a4e1104894ac1ddb438f974a041e9fe",
+        "fold": 2
+      },
+      "densepass_226": {
+        "sha": "0b6cb57d278b77dfb91bc9874155042b5af0bbab5687aa568158fdb504670e83",
+        "fold": 1
+      },
+      "densepass_228": {
+        "sha": "d62fb2029edc04955fd32680d5c92168d2150ab1e644c326db78620ebec4a38e",
+        "fold": 1
+      },
+      "densepass_22": {
+        "sha": "cc8bb814d894ae202634c5c025b563a06952a29ef1b9e778dc31f46829a88f85",
+        "fold": 4
+      },
+      "densepass_231": {
+        "sha": "51699dc271e234ef928d3a716d744deb9e1ae890afb6ac9918b7c00eb154812b",
+        "fold": 3
+      },
+      "densepass_246": {
+        "sha": "3de7ee5682f28b1555ecf82b80cc786e9364ce0b37dacb79952e878b072dfc46",
+        "fold": 3
+      },
+      "densepass_247": {
+        "sha": "63e966b2c574ab8affc37e0aeefe5c8740f4d5c5737b3cb21382d9eeba03333b",
+        "fold": 1
+      },
+      "densepass_24": {
+        "sha": "b5ca4d37f0f06861043061d02c503cffd8295fee20e2329815945c1108e9b2cc",
+        "fold": 4
+      },
+      "densepass_252": {
+        "sha": "98ae86cd3516b4127e8e065dabef3e3424443d2dddb5a82519d323601881bb3d",
+        "fold": 2
+      },
+      "densepass_258": {
+        "sha": "1e93f42dc36f5ea3261bf0782f382a1979f6b3a5f7641d3bd48693a601562851",
+        "fold": 1
+      },
+      "densepass_263": {
+        "sha": "16d9b60170f65515e8c81c24a194a2e91234f8fa4aa17f4df8f423ea080ff0d8",
+        "fold": 3
+      },
+      "densepass_265": {
+        "sha": "366f7894e216a9c38db14f4f9518003d9f593665f2f6a463da435f4fc309b818",
+        "fold": 1
+      },
+      "densepass_267": {
+        "sha": "76938f0b59ea1d0219abc1c053eaf96a807c9f2473e0e0c9589e2081232e0bda",
+        "fold": 1
+      },
+      "densepass_272": {
+        "sha": "474b541f11a662f1e314e9f6af883ff7f602cf612d310a71275e0b6301082a14",
+        "fold": 2
+      },
+      "densepass_281": {
+        "sha": "eb780e696a72df71dda63bef5ef3e5187d7ba5881d1e72673a2f2a314a28f968",
+        "fold": 4
+      },
+      "densepass_286": {
+        "sha": "d53d850c9c1a19c622b328457aa5ad6e75ae75e8c239d3d01ce47b14023065f3",
+        "fold": 2
+      },
+      "densepass_289": {
+        "sha": "b8b31b98e471a497167ff41b6e0ab2ea0e29a79507569370a6f6c9bd213d3011",
+        "fold": 3
+      },
+      "densepass_294": {
+        "sha": "d03b0624fa00310e2caaf244b4938afe9cb67209bd701370d82ee9f5c425d95f",
+        "fold": 4
+      },
+      "densepass_305": {
+        "sha": "a8fd2d84e7b8289c27be3412f4c424f24682e6a9fdba40a4e7c16d75c296386c",
+        "fold": 2
+      },
+      "densepass_307": {
+        "sha": "21824db09a0399e95eb58a6ca77f36c22a03d16fd9cd441b87b85cd27dedd9fd",
+        "fold": 4
+      },
+      "densepass_309": {
+        "sha": "222e6263ea8e2fde0a6f3a4c94efa0593d6d3747293ed80dd877df81093d68a5",
+        "fold": 2
+      },
+      "densepass_319": {
+        "sha": "d757b11e63f1dca8df100cc403b800b06097b6bc63470c027de5bd079c920f90",
+        "fold": 3
+      },
+      "densepass_342": {
+        "sha": "6c233f319b087ffad3bb4aeebb8cf154d671d25ef75fa656bded7b30c5e1b609",
+        "fold": 1
+      },
+      "densepass_343": {
+        "sha": "bf363e16c8d4d248fef9d9913f8829c13ff45729f604ea4f8ec06a736d094a6a",
+        "fold": 2
+      },
+      "densepass_344": {
+        "sha": "39fc51b99954bfd6f4922774f1845c2005dbd74aeeca9fda9ffc1a775f91da87",
+        "fold": 4
+      },
+      "densepass_346": {
+        "sha": "492b9fcd71c05a02ac717411c3a2623165e6f90f0a68bc68265c5ab439c8e1a2",
+        "fold": 2
+      },
+      "densepass_361": {
+        "sha": "2c1ca2b00079df0a675d05a28cf7c6f6ea1d7c26c37f785c5fdee36b4925e9d1",
+        "fold": 3
+      },
+      "densepass_363": {
+        "sha": "d2b3368987b8a1dec68f7e713016ea1aa47057cc3db94fc230565ae06a7410b4",
+        "fold": 3
+      },
+      "densepass_364": {
+        "sha": "85cd0d8c03d0dfaa07447bf3b78857119bb54dbdba219f4925f2d1338e6c4145",
+        "fold": 4
+      },
+      "densepass_366": {
+        "sha": "bd581d4fac64f666e81a68adc78208bcdd579af29fd2db68a49354af9f871eae",
+        "fold": 0
+      },
+      "densepass_382": {
+        "sha": "4c30038b780615ee8ba4af9ff2a34d1d205deedb45f43ebdc4b33a090fa15280",
+        "fold": 4
+      },
+      "densepass_383": {
+        "sha": "0a0ec080908a95daf3011c438dab5be26dab90f40139260dd2b7ff0f8f4c42e6",
+        "fold": 0
+      },
+      "densepass_386": {
+        "sha": "1df0661b0b9be0479e3c71cdbb9e8dafe0ed85490238e95531a46ba37fe293a5",
+        "fold": 0
+      },
+      "densepass_38": {
+        "sha": "ae8f268658fca5a8f931ef2d79a3d42d1bfbb23df5b1dd4943070ce396a94279",
+        "fold": 4
+      },
+      "densepass_390": {
+        "sha": "19db7991993f2295559f5644fc45c20050523fa6a9e4211625441090b1609316",
+        "fold": 0
+      },
+      "densepass_402": {
+        "sha": "3f6aef71a3ea06b5e546a79f140ef83535a039097c2a1aea72c63a713c8b5ff0",
+        "fold": 3
+      },
+      "densepass_410": {
+        "sha": "7b630c567e28b2dc9ab2e12a4fe647ce8ed538b56e561e1af08afd88656dece0",
+        "fold": 3
+      },
+      "densepass_443": {
+        "sha": "0d453dccb27d56331483535dce79c6fa1d785ba8c5393d19b2360442a2a11e5d",
+        "fold": 0
+      },
+      "densepass_44": {
+        "sha": "94087bf634642e9dc7520c9976c9766f33f22cd96bfefd2c94dddebf0180af70",
+        "fold": 3
+      },
+      "densepass_457": {
+        "sha": "8480abd36e20eddb43bf69c81c28d1088de0016076d788893ac5dce4035205ca",
+        "fold": 3
+      },
+      "densepass_463": {
+        "sha": "e8bb1686b211ffa8339c437a1a74e172809517c50508d632ea2542e54f92d3ee",
+        "fold": 3
+      },
+      "densepass_468": {
+        "sha": "6afd63a6211e1f1f4c16baaa5dffde42ba49faa3c42fe96bdc5a030fcf729600",
+        "fold": 3
+      },
+      "densepass_46": {
+        "sha": "4e550fd205d7f99e2d2b49a2b9ac79994d574ffd1df21cf957cbef376b2b1df6",
+        "fold": 2
+      },
+      "densepass_496": {
+        "sha": "419c2ed8e8137e19f4cf270eae74c991278c93852d19f2759559c465d3ea5fd7",
+        "fold": 1
+      },
+      "densepass_500": {
+        "sha": "22fdb55da311c4f50df3982ca111065f7cd705b3155f04b22638d3b4cdd14626",
+        "fold": 4
+      },
+      "densepass_54": {
+        "sha": "62daf9beb6f171162b930fc54e9ed699369be9aae99cf47960e3d5ae44c371b8",
+        "fold": 4
+      },
+      "densepass_59": {
+        "sha": "7839555675f37d586172c965383d31fd04b0133aec00aa2c7be0fa078db3e5aa",
+        "fold": 4
+      },
+      "densepass_65": {
+        "sha": "a2aa8c669a4aaf3b1f19119f0c42c52b2315a84e2db1dc48194bcc2154717c14",
+        "fold": 2
+      },
+      "densepass_66": {
+        "sha": "5d220d12965e9a9ea72afbb19cb61a1e491eda82cffc65ddf3bea7f8af5a0ac3",
+        "fold": 4
+      },
+      "densepass_67": {
+        "sha": "3914bb50307ef8870cb31f09e93e9dbaf037f1f5fc93f784db8accf07f8e63c2",
+        "fold": 2
+      },
+      "densepass_68": {
+        "sha": "820e841aadd6594cdb45897cd4b3d45fa07bdc29c3a37059c158f440a2f8f6b7",
+        "fold": 3
+      },
+      "densepass_81": {
+        "sha": "30248cdc8baa41e605ab09df1f4ed752c45b5c890704f3c890deea7b942c7c9b",
+        "fold": 0
+      },
+      "densepass_92": {
+        "sha": "77db6095289aefe0130fa2d9ff196e285824e7f55a64a9b35280fc133232eddd",
+        "fold": 3
+      },
+      "densepass_99": {
+        "sha": "70bd4cf7b9d299336c6bdc4445d0ff283380f9c40917d5e653a282bdba831065",
+        "fold": 4
+      }
+    }
+  }
+}
