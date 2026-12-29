@@ -1,5 +1,19 @@
 # Result ledgers
 
+[R42–46 theory and evidence map](../docs/research/round42_46_theory.md) distinguishes pixel edit quotas, CLIP view budgets and selective propagation. It synthesizes existing ledgers without changing their primary comparisons.
+
+## Selective propagation
+
+[R46 study](../docs/research/round46_propagation.md) · [Design](round46/i1_propagation/design.json) · [Inputs](round46/i1_propagation/protocol.json) · [Prediction hashes](round46/i1_propagation/predictions.json) · [Native counts](round46/i1_propagation/paired.npz) · [Quality and risks](round46/i1_propagation/metrics.json) · [Online cost](round46/i1_propagation/cost/metrics.json) · [Post-hoc allocation analysis](round46/i1_propagation/allocation.json)
+
+## On-demand text acquisition
+
+[R45 study](../docs/research/round45_demand.md) · [Design](round45/i1_demand/design.json) · [Inputs](round45/i1_demand/protocol.json) · [Selections and hashes](round45/i1_demand/predictions.json) · [Paired counts](round45/i1_demand/paired.npz) · [Quality and recall controls](round45/i1_demand/metrics.json) · [Online timing](round45/i1_demand/cost/metrics.json)
+
+## Joint system evaluation
+
+[R44 matched 12-window factorial experiment](../docs/research/round44_joint.md) · [Design](round44/joint_system/design.json) · [Label-free pilot hashes](round44/joint_system/smoke.json) · [Historical support counts](round44/joint_system/support.json) · [Input manifest](round44/joint_system/protocol.json) · [Frozen masks](round44/joint_system/predictions.json) · [Batch-one differences](round44/joint_system/online.json) · [Paired counts](round44/joint_system/paired.npz) · [Quality and interactions](round44/joint_system/metrics.json) · [Online timing](round44/joint_system/cost/metrics.json)
+
 Rounds 25–40 overlap across two research tracks. Use the experiment subdirectory, not the round number alone, to identify a ledger.
 
 ## Two-stage query gating

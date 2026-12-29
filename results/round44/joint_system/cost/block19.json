@@ -1,0 +1,142 @@
+{
+  "arm": "000",
+  "protocol": "8632cb6e2263b7648974c02996cf1c66b8b0835c21fb6c18b65f330466590097",
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "clip": null,
+  "rows": [
+    {
+      "key": "densepass_103",
+      "warm": true,
+      "ms": 1319.170176051557,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "c3e767ed71264f137ab4cc1bc09d93be0bf131ae97ba392ed9ab62fe85f9fd0a",
+      "tokens": 49152
+    },
+    {
+      "key": "image01414",
+      "warm": true,
+      "ms": 696.8347110087052,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "7ba8fbb7c0080ba22cb54d2b8baa63d85e0a3e0d0ae74f592f172e7d34ed3c5e",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_24",
+      "warm": false,
+      "ms": 684.1814040672034,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "2aa21c49accc2a0c1ad174380cbd3cd33888afc3af7551c62bd806888aa86d23",
+      "tokens": 49152
+    },
+    {
+      "key": "image01914",
+      "warm": false,
+      "ms": 677.4711200268939,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "c25c69e2cb26b4b011eeb7f7611db976798cdf83c7ec984430e27472b57adbe1",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_201",
+      "warm": false,
+      "ms": 676.7508150078356,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "e0c5ca2e880ef65b1624874a803103232e40cb06f2cd0183856c5c0dacf643f1",
+      "tokens": 49152
+    },
+    {
+      "key": "image02178",
+      "warm": false,
+      "ms": 680.9647210175171,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "de3c89d6e7add0026d267350e3096e36b582318ace8582dbde73a628b846311d",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_59",
+      "warm": false,
+      "ms": 677.218846976757,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "7354580dfae942ca6d90e0ecdc0c8cd02b021af6b0e7d20433244ab83dff22ae",
+      "tokens": 49152
+    },
+    {
+      "key": "image01168",
+      "warm": false,
+      "ms": 678.051933995448,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "2b7f1f6d341b7e9f44d53ae95e3162008421ba4bda88d173c5d7dff9c2b4aa07",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_116",
+      "warm": false,
+      "ms": 680.8373749954626,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "3fc1b756d3a0294e12a46368ca528e67bef62d3e186a57cec142493f64a2e196",
+      "tokens": 49152
+    },
+    {
+      "key": "image00687",
+      "warm": false,
+      "ms": 679.130080039613,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "8d24fbd9c5c624350e2731c3ae80ee0c3904c22df63ae3cc717d00326491367c",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_114",
+      "warm": false,
+      "ms": 686.9274830678478,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "6c6fa72e3498cc8af5f79957e4385608bea0692d2367480684bca9f629351768",
+      "tokens": 49152
+    },
+    {
+      "key": "image00844",
+      "warm": false,
+      "ms": 678.2873140182346,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "d02a83bd3eddf11790948df1eb8041aad2ec73160d7a376662e91b7cc8787df8",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_402",
+      "warm": false,
+      "ms": 678.8745740195736,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "c29d5afbb35ef7b101a720a27bb80919bcd98eabe8a9e201d55f3093196c5d1f",
+      "tokens": 49152
+    },
+    {
+      "key": "image01136",
+      "warm": false,
+      "ms": 677.4481469765306,
+      "allocated": 1150364160,
+      "reserved": 1367343104,
+      "sha": "993fb79716d69a5c05e3b0f0af0e5e59d074f2a481e20126074576d974b81cd2",
+      "tokens": 49152
+    }
+  ],
+  "resident": 332147200,
+  "calls": 12,
+  "views": 0,
+  "start_mj": 149366823746,
+  "stop_mj": 149368864302,
+  "elapsed_s": 8.170799240004271
+}

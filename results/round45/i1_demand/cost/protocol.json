@@ -1,0 +1,43 @@
+{
+  "r44": "8632cb6e2263b7648974c02996cf1c66b8b0835c21fb6c18b65f330466590097",
+  "code": "6d82d5a0ef2c85c7883704ddd12d861656aa513c154646af6a1502ce45e44905",
+  "lock": "02b9374edbd2102df7724c19e6075bedc587de5b4fd255710253716c0c014dc9",
+  "views": {
+    "raw": 0,
+    "full": 160,
+    "active": 40,
+    "uniform": 40,
+    "active_spread": 40
+  },
+  "queue": [
+    "densepass_103",
+    "image01414",
+    "densepass_24",
+    "image01914",
+    "densepass_201",
+    "image02178",
+    "densepass_59",
+    "image01168",
+    "densepass_116",
+    "image00687",
+    "densepass_114",
+    "image00844",
+    "densepass_402",
+    "image01136"
+  ],
+  "order": [
+    "raw",
+    "full",
+    "active",
+    "uniform",
+    "active_spread",
+    "active_spread",
+    "uniform",
+    "active",
+    "full",
+    "raw"
+  ],
+  "warm": 2,
+  "repeats": 2,
+  "scope": "R44 decoded RGB to CPU labels including online visual selection and CLIP if enabled; one resident policy per process. Synchronized wall time and NVML block energy, no idle subtraction."
+}

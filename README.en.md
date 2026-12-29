@@ -4,7 +4,15 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
-### Research status · 2026-12-29 · R43
+### Research status · 2026-12-29 · R46
+
+**[R42–46 theory: class competition, budget allocation and selective correction](docs/research/round42_46_theory.md)** (in Chinese). A common class margin connects pre-observation eligibility, decisions after text acquisition and rejection under interpolation uncertainty. Includes proofs, counterexamples and an evidence index.
+
+[Selective propagation from 40 views](docs/research/round46_propagation.md): on DensePASS100, accepting 30.42% of proposals outside the selected cells reduced harmful edits there by 74.78% versus unrestricted propagation. Compared with editing only the selected cells, the net gain was 20,253 correct pixels, but positive-query recall rose by only 0.0253 percentage points (95% interval [−0.0236, +0.0695]). The primary test did not pass, and no advantage over quota-matched placement was established. No default change.
+
+[Visual uncertainty for 40-view text acquisition](docs/research/round45_demand.md): on DensePASS100, targeted selection improved positive-query recall over uniform sampling at the same budget by 0.300 percentage points (95% interval [0.125, 0.516]). Both SynPASS intervals included zero. Against 160 views measured in the same run, mean latency fell from 744.03 to 687.34 ms and GPU energy fell by 10.72%. Peak memory stayed unchanged and DensePASS100 recall fell by 0.426 points. The full policy remains the reference.
+
+[Joint system and eight-arm ablation](docs/research/round44_joint.md): 266 images evaluated. DensePASS100 mIoU was 60.531%, up 0.340 percentage points over the 12-window baseline (95% interval [−0.521, +0.967]); the primary test did not pass. Adding text to the sparse circular path improved positive-query recall by 0.856 points, with alarms falling from 120 to 117. Including online CLIP, the full system achieved a 1.68x speedup and used 43.01% less GPU energy per image than the original 18-window path on an exclusive A800. Peak allocated memory increased by 51.29% and DensePASS100 alarms rose from 101 to 117 versus that reference.
 
 | Research question | Evidence to date | Reproduction and limits |
 |---|---|---|
@@ -12,7 +20,7 @@
 | I2: Which history should be read? | Sparse selection, original-coordinate rotary encoding and index reuse reduce memory reads. At 18 windows, indoor mIoU went from 37.645% to 42.554%; outdoor DensePASS100 went from 60.295% to 60.196%. | [Sparse memory theory](docs/research/round14_i2_theory.md) · [Matched controls](docs/research/i2_i3_summary.md) |
 | I3: How should a fixed window budget cover a panorama? | Circular seam coverage improved some seam metrics. Together, I2 and I3 at 12 windows ran 2.49 times faster indoors and 3.64 times faster outdoors than the dense 18-window reference. All three outdoor full-image mIoU difference intervals included zero. | [Circular coverage theory](docs/research/round14_i3_theory.md) · [Indoor](docs/research/round15.md) · [Outdoor](docs/research/round16.md) |
 
-I1 was disabled in I2 and I3 timing runs. These are not three-module results. Independent real-site validation and joint ablations remain open. [Experiment archive](results/README.md)
+I1 was disabled in the I2 and I3 timing runs above. These are not three-module results. Independent real-site validation remains open. [Experiment archive](results/README.md)
 
 Rounds 25–40 have two parallel tracks: [two-stage gating](docs/research/round26_40.md) studies when to request evidence, while [pixel correction](docs/research/round39_43.md) studies which classes and positions receive edits. Cite both the track and the round number.
 

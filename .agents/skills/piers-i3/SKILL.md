@@ -7,6 +7,8 @@ description: 在 PIERS 中核查或复算 I3 圆周观测，区分室外 18 窗�
 
 先区分追加观测和重排窗口。两条路径都关闭 I1，分别复算。
 
+[R44 联合实测](../../../docs/research/round44_joint.md)另设 I1 开关。线性与环形都用 12 窗、周期预处理与相同融合，`111−110` 在两组 SynPASS 接缝分别 +3.572、+2.984 个百分点，DensePASS100 接缝区间含零。旧 `d18` 和其 R38 校正版只作系统参照。
+
 [R25 对齐接缝](../../../docs/research/round25.md)在 `s12` 上整体移动扫描起点，未增加观测。`center` 和 `first` 分别将末组第二窗和第一窗居中，不能当作追加补看计时。复算 `python -B scripts/paper/round25_score.py verify`。
 
 - [原方案](../../../scripts/paper/round16_extra.py)固定 I2 的正反各九窗预测，`strategy="adaptive"`，补看预算 0、1、2 对应 `s18/s19/s20`。用基础预测的熵和前两类概率差评估左右各 128 列，在五个起点中贪心选宽 512 的跨缝窗。第二窗折减已覆盖风险，不读取第一窗的预测反馈。实际跑 20 窗，单窗结果复用首窗并核对独立选址。主报[全图 13 类配对增量](../../../docs/research/round16_extra.md) `s20−s18`，另报第二窗边际效果。

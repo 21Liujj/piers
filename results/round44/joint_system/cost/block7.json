@@ -1,0 +1,142 @@
+{
+  "arm": "111",
+  "protocol": "8632cb6e2263b7648974c02996cf1c66b8b0835c21fb6c18b65f330466590097",
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "clip": "3.3.0",
+  "rows": [
+    {
+      "key": "densepass_103",
+      "warm": true,
+      "ms": 1434.611800010316,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "1ebd4ef51669a8073e38cc67dd3936203a2e2d4a7be65f2d712868afdcd8afdb",
+      "tokens": 1536
+    },
+    {
+      "key": "image01414",
+      "warm": true,
+      "ms": 746.6620999621227,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "e47df59788679e61e2d1633b0a3370215a0ca73c5910d06a5742e60e4908e1da",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_24",
+      "warm": false,
+      "ms": 742.2396360198036,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "37cb2d6192a44f118c2932f146d7cc8caeb6bbafc0b17fc4e9f4b81eaae55a20",
+      "tokens": 1536
+    },
+    {
+      "key": "image01914",
+      "warm": false,
+      "ms": 745.3680909238756,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "20247100046f7088fc7f4533c68947befeb3c951a42468bbc879c8c0ceaf6677",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_201",
+      "warm": false,
+      "ms": 743.5365340206772,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "c3e6ecb756c5e3d9131b8dc2c0219f161d375b273f794924c5779af86c29aa27",
+      "tokens": 1536
+    },
+    {
+      "key": "image02178",
+      "warm": false,
+      "ms": 744.78646798525,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "9d29e38f5d8f895bc3e1b80ae846159a35013756d660322f52a39e6513b5f12d",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_59",
+      "warm": false,
+      "ms": 746.2585530010983,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "6ee81e03dd8d6c7c8aa959ec668b1f1e5d2d797552918a6968d47b4128aa416a",
+      "tokens": 1536
+    },
+    {
+      "key": "image01168",
+      "warm": false,
+      "ms": 745.3441380057484,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "bfb4ad43441e13e192ad10b2ee8b99d4c449b7158118a39e554f6922cfd723e1",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_116",
+      "warm": false,
+      "ms": 740.5786840245128,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "2f551e1de4231ce9d02a5db0e7ea1368e94b2d32ab59bca1aa43818097808e6e",
+      "tokens": 1536
+    },
+    {
+      "key": "image00687",
+      "warm": false,
+      "ms": 745.4322939738631,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "c8fb995b12eca3b462a25629bf60330bd4b5bd799026016652df8730d5327f09",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_114",
+      "warm": false,
+      "ms": 746.515920967795,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "80d40553962c80f3aa540c6e491e2f81066f90c716647f193eea4ee281a75594",
+      "tokens": 1536
+    },
+    {
+      "key": "image00844",
+      "warm": false,
+      "ms": 748.0253200046718,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "aff13181a165e223f3117536178d118af71975d8787d32abaae6b5a537661e9d",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_402",
+      "warm": false,
+      "ms": 741.8076890753582,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "b890aeb899f3e30c732b6079c3f3d71a95eaafc615e8dcf87bdd507fcd4fda41",
+      "tokens": 1536
+    },
+    {
+      "key": "image01136",
+      "warm": false,
+      "ms": 743.4504680568352,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "aeb34f2d0143a27096c2b9a61fb4bf3514b92a6838a8649109e92f1b4effb155",
+      "tokens": 1536
+    }
+  ],
+  "resident": 948983808,
+  "calls": 12,
+  "views": 160,
+  "start_mj": 149320616517,
+  "stop_mj": 149322876654,
+  "elapsed_s": 8.946618792018853
+}

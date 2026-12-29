@@ -1,0 +1,33 @@
+{
+  "status": "Design and label-free compatibility checks only. No R44 accuracy or speed results. Separate from both earlier R25-40 tracks.",
+  "question": "At fixed visual cost in window calls, does supported text correction remain useful with sparse memory and circular observation? Separately, does the complete system improve the quality/cost trade-off relative to the historical 18-call reference?",
+  "bits": ["I1_supported_text", "I2_sparse_indexed_memory", "I3_circular_layout"],
+  "arms": ["000", "100", "010", "110", "001", "101", "011", "111"],
+  "geometry": {
+    "canonical_hw": [400, 2048],
+    "window_width": 512,
+    "group_order": [0, 2, 1, 3],
+    "linear": [[0, 140, 279], [419, 559, 698], [838, 977, 1117], [1257, 1396, 1536]],
+    "circular": [[0, 171, 341], [512, 683, 853], [1024, 1195, 1365], [1536, 1707, 1877]],
+    "common": "R16 circular-path periodic bicubic preprocessing, FP32, four independent three-window histories, same order and sin-squared taper, normalize summed probabilities. Linear starts are round(1536*j/11), j=0..11; no window wraps. Shared periodic resize means this isolates layout including overlap redistribution, not all periodic preprocessing."
+  },
+  "memory": {"dense_per_past_window": 4096, "sparse_per_past_window": 128, "sparse_rule": "R16 s12 class-aware retrieval with index reuse and original-coordinate rotary lookup in both layouts. No fallback. Reset cache each group."},
+  "decision": "Preserve the FP32 winner using R35 relative int16 encoding after visual fusion. Off = raw visual winner. On = frozen R37 beta and alpha, R28 band-normalized 11-word evidence on the same canonical RGB, 13-way competition then simultaneous R38 veto of transfers into recipients with original support below 16. Recompute support for each visual path. No per-arm refit. Neither query gating nor R42 diagnostic quotas are enabled.",
+  "anchors": {"001": "R16 d12 exact mask", "011": "R16 s12 exact mask", "D18": "R16 d18 exact mask", "D18T": "R38 guarded joint exact mask"},
+  "controls": "On the 011 visual posterior also evaluate guarded half-turn and each of ten cyclic word shifts; compare 111 against half-turn and the within-draw median of the ten shifts. Diagnostic only, excluded from factorial effects and timing. Use D18 and D18T only as external reference policies, never as 000 or 100.",
+  "cohorts": {"dense": 100, "syn": 80, "replica": 86},
+  "split": "R16 original IDs and RGB hashes. DensePASS five disjoint held-out folds (20 each) using fixed R37 source heads fitted on the other 80. SynPASS strata kept separate, fixed all-source head. No replacement frames, indoor transfer, target fit or newly independent data claim.",
+  "contrasts": {
+    "text_given_sparse_circular": ["111", "011"],
+    "memory_given_text_circular": ["111", "101"],
+    "layout_given_text_sparse": ["111", "110"],
+    "all_at_12": ["111", "000"],
+    "system_vs_raw": ["111", "D18"],
+    "system_vs_same_text": ["111", "D18T"]
+  },
+  "primary": "DensePASS100 native 13-class pooled mIoU, 111 minus 000. Improvement only if the lower 95% bound is positive. Report 111 minus D18 separately; no noninferiority inferred from an interval including zero.",
+  "secondary": "For text transfer to sparse circular, use R38 constrained recall criterion: all-positive 11-query recall difference lower bounds positive vs 011, half-turn and word median, no new absent alarms vs 011, point full mIoU no lower than 011. Report net correct pixels, false positive pixels, newly added and withdrawn alarms, low-support losses, seam and interior mIoU, per-class effects and every factorial interaction even on failure. No combined score.",
+  "statistics": {"draws": 10000, "seed": 1234, "unit": "image or site within stratum, same draws across all arms", "interval": "pointwise paired percentile 95%, fixed heads and predictions; secondary contrasts exploratory, no selection across strata"},
+  "cost": "Separate exclusive GPU session. Same 12 paired images as R16, models resident, two warmups per arm then two paired repeats in balanced forward/reverse order. Measure all 8 arms plus D18 and D18T from decoded RGB to final CPU mask including online CLIP image features when I1 is on, text prototypes prepared once. No cached predictions or grid in timing. Report wall time, energy, peak allocated memory, calls and history reads; no speed claim from proxies.",
+  "lock": "Before full scoring, freeze design, source hashes, checkpoint, original RGB manifest, head assignments and all output mask hashes. Check exact anchor replay, class order, trace, zero fallback and validity accounting. Validate native confusion matrices and seam plus interior equality before paired inference. Do not overwrite prior results."
+}

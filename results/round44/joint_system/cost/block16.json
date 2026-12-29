@@ -1,0 +1,142 @@
+{
+  "arm": "110",
+  "protocol": "8632cb6e2263b7648974c02996cf1c66b8b0835c21fb6c18b65f330466590097",
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "clip": "3.3.0",
+  "rows": [
+    {
+      "key": "densepass_103",
+      "warm": true,
+      "ms": 1427.0395550411195,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "7e7292dac1aa0b1f6a38068db6775e13bd796fcfc601ae69b4cba3afaec0b753",
+      "tokens": 1536
+    },
+    {
+      "key": "image01414",
+      "warm": true,
+      "ms": 744.608685025014,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "0a35d2745f6950d6c1b10f5e3c64e0dc16f49d2169b51ba5b995ba75727e282c",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_24",
+      "warm": false,
+      "ms": 743.0256459629163,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "f8393f487601fecc9df513ca3340ba63563330f8074cb049bd297a27a6bb058f",
+      "tokens": 1536
+    },
+    {
+      "key": "image01914",
+      "warm": false,
+      "ms": 745.1189690036699,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "cc849990b4519e7c30d95c2f10d3e0a862d27c31031fec391cb3ad9ffd6c2b06",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_201",
+      "warm": false,
+      "ms": 744.332178030163,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "a38e93e4ae522aafe303ad88333a855246b00ed8636082de6f63e079eee3c243",
+      "tokens": 1536
+    },
+    {
+      "key": "image02178",
+      "warm": false,
+      "ms": 743.4655729448423,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "1b1f210218112b10ccf83c14ed13eca34611229027bf5593e04c8bef059348b0",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_59",
+      "warm": false,
+      "ms": 742.3858350375667,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "4acd78c0c52e22b9526822074df0efd887bf1047eb625afe9dbce4012e1fe065",
+      "tokens": 1536
+    },
+    {
+      "key": "image01168",
+      "warm": false,
+      "ms": 746.2906639557332,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "1aeeb875461d8c184202d7e0cc218edf6348b5bed08072ecabae82b1bbcf534e",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_116",
+      "warm": false,
+      "ms": 743.7232800293714,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "6164d9bca6e8143151f6a0423ff6bd1552a0ac5daf3012d1a166255224e41006",
+      "tokens": 1536
+    },
+    {
+      "key": "image00687",
+      "warm": false,
+      "ms": 741.9840820366517,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "990ec57b24024840f5afcfec36b074f177d30dcb0fd099b5be22bb0c2594f765",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_114",
+      "warm": false,
+      "ms": 743.9543990185484,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "56aece3cbd4437738d64ddd9e735593ae95d4ac3879b9aae49f446f4e1df9657",
+      "tokens": 1536
+    },
+    {
+      "key": "image00844",
+      "warm": false,
+      "ms": 743.8954570097849,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "c83d5bbf3fc3e821dc5a6f27fbd9a06d79aa29d18eca81e90e995f9b9db5a937",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_402",
+      "warm": false,
+      "ms": 747.029741993174,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "58edb375063ca756ead3e44d94ca4e1ddfd9011f300d4abd100b96aae8539f95",
+      "tokens": 1536
+    },
+    {
+      "key": "image01136",
+      "warm": false,
+      "ms": 748.3815120067447,
+      "allocated": 1775462400,
+      "reserved": 2038431744,
+      "sha": "74f37f4e15ebc07200ee3e51b9877655b8b07d751d13b9b143115e601d6cbac8",
+      "tokens": 1536
+    }
+  ],
+  "resident": 948983808,
+  "calls": 12,
+  "views": 160,
+  "start_mj": 149357684162,
+  "stop_mj": 149359946907,
+  "elapsed_s": 8.946996403043158
+}

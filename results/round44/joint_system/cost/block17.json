@@ -1,0 +1,142 @@
+{
+  "arm": "010",
+  "protocol": "8632cb6e2263b7648974c02996cf1c66b8b0835c21fb6c18b65f330466590097",
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "clip": null,
+  "rows": [
+    {
+      "key": "densepass_103",
+      "warm": true,
+      "ms": 1360.0406729383394,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "652479dfb2c373c631a6f9dfaf5c9b8b8f1ce11848ba1668f37e63b81eb6d3f2",
+      "tokens": 1536
+    },
+    {
+      "key": "image01414",
+      "warm": true,
+      "ms": 652.1273470716551,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "23fe7dd396094755997642888b33439c8af7fd0e358984402bbb7b1ecfb4811b",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_24",
+      "warm": false,
+      "ms": 645.0499530183151,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "19b3cd8d957b3f2232fffcf1362e568bce3135c12f268dc6712f823c2d62da0d",
+      "tokens": 1536
+    },
+    {
+      "key": "image01914",
+      "warm": false,
+      "ms": 649.400056921877,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "105f905102c8c21fd444149c451341cf1c6ce0ffbd8d36e71e321bd8a9b364de",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_201",
+      "warm": false,
+      "ms": 652.8028489556164,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "de00d6959b2c79c3b6f8dbc8bf6b39f093efda2746308704443f212d25d75364",
+      "tokens": 1536
+    },
+    {
+      "key": "image02178",
+      "warm": false,
+      "ms": 649.8961870092899,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "6f1a68807ffd18b85d238ddeb11a9ac6e69e04483dc413fb500901afd500db02",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_59",
+      "warm": false,
+      "ms": 651.1615139897913,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "6606fa04f8cfd2a111e745fd362b02e73bf6b8b8821514f5612f76d5a3e2a1b5",
+      "tokens": 1536
+    },
+    {
+      "key": "image01168",
+      "warm": false,
+      "ms": 649.9096479965374,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "ccde9232134f84479d4c51d4f373d23f0aa81d48a7532b4351033f94e3c150bf",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_116",
+      "warm": false,
+      "ms": 650.6326330127195,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "7f0c97f8085759046320c16b5aadba5ce66601dde69a68cf213994ac4a887832",
+      "tokens": 1536
+    },
+    {
+      "key": "image00687",
+      "warm": false,
+      "ms": 650.4731039749458,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "293039ef04b8dee778a372a8ae898e922a000592c2b623b67c8e1fa4f7019986",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_114",
+      "warm": false,
+      "ms": 649.3568390142173,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "90d93962ddd8411981e1dce90a1863dc3ea24fe4be400daecb0eab81ce2aff40",
+      "tokens": 1536
+    },
+    {
+      "key": "image00844",
+      "warm": false,
+      "ms": 649.083458003588,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "33f8f87137af2ca0a2a088bb9dccda439b5178d23e098ce2d5bef044f6dc7821",
+      "tokens": 1536
+    },
+    {
+      "key": "densepass_402",
+      "warm": false,
+      "ms": 652.066340087913,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "1028291ab38ab5f5b41700b09a64f9490d2f20894938c883e6950fb451214879",
+      "tokens": 1536
+    },
+    {
+      "key": "image01136",
+      "warm": false,
+      "ms": 651.2660789303482,
+      "allocated": 1167159296,
+      "reserved": 1367343104,
+      "sha": "969878f2462e27b9829b1899deb64ce89063d904dfa9753efdcf77b04645cfd7",
+      "tokens": 1536
+    }
+  ],
+  "resident": 332161024,
+  "calls": 12,
+  "views": 0,
+  "start_mj": 149360693127,
+  "stop_mj": 149362589823,
+  "elapsed_s": 7.817233268986456
+}

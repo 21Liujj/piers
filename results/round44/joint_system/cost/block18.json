@@ -1,0 +1,142 @@
+{
+  "arm": "100",
+  "protocol": "8632cb6e2263b7648974c02996cf1c66b8b0835c21fb6c18b65f330466590097",
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "clip": "3.3.0",
+  "rows": [
+    {
+      "key": "densepass_103",
+      "warm": true,
+      "ms": 1456.3362180488184,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "ea6cf417011d7a87bfa06f5284d1e25272bb4fdd59b87f1e64ad7c3db58acc06",
+      "tokens": 49152
+    },
+    {
+      "key": "image01414",
+      "warm": true,
+      "ms": 794.6958140237257,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "eae6dd04a92a3ebf47465a1e468e9be89175cb3a3c98cbd1013701ceaf4b49b6",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_24",
+      "warm": false,
+      "ms": 794.6715919533744,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "8349dd1698fd989acd2c0f6f48c384f7ca1db8bc6b06becbfd9aab0a2b25ff49",
+      "tokens": 49152
+    },
+    {
+      "key": "image01914",
+      "warm": false,
+      "ms": 794.2843460477889,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "b4f25253bd877c10bb05c652ede3f142fb64591c218b4d251c9d06a3275b5f8b",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_201",
+      "warm": false,
+      "ms": 790.0995169766247,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "6cd10ec05b2a5d763491ad8ab590ecf2879c04baf15f323584044336444c4853",
+      "tokens": 49152
+    },
+    {
+      "key": "image02178",
+      "warm": false,
+      "ms": 791.3919918937609,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "b788d95166eed6e15aad2c471aa7a2cba5dda53b320acab7788e6dd03b69cfb8",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_59",
+      "warm": false,
+      "ms": 793.2398819830269,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "6932d95ebc821c44de5160dee19eecb27664c34495a3b37636863b186aaa9340",
+      "tokens": 49152
+    },
+    {
+      "key": "image01168",
+      "warm": false,
+      "ms": 791.5489479200915,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "78295cdc4f8b7371d20127e8eca16ffc6fbed756342c211c353518f7cb3978cc",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_116",
+      "warm": false,
+      "ms": 793.03997696843,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "62f02835b581c34536213782255c5ecb9e1dad2d975e3e5c745ccaace86653d0",
+      "tokens": 49152
+    },
+    {
+      "key": "image00687",
+      "warm": false,
+      "ms": 792.6274599740282,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "bd6a11c73a362a9bf10bdd10fec945336d48afcb481a9f93af420b256544755b",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_114",
+      "warm": false,
+      "ms": 792.2440440161154,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "b8397f1ed354f94d7c41cc0d3c6ff7125e2505a6b07e2a2448fd1bfece963cd5",
+      "tokens": 49152
+    },
+    {
+      "key": "image00844",
+      "warm": false,
+      "ms": 791.5854459861293,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "d9c1929af7b90a3ef58a4a73adddd9c388b3e27cc740852b4786d1b1224543f5",
+      "tokens": 49152
+    },
+    {
+      "key": "densepass_402",
+      "warm": false,
+      "ms": 790.6173880910501,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "16d0ef6b7301ac4e45dadabb6f08bd3064d07d49d6ae45e435f244a44e3059a8",
+      "tokens": 49152
+    },
+    {
+      "key": "image01136",
+      "warm": false,
+      "ms": 791.598669020459,
+      "allocated": 1758667264,
+      "reserved": 2038431744,
+      "sha": "39be461441456daa37341a11989fc31a3f20fc27d9ead3fc3af2d0ec8641ac74",
+      "tokens": 49152
+    }
+  ],
+  "resident": 948969984,
+  "calls": 12,
+  "views": 160,
+  "start_mj": 149363635828,
+  "stop_mj": 149366030762,
+  "elapsed_s": 9.52049306104891
+}

@@ -1,0 +1,142 @@
+{
+  "arm": "D18",
+  "protocol": "8632cb6e2263b7648974c02996cf1c66b8b0835c21fb6c18b65f330466590097",
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "clip": null,
+  "rows": [
+    {
+      "key": "densepass_103",
+      "warm": true,
+      "ms": 1888.2996429456398,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "0a2ecc5f47928beaa22d02c02e7763d54bf0d73a905b09073bc4d069843680dd",
+      "tokens": 294912
+    },
+    {
+      "key": "image01414",
+      "warm": true,
+      "ms": 1258.9419949799776,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "986fc9848f10fc2de535b59574e1225bfbd3127b87d507d31078871ce57c7bc5",
+      "tokens": 294912
+    },
+    {
+      "key": "densepass_24",
+      "warm": false,
+      "ms": 1252.2508369293064,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "f2482c0908bd24ea5ea8601ab0f884830427ddbe507863d8d46232dceeb5f56c",
+      "tokens": 294912
+    },
+    {
+      "key": "image01914",
+      "warm": false,
+      "ms": 1248.913181014359,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "5ffa00940f62f8b6da5eeb328ffb8daaa68c0c7f3dc3e7fc152db4381027d4a8",
+      "tokens": 294912
+    },
+    {
+      "key": "densepass_201",
+      "warm": false,
+      "ms": 1248.0671670055017,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "eef01af8c8e3dd3ca93aaf2430680ded5fb13159d81004ae96d6a09bca2865ad",
+      "tokens": 294912
+    },
+    {
+      "key": "image02178",
+      "warm": false,
+      "ms": 1248.9374179858714,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "686a43aaf203064a188757b048936d28b0c832756902a1d6c9285576d4f12100",
+      "tokens": 294912
+    },
+    {
+      "key": "densepass_59",
+      "warm": false,
+      "ms": 1253.6491990322247,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "032dae277e171b441bb51c1e3082750375ed6ce98270d4e0a17b5f3aa4a9f697",
+      "tokens": 294912
+    },
+    {
+      "key": "image01168",
+      "warm": false,
+      "ms": 1247.161432984285,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "213bae161c1469418580d1a8a50e5a2fd9b033ba65c649ef1ea7966eb425f357",
+      "tokens": 294912
+    },
+    {
+      "key": "densepass_116",
+      "warm": false,
+      "ms": 1247.4772110581398,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "6322d127ae1f70332a766e0027bc315980e3238b21c6fd3777ff93d8bf2b3726",
+      "tokens": 294912
+    },
+    {
+      "key": "image00687",
+      "warm": false,
+      "ms": 1247.199230012484,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "30df88cee9eb6ef4a61f17bdb9c9ac6ac46af6ab53c018d1b477f17169be2027",
+      "tokens": 294912
+    },
+    {
+      "key": "densepass_114",
+      "warm": false,
+      "ms": 1249.495181022212,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "c7187b14dbfb5d9b182b4dcd4ff4f40ac7db43f98bfa34ecfd0078890394eb0b",
+      "tokens": 294912
+    },
+    {
+      "key": "image00844",
+      "warm": false,
+      "ms": 1248.9971400937065,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "a0698326e3f8df4b9774d7d0c28d6ccb6a4968a4b6de66c4790bbcab8a8c161d",
+      "tokens": 294912
+    },
+    {
+      "key": "densepass_402",
+      "warm": false,
+      "ms": 1249.0757399937138,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "8b4ddd85122661cf0e560295c012dbb1c9add4f4cdbe580353a0c1f1f1a5a54f",
+      "tokens": 294912
+    },
+    {
+      "key": "image01136",
+      "warm": false,
+      "ms": 1254.513202002272,
+      "allocated": 1173531136,
+      "reserved": 1396703232,
+      "sha": "8f34e2fd0fd9f11d6bbe2c362e7d54922c3ad4295e3646f799ed9ee2aa3b809e",
+      "tokens": 294912
+    }
+  ],
+  "resident": 332147200,
+  "calls": 18,
+  "views": 0,
+  "start_mj": 149340372581,
+  "stop_mj": 149344381494,
+  "elapsed_s": 15.010535015026107
+}

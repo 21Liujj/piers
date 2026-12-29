@@ -1,0 +1,40 @@
+{
+  "code": "98e753c316407d9f141e49c04182c760305fe8083f6efe991042fd00335899f3",
+  "lock": "0b46c7f53f1f64f03f4ab03258753da66842d45c30d7c2b370e15624629a80ba",
+  "parent": "706ceb372fad34cc494de92270b358e1da15f76fb4f7ef009c54c58f0c3fb0e2",
+  "queue": [
+    "densepass_103",
+    "image01414",
+    "densepass_24",
+    "image01914",
+    "densepass_201",
+    "image02178",
+    "densepass_59",
+    "image01168",
+    "densepass_116",
+    "image00687",
+    "densepass_114",
+    "image00844",
+    "densepass_402",
+    "image01136"
+  ],
+  "scope": "R44 decoded RGB to CPU labels including online visual selection and CLIP if enabled; one resident policy per process. Synchronized wall time and NVML block energy, no idle subtraction.",
+  "views": {
+    "active": 40,
+    "active_spread": 40,
+    "robust": 40,
+    "full": 160
+  },
+  "order": [
+    "active",
+    "active_spread",
+    "robust",
+    "full",
+    "full",
+    "robust",
+    "active_spread",
+    "active"
+  ],
+  "warm": 2,
+  "repeats": 2
+}

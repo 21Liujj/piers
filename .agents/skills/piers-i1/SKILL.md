@@ -5,6 +5,16 @@ description: 研究 PIERS 语义与文本协同、条件误报、双头门控、
 
 # I1 判决与证据
 
+整理像素纠错理论先查 [R42–46 综合稿](../../../docs/research/round42_46_theory.md)。区分像素改写名额与文本视图预算；R42–43 是离线干预，R45–46 是观测与写回策略。类别对放行率与真值收益的协方差只能事后计算，不是在线请求依据。与下方两阶段查询门控分开引用。
+
+[R46 选择性传播](../../../docs/research/round46_propagation.md)固定 R45 的 40 个视图及选区内结果。区分对 `active` 的净正确与召回、对 `active_spread` 的误改降幅，以及同额选址对照。水平插值稳定不是真值保证。正式复算 `python -B scripts/paper/round46_score.py verify`、`python -B scripts/paper/round46_cost.py verify`；事后分析另用 `python -B scripts/paper/round46_attribution.py verify`。
+
+[R45 按需文本](../../../docs/research/round45_demand.md)先用 `011` 后验选区，再实际编码 40 个视图，仅在每带已观测的 8 格内标准化。不要用完整网格归一化后遮盖，勿将 `full_active` 作为低成本策略。主对照为 `active−uniform` 全部正查询召回，另报相对 `full` 的损失与开销。`python -B scripts/paper/round45_score.py verify` 与 `python -B scripts/paper/round45_cost.py verify`。
+
+[R44 联合系统](../../../docs/research/round44_joint.md)用 R37 折外头与 R38 保护。每条视觉路径独立计算原始支持，不共享 `d18` 的准入表。`python -B scripts/paper/round44_joint.py verify` 只校验无标签试通归档；`python -B scripts/paper/round44_support.py verify` 复算历史准入，不是精度评分。
+
+全量结果用 `python -B scripts/paper/round44_score.py verify`，在线成本用 `python -B scripts/paper/round44_cost.py verify`。`frozen` 是预设主表；`online` 对单图 CLIP 的批量差异独立复验。区分 `111−011` 的文本增量、`111−000` 的等窗主检验和 `111−D18` 的系统风险，不得混用三组报警数。
+
 R25–40 两条研究线的编号重合。按脚本名及结果子目录定位，禁止混合门控与像素指标。
 
 ## 两阶段门控
