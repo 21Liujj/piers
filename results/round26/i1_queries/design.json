@@ -1,0 +1,16 @@
+{
+  "name": "R26: query-specific evidence on two additional d18 channels",
+  "classes": ["road", "sidewalk", "building", "wall", "fence", "pole", "traffic light", "traffic sign", "vegetation", "terrain", "sky", "person", "car"],
+  "source": "R16 DensePASS100 d18, R19 folds 0-2 fit, 3-4 calibrate. Frozen weights; no target fitting or threshold choice.",
+  "primary": "WildPASS400 channels 11 and 12 on R20 shared valid support only; person and pooled vehicle. Prior images, not a blind test.",
+  "secondary": "WildPASS road and sidewalk separately from new queries. SynPASS80 and replica86 separately on person and vehicle. Report class breakdown and small positive recall (GT <= 0.1% of native image).",
+  "views": "R18 templates, ViT-B-32, 400x400 densest cyclic crop per predicted channel, full and normalized-zero removal, 13 prompts after template pooling. Reuse d18 masks, no changes to semantic outputs.",
+  "arms": ["all", "area", "geometry", "removal", "specificity"],
+  "removal": "Change in target-vs-strongest-other margin, generalized from R19 to 13 prompts.",
+  "specificity": "Change in target similarity minus mean change of 12 other prompts, zero on empty crops. Add one feature to geometry. Control: repeat all 12 nonzero cyclic prompt shifts with fixed crop, geometry and query identity, refitting on source only.",
+  "decision": "R10 ridge=4 presence and conditional recall. Score rounded to 7 decimals. Except all, area >=16 and score strictly above independent source calibration cut. Nominal cap 20%, budget floor((20*Nnegative-80*13)/100); reject all if negative.",
+  "metrics": "Absent if no GT on valid support. Alarm if admitted and >=16 valid predicted pixels. Positive recall averaged over positive queries including rejects at zero. Pooled per-class mask IoU, average both classes; valid FP pixels. Undefined ratios null.",
+  "criterion": "Primary specificity vs geometry: strictly fewer alarms and no recall loss. Require same direction vs median of 12 shifted controls to attribute to word alignment. Point screen only, no replacement or selection from controls. Report paired intervals vs geometry and removal, no multiplicity correction.",
+  "seed": 1234,
+  "draws": 10000
+}

@@ -1,0 +1,73 @@
+{
+  "design": "cda4b6a99791d532a3b687e1859a87106616fac5823fa822f18711e3dc0f5e0f",
+  "features": "42270141cb13bdef591fb82bd1590a0081546d2ee82cb97dfa95fcc641121f23",
+  "weights": "9ecdaef325b20e7283dc6a32f92aa638d100899e4f084c2462d3832eeea0b26e",
+  "reference": "d4e78c7619d4955e3639a35fb250238359f43b46c706802219717f9c99964363",
+  "code": "c257f878699b04b2e81d47d1d5a476edafec7b46af92922a15962b1b93296710",
+  "candidates": "17ba97d5d11d2ae7bc26d76f63b9f510bb6f6206e046d211c480f2c67c5bec3f",
+  "workers": 3,
+  "batch": 10,
+  "devices": [
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "peak_mib": 1533.900390625
+    },
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "peak_mib": 1535.607421875
+    },
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "peak_mib": 1533.341796875
+    }
+  ],
+  "samples": [
+    {
+      "images": 20,
+      "gpu_percent": 100,
+      "device_mib": 7998
+    },
+    {
+      "images": 30,
+      "gpu_percent": 100,
+      "device_mib": 8000
+    },
+    {
+      "images": 40,
+      "gpu_percent": 100,
+      "device_mib": 8000
+    },
+    {
+      "images": 50,
+      "gpu_percent": 100,
+      "device_mib": 8000
+    },
+    {
+      "images": 60,
+      "gpu_percent": 100,
+      "device_mib": 8000
+    },
+    {
+      "images": 70,
+      "gpu_percent": 100,
+      "device_mib": 8000
+    },
+    {
+      "images": 80,
+      "gpu_percent": 100,
+      "device_mib": 8000
+    },
+    {
+      "images": 89,
+      "gpu_percent": 95,
+      "device_mib": 8000
+    }
+  ],
+  "elapsed_s": 14.215863441932015
+}

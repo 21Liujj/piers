@@ -1,0 +1,8 @@
+{
+  "scope": "Post-hoc verifier mechanism check after R32. Preserve the R32 15 x 206 query identities and footprints exactly. Reuse R16 d12 (dense memory circular full-panorama 12 windows) as a distinct alternative view. No new tuning, training or GPU calls. Not evidence of a pure context effect: d12 also changes history, window positions, resizing and fusion. Not cost matched.",
+  "question": "At identical nominated class and position, can a circular full-panorama prediction recover missed pixels that a single zoom fails to recover? Does the text-guided policy improve that outcome relative to semantic nominations?",
+  "arms": ["zoom", "circular", "intersection", "union"],
+  "rule": "Only add the requested class, only inside the frozen R32 cell, on top of d18. Zoom is exact R32 replay. Circular uses d12. Intersection requires both views. Union takes either. Do not choose arms by target scores.",
+  "primary": "DensePASS40 paired increase in number of images with any valid true pixel recovered for joint circular vs joint zoom. Require paired 95% lower bound above zero and nonnegative point full 13-class mIoU change vs unedited d18; independently test text contribution, joint circular vs semantic circular and median shifted circular recovery (both lower bounds >0). No default change.",
+  "report": "R32 counters, recovery count and rate, harms, net, new absent alarms and mIoU by stratum. Report paired recovery and mIoU differences, and number of joint localization hits that neither verifier recovers. All fixed 206 images; no supported-case filtering. 10000 paired image/site draws, seed 1234, percentile 95%, median shifted within each draw."
+}

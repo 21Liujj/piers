@@ -1,0 +1,14 @@
+{
+  "question": "Does the correct prompt pair rank local corrections better at fixed per-image, per-directed-class-pair edit counts?",
+  "data": "R16 frozen d18. R19 DensePASS folds 0,1,2 fit only; folds 3,4 evaluation (40 images). Evaluate SynPASS80 and SynPASS86 separately. No WildPASS, no external blind claim.",
+  "candidates": "R11 cyclic 17x17 challenger, classes 0..10, area and core safeguards, strict majority over incumbent. Group by directed pair and 16x16 tile. Require at least 32 pixels; take 32 at even ranks in raster order. Up to four pairs per image by descending eligible tile count then ascending pair ID. Per pair take up to eight tiles, even count, by descending candidate mass then tile ID. Keep all images even if no eligible pair.",
+  "views": "64x64 RGB around each tile center, circular horizontal and replicated vertical padding. R18 ViT-B-32 and three templates per class. Remove only the proposed 32 pixels using CLIP mean. Difference of full and erased cosine for each of the 11 R11 prompts.",
+  "models": ["geometry", "magnitude", "aligned"],
+  "features": "Geometry: tile latitude, log candidate mass, mean incumbent and challenger votes at 5x5 and 17x17, mean position and spread in tile. Magnitude adds RMS of all 11 cosine changes. Aligned adds challenger minus incumbent change. Ten source-refitted cyclic text shifts keep the same crops and class IDs.",
+  "fit": "Demean within each image and directed pair. Source-only standardization (floor 1e-6). Ridge 4, no intercept. Target is (corrected minus harmed)/32; ignored pixels contribute zero. No target fitting, tuning or thresholds.",
+  "actions": "Rank within each image and directed pair, select exactly half, tie by ascending tile index. All arms have identical raw 400x2048 edit counts and directed transfers. Project to native grid for scoring. Also report no edits.",
+  "primary": "DensePASS40 net correct pixels, aligned minus geometry, magnitude and median of ten shifted totals. Require positive lower paired 95% endpoints for all three and no full 13-class mIoU point loss vs unedited d18 for a positive screen. No automatic replacement.",
+  "secondary": "Native whole-image 13-class mIoU, wins, harms, effective changes, flips versus geometry, same main comparisons separately on SynPASS80 and SynPASS86. Conditional paired bootstrap per image/site with decisions frozen, not model retraining. No multiplicity adjustment.",
+  "seed": 1234,
+  "draws": 10000
+}

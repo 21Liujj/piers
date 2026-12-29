@@ -1,0 +1,29 @@
+{
+  "plan": "34a824dab4608cd680845f8f649c914fe577088aae423c0211c3e359799da495",
+  "views": "b010aaa9dd5bf3105c107dbbc48f3c5bfa29359294fd60c84e2dae36606e46b3",
+  "calls": 957,
+  "workers": 12,
+  "elapsed_s": 47.57913790107705,
+  "samples": [
+    {
+      "images": 2,
+      "gpu_percent": 100,
+      "device_mib": 19303
+    },
+    {
+      "images": 6,
+      "gpu_percent": 100,
+      "device_mib": 20161
+    },
+    {
+      "images": 10,
+      "gpu_percent": 100,
+      "device_mib": 20161
+    },
+    {
+      "images": 14,
+      "gpu_percent": 100,
+      "device_mib": 20161
+    }
+  ]
+}

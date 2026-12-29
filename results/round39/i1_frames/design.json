@@ -1,0 +1,6 @@
+{
+  "scope": "Protocol fixed in R38 before its scoring. Additional frames at existing SynPASS locations, not independent locations or blind data. Keep the R16 syn/replica strata. Do not pool old and new frames to enlarge n.",
+  "selection": "Within each original location exclude all R16 IDs and canonical pixel duplicates, prefer another weather, then largest absolute numeric frame difference, then smallest image ID. Use the R7 canonical transform and check the reference pixel digest. No labels for selection.",
+  "methods": "R16 FP32 d18 with exact original argmax; R35 relative quantization. R28 CLIP grid recomputed on new RGB, R37 all-DensePASS transfer head only. Simultaneous R38 recipient support veto at 16 applied unchanged to joint, top2, half-turn and ten shifted ablations. Also store all unguarded controls. No refit, threshold search, or replacement.",
+  "evaluation": "R16 native 13 classes and ignored pixels, R37 protocol and R38 recall and mIoU screens in each cohort separately. Report all effect estimates, new/withdrawn alarms, costs and failures even if screen fails. Freeze every full output before reading native annotations. Image/site paired resampling 10000 draws seed 1234 per cohort, fixed coefficients, percentile 95% unadjusted intervals."
+}

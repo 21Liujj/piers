@@ -1,0 +1,1097 @@
+{
+  "protocol": {
+    "design": "bbda2d5b6262ff7ddb1f1c1330e6d1cb03568e3a59694203cc42a60f4620d6e3",
+    "pool": "fd8ce963e248fec1421c9e889d13300c9de29a1a317cd91fc8d7436fad438094",
+    "arms": [
+      "SS",
+      "TS",
+      "ST",
+      "TT",
+      "roll_1",
+      "roll_4",
+      "roll_8",
+      "roll_16",
+      "roll_24",
+      "roll_28",
+      "roll_31",
+      "word_1",
+      "word_2",
+      "word_3",
+      "word_4",
+      "word_5",
+      "word_6",
+      "word_7",
+      "word_8",
+      "word_9",
+      "word_10"
+    ],
+    "code": "f4568aaf10e8b2de590538b1309dc5d10744c304a425c22a778d4453939a657d",
+    "parent": "c03cf8612e3e4ea00e67649a7b1cb6000be37d905f529db3003f576e2ad9b586"
+  },
+  "records": {
+    "image00518": {
+      "candidates": 25479,
+      "sha": "9b266faa8380f8616f7fef99714eee8f25372de9d55baba99f7dee411fbda2de"
+    },
+    "image00529": {
+      "candidates": 39628,
+      "sha": "f9a4e5a439997bbd51540cfe34306e424ab427412cc596dc17f691712cd7ebff"
+    },
+    "image00538": {
+      "candidates": 42074,
+      "sha": "d8eb897ec015bf62c0d033553d88dd673ae4a9e159c80ee814c94d371f01adfc"
+    },
+    "image00541": {
+      "candidates": 9720,
+      "sha": "4d0db0ff6809b6cdb4c79f9350c2bc1511988ac8e0613e6d8b51dce240c4637a"
+    },
+    "image00573": {
+      "candidates": 38081,
+      "sha": "9b7f490f4d87b4c0bfdaae23a535e673f0375233af2b2330a1fbaca50ddc1f08"
+    },
+    "image00586": {
+      "candidates": 9313,
+      "sha": "cbea6dcb4f683070bff7492fac8db357ef5edcaf53309ce3d7fd6a198e12c010"
+    },
+    "image00600": {
+      "candidates": 47662,
+      "sha": "d9c5921fb4bef3232a56a3b43ba5251c443fff2e267afe68c3b42667e6f9b89b"
+    },
+    "image00611": {
+      "candidates": 26827,
+      "sha": "02afc41c6d49cfae7d408a3da7bab6be787024ca9db704e6a7c10e269454fbf3"
+    },
+    "image00626": {
+      "candidates": 29960,
+      "sha": "89f48cccbdaafc42864a8349968e35a3d14103d3183dfb513e33e9e431e05fb1"
+    },
+    "image00654": {
+      "candidates": 29261,
+      "sha": "a14293240ed501d1a3e2245b7df2196ce60e92d5b62fb6452b589b7bc5efb148"
+    },
+    "image00720": {
+      "candidates": 52820,
+      "sha": "75e4548ba3f852fdd5891b3980ed515b2ad9f6584655877615f3050a12915882"
+    },
+    "image00755": {
+      "candidates": 7531,
+      "sha": "b0c169026a705903f5da3239e744ce5d7cca01b318083eefc1e53938d21dcd78"
+    },
+    "image00769": {
+      "candidates": 10124,
+      "sha": "7f1045d585f151650718c6b624b2cbd70dd5b6218ad417d00ee75a3fc7517b93"
+    },
+    "image00777": {
+      "candidates": 53593,
+      "sha": "355fd162e08fca05d1e339d1379ce2a25ad51c3c1a768865b973c1879d1803d3"
+    },
+    "image00783": {
+      "candidates": 49719,
+      "sha": "4cd2a912886cc5eda7f9267051a1147eb34dd42d7e685865b2b85658043a1699"
+    },
+    "image00796": {
+      "candidates": 14957,
+      "sha": "c54a56d5aabb75a4fe47932abd67d762ad5632137c49f23f47854c3ad881340b"
+    },
+    "image00807": {
+      "candidates": 11305,
+      "sha": "f0880aaedf3c320a149c94f256c0615538460e18fa64ead5a25c556e56afcb9f"
+    },
+    "image00883": {
+      "candidates": 10369,
+      "sha": "cab352ff758d937f7f5700c110a78d63b409dd6ccb9f65d380d59b455227d12d"
+    },
+    "image00890": {
+      "candidates": 11144,
+      "sha": "5a823523101c63af542ae4a92d9ca3e3242db280efb65c7b91f1065f5afd0095"
+    },
+    "image00901": {
+      "candidates": 7866,
+      "sha": "603586b8368443041bc2cd8eedf174207da7ee04dffc6a96573677c6439b5adf"
+    },
+    "image00957": {
+      "candidates": 10568,
+      "sha": "1cca17c9870da5c22b37a05d102da282460eace374c861e674ae596d21332477"
+    },
+    "image00968": {
+      "candidates": 6417,
+      "sha": "842c227ca345a2f021cd375ce1ca4a75f80909766ec0993fc33b0307f6b81d9e"
+    },
+    "image00982": {
+      "candidates": 8516,
+      "sha": "ad5c05c048ee3fd4746a33eb2df5bd09be15a03e08cd20292e5ff39f21d136c5"
+    },
+    "image01027": {
+      "candidates": 8922,
+      "sha": "5e4907a920161dd14eeaed62799954d0f91c7113916d3bff1f30d20e07658b0c"
+    },
+    "image01054": {
+      "candidates": 31122,
+      "sha": "6c249056883ee3b5cba50eb50f01bc801c83be4a49ffcc2921c27dea22078592"
+    },
+    "image01087": {
+      "candidates": 39993,
+      "sha": "4cefa7d39a6ae509185126745833465e2638f4970960bbcbc4d7d8a48c8e839f"
+    },
+    "image01098": {
+      "candidates": 24230,
+      "sha": "8478d73e9fd955006b8294ba09665ab7fb50d55f2154d82c25d84e37c68ca014"
+    },
+    "image01106": {
+      "candidates": 42295,
+      "sha": "efa8db051acf102f356efdea6430f78e8137c02c027bc6be52811897e9716c59"
+    },
+    "image01153": {
+      "candidates": 40137,
+      "sha": "f358e8c037f49070f381d099e09cb8077936e0ef2bfc1ba6818b55a8c67f57e5"
+    },
+    "image01168": {
+      "candidates": 18796,
+      "sha": "bd89f40ca59b285cd81a1bbe9fc5162e88e70bf0d8b3fb51d24cf94050572c6e"
+    },
+    "image01184": {
+      "candidates": 30941,
+      "sha": "5730a03daee429b0199d96b559daa245bdd9aba4116702621657ef4ae8f20a08"
+    },
+    "image01198": {
+      "candidates": 31202,
+      "sha": "f73af6168c590b9bd74603b29e297a604ec14a9cd64ce0ec1dfaa63c5283d38a"
+    },
+    "image01201": {
+      "candidates": 12775,
+      "sha": "66b10819a36bc7981b6def05af5b79186c4fba2e11f49723c3e8c1396c371306"
+    },
+    "image01210": {
+      "candidates": 27933,
+      "sha": "234ecdf6dc839120409a8c9f456ef12428257f1ecaddbd7d6126551227bf7382"
+    },
+    "image01242": {
+      "candidates": 40443,
+      "sha": "c9b6ec253c62ec8b34a5728f9cc27fe11104fd3d1cf28c7ec1a949be82dddacc"
+    },
+    "image01272": {
+      "candidates": 15046,
+      "sha": "5bc8d47f674d11cd2c1e153de85ab5df0e49cf80c805ea613797afe137d84f8b"
+    },
+    "image01300": {
+      "candidates": 21533,
+      "sha": "83b4b886b93c76b0d91ddb5da2ff7362a08a0809b4aa7b725c124a91cad385c2"
+    },
+    "image01312": {
+      "candidates": 96940,
+      "sha": "9c98e185273ba8a11188ebf4b331f3ff32f31b5450cfa7adc222d93a7000658d"
+    },
+    "image01327": {
+      "candidates": 12221,
+      "sha": "f52485e5e89ac771e60145b2265bcc60ecdf7b698f08f558a6fe1fe7a319d66c"
+    },
+    "image01346": {
+      "candidates": 25430,
+      "sha": "d9d58c3b2945645a40f2206944b21a94506fd49983b6db91242cff87f319976b"
+    },
+    "image01366": {
+      "candidates": 144996,
+      "sha": "bf33cc7f63163cf90e787dc041d859f5d1209383ff2686407b2fcc7148071476"
+    },
+    "image01384": {
+      "candidates": 160173,
+      "sha": "6d185f377c45f5d0d01c9a4778dc6b280e089d331ed631d68c0ed6213c3283f4"
+    },
+    "image01397": {
+      "candidates": 135390,
+      "sha": "35ca86e4c3930f191f0a9994bc0014900f59dc9503d84a99b97aefdfed23712a"
+    },
+    "image01414": {
+      "candidates": 135011,
+      "sha": "ff7bef082ceef3eb2dc9b97853790c7dad24d1e69526513496d805c8343a161e"
+    },
+    "image01431": {
+      "candidates": 87677,
+      "sha": "388fedb82384f5c12a616278fdda9c3431c70d3a45846dc390c8c693c6a49531"
+    },
+    "image01440": {
+      "candidates": 113108,
+      "sha": "50e098aaf8c092c63c260b5be6caaf93f02b7d70a36556d6ffd001ce5b8bc9aa"
+    },
+    "image01452": {
+      "candidates": 149451,
+      "sha": "5a720bea3d26e8bf22dbf36f53552ec8bc9913370692ceb32ac0bef1a143bdc2"
+    },
+    "image01464": {
+      "candidates": 110290,
+      "sha": "bd7c64b893a45311ede710784861a82d7e56136540096925f7081c8b5e671ca5"
+    },
+    "image01475": {
+      "candidates": 40346,
+      "sha": "6248e65dbdcfa0ab222153db82d93e4e68f975c4cd4ec26b4711039d78dc0868"
+    },
+    "image01497": {
+      "candidates": 29469,
+      "sha": "6ee2724db788ae57fa4d6a2dda3ed2cfe6c5578907d3e69640ae75fa48192e6a"
+    },
+    "image01503": {
+      "candidates": 21641,
+      "sha": "7fc3d598334887dcb15b8e0d4eed6b9f1baa639592471badd3715a4bc40b8259"
+    },
+    "image01539": {
+      "candidates": 172780,
+      "sha": "c6bb075d467a44a3ae388e2d46cfad579ab027fc39df75ff0d91d3f5b61b1f9f"
+    },
+    "image01543": {
+      "candidates": 129351,
+      "sha": "ce70690ea918d244aae0109bc5cdf3ceb5880d06867311fd7480ad9b022250bd"
+    },
+    "image01583": {
+      "candidates": 173008,
+      "sha": "6c7ef98f383de00b1262758e0295dbc41f010ffc1018594ff154be707f5d5c27"
+    },
+    "image01601": {
+      "candidates": 114471,
+      "sha": "0753729e066182b0c861c35e5a6e37363ba77ce63932f101a6fa49c63e425a19"
+    },
+    "image01620": {
+      "candidates": 96225,
+      "sha": "723de611e1a9d1f89b23e7e14bc101cf95dbbe61c3aae5ac52c23e17ca19445e"
+    },
+    "image01644": {
+      "candidates": 127563,
+      "sha": "24bea38595aafa2982e92d2a899fd1968573b07a5721b821e99daf34c495f56f"
+    },
+    "image01726": {
+      "candidates": 158334,
+      "sha": "7955c4f440cbc9bc52bf21bb4c1fc03361f4c5c8d036d8b6c4013c8c54c4c946"
+    },
+    "image01744": {
+      "candidates": 67378,
+      "sha": "0fbbff2f14a3e10f1abc0df380214b6d3de8bb162bcda9a344cdeb48c26fe248"
+    },
+    "image01762": {
+      "candidates": 58717,
+      "sha": "45825acdce770152c5e79a441d0925bdf15d6d9b7f11efbff8171a2b0d151c99"
+    },
+    "image01782": {
+      "candidates": 6231,
+      "sha": "571f92c4e28092dd16af361aad03f9add3f79bfa2049beb0787d60e3adb1e1ed"
+    },
+    "image01820": {
+      "candidates": 7012,
+      "sha": "c7cb8cfc50d54518ffbb15d1e975b665a3846fbf3ded186684fbd7373903d522"
+    },
+    "image01844": {
+      "candidates": 12840,
+      "sha": "c3cd1d5035e3347cb16d2272e0ed24519e121e5485028cd0abb144e6182860d7"
+    },
+    "image01850": {
+      "candidates": 4932,
+      "sha": "79b1dd746fec6df62098cd541e17446b14262b1cfe4b56c9ce77d0f4c4f86836"
+    },
+    "image01885": {
+      "candidates": 7491,
+      "sha": "35b39e4e55d4386a48c6c88e5783d11d53521fd1abf94e8ce5e5464472a790c6"
+    },
+    "image01893": {
+      "candidates": 7838,
+      "sha": "eec728b052d37f17c9c76a1b0f058c92fabccc3cc399aea675b26a5f1d189829"
+    },
+    "image01914": {
+      "candidates": 41251,
+      "sha": "080eb90000bd979d1541ab18a20468adfa794afb63a7802c995d4df3f01b5a5d"
+    },
+    "image01928": {
+      "candidates": 6283,
+      "sha": "a4f64f269f0e130238ff00f4c04aee93657a1efd9709534faa85c7b277289308"
+    },
+    "image01945": {
+      "candidates": 30992,
+      "sha": "29ac6eb6f23214f9de1de4fe8cdb70026e5fa2917dbe1e76a70ccac3fb937969"
+    },
+    "image01952": {
+      "candidates": 21319,
+      "sha": "49dd1b6c6076bf753f5ce3ed9b01e5563b62e1bae28641509bdf11b1f96f9e23"
+    },
+    "image01978": {
+      "candidates": 8149,
+      "sha": "c8cbe3cf65d8b6b32b79644f2cc85b0e632df1e4937066ab0dc440042467720b"
+    },
+    "image01988": {
+      "candidates": 9503,
+      "sha": "222dd66d8d59b6975fe67ad11495f1d11326753f12b2f808d697098bf007d952"
+    },
+    "image01995": {
+      "candidates": 5519,
+      "sha": "3a45e9e97faab865528a64f5211a44ee4a7f45cae92bced3fa7013b73997f886"
+    },
+    "image02003": {
+      "candidates": 5902,
+      "sha": "97abed97e9fd48a95c10f65742a3de1ef70c657e9dda19e951ef67b7a85be4c0"
+    },
+    "image02015": {
+      "candidates": 22064,
+      "sha": "101eb9f7b059cdf83741e35a7fddbd3e0ccf75bf19e17af770bd01ce7153900c"
+    },
+    "image02054": {
+      "candidates": 8195,
+      "sha": "d5781b33a9a1633d4f36925ab81f495b5f83f9a7ddf8a9b7af07947d808a7693"
+    },
+    "image02067": {
+      "candidates": 13431,
+      "sha": "66b2dc7c459830090cb15482cd663d2690e11e78f2ca99956af903ad9f15bc6e"
+    },
+    "image02080": {
+      "candidates": 8476,
+      "sha": "ac4f30371239e0d4a29cc7f080b986686c982472262fa8b5613a43d63534b631"
+    },
+    "image02090": {
+      "candidates": 4154,
+      "sha": "c387d7bb3a52121b404e7d844ef72ce58431b95862ae387399a14a8f1bd37a10"
+    },
+    "image02178": {
+      "candidates": 21887,
+      "sha": "3efe1496ac0e8194a14e05824d4af88ab7527800779d25b99a0c38fe4a75f629"
+    },
+    "densepass_100": {
+      "candidates": 17122,
+      "sha": "471bb11ba0577de1f86204340b557844a55ed05db708048eb8a7093f260456d5"
+    },
+    "densepass_101": {
+      "candidates": 32368,
+      "sha": "569b7ae3aa2f9f4ee02d67f971dd66f562c3c413864bfa7e2592ff6c0aa23b1c"
+    },
+    "densepass_102": {
+      "candidates": 18978,
+      "sha": "8abc4780b799515ca5b4d7927959d8cad528a01640db87826ade0b42ff6694ce"
+    },
+    "densepass_103": {
+      "candidates": 15515,
+      "sha": "86890700ada666a190024e9ec1b5004649d17e32012cd4b1716c41b7c54f7098"
+    },
+    "densepass_104": {
+      "candidates": 34873,
+      "sha": "fbd38d4ad92bfa2e784904ca023c11625a8814e770bbfab669cc75abf918351b"
+    },
+    "densepass_105": {
+      "candidates": 25311,
+      "sha": "513791bb58a23d555afb43bd116bc3692326893a50fe0db2660326fbafd4485c"
+    },
+    "densepass_106": {
+      "candidates": 47240,
+      "sha": "19a703a0d031b0a5f9be3c26cab2e24cd3f83684cea6228582daf38612841774"
+    },
+    "densepass_107": {
+      "candidates": 15927,
+      "sha": "576cfb8653094392a9628f7613e3048c0f78057eb589877a2d0dc22e3deb7866"
+    },
+    "densepass_108": {
+      "candidates": 14998,
+      "sha": "6ab81018ed8ccabc8537294903a2de964758cb52d9483587249b8de6a8d1f74d"
+    },
+    "densepass_109": {
+      "candidates": 12361,
+      "sha": "75013cc82651ce922f39796e78fedeff1ebabd6235a1a42fb48f7f351e6de9a8"
+    },
+    "densepass_10": {
+      "candidates": 6516,
+      "sha": "ccec93cde6f986bd98357664e50b7fb87e60ee87e300d515a2f8ddd82a171bfa"
+    },
+    "densepass_110": {
+      "candidates": 22908,
+      "sha": "f77ceac79b75d5fcffc0bd26db1fda1221192f8c8a1264cb65cfe0febf7c1af0"
+    },
+    "densepass_111": {
+      "candidates": 42757,
+      "sha": "f8ac8ccda7d9dd2f4a4bed05ffe38ba79fbcce899e15feed878225ceb6a04899"
+    },
+    "densepass_112": {
+      "candidates": 19590,
+      "sha": "e91d1739d30221af63771891051181307fdf508bba7b4c84782063224a497757"
+    },
+    "densepass_113": {
+      "candidates": 26652,
+      "sha": "6fcfa51020e4044ec088c9afa15a8e23fb224ae851ae117dee1748e51a3765b2"
+    },
+    "densepass_114": {
+      "candidates": 30484,
+      "sha": "bb7e5e79dd805a12e6a048ca085390e287e173bc436a869af8f69e8bfd279515"
+    },
+    "densepass_115": {
+      "candidates": 10550,
+      "sha": "8c3d69cf09948ab2a2d962385a2ff57ac1b5519851e30be20d6f24287b0a4276"
+    },
+    "densepass_116": {
+      "candidates": 18556,
+      "sha": "6191d7991e2e2624e2c4295fbc4b60ac032c3816b12dc73cc9c52c811aeae559"
+    },
+    "densepass_117": {
+      "candidates": 34747,
+      "sha": "3e49424b0cfc350d762b986dfa838f3b9cfbad5487376e7063da49d99013a778"
+    },
+    "densepass_118": {
+      "candidates": 22234,
+      "sha": "456122c366b322e1f5175087ea6420a9c2145f1dc4795dae0a5c6dfbdc0fcb54"
+    },
+    "densepass_119": {
+      "candidates": 44129,
+      "sha": "a9caaca30fb8b71a80daa28f3b6e2e165901b5716e29e1ab1662c200c9b0953f"
+    },
+    "densepass_11": {
+      "candidates": 12427,
+      "sha": "a0787ec2ba6378bfd342ea156b13992a405e6c97720554968d3905364a55ae1c"
+    },
+    "densepass_120": {
+      "candidates": 41216,
+      "sha": "5af6682aba2e681989c1ffdd9cf0954b62464963682e15cb9567454b3361f24b"
+    },
+    "densepass_121": {
+      "candidates": 14976,
+      "sha": "f18439c709655cf171655238f726dceea913c40ccb8ea9b4a0f09ad965e8b65b"
+    },
+    "densepass_122": {
+      "candidates": 19966,
+      "sha": "f383a5dcd7195137b2c40f238fa320144f1d1506ab2a6217cce55116252edd3e"
+    },
+    "densepass_123": {
+      "candidates": 30729,
+      "sha": "e8f1ae0358b3067f820728c9250c2409713e973c8696309c864b43ab2c78ed8b"
+    },
+    "densepass_124": {
+      "candidates": 23510,
+      "sha": "6ae214e91f2e350c38f908d63ab1bfa98b8282b9e863dd9b0102d97986b7efcc"
+    },
+    "densepass_125": {
+      "candidates": 52336,
+      "sha": "a7a8085c5bf23aa0202f77fe0635e0d9222485c34ac8ad0a3cf0fde13a1fb470"
+    },
+    "densepass_126": {
+      "candidates": 11455,
+      "sha": "17221b9c51a745313953d015930c7bfe9c247dd1a9f5d60f219c2af8eae8b6a3"
+    },
+    "densepass_12": {
+      "candidates": 15202,
+      "sha": "22e8e394eb79199a2cb197a153cbcb97c0774c5fbf93871cf41bf2909d42e855"
+    },
+    "densepass_147": {
+      "candidates": 18960,
+      "sha": "a255b9cdc5e68cacd65065fa26db157e84682aece7e824117453fde1e5600112"
+    },
+    "densepass_155": {
+      "candidates": 35365,
+      "sha": "8a14133b26e7d7dec8698214fb15a4610c04a1938290ace675e7572a0a1336af"
+    },
+    "densepass_161": {
+      "candidates": 17871,
+      "sha": "5d81b117f6d69639519d9f311019c3049851e0d378d332dd95459c4081f195b7"
+    },
+    "densepass_162": {
+      "candidates": 16237,
+      "sha": "16ef56de363824d10ee907e1c610b8d8a33bb906803c0b5b454980c063eef509"
+    },
+    "densepass_163": {
+      "candidates": 19501,
+      "sha": "dd110866960f46bcc007bad6f22a0b268beebe9a6689bcf83bdd5d626bbfd55b"
+    },
+    "densepass_170": {
+      "candidates": 12843,
+      "sha": "f631977d9ef5d12f21d4164fa5c804bd6649179f4336b086a446dc65d308c864"
+    },
+    "densepass_183": {
+      "candidates": 12152,
+      "sha": "e0fafcaf67b17618962efed1c7bc69ca60e8bf116225a48a401be11d537f338a"
+    },
+    "densepass_188": {
+      "candidates": 17111,
+      "sha": "06a3c7527586b423dc752f72b6886f12743075138caba268f8de7a6bfa133f33"
+    },
+    "densepass_196": {
+      "candidates": 12529,
+      "sha": "cd580eb126a188a66797e345c599fb33383fe4697bc036770c42fddfe21e22a6"
+    },
+    "densepass_197": {
+      "candidates": 5439,
+      "sha": "aba4e0ed952d99694c0d33458add2b81c732736b36d60d7235ba7c32b35df984"
+    },
+    "densepass_1": {
+      "candidates": 17523,
+      "sha": "cd1d30d73f2aad56b3867b7ae1dc67dd9f801ea449d5ac2e838bac444c18606c"
+    },
+    "densepass_201": {
+      "candidates": 49029,
+      "sha": "73e7f716c221ad2b7f82a19c70a44ed9ad3ee2f987515a8124a8f3032447010d"
+    },
+    "densepass_202": {
+      "candidates": 28109,
+      "sha": "7340c7f68fac5115e1a53770c210d50b1dd0ea25acbc224f891c7d51eaf76460"
+    },
+    "densepass_204": {
+      "candidates": 48118,
+      "sha": "262fd9268f68a91582b5052706a21126cfd548a7d3a2040f072dbadecc189c5b"
+    },
+    "densepass_210": {
+      "candidates": 13638,
+      "sha": "529ac743a0fbf9ba68805873dab08f36963b355a4588b3c9ddf9f6802b111917"
+    },
+    "densepass_21": {
+      "candidates": 22392,
+      "sha": "b5b4068afb764a695ee02ef616e9352aa740a55aad513ca093600cfe9daf9032"
+    },
+    "densepass_225": {
+      "candidates": 28891,
+      "sha": "da437e78631d7dc51062875a38464be6e9aa1bca84e42bdb6d14384b01ff4b36"
+    },
+    "densepass_226": {
+      "candidates": 18152,
+      "sha": "067c57c821c7fede315f3727a3bfca40c04e7cfe34a466fe8ea90f56ab4a5fd5"
+    },
+    "densepass_228": {
+      "candidates": 14881,
+      "sha": "fd07998ec9fb7e01413d1eeeebe3d2f1ac25f8df6fb26e0d596cdefbb38ae57d"
+    },
+    "densepass_22": {
+      "candidates": 25198,
+      "sha": "1b7f0acd876cf29cd749aa4c8302723907818376a054499f3735c6f54520d4a1"
+    },
+    "densepass_231": {
+      "candidates": 22382,
+      "sha": "7e4dde52c37c2f7a4976a0adcf33c0c2d6d97acda9369a41fd71f024c82d9c7a"
+    },
+    "densepass_246": {
+      "candidates": 17334,
+      "sha": "836abb17570c5e39bb9291797a88d3cc5217cee4a9270e4676a922b82ce1d211"
+    },
+    "densepass_247": {
+      "candidates": 30079,
+      "sha": "bcbccbc50d077f355752715cad49ab38987f83c2584dfec6dddbf3c302bf1dd9"
+    },
+    "densepass_24": {
+      "candidates": 40316,
+      "sha": "3b17bfd715a987c9f03b11d9812daf96ea7a0f41edbfe531c65176d5e8038874"
+    },
+    "densepass_252": {
+      "candidates": 18178,
+      "sha": "9d2260dabc0c19f13814f6276223562f5970a56ef83fc7a6edc01a79c6489cc3"
+    },
+    "densepass_258": {
+      "candidates": 12293,
+      "sha": "f873b7e928e789c7c70ed5df0cc67e12cb3baaf9bf26e4a81fe178d7dfdf5d0b"
+    },
+    "densepass_263": {
+      "candidates": 18540,
+      "sha": "57631cf974f2555282188db858e265e578f0feda76d1d0d03a8dd26ad94d39ff"
+    },
+    "densepass_265": {
+      "candidates": 21569,
+      "sha": "915aad2002b531acb064ce825a8d69e017c57322f1fc393fd6c1d03751020ecd"
+    },
+    "densepass_267": {
+      "candidates": 23011,
+      "sha": "a9ae32f7825e9f7bb1bb69e875d6bed6f73acac608b7ae9ebb501ffb7182fda0"
+    },
+    "densepass_272": {
+      "candidates": 11206,
+      "sha": "d7f03736eeda1718ddca6304253b3f41eaf95b40d342fcd8c371b4b46a8150fc"
+    },
+    "densepass_281": {
+      "candidates": 17937,
+      "sha": "cfdf6ccf0c877c089250972d94a1f94d38b34361a7f4f83d8c93a5cbddcff116"
+    },
+    "densepass_286": {
+      "candidates": 8058,
+      "sha": "97eb1ab66455cce9a1a4270edda2f04dff1dddd7fac5d213560b27a7b99f920e"
+    },
+    "densepass_289": {
+      "candidates": 19862,
+      "sha": "96957aa0549495a27cf1f22dc932ce961996e37acaae17b5a4ec8806eb1e52ca"
+    },
+    "densepass_294": {
+      "candidates": 11708,
+      "sha": "040cad957e7a21e213b1c1fdeba38d8a715440831d91ff574e40d9b98f2613b4"
+    },
+    "densepass_305": {
+      "candidates": 22670,
+      "sha": "d75ddf8669eafdcd2dce48e814ef198ed133bf6811058642fcf5b5910d0edf8d"
+    },
+    "densepass_307": {
+      "candidates": 9291,
+      "sha": "42ffdcb26fb022d0068100e6fd42eea87747be2b220e53434b0b4bf148c199b6"
+    },
+    "densepass_309": {
+      "candidates": 28098,
+      "sha": "d0e019bcddb40d2e1713de0a178d5f1edaa32e9ae18fdcce6af5d0db3cad1534"
+    },
+    "densepass_319": {
+      "candidates": 32242,
+      "sha": "51f3765e50d1d301171c41fcc139cf848183409ec5ac1b3c08bfbc4105af4c33"
+    },
+    "densepass_342": {
+      "candidates": 9623,
+      "sha": "86344fbe6989bb3b49e8257c544d8ff6af362accd1b4ad28955d68d52feb769c"
+    },
+    "densepass_343": {
+      "candidates": 17571,
+      "sha": "dc4372a4183c55cae680e2dfb09bcf4fdb3a8bc71704770f3a879f787c13bc85"
+    },
+    "densepass_344": {
+      "candidates": 5458,
+      "sha": "08ae50f2b9ffe6b1c3beaf80023be6d5ad3524f3e487b7c11c37016fcf6b380e"
+    },
+    "densepass_346": {
+      "candidates": 2450,
+      "sha": "347b614be8dc8c111467ded0ffae0eb54e960d75637338d3fd7b4dd70568e10f"
+    },
+    "densepass_361": {
+      "candidates": 10298,
+      "sha": "ced40f2e51704670843e2ee8975ec879da914d10554274c8d2c6998d7848eb99"
+    },
+    "densepass_363": {
+      "candidates": 4855,
+      "sha": "b575b599c83d362b497702460a31f8153eb3af7611d0b087e7be7814364033b1"
+    },
+    "densepass_364": {
+      "candidates": 35692,
+      "sha": "4b055085911a19d2d8940b85287367a54aa47682ed6b2e8ec125b90e93bb6df0"
+    },
+    "densepass_366": {
+      "candidates": 7765,
+      "sha": "34671054b890809b707d02b216a48cf81264c4ecb6b032a0595a2b91e4f78705"
+    },
+    "densepass_382": {
+      "candidates": 22448,
+      "sha": "792a1495056e9de1db439485fb10c04505d0e9e156c3b2e46492ad7570588aaa"
+    },
+    "densepass_383": {
+      "candidates": 35336,
+      "sha": "2f8b7171b7fdfee9b38ca654b9ee8fef7168f739c992adef743d3efbe220a3a8"
+    },
+    "densepass_386": {
+      "candidates": 13005,
+      "sha": "80dcee7f118154345dc1fee86106f6329f4f8af4db62e1d636957450f87f4588"
+    },
+    "densepass_38": {
+      "candidates": 25594,
+      "sha": "362a2e5255ba04b7fa4ed4b93f1e5ad331542134bdab0103355ec2bf0f6497b3"
+    },
+    "densepass_390": {
+      "candidates": 24507,
+      "sha": "c79bed2378181c7ce16fc3558fca1238b3cdb7a99740693ba89494157b1f03e7"
+    },
+    "densepass_402": {
+      "candidates": 10764,
+      "sha": "92d28c1fa9d34f605d1485a320d84f2b69651e577b281ca809b1097ead6a2a73"
+    },
+    "densepass_410": {
+      "candidates": 34970,
+      "sha": "75d7c315a7dc7ce7420f88e2bc7a30753d2b065cbf53495dc3f2c83e6b924232"
+    },
+    "densepass_443": {
+      "candidates": 12622,
+      "sha": "59890649293ea67b858712ef7273add60d2f1aff87d4bca8cbb3fe2a49597d80"
+    },
+    "densepass_44": {
+      "candidates": 6317,
+      "sha": "f4b131feaa21187da7c7b83fa0028637128100118518454c93adf75d983bfd0f"
+    },
+    "densepass_457": {
+      "candidates": 29888,
+      "sha": "4cc00efeb83410c6dc5fdde2b5af2090a1ee6207deeba594778c3d11df3df542"
+    },
+    "densepass_463": {
+      "candidates": 8722,
+      "sha": "10d2a14d0a0c9e0506ea81971e83376205d91c70dc2c061fe1dff322d3b1bbb8"
+    },
+    "densepass_468": {
+      "candidates": 4321,
+      "sha": "0d18f0cb0d6f68a6e8fcf9fa166dc69dc25f65b94616c7ddf6bbb3d354171e11"
+    },
+    "densepass_46": {
+      "candidates": 13665,
+      "sha": "999892b4046ab08b72a02f7f21d2f1c0e7812b374753ce25cd532b6bcab44fa1"
+    },
+    "densepass_496": {
+      "candidates": 12054,
+      "sha": "f30a4a5784e2f11d32d91c8171d6e83773dc1a4a871ac1296cebffcacad621dd"
+    },
+    "densepass_500": {
+      "candidates": 13847,
+      "sha": "79b75acbf47e3d49c2d849a29ea45c5564c457d1258329ab145405ec238ac42c"
+    },
+    "densepass_54": {
+      "candidates": 11784,
+      "sha": "531237c2068760a286b25fbbf27ef2ecd98e965f70025b198156f5f4e4817369"
+    },
+    "densepass_59": {
+      "candidates": 33143,
+      "sha": "43547f23b9af9bd235f17fa4f98d7aa8a0212d9cddabc338243feaf584ae2960"
+    },
+    "densepass_65": {
+      "candidates": 9099,
+      "sha": "0728fa3bddf04c4c2eeda15ab24ba10d4c5ee18b98a1047656d7cd0ab22243e8"
+    },
+    "densepass_66": {
+      "candidates": 11411,
+      "sha": "88f523c012e651ba6633481b8339a5d9689ebe0475018dff7b92aab1f9c09a96"
+    },
+    "densepass_67": {
+      "candidates": 10788,
+      "sha": "4848ff7e8dd82b6b956e5107ff33ea428183fda79cf8136834be3e038fefc77a"
+    },
+    "densepass_68": {
+      "candidates": 10347,
+      "sha": "a71562a5c50336fddc684c2d5eefd53c5d156dbfadacafa439de8aecc6b00b3f"
+    },
+    "densepass_81": {
+      "candidates": 7991,
+      "sha": "bff413175f513382c156c75fcec7de37265cb54cd958fe76d6c0aef983063220"
+    },
+    "densepass_92": {
+      "candidates": 10172,
+      "sha": "54c7159fef0c1b8d01151383e0057e4e9370edfe5c6894cf97df3d7f3bc2200d"
+    },
+    "densepass_99": {
+      "candidates": 24575,
+      "sha": "f9ca226b76595b279d7ab800abcca4709591a049be92eac16315209ffb4c5fd3"
+    },
+    "image01358": {
+      "candidates": 52706,
+      "sha": "af7be1e2262ce48e26b93063a79b847135c61f98812a7167bade5cf64bb60e9f"
+    },
+    "image00502": {
+      "candidates": 9260,
+      "sha": "4b9a9ee181adbcbec11cadfbefdb13e96c1f746560ace32f6983161b79bf38ee"
+    },
+    "image00921": {
+      "candidates": 38988,
+      "sha": "603553969360250b6f3876a252509315673ded9dd0d97e9906dd52ac1bd2418a"
+    },
+    "image01795": {
+      "candidates": 5896,
+      "sha": "45e5a5a9df712eac452dd117d2118c1b04b53ad6cca2351c73805301ba1bb844"
+    },
+    "image01804": {
+      "candidates": 7518,
+      "sha": "4cb89ff886be258d956af2223529f7a0e5fec0240c8063415e676b37813f62a5"
+    },
+    "image00939": {
+      "candidates": 19190,
+      "sha": "6998ec5a595a4faa5f906a07ba367b3306802841a6fc0518918fe0ef48fe4ed2"
+    },
+    "image01814": {
+      "candidates": 11753,
+      "sha": "f58a5e533b79db3207f5066e8562c43968ffc6847fb38473af2d015a8e17ed11"
+    },
+    "image00942": {
+      "candidates": 35717,
+      "sha": "3b47ca41e1f44025a0fb6d8988dc34cd88cf181591b3bde8b75b625f0b621dd7"
+    },
+    "image01370": {
+      "candidates": 103237,
+      "sha": "525afb1f8108fb615b26b28b0c2314b0f1c9fa297017df0b57426fe3caa54232"
+    },
+    "image00550": {
+      "candidates": 34047,
+      "sha": "374e0b161eed551610a02cbba2ef6473c8ddd26bcbe74668fc46a64ab0230aed"
+    },
+    "image00970": {
+      "candidates": 7114,
+      "sha": "f32fa71521a460d6523ac0fb73b66d39cb5869d6da0ef540eb3ca96dc7c80bd5"
+    },
+    "image01835": {
+      "candidates": 8834,
+      "sha": "0fcbd9eb20f185781eaf7a1a5eed5932406b4777edc4bd6f49942327fa429760"
+    },
+    "image00562": {
+      "candidates": 29560,
+      "sha": "66521928123a6ab32a53d19aa95ee7a1cb4ac8cdafcc4a979eac70a9a4cee590"
+    },
+    "image01405": {
+      "candidates": 152719,
+      "sha": "e9e903f085a6baa6df12e81ee128bdfe38f2704c7492cd4be218969b8ecaaf1f"
+    },
+    "image00997": {
+      "candidates": 18346,
+      "sha": "70ec278694bc600368f29faa073dccf457d0e88bd3a94f8efdb14543243fcf3e"
+    },
+    "image01007": {
+      "candidates": 11260,
+      "sha": "5b8c4c8ee1f02e467d5e0c8b0e07983a51358cace2c502ad35c01a76f9c02901"
+    },
+    "image01422": {
+      "candidates": 135633,
+      "sha": "7c9ca35b9c13377748e0ead9057912cf8774458d1806e98b8ab37cb2f84f9365"
+    },
+    "image00596": {
+      "candidates": 28199,
+      "sha": "6d66a719a5981905a5c54d0429bf5e1a6036053635a053b3b18112de9be99e4b"
+    },
+    "image01017": {
+      "candidates": 32777,
+      "sha": "139c54d69c80d3614f16cbbd80c7361d05779e824f76b029c58e0dd8d0ea725e"
+    },
+    "image01867": {
+      "candidates": 7916,
+      "sha": "bfbe6eebe090b5072206c6678fba29e25e59bce1ba956241046db5098d6b92ba"
+    },
+    "image01870": {
+      "candidates": 4880,
+      "sha": "afdbd1eccef0d6400736de86779c36afb5468573ac8244d09f1b38957597b2fc"
+    },
+    "image01038": {
+      "candidates": 9156,
+      "sha": "2f0e821a7d5ba1daf3214c4570cb4e058aacb2d500d88f33c7ba29bad6977b98"
+    },
+    "image01044": {
+      "candidates": 8495,
+      "sha": "2f219c5793847dfa20949c67547be58d9b460a568fb318c7f4d70641d464de87"
+    },
+    "image01901": {
+      "candidates": 6472,
+      "sha": "fd5c217718f4a1bf56bd14269e1919036100889d5f9dfe65b8c99a87695d99cf"
+    },
+    "image01069": {
+      "candidates": 43825,
+      "sha": "2de85440eb6145576ecd15514b57cde036f738273ed2f730972002d6386f507a"
+    },
+    "image00638": {
+      "candidates": 69626,
+      "sha": "dc686bce8987fd81d6756a296881a679c45a5363372eb053a8abb0489ce164b6"
+    },
+    "image01074": {
+      "candidates": 50670,
+      "sha": "d852ee25991cb4617c14d15d1ee32166901788c751f783b12034cb8fcc4c65b5"
+    },
+    "image00647": {
+      "candidates": 42189,
+      "sha": "a554f7b3abcdb5f4d0d50581369ae61c794119f29cd2a1498082a1da0961b494"
+    },
+    "image01936": {
+      "candidates": 20144,
+      "sha": "ae28ea29c86ef52694cf1596a1f2ab44d584f7a95b897422f229ba33016380ae"
+    },
+    "image01512": {
+      "candidates": 86280,
+      "sha": "7fe14524cff53f31effb7f1e46ff076f9c0de0d104933c7e2be944362312e692"
+    },
+    "image00661": {
+      "candidates": 22824,
+      "sha": "fd26650ee6c068a03f0814a11bad808b8107abb0e34e33545e4ce7266d9a0ab6"
+    },
+    "image00677": {
+      "candidates": 10747,
+      "sha": "9d01c97996b21f3be3ae8b5221fbe7ed3d533feda28eb3319fb33c1401e40d9a"
+    },
+    "image01524": {
+      "candidates": 35306,
+      "sha": "0507e19dedf0d89d2a6e6149a29f1896e0ab2854f9e3266af33501e9ea96fe3a"
+    },
+    "image00687": {
+      "candidates": 18259,
+      "sha": "d5feb80901fffd0321afb6a08849addea4ae7165267838e5ca26d95d32ed6ccf"
+    },
+    "image01964": {
+      "candidates": 10418,
+      "sha": "153b06bc78d7f2d9f3c43eae513cd62a8394e8eb7b84512680e225e7c8405aff"
+    },
+    "image00694": {
+      "candidates": 32177,
+      "sha": "fa589c937ef2d31144d348a26966e88fc917bd63b8f62b34a9ecbd216f97a6fa"
+    },
+    "image01119": {
+      "candidates": 22669,
+      "sha": "01a366469995728de391e94564b418f3939348bbfc5607095d6715fdd82e96dd"
+    },
+    "image00713": {
+      "candidates": 82150,
+      "sha": "257edfc261786d9e1f706184ee2a4e1efbd9f736b64dcab78ca057b0c041631d"
+    },
+    "image01558": {
+      "candidates": 15387,
+      "sha": "4af1b05959bbee6e98f97e01f98aa0913c3c142b770243da35db726ec7647cf5"
+    },
+    "image01136": {
+      "candidates": 17339,
+      "sha": "0d3752bec339c81caa2430f51df27444287f3758d7040ebe59c7a9420275d349"
+    },
+    "image01564": {
+      "candidates": 50459,
+      "sha": "3e91bf97d7c66fbc14f9044934fef03362cbd92ea3c1baa61cf13da509ea7d60"
+    },
+    "image00731": {
+      "candidates": 13628,
+      "sha": "47f5c1fa1d3e1b2384bc66bcc06c7e5dac9140fdcbef40f1e7cdbdfc73573a0a"
+    },
+    "image01147": {
+      "candidates": 13457,
+      "sha": "ad86ad2fc40d551ddb2cf309a2fa6cc5d194018650171da72695d4513b740437"
+    },
+    "image01573": {
+      "candidates": 156528,
+      "sha": "3cf8e65e6e022b175636fa2fb6010d2a276a6d09e9760669d7bdc351b71db091"
+    },
+    "image00748": {
+      "candidates": 14345,
+      "sha": "d779dfedaff290a094b735f75dce6ffa9e92457ada51682d16d5904da18548d5"
+    },
+    "image02027": {
+      "candidates": 8437,
+      "sha": "39fbaf60c566d5138447fa0750195f55552ca276d79826bedf783dc540390e2b"
+    },
+    "image01177": {
+      "candidates": 8796,
+      "sha": "75e4879568be8cd7b27209b4b41025ae5efd75cd00dda9c62f19eebe6b28e55f"
+    },
+    "image01590": {
+      "candidates": 143425,
+      "sha": "9b30f58e97de128de97333b6b644827fa7ed395107ac5ab4ac5ae7719c026f70"
+    },
+    "image01618": {
+      "candidates": 80979,
+      "sha": "2fe80c1884d7aa5810911194d67a35aca5728696f1c9989c993bd3ab73db53c1"
+    },
+    "image02030": {
+      "candidates": 10834,
+      "sha": "1859448bb89ad0b1fabef9d09fb05be5efe179a6b520ab90aa4a3921c7a2470f"
+    },
+    "image01635": {
+      "candidates": 102073,
+      "sha": "0884b20970470e1f70fb1a149c981af95a2f02213518cbef5be4128f55cf8ae6"
+    },
+    "image02048": {
+      "candidates": 23503,
+      "sha": "88dd21657c38b0e53d0e262ead51f9b05e8536e7c353908a92658e05e716db28"
+    },
+    "image01222": {
+      "candidates": 60781,
+      "sha": "2c85407eb53e8ba59eefe9a70a359aec712f4b4a6108f05ed62629992abffd9c"
+    },
+    "image01650": {
+      "candidates": 51764,
+      "sha": "c93a02929255b2dbff5efecd964756c62235608a1331fda36c06da5f589020eb"
+    },
+    "image02071": {
+      "candidates": 9001,
+      "sha": "95f7cfefbab094d1973371159a14a41e346a96410b659a0eab238db928c8627b"
+    },
+    "image01232": {
+      "candidates": 32451,
+      "sha": "b17b57fb6a2e7374eff21c2dd63240696cd756ff8514a8b2db6b1d1d0b37cef1"
+    },
+    "image01668": {
+      "candidates": 78911,
+      "sha": "e7d297b338604da5cc0f64751b1d0561768ca413df33a3f48b9287f378850526"
+    },
+    "image00812": {
+      "candidates": 84297,
+      "sha": "33afcef7a6733d8aff3db20d3e40bd54011247ba6f8f8d138782c80537ea4021"
+    },
+    "image01670": {
+      "candidates": 65387,
+      "sha": "8fe9e90f5f145fbc21dab97cd8f312b05c68e77b3bc475e4268f38d914539372"
+    },
+    "image00824": {
+      "candidates": 10318,
+      "sha": "32eda8b55921f92cc5cdd2ee0357c6f59d0077b18671c874a542d8474415a1b3"
+    },
+    "image01680": {
+      "candidates": 86585,
+      "sha": "07b816ee28da8ceaa1ca0e9cd758d2ce1eb5d0db4f3e108cb1a2d40d49c63a58"
+    },
+    "image01259": {
+      "candidates": 29421,
+      "sha": "6a35234227a52383dfc914a584b6dab19fbdd97b2599adc04e406ebc8c88010b"
+    },
+    "image01699": {
+      "candidates": 81104,
+      "sha": "5f9bc6aa69d6e3e9d991b1df028dca03ee51accd9590a5cd77113636a7a64a69"
+    },
+    "image00837": {
+      "candidates": 18468,
+      "sha": "0080a3131ba024305548d66c76ef7ca289ff1d3f4a92ebda6049efa92bc135cc"
+    },
+    "image02109": {
+      "candidates": 12338,
+      "sha": "e2c324c6108fc97bcbd0f889f87f68133d4d9c27eb302c975b7532065c212477"
+    },
+    "image01263": {
+      "candidates": 61257,
+      "sha": "a4a765c37bdd2271d8041cb5e3eaac9e699cd3a811268033322ba6c621e71859"
+    },
+    "image01709": {
+      "candidates": 52414,
+      "sha": "13ff569b1363aa759a1648442b92f66bcc457da0a522c218f020a9c7b1fdbfd9"
+    },
+    "image00844": {
+      "candidates": 9284,
+      "sha": "3a8ad2ae4bc0716950886d2b95fb738d9066a9db6516fdd657cd8ed0043917a5"
+    },
+    "image02118": {
+      "candidates": 11330,
+      "sha": "4d297430ed52fad4fbda77e4aab39e9e3257ec36f25ee709297195daf225b70f"
+    },
+    "image00854": {
+      "candidates": 12674,
+      "sha": "7853a8adf97c1e85fed6febd82b488600ec00c72b6a8853e5628158d3fe706f2"
+    },
+    "image01714": {
+      "candidates": 126958,
+      "sha": "23c9f06d1ad43a37665bdb9f641650b895fba4912b2a144e7cbdaabbe3f18373"
+    },
+    "image00869": {
+      "candidates": 8988,
+      "sha": "0b7d526f08e8913e023a58fe240249814d225b2aef57249e2fec6832786eaed1"
+    },
+    "image02120": {
+      "candidates": 12519,
+      "sha": "b6969b1ae9d9bcb7f12b999a43a354a8c3b7c383e3303cd4dc29f4842ecb6de2"
+    },
+    "image01287": {
+      "candidates": 20991,
+      "sha": "6d4735a7f5ca7fb479d97f43a429ffd4f80eb807d88071a00af3b339cdf50d08"
+    },
+    "image00879": {
+      "candidates": 8762,
+      "sha": "5d47995b01e32f8fa9b41bb735a82378c5c843d1b759917c56b75de71a313088"
+    },
+    "image02136": {
+      "candidates": 12192,
+      "sha": "cc35a542f1859a5a3f503d5c9a7932ead8a375218c7b538b784d09e1d0519d4c"
+    },
+    "image01294": {
+      "candidates": 31830,
+      "sha": "9f9170cc000c4fd6b22bf61483de31e809e3bb7b32581a784fa41edbd34627b5"
+    },
+    "image01731": {
+      "candidates": 93192,
+      "sha": "7e74c6cb87acf971f3a9e01f9ca37c066f8feee6943d6a8e8c407a70a5bf2494"
+    },
+    "image02149": {
+      "candidates": 6004,
+      "sha": "228838b9036d31d607a311c5efb2a559a6391cbb3c497454e0232c6bd5671cbc"
+    },
+    "image02156": {
+      "candidates": 8713,
+      "sha": "28119f6c2ce988f9485799cda7426bf682ae86948d770aa9a820b8e0eaf90648"
+    },
+    "image02167": {
+      "candidates": 9485,
+      "sha": "8e3c8e19004b1aa6620517b434b93e129d66cd078b6332ded5771fe989ef19d4"
+    },
+    "image01758": {
+      "candidates": 83653,
+      "sha": "fef00d016e7c9d9660a80dbad58659339b3a93260a652848d67b285e8d6cb452"
+    },
+    "image01335": {
+      "candidates": 69999,
+      "sha": "9157c6245719e180d24df6b07182b8262cc35d9fc7643af081807c32c564f55f"
+    },
+    "image01779": {
+      "candidates": 54911,
+      "sha": "7f6081407c3ec53d50e23291ccbb716ba78f4bbbba7640f241291c885991cadc"
+    },
+    "image00915": {
+      "candidates": 14885,
+      "sha": "068cb154e23cc668d055ed519abd2a87422fdf79a70969e9301f442a78888181"
+    },
+    "image02188": {
+      "candidates": 70552,
+      "sha": "093e5779e8bbcd3f92c6d1832550ba917e4462d1ca31fd79f051c774bd8d4ef0"
+    }
+  }
+}

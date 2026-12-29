@@ -1,0 +1,106 @@
+{
+  "design": "b2e7a9cf02d7901ea92483f2c9ffb43d505ee2aa03a21a70d211319e1b2cae93",
+  "source": "34a824dab4608cd680845f8f649c914fe577088aae423c0211c3e359799da495",
+  "reference": "d4e78c7619d4955e3639a35fb250238359f43b46c706802219717f9c99964363",
+  "features": "1d34499665ca26db47fbfeda06eae220c68bc47f773b241b6aa3de83d05a6c97",
+  "code": "b8c18c5a65d742baf9323c324bf35625fe6e59cec4d3d94b70ce1a3c8ae94871",
+  "weights": "6d1aa6f30de5c92224f8172114de081d104bbd23dd9dc5c58996f0cad5dc4d38",
+  "config": "configs/sam2.1/sam2.1_hiera_s.yaml",
+  "contexts": 957,
+  "workers": 12,
+  "devices": [
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    },
+    {
+      "peak_mib": 1443.1162109375,
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB"
+    }
+  ],
+  "elapsed_s": 68.2438441880513,
+  "samples": [
+    {
+      "calls": 17,
+      "gpu_percent": 100,
+      "device_mib": 34777
+    },
+    {
+      "calls": 34,
+      "gpu_percent": 100,
+      "device_mib": 34777
+    },
+    {
+      "calls": 49,
+      "gpu_percent": 100,
+      "device_mib": 34777
+    },
+    {
+      "calls": 61,
+      "gpu_percent": 100,
+      "device_mib": 34777
+    },
+    {
+      "calls": 71,
+      "gpu_percent": 100,
+      "device_mib": 34777
+    },
+    {
+      "calls": 80,
+      "gpu_percent": 63,
+      "device_mib": 34777
+    }
+  ]
+}

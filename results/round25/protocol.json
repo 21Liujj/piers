@@ -1,0 +1,59 @@
+{
+  "reference": "2ca6837d53b4fa945bedb06e9df4fa794de6e7e5a04878c09ea9a47da1eb2b09",
+  "baseline": "d4e78c7619d4955e3639a35fb250238359f43b46c706802219717f9c99964363",
+  "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+  "code": "cf0ac4a9b3d3939a05f94df647783a63c299ebe944ec5c059483191d8f0bd603",
+  "retriever": "ad049c7fc40d9a9466988e3441e86b32e3bee8424665b8f0118cd1ef8b56c624",
+  "arms": {
+    "s12": [
+      "original",
+      0
+    ],
+    "edge": [
+      "high",
+      0
+    ],
+    "context": [
+      "low",
+      0
+    ],
+    "center": [
+      "original",
+      85
+    ],
+    "first": [
+      "original",
+      256
+    ],
+    "joint": [
+      "low",
+      85
+    ]
+  },
+  "trace": [
+    128,
+    256,
+    128,
+    256,
+    128,
+    256,
+    128,
+    256
+  ],
+  "anchors": "19 rare first, one extremum per empty 8x8 cell, then global uncertainty",
+  "offset": "Start + shift in original columns, output rolled back to original coordinates",
+  "primary": {
+    "full": [
+      "context-s12",
+      "context-edge",
+      "joint-s12"
+    ],
+    "seam": [
+      "center-s12",
+      "center-first"
+    ]
+  },
+  "secondary": "Interior, per-class IoU, joint interaction and all remaining contrasts",
+  "bootstrap": "10000 paired draws within each R16 group, seed 1234, pointwise 95%",
+  "scope": "R16 development images, no text, calibration, labels at inference or training"
+}

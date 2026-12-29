@@ -4,9 +4,46 @@
 
 [AI 接手入口](AGENTS.md) · [当前进度](docs/research/HANDOFF.md) · [分模块技能](.agents/skills/)
 
+### 研究进展 · 2026-12-29 · R43
+
+| 研究问题 | 当前证据 | 复算与边界 |
+|---|---|---|
+| I1：文本如何帮助纠错？ | DensePASS100 五折折外，R38 正查询召回提高 0.580 个百分点，13 类 mIoU 从 60.295% 到 60.511%，差值区间含零。等额对照中，类别对间分配对召回的贡献大于类对内选址。 | [方法与理论](docs/research/i1_focus_20261229.md) · [R39–43 机制检验与换帧反例](docs/research/round39_43.md) |
+| I2：哪些历史值得读取？ | 稀疏选择、原坐标旋转编码和索引复用减少历史读取量。固定 18 窗，室内全图 mIoU 从 37.645% 到 42.554%，室外 DensePASS100 从 60.295% 到 60.196%。 | [稀疏记忆推导](docs/research/round14_i2_theory.md) · [同预算对照](docs/research/i2_i3_summary.md) |
+| I3：有限窗口如何覆盖全景？ | 环形跨缝观测改善部分接缝指标。I2 与 I3 联合的 12 窗路径相对稠密 18 窗，室内、室外分别加速 2.49 倍与 3.64 倍。室外三组全图 mIoU 差值区间均含零。 | [圆周覆盖推导](docs/research/round14_i3_theory.md) · [室内](docs/research/round15.md) · [室外](docs/research/round16.md) |
+
+I2、I3 计时关闭 I1。以上不是三模块联合结果。下一步是独立真实地点验证与三模块联合消融。[实验归档](results/README.md)
+
+R25–40 有两条并行研究线：[两阶段门控](docs/research/round26_40.md)研究何时追加查询，[像素纠错](docs/research/round39_43.md)研究把改动分给哪些类别和位置。引用时请同时注明研究线和轮次。
+
+<details>
+<summary>逐轮研究记录与复算链接（截至 R43）</summary>
+
+**两阶段门控 · R25–40**
+
 > **第 26–40 轮 · [I1 两阶段决策模型](docs/research/i1_theory.md)**　[实验总表](docs/research/round26_40.md) · [相邻秩证明](docs/research/round37_i1_sandwich.md) · [同秩反例](docs/research/round38_i1_counterexample.md)。DensePASS100 主划分离线回放中，追加特征请求从 955 项降至 60 项，与完整教师的门控一致。仍需在线测量 GPU 开销。
 
 > **第 25 轮 · [二值门控的限制](docs/research/round25_i1_consensus.md)**　15 种策略、6 种划分下，原有 13 项持续误报中的 10 项与 591 项正查询均被一致放行。只凭这些二值决定无法区分两组。多数票在 6 种划分中有 2 次同时少报且保住召回。
+
+**全景观测与像素纠错 · R25–43**
+
+> **第三十九至四十三轮 · I1 纠错机会如何分配**　[换帧、同额对照与全预算推导](docs/research/round39_43.md)。DensePASS100 固定每图改动量，联合相对语义的正查询召回增量为 0.455 个百分点，类别对间分配项为 0.405、类对内选址项为 0.050。两组 SynPASS 的分配项也更大。属于机制分析，不代表全图精度普遍提高。
+
+> **第三十七、三十八轮 · I1 研究定位**　[顶会对照、支持集命题与反例](docs/research/i1_focus_20261229.md)。DensePASS100 五折折外：R38 正查询召回 +0.580 个百分点，缺席报警 101→100，未新增。全图 mIoU 60.2954%→60.5112%，差值区间含零；收益来自已有语义支持的类别。
+
+> **第三十四至三十六轮 · I1 全图分割**　[原始基线、语义校准与文本增量](docs/research/round34_36.md)。R36 相对同图原始 `d18` 的全图 mIoU 变化为 DensePASS40 −0.007、SynPASS80 +0.102、SynPASS86 +0.202 个百分点。仅末组区间高于零，三组缺席报警增多，未替换默认。
+
+> **第二十九至三十三轮 · I1 盲区定位与复核**　[选区、局部分割、错配对照及复算](docs/research/round29_33.md)。DensePASS40 的零预测格条件命中率从纯语义 29.26% 升至联合 35.11%，相对错配词的区间含零。未确认稳定分割收益，保留原方案。
+
+> **第二十八轮 · I1 独立文本定位**　[网格定位、同预算纠错与双提名](docs/research/round28.md)。DensePASS40 每词提名 3.125% 面积，按类平均覆盖 10.319% 的漏分像素，胜过错位和错配词；局部写回未稳定胜过几何，保留原方案。
+
+> **第二十七轮 · I1 局部纠错**　[等额排序与拒改补测](docs/research/round27.md)。正确词未稳定胜过几何。DensePASS40 允许拒改后净纠正 840 个像素，同预算几何为 1,080 个；两组 SynPASS 全图仍低于不改。保留原方案。
+
+> **第二十六轮 · I1 类别词对照**　[行人与车辆查询及九项复核](docs/research/round26.md) · [I2、I3 论文证据](docs/research/i2_i3_summary.md)。WildPASS 有效标注区内，几何、正确文本及 12 组错配文本均误报相同的 9 项。召回增量来自单条查询，保留原方案。
+
+> **第二十五轮 · 12 窗同预算对照**　[稀疏覆盖与跨缝窗口对齐](docs/research/round25.md)。空间补点在 SynPASS80 全图提高 0.267 个百分点，另外两组区间含零。联合方案未稳定超过 R16 的 `s12`，保留原基线。
+
+**共同基线与早期实验**
 
 > **第十七至二十四轮 · I1 文本协同**　[实验总表与复算](docs/research/round17_24.md) · [遮除差](docs/research/round18_i1_clip.md) · [SynPASS](docs/research/round19_i1_domain.md) · [WildPASS](docs/research/round20_i1_wild.md) · [自适应尺度](docs/research/round24_i1_adaptive.md)
 >
@@ -49,6 +86,8 @@
 ![室内外原始模型与完整模型的mIoU对比](docs/assets/readme/results_overview.png)
 
 *每行采用各自的数据集与标签空间，仅在同一行内比较。室外与室内训练设置不同，不进行跨数据集 mIoU 平均。*
+
+</details>
 
 ## 1. 项目概览与整体框架
 

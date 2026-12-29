@@ -1,0 +1,26 @@
+{
+  "design": "45a520eb781d9e617b9a43ee111eea7184ecf879b12672302be2778fcceed201",
+  "source": "d149c524580eaba24c54bb349b54234184d94563b4c232d2218948c8cd694745",
+  "beta": 0.5099917724728584,
+  "alpha": 0.16689497977495193,
+  "arms": [
+    "raw",
+    "joint",
+    "top2",
+    "half_turn",
+    "shift_1",
+    "shift_2",
+    "shift_3",
+    "shift_4",
+    "shift_5",
+    "shift_6",
+    "shift_7",
+    "shift_8",
+    "shift_9",
+    "shift_10"
+  ],
+  "code": "3fb03864c1a45b95c3c701eb7478f86db388784afceae2d22bd07e7de6803e44",
+  "count": 188159,
+  "signals": 11,
+  "classes": 13
+}

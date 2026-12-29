@@ -1,0 +1,89 @@
+{
+  "design": "e2b682e9e30b02d245f8c67443eaaf589ca0a8b19ca889bd862f31cbcd41e63d",
+  "grid": "9e957ed6f3b6a924a512de6815b1f015fc61b5a236de226bca0fcd14e632bb19",
+  "weights": "9ecdaef325b20e7283dc6a32f92aa638d100899e4f084c2462d3832eeea0b26e",
+  "code": "fd6a73b4870342c5b750c4d4c2d42957f3bec045172d8742f92960fa896a1a0e",
+  "samples": [
+    {
+      "images": 15,
+      "gpu_percent": 100,
+      "device_mib": 11730
+    },
+    {
+      "images": 27,
+      "gpu_percent": 100,
+      "device_mib": 11730
+    },
+    {
+      "images": 39,
+      "gpu_percent": 100,
+      "device_mib": 11730
+    },
+    {
+      "images": 51,
+      "gpu_percent": 100,
+      "device_mib": 11730
+    },
+    {
+      "images": 63,
+      "gpu_percent": 100,
+      "device_mib": 11730
+    }
+  ],
+  "devices": [
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "peak_mib": 1828.529296875
+    },
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "peak_mib": 1828.529296875
+    },
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "peak_mib": 1828.529296875
+    },
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "peak_mib": 1828.529296875
+    }
+  ],
+  "elapsed_s": 29.86413543589879,
+  "workers": 4,
+  "batch": 3,
+  "repeated": [
+    [
+      "image01497",
+      0
+    ],
+    [
+      "image01503",
+      0
+    ],
+    [
+      "image01945",
+      0
+    ],
+    [
+      "image00638",
+      0
+    ],
+    [
+      "image01936",
+      0
+    ],
+    [
+      "image01512",
+      0
+    ]
+  ],
+  "tied_maxima": 123
+}

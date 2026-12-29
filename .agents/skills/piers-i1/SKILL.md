@@ -5,6 +5,10 @@ description: 研究 PIERS 语义与文本协同、条件误报、双头门控、
 
 # I1 判决与证据
 
+R25–40 两条研究线的编号重合。按脚本名及结果子目录定位，禁止混合门控与像素指标。
+
+## 两阶段门控
+
 先看[统一理论](../../../docs/research/i1_theory.md)与[实验总表](../../../docs/research/round26_40.md)。从仓库根目录复算相关对照，CPU 只需 Python 和 NumPy。
 
 ```bash
@@ -13,7 +17,49 @@ python -B scripts/paper/round38_i1_counterexample.py verify
 python -B scripts/paper/round40_i1_pairing.py verify
 ```
 
-- [按需复核](../../../docs/research/round35_i1_lazy.md)按折读取评测包。R36 可回退学生，R37 带内超额须拒绝。区分误报数期望与缺席数期望之比、逐图误报率、教师分歧概率。禁止用请求行数推断 GPU 加速。
+[按需复核](../../../docs/research/round35_i1_lazy.md)按折读取评测包。R36 可回退学生，R37 带内超额须拒绝。区分误报数期望与缺席数期望之比、逐图误报率、教师分歧概率。禁止用请求行数推断 GPU 加速。
+
+## 像素纠错与共同基线
+
+R35 校准和 R37 折外拟合的完整复算需要授权样本，见[复核入口](../../../docs/research/i1_focus_20261229.md#复核入口)。
+
+在根目录先复算相关对照。R29–33 使用项目环境的 NumPy、Pillow 和 SciPy，单线程 BLAS。其余轮次见[实验索引](../../../docs/research/round17_24.md)。
+
+```bash
+python -B scripts/paper/round18_i1_clip.py verify
+python -B scripts/paper/round19_i1_domain.py verify
+python -B scripts/paper/round26_i1_queries.py verify
+python -B scripts/paper/round27_i1_local.py verify
+python -B scripts/paper/round27_abstain.py verify
+python -B scripts/paper/round28_i1_grid.py verify
+python -B scripts/paper/round28_grid_pair.py verify
+python -B scripts/paper/round29_i1_proposals.py verify
+python -B scripts/paper/round30_i1_fusion.py verify
+python -B scripts/paper/round31_i1_blindspot.py verify
+python -B scripts/paper/round32_review_score.py verify
+python -B scripts/paper/round33_i1_context.py verify
+python -B scripts/paper/round34_sam_score.py verify
+python -B scripts/paper/round35_calibration.py verify
+python -B scripts/paper/round35_dense_score.py verify
+python -B scripts/paper/round36_residual_score.py verify
+python -B scripts/paper/round37_oof.py verify
+python -B scripts/paper/round38_guard.py verify
+python -B scripts/paper/i1_support_check.py
+python -B scripts/paper/round39_score.py verify
+python -B scripts/paper/round40_score.py verify
+python -B scripts/paper/round41_location.py verify
+python -B scripts/paper/round42_allocation.py verify
+python -B scripts/paper/round43_prefix.py check
+python -B scripts/paper/round43_prefix.py verify
+```
+
+- [R39–43](../../../docs/research/round39_43.md) 同地点换帧不能扩大独立样本数。R40 按有向类别对固定名额，主分母仅受支持正查询；R41 固定原决策名额，R42 按图固定总量并交叉分配和选址，R43 对整数预算精确平均，仅用于可加收益。不要将 TT 减 SS 解释为相对不改的收益，也不要从平均计数推算平均 mIoU 或报警。
+- [R37–38 与相关工作](../../../docs/research/i1_focus_20261229.md) 使用 DensePASS100 五折折外计数，分开报告 11 类正查询召回、缺席报警和 13 类 mIoU。R38 只限制规范网格上低支持类的转入，不能保证未知有效区不新增报警，不能恢复原本完全缺失的类别。
+- [R34–36](../../../docs/research/round34_36.md) 区分原模型 `d18`、仿射语义头和文本联合结果。R35 文本增量不等于相对原模型的增量。R36 用相同非零系数比较错配和半圈，同时核对 13 类全图与 11 类查询报警。
+- [R29–33](../../../docs/research/round29_33.md) 分开报告三类复核与全图、零支持格条件命中与全部提名、单次定位与真阳性恢复。R29 等请求数，R30 等类别面积，R33 的缓存全景与放大视图不同成本。DensePASS40 与两组 SynPASS 均为历史开发数据。
+- [R28](../../../docs/research/round28.md) 固定 RGB 网格先独立提名，再按原生漏分像素计覆盖。每词单格面积 3.125%，事后双格 6.25%。不要将按类覆盖写成分割召回；局部写回仍受 R27 候选与名额约束。顶部恒分先核实原始 RGB 重复，不删图。
+- [R27](../../../docs/research/round27.md) 固定 `d18`，11 类局部交换，按图和有向类别对匹配原图编辑量，按原生有效像素评分。主实验强制一半；探索性补测允许拒改，单列真值上限。勿按 R26 整类查询误报解读。
+- [R26](../../../docs/research/round26.md) 保留 d18，扩为 13 类查询，源域 103 个校准负查询、10 个名额。WildPASS 行人和合并车辆单列，注意跨域两轮车定义，9 条共同误报只指四类有效区。不要用 R19 的 11 类门槛或把错配中位数当成门控。
 - [DensePASS](../../../docs/research/round18_i1_clip.md) 固定 index10 和宏 IoU 局部动作。按图分折，40 拟合、40 校准、20 检验。保留零召回与未放行项。检查相对纯语义 31 维、原双头 32 维的增量及六划分敏感性。
 - [迁移](../../../docs/research/round19_i1_domain.md)用 d18 几何门控，DensePASS 60 拟合、40 校准，系数阈值锁定后评估目标域。另报全放与[真实域共享两类](../../../docs/research/round20_i1_wild.md)，不能与上面的 11 类直接比较。
 - 查[特征提取](../../../scripts/paper/round18_clip_extract.py)、[校准](../../../scripts/paper/round13_i1.py)和对应轮次评分脚本。产品路径另查 [text](../../../src/piers_ljj/text/) 与 [collaboration](../../../src/piers_ljj/collaboration/)。区分门控掩码 IoU、全图 13 类 mIoU 和误报像素。

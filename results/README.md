@@ -1,8 +1,32 @@
 # Result ledgers
 
+Rounds 25–40 overlap across two research tracks. Use the experiment subdirectory, not the round number alone, to identify a ledger.
+
+## Two-stage query gating
+
 [R26–40 results and replay](../docs/research/round26_40.md) · [I1 theory](../docs/research/i1_theory.md) · [Teacher](round26/i1_scores/) · [Fold parameters](round35/i1_lazy/) · [Flexible fallback](round36/i1_envelope/) · [Adjacent ranks](round37/i1_sandwich/) · [Counterexample](round38/i1_counterexample/) · [Switches](round39/i1_value/) · [Matched controls](round40/i1_pairing/)
 
 [R25](round25/i1_consensus/) · [Which false alarms can gate fusion resolve?](../docs/research/round25_i1_consensus.md)
+
+## Panoramic observation and pixel correction
+
+[I1 replacement frames, allocation and placement](../docs/research/round39_43.md) · [R39](round39/i1_frames/) · [R40](round40/i1_matched/) · [R41](round41/i1_decompose/) · [R42](round42/i1_allocation/) · [R43](round43/i1_prefix/)
+
+[I1 support-constrained recall and theory](../docs/research/i1_focus_20261229.md) · [R37 out-of-fold baseline](round37/i1_oof/) · [R38 constrained decisions](round38/i1_guard/)
+
+[I1 native segmentation and matched controls](../docs/research/round34_36.md) · [R34](round34/i1_sam/) · [R35](round35/i1_dense/) · [R36](round36/i1_residual/)
+
+[I1 proposals, blind spots and verification](../docs/research/round29_33.md) · [R29](round29/i1_proposals/) · [R30](round30/i1_fusion/) · [R31](round31/i1_blindspot/) · [R32](round32/i1_review/) · [R33](round33/i1_context/)
+
+[R28 independent text localization and matched edits](../docs/research/round28.md) · [R28 proposals, cell counts and decisions](round28/i1_grid/)
+
+[R27 local text ranking and exploratory abstention](../docs/research/round27.md) · [R27 actions, counts and decisions](round27/i1_local/)
+
+[R26 I1 query alignment and shifted controls](../docs/research/round26.md) · [R26 views, gates and metrics](round26/i1_queries/)
+
+[R25 fixed-budget I2 and I3 controls](../docs/research/round25.md) · [R25 counts and protocol](round25/)
+
+## Shared baselines
 
 [I1 replay and model comparisons](../docs/research/round17_24.md) · [R17](round17/) · [R18](round18/) · [R19](round19/) · [R20](round20/) · [R21](round21/) · [R22](round22/) · [R23](round23/) · [R24](round24/)
 

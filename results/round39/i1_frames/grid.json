@@ -1,0 +1,23 @@
+{
+  "grid": "803355c83e767f7071f09414ea1e819304c62dd9fd3904b1b593c7feb43f0213",
+  "rgb": "5acd9570ca248b0618de8ab3d7d15144fbef0852570297d1e122e3017209f857",
+  "workers": 4,
+  "elapsed_s": 20.76497889799066,
+  "samples": [
+    {
+      "images": 15,
+      "gpu_percent": 100,
+      "device_mib": 11730
+    },
+    {
+      "images": 27,
+      "gpu_percent": 100,
+      "device_mib": 11730
+    },
+    {
+      "images": 39,
+      "gpu_percent": 100,
+      "device_mib": 11730
+    }
+  ]
+}

@@ -4,9 +4,46 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
+### Research status · 2026-12-29 · R43
+
+| Research question | Evidence to date | Reproduction and limits |
+|---|---|---|
+| I1: How does text guide corrections? | Five-fold out-of-fold DensePASS100: R38 improved positive-query recall by 0.580 percentage points. Full 13-class mIoU went from 60.295% to 60.511%, with an interval for the difference spanning zero. At matched edit counts, allocation across class pairs contributed more to recall than placement within pairs. | [Method and theory](docs/research/i1_focus_20261229.md) · [R39–43 mechanisms and replacement-frame counterexample](docs/research/round39_43.md) |
+| I2: Which history should be read? | Sparse selection, original-coordinate rotary encoding and index reuse reduce memory reads. At 18 windows, indoor mIoU went from 37.645% to 42.554%; outdoor DensePASS100 went from 60.295% to 60.196%. | [Sparse memory theory](docs/research/round14_i2_theory.md) · [Matched controls](docs/research/i2_i3_summary.md) |
+| I3: How should a fixed window budget cover a panorama? | Circular seam coverage improved some seam metrics. Together, I2 and I3 at 12 windows ran 2.49 times faster indoors and 3.64 times faster outdoors than the dense 18-window reference. All three outdoor full-image mIoU difference intervals included zero. | [Circular coverage theory](docs/research/round14_i3_theory.md) · [Indoor](docs/research/round15.md) · [Outdoor](docs/research/round16.md) |
+
+I1 was disabled in I2 and I3 timing runs. These are not three-module results. Independent real-site validation and joint ablations remain open. [Experiment archive](results/README.md)
+
+Rounds 25–40 have two parallel tracks: [two-stage gating](docs/research/round26_40.md) studies when to request evidence, while [pixel correction](docs/research/round39_43.md) studies which classes and positions receive edits. Cite both the track and the round number.
+
+<details>
+<summary>Research log and reproduction links through R43</summary>
+
+**Two-stage gating · R25–40**
+
 > **Rounds 26–40 · [Two-stage I1 decisions](docs/research/i1_theory.md)**　[Results](docs/research/round26_40.md) · [Adjacent-rank proof](docs/research/round37_i1_sandwich.md) · [Counterexample](docs/research/round38_i1_counterexample.md). Offline replay on the primary DensePASS100 split reduced extra feature requests from 955 to 60 and matched the full teacher's decisions. GPU savings remain unmeasured.
 
 > **Round 25 · [Limits of hard gate fusion](docs/research/round25_i1_consensus.md)**　Ten of 13 persistent false alarms and 591 positive queries were accepted by all 15 strategies under all six partitions. Their binary decisions alone cannot distinguish these cases. Majority voting reduced alarms without losing recall in two of six partitions.
+
+**Panoramic observation and pixel correction · R25–43**
+
+> **Rounds 39–43 · I1 edit allocation** [Replacement frames, matched edits and all-budget analysis](docs/research/round39_43.md). At equal per-image edit counts on DensePASS100, joint ranking improved positive-query recall by 0.455 percentage points over semantic ranking: 0.405 from allocation across class pairs and 0.050 from placement within pairs. Allocation also contributed more in both SynPASS cohorts. This mechanism study does not establish universal segmentation gains.
+
+> **Rounds 37–38 · I1 research focus** [Related work, support constraint and counterexample](docs/research/i1_focus_20261229.md). Five-fold out-of-fold DensePASS100 recall on positive queries rose by 0.580 points; absent alarms went from 101 to 100 with no new alarms observed. Full-image mIoU rose from 60.2954% to 60.5112%, with a paired interval including zero. Gains came from classes with existing semantic support.
+
+> **Rounds 34–36 · I1 segmentation** [Original baseline, semantic calibration and text effects](docs/research/round34_36.md). R36 full-image mIoU changed by −0.007, +0.102 and +0.202 points versus matched `d18` on DensePASS40, SynPASS80 and SynPASS86. Only the last interval excluded zero. Absent-class alarms increased in all three cohorts. No default change.
+
+> **Rounds 29–33 · I1 blind spots and verification** [Proposals, local segmentation and replay](docs/research/round29_33.md). On DensePASS40, conditional hit rate in cells with no predicted query support rose from 29.26% with semantic context to 35.11% with text added. The contrast with shifted words included zero. No consistent segmentation gain or default change.
+
+> **Round 28 · Independent I1 localization** [Grid proposals and matched-budget edits](docs/research/round28.md). On DensePASS40, proposals covering 3.125% of the image per query captured 10.319% of missed pixels on a class-macro basis. They beat spatial and word shifts, but local edits did not consistently beat geometry. No default change.
+
+> **Round 27 · I1 local corrections** [Matched edits and exploratory abstention](docs/research/round27.md). With abstention, matched prompts gained 840 net correct pixels on DensePASS40 versus 1,080 for geometry at the same budget. Full-image mIoU remained below the unedited baseline on both SynPASS cohorts. No default change.
+
+> **Round 26 · I1 query alignment** [Person and vehicle audit](docs/research/round26.md) · [I2 and I3 evidence](docs/research/i2_i3_summary.md). Geometry, matched text and all 12 shifted controls produced the same nine alarms on labeled WildPASS support. The recall increase came from one query. The prior reference stands.
+
+> **Round 25 · Fixed 12-view budget** [Spatial coverage and seam alignment](docs/research/round25.md). Coverage with low-uncertainty anchors improved full-image mIoU by 0.267 points on SynPASS80. The other two intervals included zero. The combined variant did not consistently beat R16 `s12`, which remains the reference.
+
+**Shared baselines and earlier experiments**
 
 > **Rounds 17–24 · I1 text evidence**　[Results and replay](docs/research/round17_24.md) · [CLIP removal](docs/research/round18_i1_clip.md) · [SynPASS](docs/research/round19_i1_domain.md) · [WildPASS](docs/research/round20_i1_wild.md) · [Adaptive crops](docs/research/round24_i1_adaptive.md)
 >
@@ -49,6 +86,8 @@ A research and demonstration system built on OmniSAM, organized around **I1 bidi
 ![Matched outdoor and indoor mIoU comparisons](docs/assets/readme/results_overview.png)
 
 *Each row uses its own dataset and label space. Compare within a row. Outdoor and indoor have different training settings; no cross-dataset mIoU average is reported.*
+
+</details>
 
 ## 1. Overview and framework
 

@@ -1,0 +1,88 @@
+{
+  "design": "ad98cc50201a2a4cb944db0a60b8e5bea8a0cc95679c4f1602a9715400cc81fc",
+  "weights": "9ecdaef325b20e7283dc6a32f92aa638d100899e4f084c2462d3832eeea0b26e",
+  "checkpoint": "ec0c607a6247651cb8c5eb04e3c15a7ae4b067655c4ca6cb5b6ff9d80adaba85",
+  "code": "37251695f87698e4a2a71028166adc31a235139a12c0ab0b35915cdba8f5fd0c",
+  "views": "b6369737ed34385e6d0331c55e39f4b7753e7f4a1b26d2dc1fa78440dc9dc16e",
+  "workers": 4,
+  "batch": 16,
+  "elapsed_s": 16.821922341012396,
+  "samples": [
+    {
+      "step": 32,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 48,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 64,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 80,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 96,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 112,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 128,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 144,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 160,
+      "gpu_percent": 100,
+      "device_mib": 19482
+    },
+    {
+      "step": 167,
+      "gpu_percent": 59,
+      "device_mib": 19482
+    }
+  ],
+  "devices": [
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "allocated_mib": 3292.18212890625
+    },
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "allocated_mib": 3292.18212890625
+    },
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "allocated_mib": 3292.18212890625
+    },
+    {
+      "clip": "3.3.0",
+      "torch": "2.8.0+cu128",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "allocated_mib": 3292.18212890625
+    }
+  ]
+}

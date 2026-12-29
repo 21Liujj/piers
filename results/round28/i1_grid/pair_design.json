@@ -1,0 +1,7 @@
+{
+  "scope": "Exploratory after seeing the R28 one-cell results. Frozen grid and d18, no fit or semantic edits. Same 206 evaluation images. Not independent confirmation.",
+  "question": "Is it useful to reserve a second inspection cell for text after semantic area nominates the first?",
+  "budget": "For each of eleven queries select exactly two distinct cells in every horizontal band, 2/32 of the image per query. First by maximum predicted class area. Second by highest remaining aligned text score. Leftmost wins ties. No tuning.",
+  "controls": "At equal area: two highest semantic areas, two highest text scores, first semantic then uniform over 31 remaining cells in expectation, first semantic then half-turn text, first semantic then ten wrong prompt shifts. Compute the median shifted macro within each draw.",
+  "metrics": "Same R28 macro capture of missed pixels, paired 10000 draws seed 1234 by image/site in each cohort. Report mixed minus each control, and mixed minus double-semantic on image-class pairs with nonzero semantic area as a tie-fallback sensitivity check. Discovery only."
+}

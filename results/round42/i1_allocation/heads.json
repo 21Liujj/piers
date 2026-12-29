@@ -1,0 +1,31 @@
+{
+  "design": "4279a47ccbd629e8511ac1ecd1bb179b8f3a7842cfda6e29ec6b46018bcbb955",
+  "arms": [
+    "raw",
+    "SS",
+    "TS",
+    "ST",
+    "TT",
+    "roll_1",
+    "roll_4",
+    "roll_8",
+    "roll_16",
+    "roll_24",
+    "roll_28",
+    "roll_31",
+    "word_1",
+    "word_2",
+    "word_3",
+    "word_4",
+    "word_5",
+    "word_6",
+    "word_7",
+    "word_8",
+    "word_9",
+    "word_10"
+  ],
+  "code": "74ddb6a01d1bb645d8cf6dfcb445c0d0e95c18ba823a60f627cdbd84131ccf73",
+  "parent": "80ea07cff4c95d2c817b95f6e0b5d07c215fe143c657e628657f4b4fa8b94409",
+  "pool": "fd8ce963e248fec1421c9e889d13300c9de29a1a317cd91fc8d7436fad438094",
+  "budgets": "1d1e245baef23b4a6a865e79c135a461b90245e7b8399969d95d191c58325d91"
+}

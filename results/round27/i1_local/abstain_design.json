@@ -1,0 +1,7 @@
+{
+  "scope": "Post-hoc after seeing R27 fixed-half results. Same historical cohorts, no claim of independent validation or threshold tuning.",
+  "question": "Can predicted absolute gain reduce forced harmful edits? Does matched text add value when all rankers have the same smaller quota?",
+  "quota": "Fit one shared absolute net/32 regression on the original 60 DensePASS training images only. Ten original raw geometric variables standardized on fit rows (SD floor 1e-6), unscaled 121 ordered pair indicators, intercept. Ridge 4 except intercept. Within each image and directed pair, k=min(original half budget, number with predicted net strictly above zero).",
+  "ranking": "The 13 frozen R27 rankers and the original tie-break order are unchanged. Use the common k as an upper prefix, including zero. No target label enters scoring weights, budgets or selections.",
+  "report": "Retained raw edits, aligned vs unchanged, original aligned and matched-budget geometry, magnitude and median shift controls. Same R27 image bootstrap. Show both hindsight net upper bounds separately: forced half vs at most half. No deployment change."
+}

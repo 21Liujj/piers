@@ -1,0 +1,23 @@
+{
+  "design": "59f3c302be67f18806346113668ec9d8b435fbb8f11a7f89a5a517cae1fa1000",
+  "parent": "839cd1c3e9640ae994cd7eecdc9b42b83a27077ab9b11dc7eea701e10fb953da",
+  "heads": "80ea07cff4c95d2c817b95f6e0b5d07c215fe143c657e628657f4b4fa8b94409",
+  "code": "9659a6d392aa59e482549d55d730e37f8e25a71d5b3f439388d1fdfd8dd689fd",
+  "arms": [
+    "raw",
+    "joint",
+    "top2",
+    "half_turn",
+    "shift_1",
+    "shift_2",
+    "shift_3",
+    "shift_4",
+    "shift_5",
+    "shift_6",
+    "shift_7",
+    "shift_8",
+    "shift_9",
+    "shift_10"
+  ],
+  "minimum": 16
+}
