@@ -4,9 +4,13 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
-### Research status · 2026-12-29 · R47
+### Research status · 2026-12-29 · R48–49
 
-**[CVRG-Pano intake audit](docs/research/round47_cvrg.md)** (in Chinese). All 76 official test images have matching fine masks, with all 13 target classes represented. The fine labels agree pixel by pixel with the official coarse masks after grouping. Missing site identifiers limit the planned evaluation to images. No model has been scored on this set.
+**[CVRG-Pano external evaluation](docs/research/round48_49_cvrg.md)** (in Chinese). Both tests use the same 76 images. Independent site counts remain unknown. R48 targeted 40-view sampling improved positive-query recall by **0.265 percentage points** over uniform sampling (95% interval [0.112, 0.433]) but introduced one new absence alarm versus vision alone. R49 full-system mIoU changed by **−0.365 points** [−0.951, +0.281] against the matched 12-window baseline, missing the primary criterion. With text enabled, sparse memory cost 1.021 points under circular observation, while circular layout gained 0.431 points under sparse memory. [Paired estimates](results/round48_49/cvrg/contrasts.svg)
+
+### R47 · Intake and prior evidence
+
+[R47 intake audit](docs/research/round47_cvrg.md) (in Chinese). All 76 official test images have matching fine masks and all 13 target classes are represented. Grouping the fine labels reproduces the official coarse masks pixel by pixel.
 
 **[R42–46 theory: class competition, budget allocation and selective correction](docs/research/round42_46_theory.md)** (in Chinese). A common class margin connects pre-observation eligibility, decisions after text acquisition and rejection under interpolation uncertainty. Includes proofs, counterexamples and an evidence index.
 

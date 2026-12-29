@@ -1,0 +1,140 @@
+{
+  "protocol": "9b9b351e977398bc36798a36df2652fbe2db490cfc4311339ea961e376f72dcd",
+  "arm": "D18",
+  "rows": [
+    {
+      "key": "cvrg/img-230.png",
+      "warm": true,
+      "sha": "82592297724e0005affb37c03a178c05401d9f13944702717ae5d491d0880135",
+      "ms": 1891.8838209938258,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-33.png",
+      "warm": true,
+      "sha": "dd77628821e9e32bdde69e6555c6ec65c4f55a640bff306051519a7e14d90608",
+      "ms": 1278.6051860312,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-354.png",
+      "warm": false,
+      "sha": "06fcac841e96414da08132a9fea9d23ea529b78b05926d7f26403407ac95a632",
+      "ms": 1268.675172002986,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-505.png",
+      "warm": false,
+      "sha": "be0a8c1b8236c73c49b838eb336039951b86c67ef74599f6400a301c6c246300",
+      "ms": 1265.9674560418352,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-218.png",
+      "warm": false,
+      "sha": "8c61381b88b73cb09e3612b64c728c21a2b12ef3e4cbc2c97689906073b15072",
+      "ms": 1265.3777879895642,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-208.png",
+      "warm": false,
+      "sha": "669424c815dbc061389e98a1277d94a5cb246d7c47f83b54e7ce1ae97274e5ca",
+      "ms": 1266.7498550144956,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-288.png",
+      "warm": false,
+      "sha": "4f3c3a88a513554fdd11d3d049f350bbffb58bd0249af5f63a8b679582b90cf6",
+      "ms": 1272.5620020646602,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-247.png",
+      "warm": false,
+      "sha": "7c2763acd8827b74aae8494e4aba1bcb3bd208aa7fa356149c38f6c57aa0102a",
+      "ms": 1265.8690930111334,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-146.png",
+      "warm": false,
+      "sha": "3af9b67bb6147867d6adf417b522d4e21fa7a31812f5a676d19e6948993c63fe",
+      "ms": 1265.5498610110953,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-553.png",
+      "warm": false,
+      "sha": "5ee8082d07535df025ac2630764ea893642bd38e53fafb275079ae313407814a",
+      "ms": 1264.4093130948022,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-297.png",
+      "warm": false,
+      "sha": "98389854a4719dc590b98673a95f27fb5366e5a3221ff58dfbccadc8c4e7a894",
+      "ms": 1263.9176669763401,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-147.png",
+      "warm": false,
+      "sha": "670e8cb5d90c6c5a7c56947bf997c070242bf785cacde7b2cb4e9626d719009b",
+      "ms": 1263.734032982029,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-53.png",
+      "warm": false,
+      "sha": "0ccbb42aa3ac50e0032a0ae1ed9dbab358dcd5a88eb513f723a51dd70e13772a",
+      "ms": 1264.0061969868839,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    },
+    {
+      "key": "cvrg/img-531.png",
+      "warm": false,
+      "sha": "fdc30550ba1bb617f76fa318b543a14db6782a5cbbf885193574bfebf55e4957",
+      "ms": 1266.7030149605125,
+      "tokens": 294912,
+      "allocated": 1173531136,
+      "reserved": 1396703232
+    }
+  ],
+  "resident": 332147200,
+  "start_mj": 149967807634,
+  "stop_mj": 149971954687,
+  "elapsed_s": 15.211662358022295,
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "clip": null
+}

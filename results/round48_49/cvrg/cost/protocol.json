@@ -1,0 +1,185 @@
+{
+  "plan": "af27ffc6c94e34b8123fa9f056206a6d599d90a841cfb91050b79dab2aa8f32e",
+  "lock": "cf1a44460e7fab0f85d20f4c60f5069fbc85ca679024193143f845f34cbcf90c",
+  "audit": "b7cfc26ba6e74422172ff2f8208465a2240e9718e68690bf49c55701e2dbbae6",
+  "heads": "80ea07cff4c95d2c817b95f6e0b5d07c215fe143c657e628657f4b4fa8b94409",
+  "code": {
+    "round48_49_cost.py": "316936985c528aee51559b902c5a921ee9468227c02017a40eaf0aee70837741",
+    "round48_49_infer.py": "228b312c45f27ef6c0614f11f97749e6939b3e6a3d325cea64f050f5f94f5a57",
+    "round13_timing.py": "95357f4b20b09a763c1e78d29e6a4cea22bbdb6d02f4df19c6fd07acf3f2e39f",
+    "round15_energy.py": "14d9930a144389ad18550a27c1da9ec1657aa582edc56b5b95406441129330ef",
+    "round9_verify.py": "318b441f8a448f6a1b5722271b905816e8fc751b4716ac45ab7d54202db469b5"
+  },
+  "queue": [
+    "cvrg/img-230.png",
+    "cvrg/img-33.png",
+    "cvrg/img-354.png",
+    "cvrg/img-505.png",
+    "cvrg/img-218.png",
+    "cvrg/img-208.png",
+    "cvrg/img-288.png",
+    "cvrg/img-247.png",
+    "cvrg/img-146.png",
+    "cvrg/img-553.png",
+    "cvrg/img-297.png",
+    "cvrg/img-147.png",
+    "cvrg/img-53.png",
+    "cvrg/img-531.png"
+  ],
+  "rgb": {
+    "cvrg/img-230.png": "5517e1a672c82d9e782443609cb1f94f521fdb041399bc5313f160f784c122ce",
+    "cvrg/img-33.png": "b7b08de2ad0dd55aac1c663286584f165c715cd7a98d31fcda670f278c60680d",
+    "cvrg/img-354.png": "c8ff236750684c412986adc31bd908c9667bed4cb34387fe1c1cb7c0f4ab8667",
+    "cvrg/img-505.png": "16ec2724992bdcffbab010350be1ab4ae572fe22bf293927d50938645e7ae7d1",
+    "cvrg/img-218.png": "576cec484eec0692622afdbb302fe74c58865ea38fb165e3504df6cf92bfdc59",
+    "cvrg/img-208.png": "46825be0b784b5d05f7acf7811b5fd5bece68e777f07c6119ed33d5176d193fe",
+    "cvrg/img-288.png": "ca16771e80098e9102720b6326b6a1aae87952777c88cddee3362451adbc2c3e",
+    "cvrg/img-247.png": "e934066e4ccc3759e0c55c43721672c779b423e777ecfb4fcb831e2a65065423",
+    "cvrg/img-146.png": "01574b884d17f8e9f10d2d87cad0669efd3ff88a5789ea9b52b66c5a95c333e9",
+    "cvrg/img-553.png": "d0dbf63038fda285b4dcc4496fe8770625a199be7338cad0c696cbec1316d806",
+    "cvrg/img-297.png": "e0a90cfda7f0cfc93a130dacedc4f588ed10b6d01ae8bdc08762c5095cdcf4aa",
+    "cvrg/img-147.png": "a09ae50f6904cfa25855a82e243c1c5ca31a39a58bbac611759dd601c5dbfb07",
+    "cvrg/img-53.png": "88a76498052fcd1092b6fed3c758fd2a27ba0d8334ee1414e6c3bd06c5ba3ae2",
+    "cvrg/img-531.png": "d6b42450d025b73eeeabca7b49d957464682a5175e8b0be74dc96babe267759f"
+  },
+  "order": [
+    "000",
+    "001",
+    "100",
+    "101",
+    "D18",
+    "D18T",
+    "010",
+    "011",
+    "110",
+    "111",
+    "active",
+    "uniform",
+    "active_spread",
+    "robust",
+    "robust",
+    "active_spread",
+    "uniform",
+    "active",
+    "111",
+    "110",
+    "011",
+    "010",
+    "D18T",
+    "D18",
+    "101",
+    "100",
+    "001",
+    "000"
+  ],
+  "views": {
+    "000": 0,
+    "001": 0,
+    "100": 160,
+    "101": 160,
+    "D18": 0,
+    "D18T": 160,
+    "010": 0,
+    "011": 0,
+    "110": 160,
+    "111": 160,
+    "active": 40,
+    "uniform": 40,
+    "active_spread": 40,
+    "robust": 40
+  },
+  "warm": 2,
+  "repeats": 2,
+  "pairs": [
+    [
+      "111",
+      "000"
+    ],
+    [
+      "111",
+      "001"
+    ],
+    [
+      "111",
+      "100"
+    ],
+    [
+      "111",
+      "101"
+    ],
+    [
+      "111",
+      "D18"
+    ],
+    [
+      "111",
+      "D18T"
+    ],
+    [
+      "111",
+      "010"
+    ],
+    [
+      "111",
+      "011"
+    ],
+    [
+      "111",
+      "110"
+    ],
+    [
+      "100",
+      "000"
+    ],
+    [
+      "101",
+      "001"
+    ],
+    [
+      "110",
+      "010"
+    ],
+    [
+      "D18T",
+      "D18"
+    ],
+    [
+      "active",
+      "uniform"
+    ],
+    [
+      "active",
+      "111"
+    ],
+    [
+      "active",
+      "011"
+    ],
+    [
+      "uniform",
+      "111"
+    ],
+    [
+      "active_spread",
+      "active"
+    ],
+    [
+      "active_spread",
+      "111"
+    ],
+    [
+      "robust",
+      "active"
+    ],
+    [
+      "robust",
+      "active_spread"
+    ],
+    [
+      "robust",
+      "111"
+    ]
+  ],
+  "scope": "One decoded 1664x832 panorama to a native CPU mask, synchronized wall ms. Include periodic resize, online visual inference, any selection, CLIP and native projection. Only the required models and fixed prompts are resident. Adjacent identical model configurations can share the worker. No cached features across calls. Verify every mask including warmups. NVML device energy by block includes instrumentation without idle subtraction.",
+  "statistics": "Mean of both repeats per image, shared paired multinomial image draws, seed 1234, 10000 draws, pointwise percentile 95% intervals. Speedup is reference over candidate. Report energy per image by block and peak allocated memory across timed calls."
+}

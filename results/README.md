@@ -1,8 +1,14 @@
 # Result ledgers
 
+## CVRG-Pano external evaluation
+
+[R48–49 study](../docs/research/round48_49_cvrg.md) · [Design](round48_49/cvrg/design.json) · [Protocol](round48_49/cvrg/protocol.json) · [38 predictions per image, hashes and acquisitions](round48_49/cvrg/predictions.json) · [Paired native counts](round48_49/cvrg/paired.npz) · [Image-level quality and risks](round48_49/cvrg/metrics.json) · [Independent checks](round48_49/cvrg/checks.json) · [Exclusive online timing](round48_49/cvrg/cost/metrics.json) · [Paired estimates](round48_49/cvrg/contrasts.svg)
+
+One shared 76-image test set with unresolved site grouping. The R48 matched-budget recall criterion passed, with a new alarm versus vision alone. The R49 matched-window mIoU criterion did not pass.
+
 ## External panorama intake
 
-[R47 CVRG-Pano audit](../docs/research/round47_cvrg.md) · [Official test IDs and screening rules](round47/cvrg_intake/design.json) · [Per-image hashes, label counts and overlap checks](round47/cvrg_intake/audit.json). All 76 test images have fine labels. Site independence remains unverified. No model scores were collected.
+[R47 CVRG-Pano audit](../docs/research/round47_cvrg.md) · [Official test IDs and screening rules](round47/cvrg_intake/design.json) · [Per-image hashes, label counts and overlap checks](round47/cvrg_intake/audit.json). All 76 test images have fine labels. Site independence remains unverified. This intake ledger contains no model scores. See R48–49 above for the subsequent evaluation.
 
 [R42–46 theory and evidence map](../docs/research/round42_46_theory.md) distinguishes pixel edit quotas, CLIP view budgets and selective propagation. It synthesizes existing ledgers without changing their primary comparisons.
 

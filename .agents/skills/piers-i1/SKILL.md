@@ -5,6 +5,8 @@ description: 研究 PIERS 语义与文本协同、条件误报、双头门控、
 
 # I1 判决与证据
 
+[R48–49 外部验证](../../../docs/research/round48_49_cvrg.md)在 CVRG-Pano 上使用冻结全源头。R48 的 `active−uniform` 召回 +0.265 [0.112, 0.433] 个百分点，正确像素少 28,810。相对无文本，按需与完整文本各新增 1 次围栏报警。区分原规范支持与原生有效预测，分开报告新增及撤回。R49 的 160 视图错词对照与 R48 的 40 视图错词对照不能互换。
+
 整理像素纠错理论先查 [R42–46 综合稿](../../../docs/research/round42_46_theory.md)。区分像素改写名额与文本视图预算；R42–43 是离线干预，R45–46 是观测与写回策略。类别对放行率与真值收益的协方差只能事后计算，不是在线请求依据。与下方两阶段查询门控分开引用。
 
 [R46 选择性传播](../../../docs/research/round46_propagation.md)固定 R45 的 40 个视图及选区内结果。区分对 `active` 的净正确与召回、对 `active_spread` 的误改降幅，以及同额选址对照。水平插值稳定不是真值保证。正式复算 `python -B scripts/paper/round46_score.py verify`、`python -B scripts/paper/round46_cost.py verify`；事后分析另用 `python -B scripts/paper/round46_attribution.py verify`。

@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1040" width="1280" height="1040" role="img" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" aria-labelledby="title description">
+  <title id="title">PIERS 在 CVRG-Pano 官方测试集上的配对评测</title>
+  <desc id="description">上图比较 11 类正查询召回，下图比较 13 类全图 mIoU。点为配对差值，横线为逐项 95% 区间。两个面板各自以零为中心。表格列出独占 GPU 单图时延及能耗。</desc>
+  <rect width="1280" height="1040" fill="#ffffff" />
+  <text x="40" y="48" fill="#182f41" text-anchor="start" font-size="31" font-weight="700">PIERS  ·  CVRG-Pano 外部评测</text>
+  <text x="40" y="83" fill="#475f70" text-anchor="start" font-size="19">各行均为前者减后者，正值表示前者更高。两图横轴刻度分别设置。</text>
+  <path d="M982.000 38 l9 9 -9 9 -9 -9 Z" fill="#182f41" />
+  <text x="1002" y="53" fill="#182f41" text-anchor="start" font-size="19">主对照</text>
+  <circle cx="1115.000" cy="47" r="5.5" fill="#fff" stroke="#182f41" stroke-width="3" />
+  <text x="1135" y="53" fill="#182f41" text-anchor="start" font-size="19">辅助对照</text>
+  <g>
+    <title>R48  正查询召回差（百分点）</title>
+    <text x="40" y="132" fill="#175796" text-anchor="start" font-size="24" font-weight="700">R48  正查询召回差（百分点）</text>
+    <text x="410" y="132" fill="#475f70" text-anchor="start" font-size="18">11 类 · 625 对正查询 · 数字为文本视图数</text>
+    <text x="861" y="132" fill="#475f70" text-anchor="middle" font-size="18">点估计</text>
+    <text x="1030" y="132" fill="#475f70" text-anchor="middle" font-size="18">95% 区间</text>
+    <text x="1196" y="132" fill="#475f70" text-anchor="middle" font-size="18">区间位置</text>
+    <rect x="30" y="156" width="1220" height="41" fill="#eaf3fc" />
+    <line x1="30.000" x2="1250.000" y1="156" y2="156" stroke="#d8e1e6" stroke-width="1" />
+    <line x1="330.000" x2="330.000" y1="156" y2="402" stroke="#d8e1e6" stroke-width="1" />
+    <text x="330.0" y="425" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">−0.9</text>
+    <line x1="406.667" x2="406.667" y1="156" y2="402" stroke="#d8e1e6" stroke-width="1" />
+    <text x="406.66666666666663" y="425" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">−0.6</text>
+    <line x1="483.333" x2="483.333" y1="156" y2="402" stroke="#d8e1e6" stroke-width="1" />
+    <text x="483.3333333333333" y="425" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">−0.3</text>
+    <line x1="560.000" x2="560.000" y1="156" y2="402" stroke="#617785" stroke-width="2" />
+    <text x="560.0" y="425" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">0</text>
+    <line x1="636.667" x2="636.667" y1="156" y2="402" stroke="#d8e1e6" stroke-width="1" />
+    <text x="636.6666666666666" y="425" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">+0.3</text>
+    <line x1="713.333" x2="713.333" y1="156" y2="402" stroke="#d8e1e6" stroke-width="1" />
+    <text x="713.3333333333334" y="425" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">+0.6</text>
+    <line x1="790.000" x2="790.000" y1="156" y2="402" stroke="#d8e1e6" stroke-width="1" />
+    <text x="790.0" y="425" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">+0.9</text>
+    <line x1="330.000" x2="790.000" y1="402" y2="402" stroke="#d8e1e6" stroke-width="1" />
+    <g>
+      <title>active-uniform  +0.265 [+0.112, +0.433]  高于零</title>
+      <text x="42" y="183" fill="#175796" text-anchor="start" font-size="20" font-weight="700">按需 40 − 均匀 40</text>
+      <line x1="588.535" x2="670.607" y1="177" y2="177" stroke="#175796" stroke-width="4" />
+      <line x1="588.535" x2="588.535" y1="171" y2="183" stroke="#175796" stroke-width="2" />
+      <line x1="670.607" x2="670.607" y1="171" y2="183" stroke="#175796" stroke-width="2" />
+      <path d="M627.766 168 l9 9 -9 9 -9 -9 Z" fill="#175796" />
+      <text x="861" y="183" fill="#175796" text-anchor="middle" font-size="19" font-weight="700" font-family="Consolas, 'Liberation Mono', monospace">+0.265</text>
+      <text x="1030" y="183" fill="#175796" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[+0.112, +0.433]</text>
+      <text x="1196" y="183" fill="#175796" text-anchor="middle" font-size="18" font-weight="700">高于零</text>
+    </g>
+    <g>
+      <title>active-low  +0.469 [+0.293, +0.653]  高于零</title>
+      <text x="42" y="224" fill="#182f41" text-anchor="start" font-size="20">按需 40 − 低分歧 40</text>
+      <line x1="634.997" x2="726.943" y1="218" y2="218" stroke="#175796" stroke-width="3" />
+      <line x1="634.997" x2="634.997" y1="212" y2="224" stroke="#175796" stroke-width="2" />
+      <line x1="726.943" x2="726.943" y1="212" y2="224" stroke="#175796" stroke-width="2" />
+      <circle cx="679.827" cy="218" r="5.5" fill="#fff" stroke="#175796" stroke-width="3" />
+      <text x="861" y="224" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.469</text>
+      <text x="1030" y="224" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[+0.293, +0.653]</text>
+      <text x="1196" y="224" fill="#182f41" text-anchor="middle" font-size="18">高于零</text>
+    </g>
+    <g>
+      <title>active-word_median  +0.606 [+0.428, +0.821]  高于零</title>
+      <text x="42" y="265" fill="#182f41" text-anchor="start" font-size="20">按需 40 − 十组错词中位数</text>
+      <line x1="669.420" x2="769.892" y1="259" y2="259" stroke="#175796" stroke-width="3" />
+      <line x1="669.420" x2="669.420" y1="253" y2="265" stroke="#175796" stroke-width="2" />
+      <line x1="769.892" x2="769.892" y1="253" y2="265" stroke="#175796" stroke-width="2" />
+      <circle cx="714.840" cy="259" r="5.5" fill="#fff" stroke="#175796" stroke-width="3" />
+      <text x="861" y="265" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.606</text>
+      <text x="1030" y="265" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[+0.428, +0.821]</text>
+      <text x="1196" y="265" fill="#182f41" text-anchor="middle" font-size="18">高于零</text>
+    </g>
+    <g>
+      <title>active-raw  +0.480 [+0.307, +0.668]  高于零</title>
+      <text x="42" y="306" fill="#182f41" text-anchor="start" font-size="20">按需 40 − 无文本</text>
+      <line x1="638.401" x2="730.773" y1="300" y2="300" stroke="#175796" stroke-width="3" />
+      <line x1="638.401" x2="638.401" y1="294" y2="306" stroke="#175796" stroke-width="2" />
+      <line x1="730.773" x2="730.773" y1="294" y2="306" stroke="#175796" stroke-width="2" />
+      <circle cx="682.744" cy="300" r="5.5" fill="#fff" stroke="#175796" stroke-width="3" />
+      <text x="861" y="306" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.480</text>
+      <text x="1030" y="306" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[+0.307, +0.668]</text>
+      <text x="1196" y="306" fill="#182f41" text-anchor="middle" font-size="18">高于零</text>
+    </g>
+    <g>
+      <title>active-full  −0.492 [−0.631, −0.363]  低于零</title>
+      <text x="42" y="347" fill="#182f41" text-anchor="start" font-size="20">按需 40 − 完整 160</text>
+      <line x1="398.650" x2="467.214" y1="341" y2="341" stroke="#175796" stroke-width="3" />
+      <line x1="398.650" x2="398.650" y1="335" y2="347" stroke="#175796" stroke-width="2" />
+      <line x1="467.214" x2="467.214" y1="335" y2="347" stroke="#175796" stroke-width="2" />
+      <circle cx="434.306" cy="341" r="5.5" fill="#fff" stroke="#175796" stroke-width="3" />
+      <text x="861" y="347" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.492</text>
+      <text x="1030" y="347" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[−0.631, −0.363]</text>
+      <text x="1196" y="347" fill="#182f41" text-anchor="middle" font-size="18">低于零</text>
+    </g>
+    <g>
+      <title>robust-active  +0.015 [−0.017, +0.051]  含零</title>
+      <text x="42" y="388" fill="#182f41" text-anchor="start" font-size="20">选择性传播 − 按需 40</text>
+      <line x1="555.609" x2="573.087" y1="382" y2="382" stroke="#175796" stroke-width="3" />
+      <line x1="555.609" x2="555.609" y1="376" y2="388" stroke="#175796" stroke-width="2" />
+      <line x1="573.087" x2="573.087" y1="376" y2="388" stroke="#175796" stroke-width="2" />
+      <circle cx="563.794" cy="382" r="5.5" fill="#fff" stroke="#175796" stroke-width="3" />
+      <text x="861" y="388" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.015</text>
+      <text x="1030" y="388" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[−0.017, +0.051]</text>
+      <text x="1196" y="388" fill="#182f41" text-anchor="middle" font-size="18">含零</text>
+    </g>
+  </g>
+  <g>
+    <title>R49  全图 mIoU 差（百分点）</title>
+    <text x="40" y="475" fill="#006e68" text-anchor="start" font-size="24" font-weight="700">R49  全图 mIoU 差（百分点）</text>
+    <text x="410" y="475" fill="#475f70" text-anchor="start" font-size="18">13 类 · 12 窗消融 · D18 与 D18T 为 18 窗参照</text>
+    <text x="861" y="475" fill="#475f70" text-anchor="middle" font-size="18">点估计</text>
+    <text x="1030" y="475" fill="#475f70" text-anchor="middle" font-size="18">95% 区间</text>
+    <text x="1196" y="475" fill="#475f70" text-anchor="middle" font-size="18">区间位置</text>
+    <rect x="30" y="499" width="1220" height="41" fill="#e7f5f2" />
+    <line x1="30.000" x2="1250.000" y1="499" y2="499" stroke="#d8e1e6" stroke-width="1" />
+    <line x1="330.000" x2="330.000" y1="499" y2="745" stroke="#d8e1e6" stroke-width="1" />
+    <text x="330.0" y="768" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">−1.8</text>
+    <line x1="406.667" x2="406.667" y1="499" y2="745" stroke="#d8e1e6" stroke-width="1" />
+    <text x="406.66666666666663" y="768" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">−1.2</text>
+    <line x1="483.333" x2="483.333" y1="499" y2="745" stroke="#d8e1e6" stroke-width="1" />
+    <text x="483.3333333333333" y="768" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">−0.6</text>
+    <line x1="560.000" x2="560.000" y1="499" y2="745" stroke="#617785" stroke-width="2" />
+    <text x="560.0" y="768" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">0</text>
+    <line x1="636.667" x2="636.667" y1="499" y2="745" stroke="#d8e1e6" stroke-width="1" />
+    <text x="636.6666666666666" y="768" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">+0.6</text>
+    <line x1="713.333" x2="713.333" y1="499" y2="745" stroke="#d8e1e6" stroke-width="1" />
+    <text x="713.3333333333334" y="768" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">+1.2</text>
+    <line x1="790.000" x2="790.000" y1="499" y2="745" stroke="#d8e1e6" stroke-width="1" />
+    <text x="790.0" y="768" fill="#475f70" text-anchor="middle" font-size="16" font-family="Consolas, 'Liberation Mono', monospace">+1.8</text>
+    <line x1="330.000" x2="790.000" y1="745" y2="745" stroke="#d8e1e6" stroke-width="1" />
+    <g>
+      <title>111-000  −0.365 [−0.951, +0.281]  含零</title>
+      <text x="42" y="526" fill="#006e68" text-anchor="start" font-size="20" font-weight="700">111 − 000</text>
+      <text x="178" y="526" fill="#475f70" text-anchor="start" font-size="18">三模块联合</text>
+      <line x1="438.442" x2="595.955" y1="520" y2="520" stroke="#006e68" stroke-width="4" />
+      <line x1="438.442" x2="438.442" y1="514" y2="526" stroke="#006e68" stroke-width="2" />
+      <line x1="595.955" x2="595.955" y1="514" y2="526" stroke="#006e68" stroke-width="2" />
+      <path d="M513.375 511 l9 9 -9 9 -9 -9 Z" fill="#006e68" />
+      <text x="861" y="526" fill="#006e68" text-anchor="middle" font-size="19" font-weight="700" font-family="Consolas, 'Liberation Mono', monospace">−0.365</text>
+      <text x="1030" y="526" fill="#006e68" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[−0.951, +0.281]</text>
+      <text x="1196" y="526" fill="#006e68" text-anchor="middle" font-size="18" font-weight="700">含零</text>
+    </g>
+    <g>
+      <title>111-011  +0.250 [+0.001, +0.518]  高于零</title>
+      <text x="42" y="567" fill="#182f41" text-anchor="start" font-size="20">111 − 011</text>
+      <text x="178" y="567" fill="#475f70" text-anchor="start" font-size="18">文本校正</text>
+      <line x1="560.107" x2="626.203" y1="561" y2="561" stroke="#006e68" stroke-width="3" />
+      <line x1="560.107" x2="560.107" y1="555" y2="567" stroke="#006e68" stroke-width="2" />
+      <line x1="626.203" x2="626.203" y1="555" y2="567" stroke="#006e68" stroke-width="2" />
+      <circle cx="591.987" cy="561" r="5.5" fill="#fff" stroke="#006e68" stroke-width="3" />
+      <text x="861" y="567" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.250</text>
+      <text x="1030" y="567" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[+0.001, +0.518]</text>
+      <text x="1196" y="567" fill="#182f41" text-anchor="middle" font-size="18">高于零</text>
+    </g>
+    <g>
+      <title>111-101  −1.021 [−1.491, −0.587]  低于零</title>
+      <text x="42" y="608" fill="#182f41" text-anchor="start" font-size="20">111 − 101</text>
+      <text x="178" y="608" fill="#475f70" text-anchor="start" font-size="18">稀疏记忆</text>
+      <line x1="369.470" x2="484.977" y1="602" y2="602" stroke="#006e68" stroke-width="3" />
+      <line x1="369.470" x2="369.470" y1="596" y2="608" stroke="#006e68" stroke-width="2" />
+      <line x1="484.977" x2="484.977" y1="596" y2="608" stroke="#006e68" stroke-width="2" />
+      <circle cx="429.566" cy="602" r="5.5" fill="#fff" stroke="#006e68" stroke-width="3" />
+      <text x="861" y="608" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−1.021</text>
+      <text x="1030" y="608" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[−1.491, −0.587]</text>
+      <text x="1196" y="608" fill="#182f41" text-anchor="middle" font-size="18">低于零</text>
+    </g>
+    <g>
+      <title>111-110  +0.431 [+0.102, +0.815]  高于零</title>
+      <text x="42" y="649" fill="#182f41" text-anchor="start" font-size="20">111 − 110</text>
+      <text x="178" y="649" fill="#475f70" text-anchor="start" font-size="18">环形观测</text>
+      <line x1="573.063" x2="664.081" y1="643" y2="643" stroke="#006e68" stroke-width="3" />
+      <line x1="573.063" x2="573.063" y1="637" y2="649" stroke="#006e68" stroke-width="2" />
+      <line x1="664.081" x2="664.081" y1="637" y2="649" stroke="#006e68" stroke-width="2" />
+      <circle cx="615.107" cy="643" r="5.5" fill="#fff" stroke="#006e68" stroke-width="3" />
+      <text x="861" y="649" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.431</text>
+      <text x="1030" y="649" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[+0.102, +0.815]</text>
+      <text x="1196" y="649" fill="#182f41" text-anchor="middle" font-size="18">高于零</text>
+    </g>
+    <g>
+      <title>111-D18  −0.398 [−1.046, +0.225]  含零</title>
+      <text x="42" y="690" fill="#182f41" text-anchor="start" font-size="20">111 − D18</text>
+      <text x="178" y="690" fill="#475f70" text-anchor="start" font-size="18">稠密 18 窗</text>
+      <line x1="426.321" x2="588.764" y1="684" y2="684" stroke="#006e68" stroke-width="3" />
+      <line x1="426.321" x2="426.321" y1="678" y2="690" stroke="#006e68" stroke-width="2" />
+      <line x1="588.764" x2="588.764" y1="678" y2="690" stroke="#006e68" stroke-width="2" />
+      <circle cx="509.113" cy="684" r="5.5" fill="#fff" stroke="#006e68" stroke-width="3" />
+      <text x="861" y="690" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.398</text>
+      <text x="1030" y="690" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[−1.046, +0.225]</text>
+      <text x="1196" y="690" fill="#182f41" text-anchor="middle" font-size="18">含零</text>
+    </g>
+    <g>
+      <title>111-D18T  −0.718 [−1.329, −0.174]  低于零</title>
+      <text x="42" y="731" fill="#182f41" text-anchor="start" font-size="20">111 − D18T</text>
+      <text x="178" y="731" fill="#475f70" text-anchor="start" font-size="18">稠密 18 窗加文本</text>
+      <line x1="390.213" x2="537.826" y1="725" y2="725" stroke="#006e68" stroke-width="3" />
+      <line x1="390.213" x2="390.213" y1="719" y2="731" stroke="#006e68" stroke-width="2" />
+      <line x1="537.826" x2="537.826" y1="719" y2="731" stroke="#006e68" stroke-width="2" />
+      <circle cx="468.271" cy="725" r="5.5" fill="#fff" stroke="#006e68" stroke-width="3" />
+      <text x="861" y="731" fill="#182f41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.718</text>
+      <text x="1030" y="731" fill="#182f41" text-anchor="middle" font-size="18" font-family="Consolas, 'Liberation Mono', monospace">[−1.329, −0.174]</text>
+      <text x="1196" y="731" fill="#182f41" text-anchor="middle" font-size="18">低于零</text>
+    </g>
+  </g>
+  <g>
+    <title>单图实测开销</title>
+    <rect x="30" y="800" width="1220" height="142" fill="#f0f5f7" />
+    <text x="48" y="836" fill="#182f41" text-anchor="start" font-size="21" font-weight="700">A800 单图实测</text>
+    <text x="48" y="880" fill="#182f41" text-anchor="start" font-size="19">平均时延（ms）</text>
+    <text x="48" y="920" fill="#182f41" text-anchor="start" font-size="19">设备能耗（J）</text>
+    <line x1="48.000" x2="1230.000" y1="850" y2="850" stroke="#c5d3dc" stroke-width="1" />
+    <text x="310" y="836" fill="#182f41" text-anchor="middle" font-size="19" font-weight="700">均匀 40</text>
+    <text x="310" y="880" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">702.75</text>
+    <text x="310" y="920" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">178.44</text>
+    <text x="515" y="836" fill="#182f41" text-anchor="middle" font-size="19" font-weight="700">按需 40</text>
+    <text x="515" y="880" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">703.00</text>
+    <text x="515" y="920" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">177.88</text>
+    <text x="720" y="836" fill="#182f41" text-anchor="middle" font-size="19" font-weight="700">无文本 011</text>
+    <text x="720" y="880" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">666.38</text>
+    <text x="720" y="920" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">166.47</text>
+    <text x="925" y="836" fill="#182f41" text-anchor="middle" font-size="19" font-weight="700">完整 160（111）</text>
+    <text x="925" y="880" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">757.72</text>
+    <text x="925" y="920" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">196.48</text>
+    <text x="1130" y="836" fill="#182f41" text-anchor="middle" font-size="19" font-weight="700">稠密 D18</text>
+    <text x="1130" y="880" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">1266.34</text>
+    <text x="1130" y="920" fill="#182f41" text-anchor="middle" font-size="20" font-family="Consolas, 'Liberation Mono', monospace">344.03</text>
+  </g>
+  <text x="40" y="977" fill="#475f70" text-anchor="start" font-size="18">同一批 76 张图按图配对重采样 10,000 次，给出逐项 95% 百分位区间。独立地点数未知，区间仅描述图像级敏感性。</text>
+  <text x="40" y="1010" fill="#475f70" text-anchor="start" font-size="18">计时使用 12 张图，每图重复两次，排除预热。计入从已解码 RGB 到原生掩码的在线推理，能耗按整组测量后折算到单图。</text>
+</svg>

@@ -5,6 +5,8 @@ description: 在 PIERS 中核查或复算 I2 稀疏记忆检索、位置编码�
 
 # I2 稀疏记忆
 
+[R49 外部验证](../../../docs/research/round48_49_cvrg.md)固定文本与环形布局，`111−101` 稀疏化的全图 mIoU 差为 −1.021 [−1.491, −0.587] 个百分点，接缝和内部均有损失。计时见[独占记录](../../../results/round48_49/cvrg/cost/metrics.json)。勿只用源域加速概括迁移结果。
+
 [R44 联合实测](../../../docs/research/round44_joint.md)在线性与环形两组均使用 `s12` 的索引复用和原坐标编码。固定四组三窗，`111−101` 在带文本的环形路径节省 49.07 ms，DensePASS100 mIoU 差 −0.018 个百分点、区间含零。不能用旧 `s18` 代替同窗稀疏对照。
 
 从[室外四臂入口](../../../scripts/paper/round16_visual.py)的 `Outdoor(arm)` 查实际配置，用 `trace(arm)` 核对每次注意力的历史长度。关闭 I1 与校准，固定窗口数比较稀疏与稠密。

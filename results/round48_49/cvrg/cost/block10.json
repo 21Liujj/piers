@@ -1,0 +1,140 @@
+{
+  "protocol": "9b9b351e977398bc36798a36df2652fbe2db490cfc4311339ea961e376f72dcd",
+  "arm": "active",
+  "rows": [
+    {
+      "key": "cvrg/img-230.png",
+      "warm": true,
+      "sha": "1c7f02b067d63846352b556ec0a8a3807fa0ecaf0e88ef03866899052eec1c0b",
+      "ms": 711.2703879829496,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-33.png",
+      "warm": true,
+      "sha": "a36319f8a3247173d07caddc1c4890509f862759c00bce52b3b1ecb919f541d5",
+      "ms": 699.4007149478421,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-354.png",
+      "warm": false,
+      "sha": "b0610bf727ad1beccc096740e721581647b116f69d61a6ec9f51c837b356cd17",
+      "ms": 701.8739759223536,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-505.png",
+      "warm": false,
+      "sha": "2a00ff89db8d40f633605a82219615d27fcde502fb659dde2851d3261d9c9f91",
+      "ms": 701.4906229451299,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-218.png",
+      "warm": false,
+      "sha": "273a1dba90da540bef1c351232c09dc47b457bba2f695247ec286f21c77975e3",
+      "ms": 702.7820569928735,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-208.png",
+      "warm": false,
+      "sha": "7477c1a3d84ab85d0b2e08773095298e392224826834907cb62d7a3513c7c1fe",
+      "ms": 701.7627760069445,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-288.png",
+      "warm": false,
+      "sha": "d27e7252eab0f923f2d4eb341ee83cda75100cd891fb3f132753d283f8c474e2",
+      "ms": 703.6944829160348,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-247.png",
+      "warm": false,
+      "sha": "2146582eb18cde0a34fa1ee3fefd9c14e32be25515ac76ddbb5dce414a2484bb",
+      "ms": 702.6280399877578,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-146.png",
+      "warm": false,
+      "sha": "3958519b8ac529a5fa70bda664b78ab23a1db4830f65ba11c8865345ab4dc60a",
+      "ms": 702.8973569395021,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-553.png",
+      "warm": false,
+      "sha": "782a5ebf403353cd50f7879eb90fcaf735d1668f459d70b7e7ebf21bf3209035",
+      "ms": 702.7463340200484,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-297.png",
+      "warm": false,
+      "sha": "bcfc1488e690c0e8f880e59386b991fc73b9b6d3bfeda8263517de3f4e30c5d1",
+      "ms": 702.7701230254024,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-147.png",
+      "warm": false,
+      "sha": "d8aeaa1042f1104d19aa7c9b61bb728358f96153495285bbf0152aa07ad70d53",
+      "ms": 702.7142139850184,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-53.png",
+      "warm": false,
+      "sha": "707b26e134690680466c6d2e01be7fe7eb8caf71cdd05167586910eedf55f9ff",
+      "ms": 703.9704059716314,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    },
+    {
+      "key": "cvrg/img-531.png",
+      "warm": false,
+      "sha": "32818c9b94ecd9bd7e7acc04c4a75bf653715e7644531d5f2584cfaa005d6d96",
+      "ms": 701.7277400009334,
+      "tokens": 1536,
+      "allocated": 1775462400,
+      "reserved": 2038431744
+    }
+  ],
+  "resident": 948985856,
+  "start_mj": 149989449060,
+  "stop_mj": 149991574206,
+  "elapsed_s": 8.448721474036574,
+  "device": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "clip": "3.3.0"
+}

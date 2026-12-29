@@ -5,7 +5,9 @@ description: 在 CPU 上复算 PIERS 存档，核对样本、混淆矩阵、配�
 
 # 复核评测
 
-[R47 CVRG-Pano 接入](../../../docs/research/round47_cvrg.md)可在根目录运行 `python -B scripts/paper/round47_cvrg.py verify` 核对公开摘要、成员和计数。完整复查用 `python -B scripts/paper/round47_cvrg.py recheck`，需本地 CVRG-Pano 测试图、粗细标注、配对原图、颜色表和历史 500 张真实图。独立地点数未知。后续先固定迁移与消融方案，冻结预测后再按原生有效像素评分。
+[R48–49](../../../docs/research/round48_49_cvrg.md)共用同一批 76 张测试图。先运行 `python -B scripts/paper/round48_49_predict.py verify` 核对联合预测锁，再以 `python -B scripts/paper/round48_49_score.py verify` 复算原生计数归档，`python -B scripts/paper/round48_49_checks.py verify` 独立复核主差值，`python -B scripts/paper/round48_49_cost.py verify` 复算独占成本。完整原始重计数用评分程序的 `recount`。使用原生像素中心回投，接缝左右各 104 列。保留图像级推断限制。
+
+[R47 CVRG-Pano 接入](../../../docs/research/round47_cvrg.md)可在根目录运行 `python -B scripts/paper/round47_cvrg.py verify` 核对公开摘要、成员和计数。完整复查用 `python -B scripts/paper/round47_cvrg.py recheck`，需本地 CVRG-Pano 测试图、粗细标注、配对原图、颜色表和历史 500 张真实图。独立地点数未知。接入账本仅含标签和重复筛查，分割成绩另见 R48–49。
 
 在仓库根目录按需运行。下列命令读取公开计数和计时记录，不启动模型。重新从预测与真值计数时，另查该轮评分脚本的输入要求。
 

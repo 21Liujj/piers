@@ -1,0 +1,33 @@
+{
+  "study": "R48 and R49. One held-out CVRG-Pano evaluation of frozen policies, two pre-specified primary contrasts. No fitting, remapping, image exclusions, new thresholds or policy changes on this target. R47 was a label-format and overlap audit only. No outcome inspection before both sets of predictions are sealed.",
+  "sample": "All 76 test IDs in the R47 audit in order, key cvrg/img-<id>.png. Reuse the R47 exact RGB palette and ignore=255. No per-image geography or reliable camera grouping found. One external image collection, unknown number of independent sites. No inference to a population of sites.",
+  "geometry": "Input is full native 1664x832 RGB. Circular pad 13 columns on either side, Pillow bicubic to 2080x400, trim 16 on each side. Run the R44 FP32 pipeline on 2048x400. Native output uses the canonical cell containing each native pixel center, floor((x+.5)*2048/1664), floor((y+.5)*400/832). Never resize labels. Seam = first and last 104 native columns. Native pixels equally weighted. Latitude sampling is a transfer limitation.",
+  "model": "R37 heads[5] trained on DensePASS100. Frozen R35 quantization, simultaneous R38 original-winner support >=16 in each canonical vision path, 13 competitors, first 11 text channels. R44 single-RGB online image encoding, no cached old text grid. Full image features may be shared within each quality group. No 160-view grid in a 40-view policy.",
+  "r48": {
+    "primary": "active minus uniform, mean of all positive image-class recalls in pp. Fixed 011, R45 actual 40-view encoding per policy, 8 observed sites per band, R45 phase SHA256('r45/'+key)[0] mod 4. Zero recalls included.",
+    "controls": "011 raw, 111 full, low, active_spread, uniform_spread, full_active, 10 cyclic word shifts on active observations, R46 robust. Compare candidate coverage, corrected and harmed pixels, seam and interior, alarm additions/withdrawals. Word baseline is the within-draw median across the ten shifts.",
+    "screen": "Beyond primary: positive recall lower bounds also against low, raw and wrong-word median; nonnegative mIoU point change and zero new alarms vs raw; paired latency upper bound below zero vs full. Report loss vs full separately."
+  },
+  "r49": {
+    "primary": "111 minus 000, pooled native 13-class mIoU in pp at fixed 12 visual calls, R44 bits in order I1,I2,I3. Keep the eight combinations, all factorial contrasts and 111 vs 011,101,110,D18,D18T separately. D18 and D18T are 18-call references.",
+    "secondary": "111 relative to 011, full_half and within-draw median of ten full_shift controls: positive recall lower bounds, no new absent alarms and nonnegative mIoU point change vs 011. Full controls use 160 observed views."
+  },
+  "statistics": "All contrasts share 10000 paired image bootstrap samples, seed 1234 (R9), pointwise percentile 95% intervals. A primary gain requires lower bound >0. Interpret as image-level sensitivity only. No simultaneous significance or equivalence claims. Secondary comparisons descriptive. Sum valid confusion counts before 13-class mIoU, zero for empty union. Queries use the first 11 classes; absent alarm if GT absent and >=16 valid native predictions. Preserve added and withdrawn alarms.",
+  "timing": "Exclusive GPU, decoded RGB through native CPU labels, 14 arms forward then reverse. Fixed first 14 keys ordered by SHA256('timing48/'+key), 2 warmup then 12 measured in each block. Resident models, real online CLIP and synchronized wall times. NVML block energy including instrumentation, peak allocated memory, two repeats paired by image, 10000 paired draws seed 1234. Check each output against frozen native hash. No quality-throughput speed claims.",
+  "order": [
+    "000",
+    "001",
+    "100",
+    "101",
+    "D18",
+    "D18T",
+    "010",
+    "011",
+    "110",
+    "111",
+    "active",
+    "uniform",
+    "active_spread",
+    "robust"
+  ]
+}
