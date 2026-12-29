@@ -1,0 +1,9 @@
+{
+  "pair": [
+    "GS__5337",
+    "GS__5338"
+  ],
+  "inspection": "Before PalmCity model inference and scoring, both images show the same waterfront path, towers and runner with changed viewpoint, flags and foreground furniture. Not identical images. Keep both in the primary split.",
+  "sensitivity": "Supplemental paired bootstrap with this pair as one block and other images as singletons. Drop both only as a sensitivity estimate. The 83 working blocks are not verified independent sites. Do not infer other groups from filename adjacency.",
+  "site_limit": "No validation EXIF GPS field. Only one annotated image has traffic light truth. Do not infer stable per-class effects from this class."
+}

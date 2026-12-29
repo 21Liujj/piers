@@ -5,6 +5,8 @@ description: 在 PIERS 中核查或复算 I3 圆周观测，区分室外 18 窗�
 
 # I3 圆周观测
 
+[R52 冻结验证](../../../docs/research/round52_palmcity.md) · [R51 机制诊断](../../../docs/research/round51_diagnostics.md)　`python -B scripts/paper/round51_i3.py verify` 复算组内逆序与相位交互。PalmCity 的 `111−110` 接缝 +1.854 [−0.233, +3.386]，另报四条件平均主效应。交通灯只在一张图出现，不从该类推断普遍效果。
+
 [R50 机制分析](../../../docs/research/round50_memory.md)　用 `python -B scripts/paper/round50_i3.py verify` 复算全图并集下的区域贡献。CVRG-Pano 的接缝增益比内部高 2.017 个百分点，主要集中在交通灯和围栏。保留原 13 类口径。融合权重和可见历史同时变化，尚需单独控制。
 
 [R49 外部验证](../../../docs/research/round48_49_cvrg.md)同为 12 窗，固定稀疏记忆与文本的 `111−110` 在 CVRG-Pano 的接缝 mIoU 提高 2.289 [0.518, 3.531] 个百分点，内部区间含零。两路径均保留周期预处理，差别包括重叠重分配。

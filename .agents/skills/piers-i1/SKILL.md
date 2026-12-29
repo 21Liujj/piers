@@ -5,6 +5,8 @@ description: 研究 PIERS 语义与文本协同、条件误报、双头门控、
 
 # I1 判决与证据
 
+[R52 冻结验证](../../../docs/research/round52_palmcity.md) · [R51 机制诊断](../../../docs/research/round51_diagnostics.md)　`python -B scripts/paper/round51_harm.py verify` 核对大区域从对变错的实测值与理论界限。PalmCity 的完整文本召回提高 0.293 点，新增报警 7 次。40 视图按需相对均匀的召回差区间含零。区分净面积和单向风险。
+
 [R50 机制分析](../../../docs/research/round50_memory.md)　用 `python -B scripts/paper/round50_i1.py verify` 核对 40 视图按需减均匀。正查询召回差 +0.265，前 11 类按像素计权为 −0.028 个百分点。评估缺席类别时相对无文本同时列出新增、撤回及误报面积。完整文本净少 3 次报警，误报面积增加 57,166 像素。
 
 [R48–49 外部验证](../../../docs/research/round48_49_cvrg.md)在 CVRG-Pano 上使用冻结全源头。R48 的 `active−uniform` 召回 +0.265 [0.112, 0.433] 个百分点，正确像素少 28,810。相对无文本，按需与完整文本各新增 1 次围栏报警。区分原规范支持与原生有效预测，分开报告新增及撤回。R49 的 160 视图错词对照与 R48 的 40 视图错词对照不能互换。

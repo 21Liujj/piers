@@ -5,6 +5,8 @@ description: 在 PIERS 中核查或复算 I2 稀疏记忆检索、位置编码�
 
 # I2 稀疏记忆
 
+[R52 冻结验证](../../../docs/research/round52_palmcity.md) · [R51 机制诊断](../../../docs/research/round51_diagnostics.md)　`python -B scripts/paper/round51_audit.py verify` 检查分层计数、覆盖和联合判据。双路径使用两套历史，成本单列。PalmCity 仅测试原稀疏实现，`111−101` 全图 mIoU −0.763 [−1.018, −0.354] 个百分点，不能移用旧域的分块收益。
+
 [R50 机制分析](../../../docs/research/round50_memory.md)　用 `python -B scripts/paper/round50_score.py verify` 和 `python -B scripts/paper/round50_decompose.py verify` 复查全量位置锚点、同额分块与条件混淆。无文本的 CVRG-Pano 分块增益为 +1.084 个百分点，仍需区分覆盖和入选内容。完整文本的成本用 `python -B scripts/paper/round50_cost.py verify`。报警增加，冻结默认值不变。
 
 [R49 外部验证](../../../docs/research/round48_49_cvrg.md)固定文本与环形布局，`111−101` 稀疏化的全图 mIoU 差为 −1.021 [−1.491, −0.587] 个百分点，接缝和内部均有损失。计时见[独占记录](../../../results/round48_49/cvrg/cost/metrics.json)。勿只用源域加速概括迁移结果。

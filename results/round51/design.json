@@ -1,0 +1,37 @@
+{
+  "scope": "R51 exploratory diagnosis on the same DensePASS100 development set and 76 CVRG-Pano official test panoramas used in R50. All 176 images. No new sites, target fitting, threshold search or default changes. Lock before running new outcomes.",
+  "arms": [
+    "ca128",
+    "all4096",
+    "top128",
+    "grid128",
+    "mixRand",
+    "mixRandP",
+    "mixEnt",
+    "mixEntP",
+    "tileRand",
+    "tileRandP",
+    "tile128",
+    "tileEntP",
+    "matched",
+    "reverse",
+    "shift",
+    "shiftRev",
+    "guard"
+  ],
+  "anchors": [
+    "ca128",
+    "all4096",
+    "top128",
+    "grid128",
+    "tile128"
+  ],
+  "control": "Same model and preprocessing as R50. Each memory intervention reads 128 of 4096 positions except the all-position dense anchor. Recompute history per policy. Share only identical RGB encodings. Run raw and frozen online 160-view corrections. No labels during inference. Replay five R50 anchors exactly. R50 source heads by fold, transfer head fitted on all source images.",
+  "factorial": "128 equal groups of 32 positions. Compare contiguous 8x4 tiles to a uniform random permutation partition (mix). One position per group. Use the highest entropy (Ent, tile128 = tileEnt) or the highest independent random priority (Rand). P forces the best rare position in up to 19 eligible groups, selected by that same priority. Remaining groups use their unconstrained winner. Same random partitions and priorities per image/history across arms, one fixed realization. Compare tile minus mix, Ent minus Rand, P minus no P. Average paired differences across other factors and report interactions as differences of differences. This is a grouping policy effect. Mix is not global top-K.",
+  "matched": "Within each matched history, count the 128 unconstrained tile entropy winners by exact model pseudo-class crossed with floor(32*entropy). Select the same counts prioritizing cells in a random order of the 64 coarse 8x8 cells, with random order within cells. Exact stratum equality required, no skipped histories. Track entropy residual, replacements and coverage. Compare tile128 minus matched. Matching on own history leaves sequential feedback and within-bin content differences. No matching on ground truth.",
+  "risk": "One fixed auxiliary double-path diagnostic guard. Separately for raw and text, accept a tile128 destination label only if ca128 predicts it on >=16 canonical pixels and >=16 native pixels before ignores. Otherwise retain ca128 there. Uses both predictions and no labels. Cannot guarantee support after ignoring unscored pixels. No single-path speed claim.",
+  "decision": "Primary raw and secondary full text. CVRG improvement screen versus ca128: lower pointwise 95% bound for pooled mIoU gain >0, nonnegative point change in positive-query recall, zero newly triggered absent alarms, and nonincreasing absent false area. Also report net alarms and paired area bounds. DensePASS sensitivity and differences to all4096 required. No equivalence claim, no candidate adoption based on this cohort.",
+  "i3": "Hold ca128, canonical window membership, taper and accumulation order fixed within each phase. Reverse each reset group's three-window sequence at phases 0 and +256. H(x) is the taper-weighted count of earlier windows in the same group covering x. Primary exploratory contrast: raw seam 13-class mIoU interaction (shiftRev - shift) - (reverse - ca128), predicted positive from the change in mean H (+0.638 canonical). Require a paired 95% lower bound above zero for directional support. Report each reversal and phase contrast, interior, full image, seam minus interior, class contributions, alarms and text sensitivity. This tests sequence response, not actual attention hits or unique mediation by H.",
+  "i1": "Offline reanalysis of the original R48/49 counts. Penalize absent-class area and losses on large positive image-class pairs (>=100000 GT pixels, first 11 classes). Contrast net loss and bounds on gross damage and show sensitivity to both costs without fitting them.",
+  "statistics": "R50 native counts, R49 projection and ignores. First 11 classes for positive queries, absent alarms at 16 valid pixels and absent area including subthreshold predictions, 13 for pooled mIoU, empty union zero. Paired by image within cohort and independent across cohorts. 10000 draws, seed 1234, pointwise percentile 95% intervals, no multiple testing correction, site independence unresolved."
+}

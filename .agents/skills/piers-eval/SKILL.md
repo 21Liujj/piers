@@ -5,6 +5,8 @@ description: 在 CPU 上复算 PIERS 存档，核对样本、混淆矩阵、配�
 
 # 复核评测
 
+[R52 冻结验证](../../../docs/research/round52_palmcity.md) · [R51 机制诊断](../../../docs/research/round51_diagnostics.md)　先用 `python -B scripts/paper/round52_intake.py verify` 核查验证集 84 对记录，再按报告复算预测、统计、近邻敏感性和图表。R51 重用旧样本。PalmCity 验证图保留全部，交通灯仅一图有真值，近邻对合并仅供敏感性分析。
+
 [R50 机制分析](../../../docs/research/round50_memory.md)　先用 `python -B scripts/paper/round50_predict.py verify` 核对 176 张图的预测锁，再按报告执行其余 6 项 `verify`。R50 的跨域差按两域独立重采样，域内按图配对。独占计时只用了 12 张计时图各两次，不能把推理阶段多进程吞吐当成单图时延。
 
 [R48–49](../../../docs/research/round48_49_cvrg.md)共用同一批 76 张测试图。先运行 `python -B scripts/paper/round48_49_predict.py verify` 核对联合预测锁，再以 `python -B scripts/paper/round48_49_score.py verify` 复算原生计数归档，`python -B scripts/paper/round48_49_checks.py verify` 独立复核主差值，`python -B scripts/paper/round48_49_cost.py verify` 复算独占成本。完整原始重计数用评分程序的 `recount`。使用原生像素中心回投，接缝左右各 104 列。保留图像级推断限制。

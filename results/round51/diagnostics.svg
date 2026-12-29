@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1322" viewBox="0 0 1600 1322" role="img" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" aria-labelledby="title desc">
+  <title id="title">PIERS R51 记忆选点、缺席误报与接缝交互</title>
+  <desc id="desc">上图是无文本记忆析因主效应和匹配对照。中表列出分块与双路径保护的精度、召回和误报变化。下图显示文本校正的代价敏感性和起点与顺序交互。所有区间为逐项 95% 百分位区间。</desc>
+  <rect x="0" y="0" width="1600" height="1322" rx="0" fill="#ffffff" />
+  <rect x="36" y="25" width="7" height="66" rx="0" fill="#006b62" />
+  <text x="61" y="53" fill="#122d41" text-anchor="start" font-size="34" font-weight="700">PIERS  ·  R51   记忆选点与预测风险</text>
+  <text x="61" y="88" fill="#425f70" text-anchor="start" font-size="20">探索性分析   /   率差和收益以百分点计。点为估计值，横线及方括号为逐项 95% 区间。</text>
+  <circle cx="1182.00" cy="50" r="5.7" stroke="#122d41" fill="#122d41" stroke-width="2.8" />
+  <text x="1199" y="57" fill="#122d41" text-anchor="start" font-size="20">区间不含零</text>
+  <circle cx="1387.00" cy="50" r="5.7" stroke="#122d41" fill="#ffffff" stroke-width="2.8" />
+  <text x="1404" y="57" fill="#122d41" text-anchor="start" font-size="20">区间含零</text>
+  <text x="36" y="142" fill="#122d41" text-anchor="start" font-size="25" font-weight="700">I2   记忆选点与全图 mIoU</text>
+  <text x="36" y="174" fill="#425f70" text-anchor="start" font-size="18">每历史窗 128 个位置，关闭文本</text>
+  <text x="344" y="142" fill="#1b5596" text-anchor="start" font-size="24" font-weight="700">DensePASS  ·  100 张</text>
+  <text x="484" y="174" fill="#425f70" text-anchor="middle" font-size="19">13 类 mIoU 差</text>
+  <text x="800" y="174" fill="#425f70" text-anchor="middle" font-size="19">点估计  [95% 区间]</text>
+  <text x="968" y="142" fill="#006b62" text-anchor="start" font-size="24" font-weight="700">CVRG-Pano  ·  76 张</text>
+  <text x="1108" y="174" fill="#425f70" text-anchor="middle" font-size="19">13 类 mIoU 差</text>
+  <text x="1424" y="174" fill="#425f70" text-anchor="middle" font-size="19">点估计  [95% 区间]</text>
+  <rect x="28" y="188" width="1544" height="52" rx="0" fill="#e8f2f6" />
+  <text x="42" y="221" fill="#122d41" text-anchor="start" font-size="20" font-weight="700">连续分块 − 随机分组</text>
+  <text x="42" y="273" fill="#122d41" text-anchor="start" font-size="20">高熵优先 − 随机优先</text>
+  <text x="42" y="325" fill="#122d41" text-anchor="start" font-size="20">预留稀有伪类 − 不预留</text>
+  <rect x="28" y="344" width="1544" height="52" rx="0" fill="#f3f6f9" />
+  <text x="42" y="377" fill="#122d41" text-anchor="start" font-size="20">分块高熵 − 匹配对照</text>
+  <line x1="28.00" x2="1572.00" y1="188" y2="188" stroke="#d7e3eb" stroke-width="1" />
+  <line x1="28.00" x2="1572.00" y1="344" y2="344" stroke="#d7e3eb" stroke-width="1" />
+  <line x1="934.00" x2="934.00" y1="120" y2="426" stroke="#d7e3eb" stroke-width="1" />
+  <line x1="344.00" x2="344.00" y1="188" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <text x="344.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">−1</text>
+  <line x1="414.00" x2="414.00" y1="188" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <text x="414.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">−0.5</text>
+  <line x1="484.00" x2="484.00" y1="188" y2="396" stroke="#6e8492" stroke-width="2" />
+  <text x="484.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">0</text>
+  <line x1="554.00" x2="554.00" y1="188" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <text x="554.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">+0.5</text>
+  <line x1="624.00" x2="624.00" y1="188" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <text x="624.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">+1</text>
+  <line x1="344.00" x2="624.00" y1="396" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <g>
+    <title>+0.007  [−0.193, +0.295]</title>
+    <line x1="456.91" x2="525.24" y1="214" y2="214" stroke="#1b5596" stroke-width="3.8" />
+    <line x1="456.91" x2="456.91" y1="208" y2="220" stroke="#1b5596" stroke-width="2.2" />
+    <line x1="525.24" x2="525.24" y1="208" y2="220" stroke="#1b5596" stroke-width="2.2" />
+    <circle cx="485.03" cy="214" r="5.7" stroke="#1b5596" fill="#ffffff" stroke-width="2.8" />
+    <text x="800" y="221" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.007  [−0.193, +0.295]</text>
+  </g>
+  <g>
+    <title>−0.037  [−0.427, +0.234]</title>
+    <line x1="424.21" x2="516.70" y1="266" y2="266" stroke="#1b5596" stroke-width="3.8" />
+    <line x1="424.21" x2="424.21" y1="260" y2="272" stroke="#1b5596" stroke-width="2.2" />
+    <line x1="516.70" x2="516.70" y1="260" y2="272" stroke="#1b5596" stroke-width="2.2" />
+    <circle cx="478.80" cy="266" r="5.7" stroke="#1b5596" fill="#ffffff" stroke-width="2.8" />
+    <text x="800" y="273" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.037  [−0.427, +0.234]</text>
+  </g>
+  <g>
+    <title>+0.047  [−0.020, +0.092]</title>
+    <line x1="481.16" x2="496.90" y1="318" y2="318" stroke="#1b5596" stroke-width="3.8" />
+    <line x1="481.16" x2="481.16" y1="312" y2="324" stroke="#1b5596" stroke-width="2.2" />
+    <line x1="496.90" x2="496.90" y1="312" y2="324" stroke="#1b5596" stroke-width="2.2" />
+    <circle cx="490.59" cy="318" r="5.7" stroke="#1b5596" fill="#ffffff" stroke-width="2.8" />
+    <text x="800" y="325" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.047  [−0.020, +0.092]</text>
+  </g>
+  <g>
+    <title>−0.032  [−0.189, +0.159]</title>
+    <line x1="457.53" x2="506.26" y1="370" y2="370" stroke="#1b5596" stroke-width="3.8" />
+    <line x1="457.53" x2="457.53" y1="364" y2="376" stroke="#1b5596" stroke-width="2.2" />
+    <line x1="506.26" x2="506.26" y1="364" y2="376" stroke="#1b5596" stroke-width="2.2" />
+    <circle cx="479.55" cy="370" r="5.7" stroke="#1b5596" fill="#ffffff" stroke-width="2.8" />
+    <text x="800" y="377" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.032  [−0.189, +0.159]</text>
+  </g>
+  <line x1="968.00" x2="968.00" y1="188" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <text x="968.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">−1</text>
+  <line x1="1038.00" x2="1038.00" y1="188" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <text x="1038.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">−0.5</text>
+  <line x1="1108.00" x2="1108.00" y1="188" y2="396" stroke="#6e8492" stroke-width="2" />
+  <text x="1108.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">0</text>
+  <line x1="1178.00" x2="1178.00" y1="188" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <text x="1178.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">+0.5</text>
+  <line x1="1248.00" x2="1248.00" y1="188" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <text x="1248.0" y="419" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">+1</text>
+  <line x1="968.00" x2="1248.00" y1="396" y2="396" stroke="#d7e3eb" stroke-width="1" />
+  <g>
+    <title>+0.552  [+0.332, +0.792]</title>
+    <line x1="1154.43" x2="1218.85" y1="214" y2="214" stroke="#006b62" stroke-width="3.8" />
+    <line x1="1154.43" x2="1154.43" y1="208" y2="220" stroke="#006b62" stroke-width="2.2" />
+    <line x1="1218.85" x2="1218.85" y1="208" y2="220" stroke="#006b62" stroke-width="2.2" />
+    <circle cx="1185.33" cy="214" r="5.7" stroke="#006b62" fill="#006b62" stroke-width="2.8" />
+    <text x="1424" y="221" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.552  [+0.332, +0.792]</text>
+  </g>
+  <g>
+    <title>−0.229  [−0.490, +0.037]</title>
+    <line x1="1039.39" x2="1113.23" y1="266" y2="266" stroke="#006b62" stroke-width="3.8" />
+    <line x1="1039.39" x2="1039.39" y1="260" y2="272" stroke="#006b62" stroke-width="2.2" />
+    <line x1="1113.23" x2="1113.23" y1="260" y2="272" stroke="#006b62" stroke-width="2.2" />
+    <circle cx="1075.99" cy="266" r="5.7" stroke="#006b62" fill="#ffffff" stroke-width="2.8" />
+    <text x="1424" y="273" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.229  [−0.490, +0.037]</text>
+  </g>
+  <g>
+    <title>+0.183  [+0.072, +0.296]</title>
+    <line x1="1118.04" x2="1149.45" y1="318" y2="318" stroke="#006b62" stroke-width="3.8" />
+    <line x1="1118.04" x2="1118.04" y1="312" y2="324" stroke="#006b62" stroke-width="2.2" />
+    <line x1="1149.45" x2="1149.45" y1="312" y2="324" stroke="#006b62" stroke-width="2.2" />
+    <circle cx="1133.69" cy="318" r="5.7" stroke="#006b62" fill="#006b62" stroke-width="2.8" />
+    <text x="1424" y="325" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.183  [+0.072, +0.296]</text>
+  </g>
+  <g>
+    <title>+0.338  [+0.094, +0.629]</title>
+    <line x1="1121.19" x2="1196.09" y1="370" y2="370" stroke="#006b62" stroke-width="3.8" />
+    <line x1="1121.19" x2="1121.19" y1="364" y2="376" stroke="#006b62" stroke-width="2.2" />
+    <line x1="1196.09" x2="1196.09" y1="364" y2="376" stroke="#006b62" stroke-width="2.2" />
+    <circle cx="1155.37" cy="370" r="5.7" stroke="#006b62" fill="#006b62" stroke-width="2.8" />
+    <text x="1424" y="377" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.338  [+0.094, +0.629]</text>
+  </g>
+  <text x="39" y="453" fill="#425f70" text-anchor="start" font-size="19">前三行为八组析因实验的主效应，各自在另外两项因素的四种组合上取平均。末行另按伪类别与熵分箱匹配，比较 tile128 与 matched。</text>
+  <line x1="30.00" x2="1570.00" y1="477" y2="477" stroke="#d7e3eb" stroke-width="1" />
+  <text x="36" y="518" fill="#122d41" text-anchor="start" font-size="25" font-weight="700">I2   精度与误报</text>
+  <text x="254" y="518" fill="#425f70" text-anchor="start" font-size="20">CVRG-Pano  ·  各策略均减去相同文本条件下的原始稀疏路径 ca128</text>
+  <rect x="28" y="539" width="1544" height="42" rx="0" fill="#e8f2f6" />
+  <text x="112" y="568" fill="#122d41" text-anchor="middle" font-size="19" font-weight="700">文本条件</text>
+  <text x="261" y="568" fill="#122d41" text-anchor="middle" font-size="19" font-weight="700">策略</text>
+  <text x="507" y="568" fill="#122d41" text-anchor="middle" font-size="19" font-weight="700">全图 mIoU 差</text>
+  <text x="836" y="568" fill="#122d41" text-anchor="middle" font-size="19" font-weight="700">正查询召回差</text>
+  <text x="1102" y="568" fill="#122d41" text-anchor="middle" font-size="19" font-weight="700">报警新增 / 撤回</text>
+  <text x="1313" y="568" fill="#122d41" text-anchor="middle" font-size="19" font-weight="700">缺席误报像素差</text>
+  <text x="1492" y="568" fill="#122d41" text-anchor="middle" font-size="19" font-weight="700">联合判据</text>
+  <text x="112" y="609" fill="#122d41" text-anchor="middle" font-size="19">无文本</text>
+  <text x="261" y="609" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">tile128</text>
+  <text x="507" y="609" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+1.084  [+0.609, +1.589]</text>
+  <text x="836" y="609" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.817  [+0.541, +1.103]</text>
+  <text x="1102" y="609" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">9 / 3</text>
+  <text x="1313" y="609" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+34,577</text>
+  <text x="1492" y="609" fill="#9c4916" text-anchor="middle" font-size="19" font-weight="700">未通过</text>
+  <text x="112" y="652" fill="#122d41" text-anchor="middle" font-size="19">无文本</text>
+  <text x="261" y="652" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">guard</text>
+  <text x="507" y="652" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+1.101  [+0.626, +1.611]</text>
+  <text x="836" y="652" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.737  [+0.472, +1.015]</text>
+  <text x="1102" y="652" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">0 / 4</text>
+  <text x="1313" y="652" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+33,083</text>
+  <text x="1492" y="652" fill="#9c4916" text-anchor="middle" font-size="19" font-weight="700">未通过</text>
+  <rect x="28" y="667" width="1544" height="43" rx="0" fill="#f3f6f9" />
+  <line x1="28.00" x2="1572.00" y1="667" y2="667" stroke="#d7e3eb" stroke-width="1" />
+  <text x="112" y="695" fill="#122d41" text-anchor="middle" font-size="19">160 视图</text>
+  <text x="261" y="695" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">tile128</text>
+  <text x="507" y="695" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.916  [+0.491, +1.378]</text>
+  <text x="836" y="695" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.628  [+0.367, +0.900]</text>
+  <text x="1102" y="695" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">11 / 3</text>
+  <text x="1313" y="695" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+31,630</text>
+  <text x="1492" y="695" fill="#9c4916" text-anchor="middle" font-size="19" font-weight="700">未通过</text>
+  <rect x="28" y="710" width="1544" height="43" rx="0" fill="#f3f6f9" />
+  <text x="112" y="738" fill="#122d41" text-anchor="middle" font-size="19">160 视图</text>
+  <text x="261" y="738" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">guard</text>
+  <text x="507" y="738" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.939  [+0.514, +1.410]</text>
+  <text x="836" y="738" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.556  [+0.309, +0.814]</text>
+  <text x="1102" y="738" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">0 / 3</text>
+  <text x="1313" y="738" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+28,334</text>
+  <text x="1492" y="738" fill="#9c4916" text-anchor="middle" font-size="19" font-weight="700">未通过</text>
+  <line x1="28.00" x2="1572.00" y1="753" y2="753" stroke="#d7e3eb" stroke-width="1" />
+  <text x="39" y="783" fill="#425f70" text-anchor="start" font-size="18">tile128 为分块高熵策略，guard 需同时运行两条路径。联合判据要求 mIoU 差的区间下界为正、召回点估计不降、无新增报警且缺席误报面积不增。</text>
+  <text x="39" y="811" fill="#425f70" text-anchor="start" font-size="18">召回按 625 个正查询等权。211 个缺席查询中，原生有效预测面积达到 16 像素即报警。误报面积统计含未触发报警的预测。</text>
+  <line x1="30.00" x2="1570.00" y1="837" y2="837" stroke="#d7e3eb" stroke-width="1" />
+  <line x1="798.00" x2="798.00" y1="856" y2="1207" stroke="#d7e3eb" stroke-width="1" />
+  <text x="36" y="880" fill="#9c4916" text-anchor="start" font-size="25" font-weight="700">I1   两类代价等权时的净收益</text>
+  <text x="36" y="912" fill="#425f70" text-anchor="start" font-size="19">CVRG-Pano  ·  按需 40 视图减均匀 40 视图</text>
+  <text x="834" y="880" fill="#006b62" text-anchor="start" font-size="25" font-weight="700">I3   接缝 mIoU 的起点与顺序交互</text>
+  <text x="834" y="912" fill="#425f70" text-anchor="start" font-size="19">起点平移 256 列后的逆序增益，减去原起点的逆序增益</text>
+  <text x="40" y="957" fill="#122d41" text-anchor="start" font-size="19">代价系数 0</text>
+  <text x="834" y="957" fill="#122d41" text-anchor="start" font-size="18">DensePASS  无文本</text>
+  <text x="40" y="1005" fill="#122d41" text-anchor="start" font-size="19">代价系数 1</text>
+  <text x="834" y="1005" fill="#122d41" text-anchor="start" font-size="18">DensePASS  160 视图</text>
+  <text x="40" y="1053" fill="#122d41" text-anchor="start" font-size="19">代价系数 5</text>
+  <text x="834" y="1053" fill="#122d41" text-anchor="start" font-size="18">CVRG-Pano  无文本</text>
+  <text x="40" y="1101" fill="#122d41" text-anchor="start" font-size="19">代价系数 10</text>
+  <text x="834" y="1101" fill="#122d41" text-anchor="start" font-size="18">CVRG-Pano  160 视图</text>
+  <line x1="190.00" x2="190.00" y1="926" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <text x="190.0" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">−0.5</text>
+  <line x1="258.75" x2="258.75" y1="926" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <text x="258.75" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">−0.25</text>
+  <line x1="327.50" x2="327.50" y1="926" y2="1118" stroke="#6e8492" stroke-width="2" />
+  <text x="327.5" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">0</text>
+  <line x1="396.25" x2="396.25" y1="926" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <text x="396.25" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">+0.25</text>
+  <line x1="465.00" x2="465.00" y1="926" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <text x="465.0" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">+0.5</text>
+  <line x1="190.00" x2="465.00" y1="1118" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <g>
+    <title>+0.265  [+0.112, +0.433]</title>
+    <line x1="358.21" x2="446.52" y1="950" y2="950" stroke="#9c4916" stroke-width="3.8" />
+    <line x1="358.21" x2="358.21" y1="944" y2="956" stroke="#9c4916" stroke-width="2.2" />
+    <line x1="446.52" x2="446.52" y1="944" y2="956" stroke="#9c4916" stroke-width="2.2" />
+    <circle cx="400.42" cy="950" r="5.7" stroke="#9c4916" fill="#9c4916" stroke-width="2.8" />
+    <text x="630" y="957" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.265  [+0.112, +0.433]</text>
+  </g>
+  <g>
+    <title>+0.230  [+0.073, +0.401]</title>
+    <line x1="347.59" x2="437.84" y1="998" y2="998" stroke="#9c4916" stroke-width="3.8" />
+    <line x1="347.59" x2="347.59" y1="992" y2="1004" stroke="#9c4916" stroke-width="2.2" />
+    <line x1="437.84" x2="437.84" y1="992" y2="1004" stroke="#9c4916" stroke-width="2.2" />
+    <circle cx="390.84" cy="998" r="5.7" stroke="#9c4916" fill="#9c4916" stroke-width="2.8" />
+    <text x="630" y="1005" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.230  [+0.073, +0.401]</text>
+  </g>
+  <g>
+    <title>+0.091  [−0.126, +0.316]</title>
+    <line x1="292.80" x2="414.52" y1="1046" y2="1046" stroke="#9c4916" stroke-width="3.8" />
+    <line x1="292.80" x2="292.80" y1="1040" y2="1052" stroke="#9c4916" stroke-width="2.2" />
+    <line x1="414.52" x2="414.52" y1="1040" y2="1052" stroke="#9c4916" stroke-width="2.2" />
+    <circle cx="352.53" cy="1046" r="5.7" stroke="#9c4916" fill="#ffffff" stroke-width="2.8" />
+    <text x="630" y="1053" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.091  [−0.126, +0.316]</text>
+  </g>
+  <g>
+    <title>−0.083  [−0.418, +0.253]</title>
+    <line x1="212.68" x2="397.05" y1="1094" y2="1094" stroke="#9c4916" stroke-width="3.8" />
+    <line x1="212.68" x2="212.68" y1="1088" y2="1100" stroke="#9c4916" stroke-width="2.2" />
+    <line x1="397.05" x2="397.05" y1="1088" y2="1100" stroke="#9c4916" stroke-width="2.2" />
+    <circle cx="304.65" cy="1094" r="5.7" stroke="#9c4916" fill="#ffffff" stroke-width="2.8" />
+    <text x="630" y="1101" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.083  [−0.418, +0.253]</text>
+  </g>
+  <line x1="1052.00" x2="1052.00" y1="926" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <text x="1052.0" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">−2.4</text>
+  <line x1="1103.50" x2="1103.50" y1="926" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <text x="1103.5" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">−1.2</text>
+  <line x1="1155.00" x2="1155.00" y1="926" y2="1118" stroke="#6e8492" stroke-width="2" />
+  <text x="1155.0" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">0</text>
+  <line x1="1206.50" x2="1206.50" y1="926" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <text x="1206.5" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">+1.2</text>
+  <line x1="1258.00" x2="1258.00" y1="926" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <text x="1258.0" y="1141" fill="#425f70" text-anchor="middle" font-size="17" font-family="Consolas, 'Liberation Mono', monospace">+2.4</text>
+  <line x1="1052.00" x2="1258.00" y1="1118" y2="1118" stroke="#d7e3eb" stroke-width="1" />
+  <g>
+    <title>−0.544  [−1.921, +0.931]</title>
+    <line x1="1072.57" x2="1194.94" y1="950" y2="950" stroke="#006b62" stroke-width="3.8" />
+    <line x1="1072.57" x2="1072.57" y1="944" y2="956" stroke="#006b62" stroke-width="2.2" />
+    <line x1="1194.94" x2="1194.94" y1="944" y2="956" stroke="#006b62" stroke-width="2.2" />
+    <circle cx="1131.64" cy="950" r="5.7" stroke="#006b62" fill="#ffffff" stroke-width="2.8" />
+    <text x="1424" y="957" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.544  [−1.921, +0.931]</text>
+  </g>
+  <g>
+    <title>+0.080  [−1.241, +1.556]</title>
+    <line x1="1101.76" x2="1221.79" y1="998" y2="998" stroke="#006b62" stroke-width="3.8" />
+    <line x1="1101.76" x2="1101.76" y1="992" y2="1004" stroke="#006b62" stroke-width="2.2" />
+    <line x1="1221.79" x2="1221.79" y1="992" y2="1004" stroke="#006b62" stroke-width="2.2" />
+    <circle cx="1158.44" cy="998" r="5.7" stroke="#006b62" fill="#ffffff" stroke-width="2.8" />
+    <text x="1424" y="1005" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">+0.080  [−1.241, +1.556]</text>
+  </g>
+  <g>
+    <title>−0.356  [−1.634, +0.566]</title>
+    <line x1="1084.86" x2="1179.30" y1="1046" y2="1046" stroke="#006b62" stroke-width="3.8" />
+    <line x1="1084.86" x2="1084.86" y1="1040" y2="1052" stroke="#006b62" stroke-width="2.2" />
+    <line x1="1179.30" x2="1179.30" y1="1040" y2="1052" stroke="#006b62" stroke-width="2.2" />
+    <circle cx="1139.73" cy="1046" r="5.7" stroke="#006b62" fill="#ffffff" stroke-width="2.8" />
+    <text x="1424" y="1053" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.356  [−1.634, +0.566]</text>
+  </g>
+  <g>
+    <title>−0.112  [−1.838, +0.688]</title>
+    <line x1="1076.11" x2="1184.54" y1="1094" y2="1094" stroke="#006b62" stroke-width="3.8" />
+    <line x1="1076.11" x2="1076.11" y1="1088" y2="1100" stroke="#006b62" stroke-width="2.2" />
+    <line x1="1184.54" x2="1184.54" y1="1088" y2="1100" stroke="#006b62" stroke-width="2.2" />
+    <circle cx="1150.17" cy="1094" r="5.7" stroke="#006b62" fill="#ffffff" stroke-width="2.8" />
+    <text x="1424" y="1101" fill="#122d41" text-anchor="middle" font-size="19" font-family="Consolas, 'Liberation Mono', monospace">−0.112  [−1.838, +0.688]</text>
+  </g>
+  <text x="36" y="1172" fill="#425f70" text-anchor="start" font-size="18">净收益 = 召回差 − 系数 ×（缺席误报面积增量率 + 大面积查询净损失率）。</text>
+  <text x="36" y="1200" fill="#425f70" text-anchor="start" font-size="18">两项均按全体有效像素归一。大面积指单图单类真值至少 10 万像素。</text>
+  <text x="834" y="1172" fill="#425f70" text-anchor="start" font-size="18">同一起点下保持窗口与融合顺序固定，仅反转每组三窗的读取顺序。</text>
+  <text x="834" y="1200" fill="#425f70" text-anchor="start" font-size="18">交互为正表示平移后逆序相对正序的增益更大，或损失更小。</text>
+  <rect x="28" y="1224" width="1544" height="80" rx="5" fill="#edf3f6" />
+  <text x="44" y="1255" fill="#425f70" text-anchor="start" font-size="19">各数据集内按图配对重采样 10,000 次，种子 1234。I2 两列共用横轴，I1 和 I3 分别定标。区间未经多重比较校正。</text>
+  <text x="44" y="1286" fill="#425f70" text-anchor="start" font-size="19">沿用既有数据集。CVRG-Pano 缺少逐图地点分组，区间只反映图像级敏感性。不同数据集之间不作逐图配对。</text>
+</svg>

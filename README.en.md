@@ -4,7 +4,13 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
-### Research status · 2026-12-29 · R50
+### Research status · 2026-12-29 · R51–52
+
+**[R52 · Frozen evaluation on PalmCity](docs/research/round52_palmcity.md)** (in Chinese) · [Cross-domain figure](results/round52/transfer.svg). Across all 84 validation images, 12 frozen paths were evaluated. At 12 windows, enabling all three modules changed mIoU from 56.013% to 55.198%, a difference of **−0.815** percentage points [−1.310, −0.020]. Holding the other two modules on, I1 raised positive-query recall by 0.293 points with seven new and one withdrawn alarm, I2 reduced mIoU by 0.763 points, and I3 increased seam mIoU by 1.854 points with an interval crossing zero. Intervals reflect paired image resampling. The number of independent sites is unknown.
+
+**[R51 · Mechanisms and costs](docs/research/round51_diagnostics.md)** revisits DensePASS100 and CVRG-Pano. A two-path check prevented new alarms but the observed absent-class error area still grew. No candidate met all criteria. The original methods remain frozen.
+
+### R50 · Sparse memory transfer
 
 **[Sparse memory transfer study](docs/research/round50_memory.md)** (in Chinese) · [Figure](results/round50/diagnostics.svg). This exploratory study revisits DensePASS100 and the 76 CVRG-Pano test images. With text disabled and 128 positions per history window, tiled selection changed mIoU relative to the original policy by **+1.084** percentage points on CVRG-Pano (95% interval [+0.609, +1.589]) and −0.182 on DensePASS100 [−0.575, +0.409]. With full text, CVRG-Pano gained 0.916 points while absent-class alarms rose from 98 to 106. An isolated A800 test measured 15.35 ms less per image with similar energy use. All three defaults remain frozen.
 

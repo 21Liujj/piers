@@ -1,5 +1,20 @@
 # Result ledgers
 
+## R52 · PalmCity frozen replication
+
+[Report and commands](../docs/research/round52_palmcity.md) · [Cross-domain figure](round52/transfer.svg) · [Plan and class mapping](round52/design.json) · [Intake audit](round52/audit.json) · [Neighbor review](round52/review.json) · [Protocol](round52/protocol.json) · [Prediction digests](round52/predictions.json) · [Native counts](round52/paired.npz) · [Paired metrics](round52/metrics.json) · [Independent checks](round52/checks.json)
+
+All 84 public validation images use the frozen R44/R49 methods. The 13-class PIERS mapping differs from the official challenge taxonomy. One pair of neighboring views was retained and also analyzed as one sampling unit. Geographic independence is unresolved.
+
+## R51 · Mechanism and risk diagnostics
+
+[Report and commands](../docs/research/round51_diagnostics.md) · [Figure](round51/diagnostics.svg) · [Design](round51/design.json) · [Protocol](round51/protocol.json) · [Selection and mask digests](round51/predictions.json) · [Native counts](round51/paired.npz) · [Effects](round51/metrics.json) · [Screening decisions](round51/audit.json)
+
+- [I1 cost boundaries](round51/i1.json) · [Per-image harm counts](round51/harm.json) · [I3 order and phase](round51/i3.json)
+- [Timing plan](round51/timing_plan.json) · [Online costs](round51/timing.json) · [PalmCity filename inventory](round51/inventory.json)
+
+Reuses R50 cohorts for exploratory analysis. No candidate met all four CVRG risk and quality criteria. R52 uses the original policies.
+
 ## R50 · Sparse memory transfer and diagnostics
 
 [Study and replay commands](../docs/research/round50_memory.md) · [Figure](round50/diagnostics.svg) · [I1 weighting and absent-class area](round50/i1.json) · [I3 regional decomposition](round50/i3.json)
