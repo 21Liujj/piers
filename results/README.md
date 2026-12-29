@@ -1,5 +1,9 @@
 # Result ledgers
 
+## External panorama intake
+
+[R47 CVRG-Pano audit](../docs/research/round47_cvrg.md) · [Official test IDs and screening rules](round47/cvrg_intake/design.json) · [Per-image hashes, label counts and overlap checks](round47/cvrg_intake/audit.json). All 76 test images have fine labels. Site independence remains unverified. No model scores were collected.
+
 [R42–46 theory and evidence map](../docs/research/round42_46_theory.md) distinguishes pixel edit quotas, CLIP view budgets and selective propagation. It synthesizes existing ledgers without changing their primary comparisons.
 
 ## Selective propagation

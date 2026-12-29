@@ -5,6 +5,8 @@ description: 在 CPU 上复算 PIERS 存档，核对样本、混淆矩阵、配�
 
 # 复核评测
 
+[R47 CVRG-Pano 接入](../../../docs/research/round47_cvrg.md)可在根目录运行 `python -B scripts/paper/round47_cvrg.py verify` 核对公开摘要、成员和计数。完整复查用 `python -B scripts/paper/round47_cvrg.py recheck`，需本地 CVRG-Pano 测试图、粗细标注、配对原图、颜色表和历史 500 张真实图。独立地点数未知。后续先固定迁移与消融方案，冻结预测后再按原生有效像素评分。
+
 在仓库根目录按需运行。下列命令读取公开计数和计时记录，不启动模型。重新从预测与真值计数时，另查该轮评分脚本的输入要求。
 
 ```bash

@@ -4,7 +4,9 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
-### Research status · 2026-12-29 · R46
+### Research status · 2026-12-29 · R47
+
+**[CVRG-Pano intake audit](docs/research/round47_cvrg.md)** (in Chinese). All 76 official test images have matching fine masks, with all 13 target classes represented. The fine labels agree pixel by pixel with the official coarse masks after grouping. Missing site identifiers limit the planned evaluation to images. No model has been scored on this set.
 
 **[R42–46 theory: class competition, budget allocation and selective correction](docs/research/round42_46_theory.md)** (in Chinese). A common class margin connects pre-observation eligibility, decisions after text acquisition and rejection under interpolation uncertainty. Includes proofs, counterexamples and an evidence index.
 

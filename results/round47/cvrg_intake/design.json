@@ -1,0 +1,144 @@
+{
+  "source": "https://github.com/semihorhan/semseg-outdoor-pano",
+  "release": "https://drive.google.com/drive/folders/1da-KdQfL4615F5quhrW9e4pFFA0hyrKX",
+  "test": "https://drive.google.com/drive/folders/11f-ICZklTcbliZ9eNaJOfyGGNqfMJZgU",
+  "palette_sha256": "69b794a25f7bc6581cb75eb567e07e2f326f11bd4c3bf2db37a60b95fc70e3b2",
+  "test_ids": [
+    7,
+    25,
+    33,
+    34,
+    37,
+    43,
+    50,
+    51,
+    53,
+    55,
+    70,
+    84,
+    93,
+    95,
+    106,
+    115,
+    121,
+    127,
+    128,
+    146,
+    147,
+    178,
+    193,
+    198,
+    208,
+    218,
+    224,
+    230,
+    238,
+    247,
+    254,
+    258,
+    259,
+    271,
+    272,
+    285,
+    288,
+    289,
+    297,
+    301,
+    317,
+    327,
+    334,
+    335,
+    340,
+    352,
+    353,
+    354,
+    359,
+    360,
+    362,
+    369,
+    379,
+    383,
+    393,
+    400,
+    401,
+    417,
+    429,
+    436,
+    453,
+    457,
+    468,
+    474,
+    475,
+    493,
+    505,
+    513,
+    531,
+    535,
+    550,
+    553,
+    570,
+    577,
+    588,
+    594
+  ],
+  "native_wh": [
+    1664,
+    832
+  ],
+  "ignored": [
+    "background",
+    "ground",
+    "parking area",
+    "bridge"
+  ],
+  "vehicles": [
+    "car",
+    "truck",
+    "bus",
+    "motorcycle",
+    "bicycle"
+  ],
+  "coarse_groups": [
+    [
+      "background"
+    ],
+    [
+      "ground",
+      "road",
+      "sidewalk",
+      "parking area"
+    ],
+    [
+      "building",
+      "wall",
+      "fence",
+      "bridge"
+    ],
+    [
+      "pole",
+      "traffic light",
+      "traffic sign"
+    ],
+    [
+      "vegetation",
+      "terrain"
+    ],
+    [
+      "sky"
+    ],
+    [
+      "person"
+    ],
+    [
+      "car",
+      "truck",
+      "bus",
+      "motorcycle",
+      "bicycle"
+    ]
+  ],
+  "review_correlation": 0.9,
+  "scope": "Intake only. Test membership from both official test folders. Pair with matching full RGB and fine RGB masks. Check exact colors against the published palette and independently compare with coarse labels. No model outputs or score-dependent selection.",
+  "overlap": "Use SHA256 of decoded RGB and a yaw-maximized grayscale correlation screen within CVRG and against historical DensePASS100 and WildPASS400. Screen both full views and center bands matched to the historical aspect ratio. The 0.90 review cutoff is a heuristic, never an automatic exclusion or a site independence certificate.",
+  "gate": "Resolve any unrecognized colors, risks in alignment, geometry, or source provenance before evaluation. Report unresolved site grouping. Do not interpret image count as independent sites."
+}
