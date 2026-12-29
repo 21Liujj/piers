@@ -1,0 +1,20 @@
+{
+  "scope": "R50 exploratory diagnosis after R44 and R49 outcomes. Not a new held-out test. No target training or policy selection. Use all 100 R44 DensePASS development images and all 76 R49 CVRG-Pano test images. No known CVRG site groups. No substitutions. Do not change defaults.",
+  "question": "Why does sparse memory lose more mIoU on CVRG? Disentangle the quota, spatial distribution of high-entropy tokens, reserve, spatial phase and role of text. Test whether the effect of enforcing spatial representation transfers differently at a fixed 128 tokens. Observe feedback of changed histories, not just direct token effects.",
+  "fixed": "R44/R49 12-window circular path, FP32, real image features shared by window across policies. Separate complete temporal resets, fresh memory states, entropy, pseudo-classes and outputs per intervention. Original-coordinate rotary phases and index reuse except for the named packed-phase diagnostic. Recompute every cached ca128 choice and require identical indices. Use one batch of 160 CLIP views per panorama. Compare raw predictions primarily; also evaluate paired corrections using the existing five held-out source heads and one full-source transfer head. Independent RGB and parameter hashes, no annotations during prediction.",
+  "arms": {
+    "ca128": "Original: globally rank by entropy with 15% of 128 (19) reserved for rare pseudo-classes. Require exact replay of 011 and 111.",
+    "all4096": "Gather every position in order through sparse code. Require exact replay of dense 001 and 101.",
+    "top128": "Global entropy, zero rare reserve.",
+    "top512": "Global entropy, zero rare reserve.",
+    "tile128": "8 by 16 equal tiles on the 64x64 memory. One highest entropy key per 8x4 tile. No reserve.",
+    "tile512": "16 by 32 equal tiles. Highest entropy per 4x2 tile. No reserve.",
+    "grid128": "Same tiles as tile128, fixed common phase SHA256('grid50/'+key)[0] mod 32 within each tile, without ranking.",
+    "ca512": "Global entropy with 15% reserve (76).",
+    "packed128": "Same rule as ca128 but only rotary indices replaced by 0..127 within each selected block. Sampled positional embeddings still use the selected locations. No disabling of the cache."
+  },
+  "accounting": "Record per-image mean across 8 unique historical windows: occupied 8x8 cells out of 64, selected rare count, full and selected mean entropy, available rare count, selected overlap with global entropy top-K, inverse-Simpson effective cell count. Each intervention has four index reuses and 32 rotary calls per image.",
+  "contrasts": "Raw pooled mIoU. Compare ca128-all4096 and tile128-top128 in both domains, plus top128-ca128 and grid128-tile128 at matched K. Compare top512-top128 and tile512-tile128, their interaction, ca512-ca128 and packed128-ca128. Report at both text settings, native seam and interior, edits, class denominators, false positives and alarms. Compare CVRG minus DensePASS differences using independent domain draws. No latent site, speed, equivalence or confirmatory claims.",
+  "statistics": "Native R44 and R49 protocols including ignore regions. First 11 queries, positive pairs weighted equally, absence alarm if valid predicted area >=16. 10000 paired image draws per cohort, seed 1234, pointwise percentile 95% intervals. Separate domain weights for domain differences. Keep all outcomes.",
+  "gate": "After RGB-only smoke tests, freeze design and protocol then all prediction hashes before counting against any labels. Fail closed on source, model, selected count, history trace, cache, fallback, anchor hash or native count mismatch."
+}

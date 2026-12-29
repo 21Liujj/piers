@@ -4,7 +4,11 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
-### Research status · 2026-12-29 · R48–49
+### Research status · 2026-12-29 · R50
+
+**[Sparse memory transfer study](docs/research/round50_memory.md)** (in Chinese) · [Figure](results/round50/diagnostics.svg). This exploratory study revisits DensePASS100 and the 76 CVRG-Pano test images. With text disabled and 128 positions per history window, tiled selection changed mIoU relative to the original policy by **+1.084** percentage points on CVRG-Pano (95% interval [+0.609, +1.589]) and −0.182 on DensePASS100 [−0.575, +0.409]. With full text, CVRG-Pano gained 0.916 points while absent-class alarms rose from 98 to 106. An isolated A800 test measured 15.35 ms less per image with similar energy use. All three defaults remain frozen.
+
+### R48–49 · External validation
 
 **[CVRG-Pano external evaluation](docs/research/round48_49_cvrg.md)** (in Chinese). Both tests use the same 76 images. Independent site counts remain unknown. R48 targeted 40-view sampling improved positive-query recall by **0.265 percentage points** over uniform sampling (95% interval [0.112, 0.433]) but introduced one new absence alarm versus vision alone. R49 full-system mIoU changed by **−0.365 points** [−0.951, +0.281] against the matched 12-window baseline, missing the primary criterion. With text enabled, sparse memory cost 1.021 points under circular observation, while circular layout gained 0.431 points under sparse memory. [Paired estimates](results/round48_49/cvrg/contrasts.svg)
 

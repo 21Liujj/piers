@@ -1,5 +1,14 @@
 # Result ledgers
 
+## R50 · Sparse memory transfer and diagnostics
+
+[Study and replay commands](../docs/research/round50_memory.md) · [Figure](round50/diagnostics.svg) · [I1 weighting and absent-class area](round50/i1.json) · [I3 regional decomposition](round50/i3.json)
+
+- I2 experiments on 176 existing panoramas with nine policies and two text settings. [Design](round50/i2/design.json) · [Protocol](round50/i2/protocol.json) · [Prediction digests and selection statistics](round50/i2/predictions.json) · [Native counts](round50/i2/paired.npz) · [Paired metrics](round50/i2/metrics.json) · [Class mix and conditional confusion](round50/i2/decomposition.json)
+- Post-hoc timing with 160 online CLIP views. [Queue and order](round50/i2/timing_plan.json) · [Latency, energy and output checks](round50/i2/timing.json)
+
+The CVRG-Pano transfer loss shrinks with tiled sampling at fixed budget. Alarms increase and the DensePASS100 gain remains uncertain. These exploratory results leave the original defaults in place.
+
 ## CVRG-Pano external evaluation
 
 [R48–49 study](../docs/research/round48_49_cvrg.md) · [Design](round48_49/cvrg/design.json) · [Protocol](round48_49/cvrg/protocol.json) · [38 predictions per image, hashes and acquisitions](round48_49/cvrg/predictions.json) · [Paired native counts](round48_49/cvrg/paired.npz) · [Image-level quality and risks](round48_49/cvrg/metrics.json) · [Independent checks](round48_49/cvrg/checks.json) · [Exclusive online timing](round48_49/cvrg/cost/metrics.json) · [Paired estimates](round48_49/cvrg/contrasts.svg)

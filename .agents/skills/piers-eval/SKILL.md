@@ -5,6 +5,8 @@ description: 在 CPU 上复算 PIERS 存档，核对样本、混淆矩阵、配�
 
 # 复核评测
 
+[R50 机制分析](../../../docs/research/round50_memory.md)　先用 `python -B scripts/paper/round50_predict.py verify` 核对 176 张图的预测锁，再按报告执行其余 6 项 `verify`。R50 的跨域差按两域独立重采样，域内按图配对。独占计时只用了 12 张计时图各两次，不能把推理阶段多进程吞吐当成单图时延。
+
 [R48–49](../../../docs/research/round48_49_cvrg.md)共用同一批 76 张测试图。先运行 `python -B scripts/paper/round48_49_predict.py verify` 核对联合预测锁，再以 `python -B scripts/paper/round48_49_score.py verify` 复算原生计数归档，`python -B scripts/paper/round48_49_checks.py verify` 独立复核主差值，`python -B scripts/paper/round48_49_cost.py verify` 复算独占成本。完整原始重计数用评分程序的 `recount`。使用原生像素中心回投，接缝左右各 104 列。保留图像级推断限制。
 
 [R47 CVRG-Pano 接入](../../../docs/research/round47_cvrg.md)可在根目录运行 `python -B scripts/paper/round47_cvrg.py verify` 核对公开摘要、成员和计数。完整复查用 `python -B scripts/paper/round47_cvrg.py recheck`，需本地 CVRG-Pano 测试图、粗细标注、配对原图、颜色表和历史 500 张真实图。独立地点数未知。接入账本仅含标签和重复筛查，分割成绩另见 R48–49。
