@@ -4,7 +4,11 @@
 
 [Agent entry](AGENTS.md) · [Handoff](docs/research/HANDOFF.md) · [Module skills](.agents/skills/)
 
-### Research status · 2026-12-29 · R51–52
+### Research status · 2026-12-31 · R53
+
+**[R53 · Short indoor fine-tuning study](docs/research/round53_indoor.md)** · [Class metrics](results/round53/tables/val.csv) · [CPU replay](docs/research/round53_reproduce.md). We retained the original indoor checkpoint. With I1 disabled and class-balanced calibration, mIoU on 104 SPAN8 validation panoramas was 57.376% at baseline, 56.722% after 400 additional ordinary cross-entropy updates and 56.312% after 400 class-weighted updates. The weighted model increased false-positive area for both absent classes under study (sofa and window). The validation criteria ruled out an Area5 rerun. Previously reported joint-system results remain unchanged.
+
+### External validation and diagnostics · 2026-12-29 · R51–52
 
 **[R52 · Frozen evaluation on PalmCity](docs/research/round52_palmcity.md)** (in Chinese) · [Cross-domain figure](results/round52/transfer.svg). Across all 84 validation images, 12 frozen paths were evaluated. At 12 windows, enabling all three modules changed mIoU from 56.013% to 55.198%, a difference of **−0.815** percentage points [−1.310, −0.020]. Holding the other two modules on, I1 raised positive-query recall by 0.293 points with seven new and one withdrawn alarm, I2 reduced mIoU by 0.763 points, and I3 increased seam mIoU by 1.854 points with an interval crossing zero. Intervals reflect paired image resampling. The number of independent sites is unknown.
 

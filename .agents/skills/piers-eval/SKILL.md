@@ -5,6 +5,8 @@ description: 在 CPU 上复算 PIERS 存档，核对样本、混淆矩阵、配�
 
 # 复核评测
 
+[R53 室内适配](../../../docs/research/round53_indoor.md)　用 `python -B scripts/paper/round53_verify.py verify` 复算五个检查点、四种输出和两次判决。按图对齐 104 个验证 ID 和真值摘要，先池化计数。主比较为 balanced 下 B400−C0，缺席报警取至少 16 个有效像素，缺席面积率包含更小的误报。原权重保留，未对 Area5 重评分。
+
 [R52 冻结验证](../../../docs/research/round52_palmcity.md) · [R51 机制诊断](../../../docs/research/round51_diagnostics.md)　先用 `python -B scripts/paper/round52_intake.py verify` 核查验证集 84 对记录，再按报告复算预测、统计、近邻敏感性和图表。R51 重用旧样本。PalmCity 验证图保留全部，交通灯仅一图有真值，近邻对合并仅供敏感性分析。
 
 [R50 机制分析](../../../docs/research/round50_memory.md)　先用 `python -B scripts/paper/round50_predict.py verify` 核对 176 张图的预测锁，再按报告执行其余 6 项 `verify`。R50 的跨域差按两域独立重采样，域内按图配对。独占计时只用了 12 张计时图各两次，不能把推理阶段多进程吞吐当成单图时延。

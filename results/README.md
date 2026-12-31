@@ -1,5 +1,11 @@
 # Result ledgers
 
+## R53 · Indoor SPAN8 fine-tuning and false alarms
+
+[Report](../docs/research/round53_indoor.md) · [Reproduction](../docs/research/round53_reproduce.md) · [Protocol](round53/protocol.json) · [Audit](round53/audit.json) · [Checkpoint hashes](round53/tables/checkpoints.csv) · [Class metrics](round53/tables/val.csv) · [Per-image records](round53/tables/val_images.csv) · [Paired changes](round53/tables/val_deltas.csv) · [Examples](round53/tables/val_cases.csv) · [Training](round53/tables/training.csv) · [Timing](round53/tables/timing.json) · [File hashes](round53/SHA256SUMS)
+
+Five checkpoints share 104 validation images and four output rules, including a calibration sensitivity check. Each directory contains per-image confusion matrices, prediction hashes, calibration parameters and summaries. The [200-step decision](round53/gate200.json) continued both arms. The [400-step decision](round53/gate400.json) retained C0. No Area5 scores were generated. Run `python -B scripts/paper/round53_verify.py verify` from the repository root with NumPy.
+
 ## R52 · PalmCity frozen replication
 
 [Report and commands](../docs/research/round52_palmcity.md) · [Cross-domain figure](round52/transfer.svg) · [Plan and class mapping](round52/design.json) · [Intake audit](round52/audit.json) · [Neighbor review](round52/review.json) · [Protocol](round52/protocol.json) · [Prediction digests](round52/predictions.json) · [Native counts](round52/paired.npz) · [Paired metrics](round52/metrics.json) · [Independent checks](round52/checks.json)

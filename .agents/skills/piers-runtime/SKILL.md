@@ -5,6 +5,8 @@ description: 在 PIERS 北京主实验机或重庆备份机上定位 Python 环�
 
 # 实验机与存储
 
+[R53 运行说明](../../../docs/research/round53_reproduce.md)　保留 `runs/r53/indoor_20261231_095132/` 和 `runs/r53_setup/` 原档。公开计数用 CPU 复算即可。新实验使用全新工作副本，保留原有检查点和相对目录关系。
+
 两机工作目录为 `/root/autodl-tmp/piers-research`，是文件副本。由授权会话提供连接信息。北京用相邻目录 `piers-v6/bin/python`，重庆用 `envs/piers/bin/python`。下列命令在北京工作目录执行。
 
 ```bash

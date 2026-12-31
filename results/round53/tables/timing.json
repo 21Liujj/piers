@@ -1,0 +1,101 @@
+{
+  "stages": {
+    "baseline": {
+      "wall_s": 58.09651303291321,
+      "samples": 58,
+      "mean_util": 57.758620689655174,
+      "peak_mib": 1089.0
+    },
+    "parallel_c0": {
+      "wall_s": 6.084224224090576,
+      "samples": 6,
+      "mean_util": 22.833333333333332,
+      "peak_mib": 2175.0
+    },
+    "pilot": {
+      "wall_s": 20.153904676437378,
+      "samples": 20,
+      "mean_util": 22.9,
+      "peak_mib": 24933.0
+    },
+    "single": {
+      "wall_s": 34.08489441871643,
+      "samples": 34,
+      "mean_util": 13.794117647058824,
+      "peak_mib": 12467.0
+    },
+    "smoke": {
+      "wall_s": 6.082859039306641,
+      "samples": 6,
+      "mean_util": 2.1666666666666665,
+      "peak_mib": 1689.0
+    },
+    "trainA200": {
+      "wall_s": 470.4756247997284,
+      "samples": 470,
+      "mean_util": 85.8,
+      "peak_mib": 12473.0,
+      "updates": 200,
+      "update_seconds": 455.2043962215539,
+      "updates_s": 0.4393630678001128,
+      "wait_per_step": 0.003077683405135758,
+      "peak_allocated_gib": 11.466323375701904,
+      "loss_first": 0.23400722816586494,
+      "loss_last": 0.2210024856030941
+    },
+    "trainA400": {
+      "wall_s": 483.9366080760956,
+      "samples": 483,
+      "mean_util": 83.39544513457557,
+      "peak_mib": 12473.0,
+      "updates": 200,
+      "update_seconds": 468.83340858027805,
+      "updates_s": 0.4265907598301074,
+      "wait_per_step": 0.0039785306784324345,
+      "peak_allocated_gib": 11.469149112701416,
+      "loss_first": 0.1794648878276348,
+      "loss_last": 0.2694363109767437
+    },
+    "trainB200": {
+      "wall_s": 472.2309846878052,
+      "samples": 472,
+      "mean_util": 85.57203389830508,
+      "peak_mib": 12473.0,
+      "updates": 200,
+      "update_seconds": 458.14744579419494,
+      "updates_s": 0.4365406853972559,
+      "wait_per_step": 0.0036432333616539837,
+      "peak_allocated_gib": 11.466323852539062,
+      "loss_first": 0.3211400657892227,
+      "loss_last": 0.29688290506601334
+    },
+    "trainB400": {
+      "wall_s": 480.9492349624634,
+      "samples": 480,
+      "mean_util": 84.2875,
+      "peak_mib": 12473.0,
+      "updates": 200,
+      "update_seconds": 465.2273007873446,
+      "updates_s": 0.4298973849159811,
+      "wait_per_step": 0.0025472937675658615,
+      "peak_allocated_gib": 11.469149589538574,
+      "loss_first": 0.2511164918541908,
+      "loss_last": 0.3506672941148281
+    },
+    "val200": {
+      "wall_s": 102.10094738006592,
+      "samples": 102,
+      "mean_util": 79.43137254901961,
+      "peak_mib": 2175.0
+    },
+    "val400": {
+      "wall_s": 100.14124250411987,
+      "samples": 100,
+      "mean_util": 80.51,
+      "peak_mib": 2175.0
+    }
+  },
+  "training_wall_s": 1907.5924525260925,
+  "gpu_stage_wall_s": 2234.3370378017426,
+  "supervisor_wall_s": 2121.2183117866516
+}
